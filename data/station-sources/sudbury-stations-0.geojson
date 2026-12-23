@@ -1,0 +1,662 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9900452842674,
+          46.4874400113213
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Van Horne (Main Station)",
+        "OBJECTID_1": 1,
+        "ADDRESSID": "15572",
+        "FULLADDRESSTEXT": "193 Van Horne Street",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Sudbury",
+        "UNIT_AMENITY_TYPE": "Fire Station - Career",
+        "NAME": "Van Horne Station (Main)",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "bad01723-f917-433c-800f-63dcaaab809e",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-1-van-horne-main-station/",
+        "Eligibility": "This station is not eligible for volunteers",
+        "Adresse": "193, rue Van Horne",
+        "Nom": "Poste 1 : Van Horne",
+        "Admissibilité": "Cette station n'est pas éligible pour les bénévoles",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9503620900825,
+          46.5230424504386
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "New Sudbury Station",
+        "OBJECTID_1": 2,
+        "ADDRESSID": "8831",
+        "FULLADDRESSTEXT": "1190 Leon Avenue",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Sudbury",
+        "UNIT_AMENITY_TYPE": "Fire Station - Career",
+        "NAME": "New Sudbury Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "bc4f21fb-e756-4f99-9823-50ec22811532",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-3-new-sudbury/",
+        "Eligibility": "This station is not eligible for volunteers",
+        "Adresse": "1190, rue Leon",
+        "Nom": "Poste 3 : Nouveau-Sudbury",
+        "Admissibilité": "Cette station n'est pas éligible pour les bénévoles",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0044467613468,
+          46.4498978655084
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Long Lake Road Station",
+        "OBJECTID_1": 3,
+        "ADDRESSID": "20797",
+        "FULLADDRESSTEXT": "2069 Long Lake Road",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": "Municipal Road 80",
+        "ALTERNATENAME2": "Regional Road 80",
+        "COMMUNITY": "Sudbury",
+        "UNIT_AMENITY_TYPE": "Fire Station - Career",
+        "NAME": "Long Lake Road Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "28f28f68-dc90-43ce-9656-c10405137031",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-4-long-lake/",
+        "Eligibility": "This station is not eligible for volunteers",
+        "Adresse": "2069, chemin Long Lake",
+        "Nom": "Poste 4 : Long Lake",
+        "Admissibilité": "Cette station n'est pas éligible pour les bénévoles",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0679647045085,
+          46.4771382537427
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Copper Cliff Station",
+        "OBJECTID_1": 5,
+        "ADDRESSID": "22405",
+        "FULLADDRESSTEXT": "35 Godfrey Drive",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Copper Cliff",
+        "UNIT_AMENITY_TYPE": "Fire Station - Career and Volunteer",
+        "NAME": "Fire Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "25ff0fbd-dee3-4182-86e6-26ad0d19d9c0",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-2/station-7-lively",
+        "Eligibility": "You can apply to volunteer at the Lively or Waters Stations",
+        "Adresse": "35, rue Godfrey",
+        "Nom": "Poste 5 : Copper Cliff",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole aux stations Lively ou Waters",
+        "LifeCycleStatus": "Closed"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8468086392704,
+          46.4869582870297
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Coniston Station",
+        "OBJECTID_1": 6,
+        "ADDRESSID": "29787",
+        "FULLADDRESSTEXT": "7 Second Avenue",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Coniston",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Coniston Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "17181391-5cda-4676-a46a-1fb5637c2e08",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-23-coniston/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "7, avenue Second",
+        "Nom": "Poste 23 : Coniston",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8611806498558,
+          46.5594762865049
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Garson Station",
+        "OBJECTID_1": 7,
+        "ADDRESSID": "30231",
+        "FULLADDRESSTEXT": "206 Church Street",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Garson",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Garson Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "d79a8dba-fabd-455a-a94b-f17c8427b4c8",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-20-garson",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "206, rue Church   ",
+        "Nom": "Poste 20 : Garson",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9462313290373,
+          46.6561091649484
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Hanmer Station",
+        "OBJECTID_1": 8,
+        "ADDRESSID": "35071",
+        "FULLADDRESSTEXT": "4680 Lafontaine Street",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Hanmer",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Hanmer Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "c4566306-2ad0-417a-87ac-9092a67a43ad",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-4/station-17-hanmer/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "4680, rue Lafontaine  ",
+        "Nom": "Poste 17 : Hanmer",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.00773006812,
+          46.6436437960428
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Val Therese Station",
+        "OBJECTID_1": 9,
+        "ADDRESSID": "31102",
+        "FULLADDRESSTEXT": "4200 Municipal Road 80",
+        "ADDRESSALIAS": "4200 Highway 69 North",
+        "ALTERNATENAME1": "Old Highway 69 North",
+        "ALTERNATENAME2": "69 North",
+        "COMMUNITY": "Val Therese",
+        "UNIT_AMENITY_TYPE": "Fire Station - Career and Volunteer",
+        "NAME": "Val Therese Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "10113e9f-9726-4ff5-85fa-2099fef4d73a",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-4/station-16-val-therese/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "4200, route 69",
+        "Nom": "Poste 16 : Val Thérèse",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0102089951587,
+          46.6120491024468
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Val Caron Station",
+        "OBJECTID_1": 10,
+        "ADDRESSID": "32066",
+        "FULLADDRESSTEXT": "3056 Leduc Avenue",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Val Caron",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Val Caron Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "f9735fd7-7ed7-40c5-bd8f-53e8d265e56d",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-4/station-16-val-therese/",
+        "Eligibility": "You can apply to volunteer at the Val Therese station",
+        "Adresse": "3064, rue Leduc   ",
+        "Nom": "Poste 15 : Val Caron",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à la station Val Therese",
+        "LifeCycleStatus": "Closed"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9340046043517,
+          46.4880164709003
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Minnow Lake Station",
+        "OBJECTID_1": 11,
+        "ADDRESSID": "26145",
+        "FULLADDRESSTEXT": "144 Second Avenue South",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": "2nd Avenue South",
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Sudbury",
+        "UNIT_AMENITY_TYPE": "Fire Station - Career",
+        "NAME": "Minnow Lake Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "1b8bb6a0-a3e6-46f2-8e74-fe29e338597d",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-2-minnow-lake",
+        "Eligibility": "This station is not eligible for volunteers",
+        "Adresse": "144, avenue Second",
+        "Nom": "Poste 2 : Minnow Lake",
+        "Admissibilité": "Cette station n'est pas éligible pour les bénévoles",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1460788522652,
+          46.43852794326
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Lively Station",
+        "OBJECTID_1": 12,
+        "ADDRESSID": "40669",
+        "FULLADDRESSTEXT": "229 Ninth Avenue",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": "9th Avenue",
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Lively",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Lively Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "b0bd7795-ba05-4d87-9794-2069de8e4fa9",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-2/station-7-lively",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "229, rue Ninth",
+        "Nom": "Poste 7 : Lively",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7864994744655,
+          46.4837464281784
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Wahnapitae Station",
+        "OBJECTID_1": 13,
+        "ADDRESSID": "41026",
+        "FULLADDRESSTEXT": "162 Hill Street",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Wahnapitae",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Wahnapitae Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "b16671ce-313c-4bf2-b3f8-f610fc01edab",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-24-wahnapitae/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "162, rue Hill  ",
+        "Nom": "Poste 24 : Wahnapitae",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8100058285441,
+          46.5784597084578
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Falconbridge Station",
+        "OBJECTID_1": 14,
+        "ADDRESSID": "41224",
+        "FULLADDRESSTEXT": "21 Edison Road",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Falconbridge",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Falconbridge Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "aa583a0e-b952-4cd8-af8a-7204e84e86e1",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-20-garson",
+        "Eligibility": "You can apply to volunteer at the Garson Station",
+        "Adresse": "21, chemin Edison  ",
+        "Nom": "Poste 21 : Falconbridge",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à la station garson",
+        "LifeCycleStatus": "Closed"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.202950008714,
+          46.5693907002523
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Chelmsford Station",
+        "OBJECTID_1": 15,
+        "ADDRESSID": "54890",
+        "FULLADDRESSTEXT": "3400 Highway 144",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": "144",
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Chelmsford",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Chelmsford Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "4150d81a-b5b4-407d-8534-aec209add067",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-11-chelmsford/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "3400, route 144",
+        "Nom": "Poste 11 : Chelmsford",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.387972183868,
+          46.6414034424417
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Levack Station",
+        "OBJECTID_1": 17,
+        "ADDRESSID": "43024",
+        "FULLADDRESSTEXT": "50 Nickel Street",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Levack",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Levack Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "7dbad6ca-95b2-4b37-aab6-e2cd7dd91fde",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-14-levack/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "50, rue Nickel  ",
+        "Nom": "Poste 14 : Levack",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7503339328317,
+          46.6677335807529
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Skead Station",
+        "OBJECTID_1": 18,
+        "ADDRESSID": "47798",
+        "FULLADDRESSTEXT": "20 Maclennan Drive",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Skead",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Skead Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "e3aeef3a-1fbe-44dd-a6a7-b3ebdbf2fab8",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-22-skead/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "20, promenade MacLennan ",
+        "Nom": "Poste 22 : Skead",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9148822231872,
+          46.7094751400445
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Capreol Station (Railway Avenue)",
+        "OBJECTID_1": 20,
+        "ADDRESSID": "50221",
+        "FULLADDRESSTEXT": "65 Railway Avenue",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Capreol",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Railway Avenue Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "a4fddc70-9078-49c3-a00f-a16c79899d95",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-4/station-18-capreol/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "65, rue Railway  ",
+        "Nom": "Poste 18 : Capreol",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3025966813667,
+          46.3805917191343
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Whitefish Station",
+        "OBJECTID_1": 24,
+        "ADDRESSID": "57566",
+        "FULLADDRESSTEXT": "4895 Regional Road 55",
+        "ADDRESSALIAS": "4895 Municipal Road 55",
+        "ALTERNATENAME1": "Regional Road 55",
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Whitefish",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Whitefish Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "b2abfc89-2181-4fb0-b37d-3da91d1e9450",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-2/station-8-whitefish/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "4895, route municipale 55",
+        "Nom": "Poste 8 : Whitefish",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3382941791103,
+          46.5856837698051
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Dowling Station",
+        "OBJECTID_1": 25,
+        "ADDRESSID": "59249",
+        "FULLADDRESSTEXT": "65 Main Street",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": "144",
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Dowling",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Dowling Fire Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "bfd1ce35-44d2-4cfb-abbb-026df5582742",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-12-dowling/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "65, route 144",
+        "Nom": "Poste 12 : Dowling",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1402372547209,
+          46.4181536336688
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Waters (Black Lake Road) Station",
+        "OBJECTID_1": 26,
+        "ADDRESSID": "90839",
+        "FULLADDRESSTEXT": "25 Black Lake Road",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Lively",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Waters Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "4d2b5a24-496e-4663-b932-d7ef23c4d1fc",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-2/station-6-waters",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "25, chemin Black Lake ",
+        "Nom": "Poste 6 : Waters",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1310451335892,
+          46.5552852698309
+        ]
+      },
+      "properties": {
+        "AMENITYNAME": "Azilda Station",
+        "OBJECTID_1": 30,
+        "ADDRESSID": "52110",
+        "FULLADDRESSTEXT": "239 Montee Principale",
+        "ADDRESSALIAS": null,
+        "ALTERNATENAME1": null,
+        "ALTERNATENAME2": null,
+        "COMMUNITY": "Azilda",
+        "UNIT_AMENITY_TYPE": "Fire Station - Volunteer",
+        "NAME": "Azilda Station",
+        "AMENITYTYPE": "Fire Station",
+        "GLOBALID": "a573a28a-afb8-4485-b30f-945588152e2a",
+        "Website": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-10-azilda/",
+        "Eligibility": "You can apply to volunteer at this station",
+        "Adresse": "239, Montée Principale",
+        "Nom": "Poste 10 : Azilda",
+        "Admissibilité": "Vous pouvez postuler pour devenir bénévole à cette station",
+        "LifeCycleStatus": "Active"
+      }
+    }
+  ]
+}

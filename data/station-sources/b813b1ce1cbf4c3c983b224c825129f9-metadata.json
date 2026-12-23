@@ -1,0 +1,99 @@
+{
+  "id": "b813b1ce1cbf4c3c983b224c825129f9",
+  "title": "Fire Stations",
+  "owner": "DufferinGIS",
+  "url": "https://services5.arcgis.com/C0BEdgagVaXzcw0W/arcgis/rest/services/Fire_Stations/FeatureServer",
+  "description": "Fire Stations",
+  "licenseInfo": "",
+  "accessInformation": "",
+  "modified": 1753454424000,
+  "layers": [
+    {
+      "layerUrl": "https://services5.arcgis.com/C0BEdgagVaXzcw0W/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+      "name": "GISPublication.GISOWNER.Fire_Station_Locations_2017",
+      "file": "b813b1ce1cbf4c3c983b224c825129f9-0.geojson",
+      "count": 8,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Name",
+          "type": "esriFieldTypeString",
+          "alias": "Name",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Website",
+          "type": "esriFieldTypeString",
+          "alias": "Website",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Address",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.2052005326271,
+              44.084253886509
+            ]
+          },
+          "properties": {
+            "OBJECTID": 1,
+            "Name": "Shelburne Fire Hall",
+            "Website": "https://www.townofshelburne.on.ca/town-hall/departments/clerks-department/committee/30",
+            "Address": "114 O'Flynn Street, Shelburne, Ontario L9V 2W9"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.1071591472219,
+              43.9156711753467
+            ]
+          },
+          "properties": {
+            "OBJECTID": 2,
+            "Name": "Orangeville Fire Hall",
+            "Website": "https://orangeville.ca/fire-department",
+            "Address": "10 Dawson Road, Orangeville, Ontario L9W 2W2 "
+          }
+        }
+      ]
+    }
+  ]
+}

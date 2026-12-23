@@ -1,0 +1,560 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 5912,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 5912,
+        "StreetNumber": 3448,
+        "StreetQual": "",
+        "StreetName": "HIGHWAY 118 E",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "3448 HIGHWAY 118 E",
+        "Municipality": "Town of Bracebridge"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10818,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 10818,
+        "StreetNumber": 225,
+        "StreetQual": null,
+        "StreetName": "TAYLOR RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "225 TAYLOR RD",
+        "Municipality": "Town of Bracebridge"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12487,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 12487,
+        "StreetNumber": 16,
+        "StreetQual": "",
+        "StreetName": "MUSKOKA RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "16 MUSKOKA RD",
+        "Municipality": "Township of Georgian Bay"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16035,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 16035,
+        "StreetNumber": 2507,
+        "StreetQual": "",
+        "StreetName": "HONEY HARBOUR RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "2507 HONEY HARBOUR RD",
+        "Municipality": "Township of Georgian Bay"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17755,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 17755,
+        "StreetNumber": 14,
+        "StreetQual": null,
+        "StreetName": "BRESSETTE RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "14 BRESSETTE RD",
+        "Municipality": "Township of Georgian Bay"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21314,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 21314,
+        "StreetNumber": 16,
+        "StreetQual": "",
+        "StreetName": "MUSKOKA BAY BV",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "16 MUSKOKA BAY BV",
+        "Municipality": "Township of Gravenhurst"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23930,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 23930,
+        "StreetNumber": 1030,
+        "StreetQual": "",
+        "StreetName": "KILWORTHY RD",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1030 KILWORTHY RD",
+        "Municipality": "Township of Gravenhurst"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25165,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 25165,
+        "StreetNumber": 1622,
+        "StreetQual": "",
+        "StreetName": "BARKWAY RD",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1622 BARKWAY RD",
+        "Municipality": "Township of Gravenhurst"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30374,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 30374,
+        "StreetNumber": 190,
+        "StreetQual": null,
+        "StreetName": "HARVIE ST",
+        "StreetUnit": "2",
+        "StreetAlias": null,
+        "Location": "190 HARVIE ST Unit 2",
+        "Municipality": "Township of Gravenhurst"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30375,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 30375,
+        "StreetNumber": 190,
+        "StreetQual": null,
+        "StreetName": "HARVIE ST",
+        "StreetUnit": "1",
+        "StreetAlias": null,
+        "Location": "190 HARVIE ST Unit 1",
+        "Municipality": "Township of Gravenhurst"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30385,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 30385,
+        "StreetNumber": 190,
+        "StreetQual": "",
+        "StreetName": "HARVIE ST",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "190 HARVIE ST",
+        "Municipality": "Township of Gravenhurst"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39375,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 39375,
+        "StreetNumber": 1,
+        "StreetQual": "",
+        "StreetName": "PAYNE DR",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1 PAYNE DR",
+        "Municipality": "Town of Huntsville"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40880,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 40880,
+        "StreetNumber": 387,
+        "StreetQual": null,
+        "StreetName": "SOUTH MARY LAKE RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "387 SOUTH MARY LAKE RD",
+        "Municipality": "Town of Huntsville"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49593,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 49593,
+        "StreetNumber": 1007,
+        "StreetQual": "",
+        "StreetName": "LIMBERLOST RD",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1007 LIMBERLOST RD",
+        "Municipality": "Township of Lake of Bays"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51908,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 51908,
+        "StreetNumber": 2309,
+        "StreetQual": null,
+        "StreetName": "LIMBERLOST RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "2309 LIMBERLOST RD",
+        "Municipality": "Township of Lake of Bays"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52973,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 52973,
+        "StreetNumber": 12,
+        "StreetQual": "",
+        "StreetName": "UNIVERSITY ST",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "12 UNIVERSITY ST",
+        "Municipality": "Township of Lake of Bays"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52974,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 52974,
+        "StreetNumber": 12,
+        "StreetQual": null,
+        "StreetName": "UNIVERSITY ST",
+        "StreetUnit": "2",
+        "StreetAlias": null,
+        "Location": "12 UNIVERSITY ST Unit 2",
+        "Municipality": "Township of Lake of Bays"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53110,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 53110,
+        "StreetNumber": 1230,
+        "StreetQual": null,
+        "StreetName": "FOX POINT RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1230 FOX POINT RD",
+        "Municipality": "Township of Lake of Bays"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55065,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 55065,
+        "StreetNumber": 2201,
+        "StreetQual": "",
+        "StreetName": "WINDERMERE RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "2201 WINDERMERE RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55138,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 55138,
+        "StreetNumber": 1002,
+        "StreetQual": "",
+        "StreetName": "SPRING ST",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1002 SPRING ST",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56208,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 56208,
+        "StreetNumber": 1006,
+        "StreetQual": "",
+        "StreetName": "BUCKEYE RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1006 BUCKEYE RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56670,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 56670,
+        "StreetNumber": 1131,
+        "StreetQual": "",
+        "StreetName": "JUDDHAVEN RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1131 JUDDHAVEN RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 58493,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 58493,
+        "StreetNumber": 3951,
+        "StreetQual": "",
+        "StreetName": "MUSKOKA RD 169",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "3951 MUSKOKA RD 169",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59534,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 59534,
+        "StreetNumber": 1015,
+        "StreetQual": "",
+        "StreetName": "GREY ST",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1015 GREY ST",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 60735,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 60735,
+        "StreetNumber": 1229,
+        "StreetQual": "",
+        "StreetName": "MILFORD BAY RD",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1229 MILFORD BAY RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 61179,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 61179,
+        "StreetNumber": 1074,
+        "StreetQual": "",
+        "StreetName": "WALKERS POINT RD",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1074 WALKERS POINT RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 62109,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 62109,
+        "StreetNumber": 1,
+        "StreetQual": "",
+        "StreetName": "LEE VALLEY DR",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1 LEE VALLEY DR",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63255,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 63255,
+        "StreetNumber": 1030,
+        "StreetQual": "",
+        "StreetName": "TORRANCE RD",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1030 TORRANCE RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63643,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 63643,
+        "StreetNumber": 1074,
+        "StreetQual": null,
+        "StreetName": "WALKERS POINT RD",
+        "StreetUnit": "2",
+        "StreetAlias": null,
+        "Location": "1074 WALKERS POINT RD Unit 2",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63644,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 63644,
+        "StreetNumber": 1074,
+        "StreetQual": null,
+        "StreetName": "WALKERS POINT RD",
+        "StreetUnit": "4",
+        "StreetAlias": null,
+        "Location": "1074 WALKERS POINT RD Unit 4",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64917,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 64917,
+        "StreetNumber": 1,
+        "StreetQual": "A",
+        "StreetName": "LEE VALLEY DR",
+        "StreetUnit": "3",
+        "StreetAlias": null,
+        "Location": "1 A LEE VALLEY DR Unit 3",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64928,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 64928,
+        "StreetNumber": 1,
+        "StreetQual": "A",
+        "StreetName": "LEE VALLEY DR",
+        "StreetUnit": null,
+        "StreetAlias": null,
+        "Location": "1 A LEE VALLEY DR",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64934,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 64934,
+        "StreetNumber": 1,
+        "StreetQual": "A",
+        "StreetName": "LEE VALLEY DR",
+        "StreetUnit": "1",
+        "StreetAlias": null,
+        "Location": "1 A LEE VALLEY DR Unit 1",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64935,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 64935,
+        "StreetNumber": 1,
+        "StreetQual": "A",
+        "StreetName": "LEE VALLEY DR",
+        "StreetUnit": "2",
+        "StreetAlias": null,
+        "Location": "1 A LEE VALLEY DR Unit 2",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65213,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 65213,
+        "StreetNumber": 3951,
+        "StreetQual": "",
+        "StreetName": "MUSKOKA RD 169",
+        "StreetUnit": "1",
+        "StreetAlias": null,
+        "Location": "3951 MUSKOKA RD 169 Unit 1",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65214,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 65214,
+        "StreetNumber": 3951,
+        "StreetQual": "",
+        "StreetName": "MUSKOKA RD 169",
+        "StreetUnit": "2",
+        "StreetAlias": null,
+        "Location": "3951 MUSKOKA RD 169 Unit 2",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65236,
+      "geometry": null,
+      "properties": {
+        "OBJECTID": 65236,
+        "StreetNumber": 3951,
+        "StreetQual": "",
+        "StreetName": "MUSKOKA RD 169",
+        "StreetUnit": "3",
+        "StreetAlias": null,
+        "Location": "3951 MUSKOKA RD 169 Unit 3",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    }
+  ]
+}

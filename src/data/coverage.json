@@ -1,0 +1,3590 @@
+[
+  {
+    "officialName": "Addington Highlands, Township of",
+    "municipality": "Addington Highlands",
+    "geographicArea": "Lennox and Addington",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Adelaide-Metcalfe, Township of",
+    "municipality": "Adelaide-Metcalfe",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Adjala-Tosorontio, Township of",
+    "municipality": "Adjala-Tosorontio",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://adjtos.ca/firefighter-recruitment-now-open-in-adjala-tosorontio/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Admaston/Bromley, Township of",
+    "municipality": "Admaston/Bromley",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ajax, Town of",
+    "municipality": "Ajax",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://ajax.ca/town-hall/town-administration/departments/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Alberton, Township of",
+    "municipality": "Alberton",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Alfred and Plantagenet, Township of",
+    "municipality": "Alfred and Plantagenet",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Algonquin Highlands, Township of",
+    "municipality": "Algonquin Highlands",
+    "geographicArea": "Haliburton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Alnwick/Haldimand, Township of",
+    "municipality": "Alnwick/Haldimand",
+    "geographicArea": "Northumberland",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Amaranth, Township of",
+    "municipality": "Amaranth",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Amherstburg, Town of",
+    "municipality": "Amherstburg",
+    "geographicArea": "Essex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Armour, Township of",
+    "municipality": "Armour",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Armstrong, Township of",
+    "municipality": "Armstrong",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Arnprior, Town of",
+    "municipality": "Arnprior",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.arnprior.ca/contacts-directory/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Arran-Elderslie, Municipality of",
+    "municipality": "Arran-Elderslie",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ashfield-Colborne-Wawanosh, Township of",
+    "municipality": "Ashfield-Colborne-Wawanosh",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Asphodel-Norwood, Township of",
+    "municipality": "Asphodel-Norwood",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Assiginack, Township of",
+    "municipality": "Assiginack",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Athens, Township of",
+    "municipality": "Athens",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Atikokan, Town of",
+    "municipality": "Atikokan",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Augusta, Township of",
+    "municipality": "Augusta",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Aurora, Town of",
+    "municipality": "Aurora",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://cyfs.ca/book-a-visit",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Aylmer, Town of",
+    "municipality": "Aylmer",
+    "geographicArea": "Elgin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://aylmer.ca/home-property/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Baldwin, Township of",
+    "municipality": "Baldwin",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Bancroft, Town of",
+    "municipality": "Bancroft",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Barrie, City of",
+    "municipality": "Barrie",
+    "geographicArea": "Simcoe",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 6,
+    "source": "https://www.barrie.ca/services-payments/emergency-services/barrie-fire/about-barrie-fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Bayham, Municipality of",
+    "municipality": "Bayham",
+    "geographicArea": "Elgin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.bayham.on.ca/municipal-office/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Beckwith, Township of",
+    "municipality": "Beckwith",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Belleville, City of",
+    "municipality": "Belleville",
+    "geographicArea": "Hastings",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Billings, Township of",
+    "municipality": "Billings",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Black River-Matheson, Township of",
+    "municipality": "Black River-Matheson",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Blandford-Blenheim, Township of",
+    "municipality": "Blandford-Blenheim",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.blandfordblenheim.ca/living-here/protective-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Blind River, Town of",
+    "municipality": "Blind River",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Bluewater, Municipality of",
+    "municipality": "Bluewater",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Bonfield, Township of",
+    "municipality": "Bonfield",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Bonnechere Valley, Township of",
+    "municipality": "Bonnechere Valley",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Bracebridge, Town of",
+    "municipality": "Bracebridge",
+    "geographicArea": "Muskoka",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.bracebridge.ca/town-services/bracebridge-fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Bradford West Gwillimbury, Town of",
+    "municipality": "Bradford West Gwillimbury",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.townofbwg.com/living-in-bwg/fire-and-emergency-services/emergency-management-and-preparedness/emergency-preparedness-week/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Brampton, City of",
+    "municipality": "Brampton",
+    "geographicArea": "Peel",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 14,
+    "source": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/BFES_Fire_Stations/FeatureServer/0",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Brant, County of",
+    "municipality": "Brant",
+    "geographicArea": "Brant",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Brantford, City of",
+    "municipality": "Brantford",
+    "geographicArea": "Brant",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.brantford.ca/en/your-government/resources/Documents/AnnualReporting/BrantfordFireDepartment-AnnualReport-2020.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Brethour, Township of",
+    "municipality": "Brethour",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Brighton, Municipality of",
+    "municipality": "Brighton",
+    "geographicArea": "Northumberland",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Brock, Township of",
+    "municipality": "Brock",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.townshipofbrock.ca/resident-services/emergency-services/fire-services/fire-stations-and-apparatus/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Brockton, Municipality of",
+    "municipality": "Brockton",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Brockville, City of",
+    "municipality": "Brockville",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Brooke-Alvinston, Municipality of",
+    "municipality": "Brooke-Alvinston",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Bruce Mines, Town of",
+    "municipality": "Bruce Mines",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Brudenell, Lyndoch and Raglan, Township of",
+    "municipality": "Brudenell, Lyndoch and Raglan",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Burk’s Falls, Village of",
+    "municipality": "Burk’s Falls",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Burlington, City of",
+    "municipality": "Burlington",
+    "geographicArea": "Halton",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 8,
+    "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Burpee and Mills, Township of",
+    "municipality": "Burpee and Mills",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Caledon, Town of",
+    "municipality": "Caledon",
+    "geographicArea": "Peel",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 10,
+    "source": "https://www.caledon.ca/en/town-services/stations.aspx",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Callander, Municipality of",
+    "municipality": "Callander",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Calvin, Municipality of",
+    "municipality": "Calvin",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Cambridge, City of",
+    "municipality": "Cambridge",
+    "geographicArea": "Waterloo",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 6,
+    "source": "https://www.cambridge.ca/resident-services/fire-department/about-cambridge-fire/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Carleton Place, Town of",
+    "municipality": "Carleton Place",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Carling, Township of",
+    "municipality": "Carling",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Carlow/Mayo, Township of",
+    "municipality": "Carlow/Mayo",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Casey, Township of",
+    "municipality": "Casey",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Casselman, Municipality of",
+    "municipality": "Casselman",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Cavan Monaghan, Township of",
+    "municipality": "Cavan Monaghan",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Central Elgin, Municipality of",
+    "municipality": "Central Elgin",
+    "geographicArea": "Elgin",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Central Frontenac, Township of",
+    "municipality": "Central Frontenac",
+    "geographicArea": "Frontenac",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Central Huron, Municipality of",
+    "municipality": "Central Huron",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Central Manitoulin, Municipality of",
+    "municipality": "Central Manitoulin",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Centre Hastings, Municipality of",
+    "municipality": "Centre Hastings",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Centre Wellington, Township of",
+    "municipality": "Centre Wellington",
+    "geographicArea": "Wellington",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.centrewellington.ca/living-here/centre-wellington-fire-rescue/about-centre-wellington-fire-rescue/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Chamberlain, Township of",
+    "municipality": "Chamberlain",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Champlain, Township of",
+    "municipality": "Champlain",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Chapleau, Township of",
+    "municipality": "Chapleau",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Chapple, Township of",
+    "municipality": "Chapple",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Charlton and Dack, Municipality of",
+    "municipality": "Charlton and Dack",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Chatham-Kent, Municipality of",
+    "municipality": "Chatham-Kent",
+    "geographicArea": "Chatham-Kent",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 19,
+    "source": "https://chatham-kent.maps.arcgis.com/apps/instant/lookup/index.html?appid=9318707cf4284a31bdc8758b2fa49682",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Chatsworth, Township of",
+    "municipality": "Chatsworth",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://chatsworth.ca/wp-content/uploads/2025/07/2016-07-Burn-Bylaw-Regulate-Setting-of-Fires.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Chisholm, Township of",
+    "municipality": "Chisholm",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Clarence-Rockland, City of",
+    "municipality": "Clarence-Rockland",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Clarington, Municipality of",
+    "municipality": "Clarington",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.clarington.net/fire",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Clearview, Township of",
+    "municipality": "Clearview",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.clearview.ca/municipal-services/emergency-services/fire-stations-equipment",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Cobalt, Town of",
+    "municipality": "Cobalt",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Cobourg, Town of",
+    "municipality": "Cobourg",
+    "geographicArea": "Northumberland",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Cochrane, Town of",
+    "municipality": "Cochrane",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Cockburn Island, Township of",
+    "municipality": "Cockburn Island",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Coleman, Township of",
+    "municipality": "Coleman",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Collingwood, Town of",
+    "municipality": "Collingwood",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.collingwood.ca/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Conmee, Township of",
+    "municipality": "Conmee",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Cornwall, City of",
+    "municipality": "Cornwall",
+    "geographicArea": "Stormont, Dundas and Glengarry",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.cornwall.ca/en/public-safety-transportation/fire-services/stations-and-tours/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Cramahe, Township of",
+    "municipality": "Cramahe",
+    "geographicArea": "Northumberland",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Dawn-Euphemia, Township of",
+    "municipality": "Dawn-Euphemia",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Dawson, Township of",
+    "municipality": "Dawson",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Deep River, Town of",
+    "municipality": "Deep River",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.deepriver.ca/departments/fire-departmen",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Deseronto, Town of",
+    "municipality": "Deseronto",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Dorion, Township of",
+    "municipality": "Dorion",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Douro-Dummer, Township of",
+    "municipality": "Douro-Dummer",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Drummond/North Elmsley, Township of",
+    "municipality": "Drummond/North Elmsley",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Dryden, City of",
+    "municipality": "Dryden",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Dubreuilville, Township of",
+    "municipality": "Dubreuilville",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Dutton/Dunwich, Municipality of",
+    "municipality": "Dutton/Dunwich",
+    "geographicArea": "Elgin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Dysart et al, Municipality of",
+    "municipality": "Dysart et al",
+    "geographicArea": "Haliburton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ear Falls, Township of",
+    "municipality": "Ear Falls",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "East Ferris, Municipality of",
+    "municipality": "East Ferris",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "East Garafraxa, Township of",
+    "municipality": "East Garafraxa",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "East Gwillimbury, Town of",
+    "municipality": "East Gwillimbury",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.eastgwillimbury.ca/ECSS",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "East Hawkesbury, Township of",
+    "municipality": "East Hawkesbury",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "East Zorra-Tavistock, Township of",
+    "municipality": "East Zorra-Tavistock",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.ezt.ca/living-here/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Edwardsburgh/Cardinal, Township of",
+    "municipality": "Edwardsburgh/Cardinal",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Elizabethtown-Kitley, Township of",
+    "municipality": "Elizabethtown-Kitley",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Elliot Lake, City of",
+    "municipality": "Elliot Lake",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Emo, Township of",
+    "municipality": "Emo",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Englehart, Town of",
+    "municipality": "Englehart",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Enniskillen, Township of",
+    "municipality": "Enniskillen",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Erin, Town of",
+    "municipality": "Erin",
+    "geographicArea": "Wellington",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.erin.ca/living-here/emergency-services/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Espanola, Town of",
+    "municipality": "Espanola",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Essa, Township of",
+    "municipality": "Essa",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://essatownship.on.ca/living-in-essa/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Essex, Town of",
+    "municipality": "Essex",
+    "geographicArea": "Essex",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.essex.ca/live/fire-and-rescue-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Evanturel, Township of",
+    "municipality": "Evanturel",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Faraday, Township of",
+    "municipality": "Faraday",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Fauquier-Strickland, Township of",
+    "municipality": "Fauquier-Strickland",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Fort Erie, Town of",
+    "municipality": "Fort Erie",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.forterie.ca/fire-and-emergency-services/fire-stations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Fort Frances, Town of",
+    "municipality": "Fort Frances",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "French River, Municipality of",
+    "municipality": "French River",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Front of Yonge, Township of",
+    "municipality": "Front of Yonge",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Frontenac Islands, Township of",
+    "municipality": "Frontenac Islands",
+    "geographicArea": "Frontenac",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Gananoque, Town of",
+    "municipality": "Gananoque",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Gauthier, Township of",
+    "municipality": "Gauthier",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Georgian Bay, Township of",
+    "municipality": "Georgian Bay",
+    "geographicArea": "Muskoka",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.gbtownship.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Georgian Bluffs, Township of",
+    "municipality": "Georgian Bluffs",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Georgina, Town of",
+    "municipality": "Georgina",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.georgina.ca/living-here/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Gillies, Township of",
+    "municipality": "Gillies",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Goderich, Town of",
+    "municipality": "Goderich",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Gordon/Barrie Island, Municipality of",
+    "municipality": "Gordon/Barrie Island",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Gore Bay, Town of",
+    "municipality": "Gore Bay",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Grand Valley, Town of",
+    "municipality": "Grand Valley",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Gravenhurst, Town of",
+    "municipality": "Gravenhurst",
+    "geographicArea": "Muskoka",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.gravenhurst.ca/fire/about-us/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Greater Madawaska, Township of",
+    "municipality": "Greater Madawaska",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://greatermadawaska.civicweb.net/document/86411/Regular%20Council%20-%2020%20Jun%202024.pdf?handle=E256D14698164C618F37D7E109DBF7BC",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Greater Napanee, Town of",
+    "municipality": "Greater Napanee",
+    "geographicArea": "Lennox and Addington",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.greaternapanee.com/live/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Greater Sudbury, City of",
+    "municipality": "Greater Sudbury",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 18,
+    "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/about-us/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Greenstone, Municipality of",
+    "municipality": "Greenstone",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Grey Highlands, Municipality of",
+    "municipality": "Grey Highlands",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.greyhighlands.ca/my-home/fire-services/fire-halls/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Grimsby, Town of",
+    "municipality": "Grimsby",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.grimsby.ca/living-in/emergency-services-and-safety/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Guelph, City of",
+    "municipality": "Guelph",
+    "geographicArea": "Wellington",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 6,
+    "source": "https://guelph.ca/living/emergency-services/fire-service/station-locations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Guelph/Eramosa, Township of",
+    "municipality": "Guelph/Eramosa",
+    "geographicArea": "Wellington",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.get.on.ca/living-here/fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Haldimand County",
+    "municipality": "Haldimand County",
+    "geographicArea": "Haldimand",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Halton Hills, Town of",
+    "municipality": "Halton Hills",
+    "geographicArea": "Halton",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Hamilton, City of",
+    "municipality": "Hamilton",
+    "geographicArea": "Hamilton",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 26,
+    "source": "https://open.hamilton.ca/datasets/5539414e2d00415db3a4f6e896fecf18_5/explore",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Hamilton, Township of",
+    "municipality": "Hamilton",
+    "geographicArea": "Northumberland",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hanover, Town of",
+    "municipality": "Hanover",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.hanover.ca/news/media-release-hanover-fire-department-hosting-recruitment-open-house-september-16th",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Harley, Township of",
+    "municipality": "Harley",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Harris, Township of",
+    "municipality": "Harris",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hastings Highlands, Municipality of",
+    "municipality": "Hastings Highlands",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Havelock-Belmont-Methuen, Township of",
+    "municipality": "Havelock-Belmont-Methuen",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hawkesbury, Town of",
+    "municipality": "Hawkesbury",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Head, Clara and Maria, Township of",
+    "municipality": "Head, Clara and Maria",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hearst, Town of",
+    "municipality": "Hearst",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Highlands East, Municipality of",
+    "municipality": "Highlands East",
+    "geographicArea": "Haliburton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hilliard, Township of",
+    "municipality": "Hilliard",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hilton, Township of",
+    "municipality": "Hilton",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hilton Beach, Village of",
+    "municipality": "Hilton Beach",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hornepayne, Township of",
+    "municipality": "Hornepayne",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Horton, Township of",
+    "municipality": "Horton",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.hortontownship.ca/userfiles/file/cs/1684249986_415321810.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Howick, Township of",
+    "municipality": "Howick",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Hudson, Township of",
+    "municipality": "Hudson",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Huntsville, Town of",
+    "municipality": "Huntsville",
+    "geographicArea": "Muskoka",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.huntsvillefire.ca/about-us/stations-and-equipment/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Huron East, Municipality of",
+    "municipality": "Huron East",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Huron Shores, Municipality of",
+    "municipality": "Huron Shores",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Huron-Kinloss, Township of",
+    "municipality": "Huron-Kinloss",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ignace, Township of",
+    "municipality": "Ignace",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ingersoll, Town of",
+    "municipality": "Ingersoll",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Innisfil, Town of",
+    "municipality": "Innisfil",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.innisfil.ca/resident-services/fire-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Iroquois Falls, Town of",
+    "municipality": "Iroquois Falls",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "James, Township of",
+    "municipality": "James",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Jocelyn, Township of",
+    "municipality": "Jocelyn",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Johnson, Township of",
+    "municipality": "Johnson",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Joly, Township of",
+    "municipality": "Joly",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Kapuskasing, Town of",
+    "municipality": "Kapuskasing",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Kawartha Lakes, City of",
+    "municipality": "Kawartha Lakes",
+    "geographicArea": "Kawartha Lakes",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 19,
+    "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Kearney, Town of",
+    "municipality": "Kearney",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Kenora, City of",
+    "municipality": "Kenora",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Kerns, Township of",
+    "municipality": "Kerns",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Killaloe, Hagarty and Richards, Township of",
+    "municipality": "Killaloe, Hagarty and Richards",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Killarney, Municipality of",
+    "municipality": "Killarney",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Kincardine, Municipality of",
+    "municipality": "Kincardine",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "King, Township of",
+    "municipality": "King",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.king.ca/firefighterrecruitment",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Kingston, City of",
+    "municipality": "Kingston",
+    "geographicArea": "Frontenac",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 10,
+    "source": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer/65",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Kingsville, Town of",
+    "municipality": "Kingsville",
+    "geographicArea": "Essex",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.kingsville.ca/resident-services/emergency-services/fire/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Kirkland Lake, Town of",
+    "municipality": "Kirkland Lake",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Kitchener, City of",
+    "municipality": "Kitchener",
+    "geographicArea": "Waterloo",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 7,
+    "source": "https://www.kitchener.ca/living-in-kitchener/kitchener-fire-department/about-kitchener-fire/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "La Vallee, Township of",
+    "municipality": "La Vallee",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "LaSalle, Town of",
+    "municipality": "LaSalle",
+    "geographicArea": "Essex",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.lasalle.ca/town-hall/plans-reports-and-studies/completed-projects/three-fire-station-model/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Laird, Township of",
+    "municipality": "Laird",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Lake of Bays, Township of",
+    "municipality": "Lake of Bays",
+    "geographicArea": "Muskoka",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Lake of the Woods, Township of",
+    "municipality": "Lake of the Woods",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Lakeshore, Municipality of",
+    "municipality": "Lakeshore",
+    "geographicArea": "Essex",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.lakeshore.ca/living-here/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Lambton Shores, Municipality of",
+    "municipality": "Lambton Shores",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Lanark Highlands, Township of",
+    "municipality": "Lanark Highlands",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Larder Lake, Township of",
+    "municipality": "Larder Lake",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Latchford, Town of",
+    "municipality": "Latchford",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Laurentian Hills, Town of",
+    "municipality": "Laurentian Hills",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.laurentianhills.ca/town-services/emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Laurentian Valley, Township of",
+    "municipality": "Laurentian Valley",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Leamington, Municipality of",
+    "municipality": "Leamington",
+    "geographicArea": "Essex",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.leamington.ca/our-community/emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Leeds and the Thousand Islands, Township of",
+    "municipality": "Leeds and the Thousand Islands",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Limerick, Township of",
+    "municipality": "Limerick",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Lincoln, Town of",
+    "municipality": "Lincoln",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.lincoln.ca/services/fire-emergency-services/fire-department/fire-station-locations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "London, City of",
+    "municipality": "London",
+    "geographicArea": "Middlesex",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 15,
+    "source": "https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/1",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Loyalist, Township of",
+    "municipality": "Loyalist",
+    "geographicArea": "Lennox and Addington",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.loyalist.ca/emergencyservices",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Lucan Biddulph, Township of",
+    "municipality": "Lucan Biddulph",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Macdonald, Meredith and Aberdeen Additional, Township of",
+    "municipality": "Macdonald, Meredith and Aberdeen Additional",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Machar, Township of",
+    "municipality": "Machar",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Machin, Township of",
+    "municipality": "Machin",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Madawaska Valley, Township of",
+    "municipality": "Madawaska Valley",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Madoc, Township of",
+    "municipality": "Madoc",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Magnetawan, Municipality of",
+    "municipality": "Magnetawan",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Malahide, Township of",
+    "municipality": "Malahide",
+    "geographicArea": "Elgin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.malahide.ca/landing-page/emergency-services/fire-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Manitouwadge, Township of",
+    "municipality": "Manitouwadge",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Mapleton, Township of",
+    "municipality": "Mapleton",
+    "geographicArea": "Wellington",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Marathon, Town of",
+    "municipality": "Marathon",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Markham, City of",
+    "municipality": "Markham",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 9,
+    "source": "https://data-markham.opendata.arcgis.com/datasets/markham::fire-stations",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Markstay-Warren, Municipality of",
+    "municipality": "Markstay-Warren",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Marmora and Lake, Municipality of",
+    "municipality": "Marmora and Lake",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Matachewan, Township of",
+    "municipality": "Matachewan",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Mattawa, Town of",
+    "municipality": "Mattawa",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Mattawan, Municipality of",
+    "municipality": "Mattawan",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Mattice-Val Côté, Township of",
+    "municipality": "Mattice-Val Côté",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "McDougall, Township of",
+    "municipality": "McDougall",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "McGarry, Township of",
+    "municipality": "McGarry",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "McKellar, Township of",
+    "municipality": "McKellar",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "McMurrich/Monteith, Township of",
+    "municipality": "McMurrich/Monteith",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "McNab/Braeside, Township of",
+    "municipality": "McNab/Braeside",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://mcnabbraeside.publicweb.ca/municipal-services/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Meaford, Municipality of",
+    "municipality": "Meaford",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.meaford.ca/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Melancthon, Township of",
+    "municipality": "Melancthon",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Merrickville-Wolford, Village of",
+    "municipality": "Merrickville-Wolford",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Middlesex Centre, Municipality of",
+    "municipality": "Middlesex Centre",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Midland, Town of",
+    "municipality": "Midland",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.midland.ca/your-government/town-administration/departments/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Milton, Town of",
+    "municipality": "Milton",
+    "geographicArea": "Halton",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Minden Hills, Township of",
+    "municipality": "Minden Hills",
+    "geographicArea": "Haliburton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Minto, Town of",
+    "municipality": "Minto",
+    "geographicArea": "Wellington",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Mississauga, City of",
+    "municipality": "Mississauga",
+    "geographicArea": "Peel",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 23,
+    "source": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Mississippi Mills, Municipality of",
+    "municipality": "Mississippi Mills",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Mono, Town of",
+    "municipality": "Mono",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://mulmur.ca/live/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Montague, Township of",
+    "municipality": "Montague",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Moonbeam, Township of",
+    "municipality": "Moonbeam",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Moosonee, Town of",
+    "municipality": "Moosonee",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Morley, Township of",
+    "municipality": "Morley",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Morris-Turnberry, Municipality of",
+    "municipality": "Morris-Turnberry",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Mulmur, Township of",
+    "municipality": "Mulmur",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://mulmur.ca/live/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Muskoka Lakes, Township of",
+    "municipality": "Muskoka Lakes",
+    "geographicArea": "Muskoka",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 10,
+    "source": "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Nairn and Hyman, Township of",
+    "municipality": "Nairn and Hyman",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Neebing, Municipality of",
+    "municipality": "Neebing",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "New Tecumseth, Town of",
+    "municipality": "New Tecumseth",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.newtecumseth.ca/live-here/services/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Newbury, Village of",
+    "municipality": "Newbury",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Newmarket, Town of",
+    "municipality": "Newmarket",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://cyfs.ca/book-a-visit",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Niagara Falls, City of",
+    "municipality": "Niagara Falls",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 7,
+    "source": "https://niagaraopendata.ca/dataset/niagara-falls-fire-services",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Niagara-on-the-Lake, Town of",
+    "municipality": "Niagara-on-the-Lake",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.notl.com/town-services/fire-emergency-services/fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Nipigon, Township of",
+    "municipality": "Nipigon",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Nipissing, Township of",
+    "municipality": "Nipissing",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Norfolk County",
+    "municipality": "Norfolk County",
+    "geographicArea": "Norfolk",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 11,
+    "source": "https://norfolkcountyfire.ca/dept-info/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "North Algona Wilberforce, Township of",
+    "municipality": "North Algona Wilberforce",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "North Bay, City of",
+    "municipality": "North Bay",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://northbay.ca/city-government/departments/north-bay-fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "North Dumfries, Township of",
+    "municipality": "North Dumfries",
+    "geographicArea": "Waterloo",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.northdumfries.ca/township-services/departments/fire-services-emergency-management/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "North Dundas, Township of",
+    "municipality": "North Dundas",
+    "geographicArea": "Stormont, Dundas and Glengarry",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.northdundas.com/local-government-bylaws/staff-listing",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "North Frontenac, Township of",
+    "municipality": "North Frontenac",
+    "geographicArea": "Frontenac",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "North Glengarry, Township of",
+    "municipality": "North Glengarry",
+    "geographicArea": "Stormont, Dundas and Glengarry",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.northglengarry.ca/residents/emergency-protective-services/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "North Grenville, Municipality of",
+    "municipality": "North Grenville",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "North Huron, Township of",
+    "municipality": "North Huron",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "North Kawartha, Township of",
+    "municipality": "North Kawartha",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "North Middlesex, Municipality of",
+    "municipality": "North Middlesex",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "North Perth, Municipality of",
+    "municipality": "North Perth",
+    "geographicArea": "Perth",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "North Stormont, Township of",
+    "municipality": "North Stormont",
+    "geographicArea": "Stormont, Dundas and Glengarry",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.northstormont.ca/municipal-services/north-stormont-fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Northeastern Manitoulin and The Islands, Town of",
+    "municipality": "Northeastern Manitoulin and The Islands",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Northern Bruce Peninsula, Municipality of",
+    "municipality": "Northern Bruce Peninsula",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Norwich, Township of",
+    "municipality": "Norwich",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.norwich.ca/our-services/fire-and-protective-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "O’Connor, Township of",
+    "municipality": "O’Connor",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Oakville, Town of",
+    "municipality": "Oakville",
+    "geographicArea": "Halton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Oil Springs, Village of",
+    "municipality": "Oil Springs",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Oliver Paipoonge, Municipality of",
+    "municipality": "Oliver Paipoonge",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Opasatika, Township of",
+    "municipality": "Opasatika",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Orangeville, Town of",
+    "municipality": "Orangeville",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Orillia, City of",
+    "municipality": "Orillia",
+    "geographicArea": "Simcoe",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.orillia.ca/living-here/fire-and-emergency-services/orillia-fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Oro-Medonte, Township of",
+    "municipality": "Oro-Medonte",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.oro-medonte.ca/living-here/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Oshawa, City of",
+    "municipality": "Oshawa",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 6,
+    "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Otonabee-South Monaghan, Township of",
+    "municipality": "Otonabee-South Monaghan",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ottawa, City of",
+    "municipality": "Ottawa",
+    "geographicArea": "Ottawa",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 45,
+    "source": "https://maps.ottawa.ca/arcgis/rest/services/City_Facilities/MapServer/3",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Owen Sound, City of",
+    "municipality": "Owen Sound",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.owensound.ca/living-here/emergency-services-and-safety/owen-sound-fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Papineau-Cameron, Township of",
+    "municipality": "Papineau-Cameron",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Parry Sound, Town of",
+    "municipality": "Parry Sound",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Pelee, Township of",
+    "municipality": "Pelee",
+    "geographicArea": "Essex",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Pelham, Town of",
+    "municipality": "Pelham",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.pelham.ca/living-in-pelham/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Pembroke, City of",
+    "municipality": "Pembroke",
+    "geographicArea": "Renfrew",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.pembroke.ca/living-here/emergencies/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Penetanguishene, Town of",
+    "municipality": "Penetanguishene",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.penetanguishene.ca/news/penetanguishene-fire-department-invites-community-to-a-fire-prevention-open-house/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Perry, Township of",
+    "municipality": "Perry",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Perth, Town of",
+    "municipality": "Perth",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Perth East, Township of",
+    "municipality": "Perth East",
+    "geographicArea": "Perth",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Perth South, Township of",
+    "municipality": "Perth South",
+    "geographicArea": "Perth",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Petawawa, Town of",
+    "municipality": "Petawawa",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://petawawa.ca/living-here/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Peterborough, City of",
+    "municipality": "Peterborough",
+    "geographicArea": "Peterborough",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.peterborough.ca/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Petrolia, Town of",
+    "municipality": "Petrolia",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Pickering, City of",
+    "municipality": "Pickering",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.pickering.ca/property-roads-safety/fire-services/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Pickle Lake, Township of",
+    "municipality": "Pickle Lake",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Plummer Additional, Township of",
+    "municipality": "Plummer Additional",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Plympton-Wyoming, Town of",
+    "municipality": "Plympton-Wyoming",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Point Edward, Village of",
+    "municipality": "Point Edward",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Port Colborne, City of",
+    "municipality": "Port Colborne",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.portcolborne.ca/services-payments/facilities-hours",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Port Hope, Municipality of",
+    "municipality": "Port Hope",
+    "geographicArea": "Northumberland",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Powassan, Municipality of",
+    "municipality": "Powassan",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Prescott, Town of",
+    "municipality": "Prescott",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Prince, Township of",
+    "municipality": "Prince",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Prince Edward, County of",
+    "municipality": "Prince Edward",
+    "geographicArea": "Prince Edward",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Puslinch, Township of",
+    "municipality": "Puslinch",
+    "geographicArea": "Wellington",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://puslinch.ca/directory/puslinch-fire-and-rescue-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Quinte West, City of",
+    "municipality": "Quinte West",
+    "geographicArea": "Hastings",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 7,
+    "source": "https://quintewest.ca/community-services/fire-emergency-services/about-quinte-west-fire-and-emergency-services/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Rainy River, Town of",
+    "municipality": "Rainy River",
+    "geographicArea": "Rainy River",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ramara, Township of",
+    "municipality": "Ramara",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.ramara.ca/vff",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Red Lake, Municipality of",
+    "municipality": "Red Lake",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Red Rock, Township of",
+    "municipality": "Red Rock",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Renfrew, Town of",
+    "municipality": "Renfrew",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.renfrew.ca/en/resident-services/fire-services-by-law-enforcement/fire-departement-safety",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Richmond Hill, City of",
+    "municipality": "Richmond Hill",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 6,
+    "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Rideau Lakes, Township of",
+    "municipality": "Rideau Lakes",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Russell, Township of",
+    "municipality": "Russell",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Ryerson, Township of",
+    "municipality": "Ryerson",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Sables-Spanish Rivers, Township of",
+    "municipality": "Sables-Spanish Rivers",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Sarnia, City of",
+    "municipality": "Sarnia",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.sarnia.ca/app/uploads/2025/04/Sarnia-Emission-Report-2024.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Saugeen Shores, Town of",
+    "municipality": "Saugeen Shores",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Sault Ste. Marie, City of",
+    "municipality": "Sault Ste. Marie",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://saultstemarie.ca/wp-content/uploads/2025/05/Budget-2025-Preliminary.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Schreiber, Township of",
+    "municipality": "Schreiber",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Scugog, Township of",
+    "municipality": "Scugog",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.scugog.ca/home-property-roads/fire-and-emergency-services/tours-visits-and-requests/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Seguin, Township of",
+    "municipality": "Seguin",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Selwyn, Township of",
+    "municipality": "Selwyn",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Severn, Township of",
+    "municipality": "Severn",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.severn.ca/our-community/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Shelburne, Town of",
+    "municipality": "Shelburne",
+    "geographicArea": "Dufferin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.shelburne.ca/living-here/emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Shuniah, Municipality of",
+    "municipality": "Shuniah",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Sioux Lookout, Municipality of",
+    "municipality": "Sioux Lookout",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Sioux Narrows-Nestor Falls, Township of",
+    "municipality": "Sioux Narrows-Nestor Falls",
+    "geographicArea": "Kenora",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Smiths Falls, Town of",
+    "municipality": "Smiths Falls",
+    "geographicArea": "Lanark",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Smooth Rock Falls, Town of",
+    "municipality": "Smooth Rock Falls",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "South Algonquin, Township of",
+    "municipality": "South Algonquin",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "South Bruce, Municipality of",
+    "municipality": "South Bruce",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "South Bruce Peninsula, Town of",
+    "municipality": "South Bruce Peninsula",
+    "geographicArea": "Bruce",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "South Dundas, Municipality of",
+    "municipality": "South Dundas",
+    "geographicArea": "Stormont, Dundas and Glengarry",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.southdundas.com/residential-services/fire-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "South Frontenac, Township of",
+    "municipality": "South Frontenac",
+    "geographicArea": "Frontenac",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "South Glengarry, Township of",
+    "municipality": "South Glengarry",
+    "geographicArea": "Stormont, Dundas and Glengarry",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.southglengarry.com/municipal-services/emergency-and-protective-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "South Huron, Municipality of",
+    "municipality": "South Huron",
+    "geographicArea": "Huron",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "South River, Village of",
+    "municipality": "South River",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "South Stormont, Township of",
+    "municipality": "South Stormont",
+    "geographicArea": "Stormont, Dundas and Glengarry",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.southstormont.ca/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "South-West Oxford, Township of",
+    "municipality": "South-West Oxford",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.swox.org/living-here/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Southgate, Township of",
+    "municipality": "Southgate",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.southgate.ca/media/1aqpjntn/c17-24-southgate-fire-department-comments-july-25-2024.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Southwest Middlesex, Municipality of",
+    "municipality": "Southwest Middlesex",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Southwold, Township of",
+    "municipality": "Southwold",
+    "geographicArea": "Elgin",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Spanish, Town of",
+    "municipality": "Spanish",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Springwater, Township of",
+    "municipality": "Springwater",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.springwater.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "St. Catharines, City of",
+    "municipality": "St. Catharines",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 6,
+    "source": "https://www.iaff485.org/home/about-us/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "St. Clair, Township of",
+    "municipality": "St. Clair",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "St. Joseph, Township of",
+    "municipality": "St. Joseph",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "St. Marys, Town of",
+    "municipality": "St. Marys",
+    "geographicArea": "Perth",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "St. Thomas, City of",
+    "municipality": "St. Thomas",
+    "geographicArea": "Elgin",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.stthomas.ca/living-in-st-thomas/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "St.-Charles, Municipality of",
+    "municipality": "St.-Charles",
+    "geographicArea": "Sudbury",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Stirling-Rawdon, Township of",
+    "municipality": "Stirling-Rawdon",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Stone Mills, Township of",
+    "municipality": "Stone Mills",
+    "geographicArea": "Lennox and Addington",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Stratford, City of",
+    "municipality": "Stratford",
+    "geographicArea": "Perth",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Strathroy-Caradoc, Municipality of",
+    "municipality": "Strathroy-Caradoc",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Strong, Township of",
+    "municipality": "Strong",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Sundridge, Village of",
+    "municipality": "Sundridge",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Tarbutt, Township of",
+    "municipality": "Tarbutt",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Tay, Township of",
+    "municipality": "Tay",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://tay.civicweb.net/document/44263/PDS-2026-003%20Schedule%202.pdf?handle=118A1FC5E3F3410D8D8D011C36A3DA3B",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Tay Valley, Township of",
+    "municipality": "Tay Valley",
+    "geographicArea": "Lanark",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Tecumseh, Town of",
+    "municipality": "Tecumseh",
+    "geographicArea": "Essex",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.tecumseh.ca/live-work-and-explore/community-safety-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Tehkummah, Township of",
+    "municipality": "Tehkummah",
+    "geographicArea": "Manitoulin",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Temagami, Municipality of",
+    "municipality": "Temagami",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Temiskaming Shores, City of",
+    "municipality": "Temiskaming Shores",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Terrace Bay, Township of",
+    "municipality": "Terrace Bay",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Thames Centre, Municipality of",
+    "municipality": "Thames Centre",
+    "geographicArea": "Middlesex",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "The Archipelago, Township of",
+    "municipality": "The Archipelago",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "The Blue Mountains, Town of",
+    "municipality": "The Blue Mountains",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.thebluemountains.ca/resident-services/fire-services-law-enforcement/fire-services-safety/fire-station-locations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "The Nation Municipality",
+    "municipality": "The Nation Municipality",
+    "geographicArea": "Prescott and Russell",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "The North Shore, Township of",
+    "municipality": "The North Shore",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Thessalon, Town of",
+    "municipality": "Thessalon",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Thornloe, Village of",
+    "municipality": "Thornloe",
+    "geographicArea": "Timiskaming",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Thorold, City of",
+    "municipality": "Thorold",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.thorold.ca/home-property-utilities/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Thunder Bay, City of",
+    "municipality": "Thunder Bay",
+    "geographicArea": "Thunder Bay",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 8,
+    "source": "https://www.thunderbay.ca/city-services/emergency-services-and-public-safety/fire-rescue/about-fire-rescue/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Tillsonburg, Town of",
+    "municipality": "Tillsonburg",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.tillsonburg.ca/living-here/fire-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Timmins, City of",
+    "municipality": "Timmins",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Tiny, Township of",
+    "municipality": "Tiny",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.tiny.ca/services/fire-emergency-services/fire-stations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Toronto, City of",
+    "municipality": "Toronto",
+    "geographicArea": "Toronto",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 84,
+    "source": "https://open.toronto.ca/dataset/fire-station-locations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Trent Hills, Municipality of",
+    "municipality": "Trent Hills",
+    "geographicArea": "Northumberland",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Trent Lakes, Municipality of",
+    "municipality": "Trent Lakes",
+    "geographicArea": "Peterborough",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Tudor and Cashel, Township of",
+    "municipality": "Tudor and Cashel",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Tweed, Municipality of",
+    "municipality": "Tweed",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Tyendinaga, Township of",
+    "municipality": "Tyendinaga",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Uxbridge, Township of",
+    "municipality": "Uxbridge",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 1,
+    "source": "https://www.uxbridge.ca/town-hall/applications-licences-and-permits/open-air-burning-permits",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Val Rita-Harty, Township of",
+    "municipality": "Val Rita-Harty",
+    "geographicArea": "Cochrane",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Vaughan, City of",
+    "municipality": "Vaughan",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 10,
+    "source": "https://www.vaughan.ca/residential/vaughan-fire-and-rescue/fire-stations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Wainfleet, Township of",
+    "municipality": "Wainfleet",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.wainfleet.ca/fire/about-our-fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Warwick, Township of",
+    "municipality": "Warwick",
+    "geographicArea": "Lambton",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Wasaga Beach, Town of",
+    "municipality": "Wasaga Beach",
+    "geographicArea": "Simcoe",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.wasagabeach.com/programs-services/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Waterloo, City of",
+    "municipality": "Waterloo",
+    "geographicArea": "Waterloo",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 4,
+    "source": "https://www.waterloo.ca/fire-and-emergency-services/contact-waterloo-fire-rescue/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Wawa, Municipality of",
+    "municipality": "Wawa",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Welland, City of",
+    "municipality": "Welland",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.welland.ca/for-wellanders/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "officialName": "Wellesley, Township of",
+    "municipality": "Wellesley",
+    "geographicArea": "Waterloo",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.wellesley.ca/home-property-and-roads/emergency-services-and-preparedness/fire/who-we-are/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Wellington North, Township of",
+    "municipality": "Wellington North",
+    "geographicArea": "Wellington",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.wellington-north.com/contact-us",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "West Elgin, Municipality of",
+    "municipality": "West Elgin",
+    "geographicArea": "Elgin",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.westelgin.net/living-here/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "West Grey, Municipality of",
+    "municipality": "West Grey",
+    "geographicArea": "Grey",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "West Lincoln, Township of",
+    "municipality": "West Lincoln",
+    "geographicArea": "Niagara",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.westlincoln.ca/living-here/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "West Nipissing, Municipality of",
+    "municipality": "West Nipissing",
+    "geographicArea": "Nipissing",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "West Perth, Municipality of",
+    "municipality": "West Perth",
+    "geographicArea": "Perth",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Westport, Village of",
+    "municipality": "Westport",
+    "geographicArea": "Leeds and Grenville",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Whitby, Town of",
+    "municipality": "Whitby",
+    "geographicArea": "Durham",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "officialName": "Whitchurch-Stouffville, Town of",
+    "municipality": "Whitchurch-Stouffville",
+    "geographicArea": "York",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://townofws.ca/media/uymluaz2/2025-emergency-services-annual-report.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "White River, Township of",
+    "municipality": "White River",
+    "geographicArea": "Algoma",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Whitestone, Municipality of",
+    "municipality": "Whitestone",
+    "geographicArea": "Parry Sound",
+    "tier": "Single Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Whitewater Region, Township of",
+    "municipality": "Whitewater Region",
+    "geographicArea": "Renfrew",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 5,
+    "source": "https://www.whitewaterregion.ca/download.php?dl=YToyOntzOjI6ImlkIjtzOjM6IjE0MCI7czozOiJrZXkiO2k6NDt9",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Wilmot, Township of",
+    "municipality": "Wilmot",
+    "geographicArea": "Waterloo",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.wilmot.ca/living-here/fire-department/about-the-fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Windsor, City of",
+    "municipality": "Windsor",
+    "geographicArea": "Essex",
+    "tier": "Single Tier",
+    "status": "stations_listed",
+    "stationCount": 7,
+    "source": "https://www.windsorfire.com/divisions/fire-rescue/fire-stations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Wollaston, Township of",
+    "municipality": "Wollaston",
+    "geographicArea": "Hastings",
+    "tier": "Lower Tier",
+    "status": "not_reviewed",
+    "stationCount": 0
+  },
+  {
+    "officialName": "Woodstock, City of",
+    "municipality": "Woodstock",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 2,
+    "source": "https://www.cityofwoodstock.ca/living-in-woodstock/emergency-services/fire-department/stations-and-equipment/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Woolwich, Township of",
+    "municipality": "Woolwich",
+    "geographicArea": "Waterloo",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 6,
+    "source": "https://www.woolwich.ca/learn-about/fire-services-and-emergency-management/fire-services/fire-stations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "officialName": "Zorra, Township of",
+    "municipality": "Zorra",
+    "geographicArea": "Oxford",
+    "tier": "Lower Tier",
+    "status": "stations_listed",
+    "stationCount": 3,
+    "source": "https://www.zorra.ca/our-township/facilities/",
+    "reviewedOn": "2026-12-23"
+  }
+]

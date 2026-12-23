@@ -1,0 +1,42 @@
+{
+  "currentVersion": 11.5,
+  "folders": [],
+  "services": [
+    {
+      "name": "GIS/AddressSearch",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/Base_layers",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/BB_DrgData_2014",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/Drains",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/Parcels",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/POI_GLIMR",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/Road_Network_test",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/Road_Network",
+      "type": "MapServer"
+    },
+    {
+      "name": "GIS/Tables",
+      "type": "MapServer"
+    }
+  ]
+}

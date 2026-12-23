@@ -1,0 +1,69 @@
+{
+  "id": "bf10df2c354940a688cc236d7a9973c4",
+  "owner": "tarag",
+  "ownerId": "f6e79e1fee9330c1c77057565d7de11b",
+  "orgId": "BlSm9A1poQIGIz9S",
+  "created": 1623254071000,
+  "modified": 1637854605000,
+  "guid": null,
+  "name": null,
+  "title": "Find My Fire Station",
+  "type": "Feature Service",
+  "typeKeywords": [
+    "ArcGIS Server",
+    "Data",
+    "Feature Access",
+    "Feature Service",
+    "Multilayer",
+    "Service",
+    "Hosted Service"
+  ],
+  "description": null,
+  "tags": [
+    "fire",
+    "CK"
+  ],
+  "snippet": null,
+  "thumbnail": "thumbnail/ago_downloaded.png",
+  "documentation": null,
+  "extent": [
+    [
+      -82.48453102909833,
+      42.06202700167963
+    ],
+    [
+      -81.66260456312449,
+      42.70875379053635
+    ]
+  ],
+  "categories": [],
+  "spatialReference": "102100",
+  "accessInformation": null,
+  "classification": null,
+  "licenseInfo": null,
+  "culture": "en-us",
+  "properties": null,
+  "advancedSettings": null,
+  "url": "https://services1.arcgis.com/BlSm9A1poQIGIz9S/arcgis/rest/services/Find_my_Fire_Station/FeatureServer",
+  "proxyFilter": null,
+  "access": "public",
+  "size": 262144,
+  "subInfo": 0,
+  "appCategories": [],
+  "industries": [],
+  "languages": [],
+  "largeThumbnail": null,
+  "banner": null,
+  "screenshots": [],
+  "listed": false,
+  "commentsEnabled": true,
+  "numComments": 0,
+  "numRatings": 0,
+  "avgRating": 0,
+  "numViews": 11561,
+  "scoreCompleteness": 41,
+  "groupDesignations": null,
+  "apiToken1ExpirationDate": -1,
+  "apiToken2ExpirationDate": -1,
+  "lastViewed": 1798005600000
+}

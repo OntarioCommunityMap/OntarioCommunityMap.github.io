@@ -1,0 +1,13 @@
+{
+  "type":"FeatureCollection",
+  "features":[{
+    "type":"Feature","id":81895,
+    "geometry":{"type":"Point","coordinates":[-80.984301567078,42.728753777442]},
+    "properties":{
+      "Name":"Malahide South Fire Station","Address":"7355 Imperial Road",
+      "source":"https://www.doorsopenontario.on.ca/aylmer-and-malahide/malahide-south-fire-station",
+      "retrievedOn":"2026-12-23",
+      "note":"Mapped venue from Ontario Heritage Trust listing, matched to the municipal station address. Replaces the obsolete county point at 9036 Springfield Road."
+    }
+  }]
+}

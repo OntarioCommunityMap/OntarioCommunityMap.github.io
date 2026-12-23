@@ -1,0 +1,86 @@
+[
+  {
+    "city": "Bracebridge",
+    "area": "Muskoka",
+    "source": "https://www.bracebridge.ca/town-services/bracebridge-fire-department/",
+    "stations": 2
+  },
+  {
+    "city": "Gravenhurst",
+    "area": "Muskoka",
+    "source": "https://www.gravenhurst.ca/fire/about-us/",
+    "stations": 3
+  },
+  {
+    "city": "Huntsville",
+    "area": "Muskoka",
+    "source": "https://www.huntsvillefire.ca/about-us/stations-and-equipment/",
+    "stations": 2,
+    "reviewNote": "The department now operates two halls, Huntsville and Port Sydney. Lake of Bays operates its own four halls. Station addresses are provided by the department's linked address maps; the old six-station joint-service list is not used."
+  },
+  {
+    "city": "Muskoka Lakes",
+    "area": "Muskoka",
+    "source": "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+    "stations": 10,
+    "reviewNote": "The current department page lists ten physical halls. The planned seven-station network will close Glen Orchard, Torrance and Raymond over a phased capital program; the transition page does not establish that these closures have occurred. Retain the ten currently listed halls, and use locality-based IDs because current operational station numbers are shared."
+  },
+  {
+    "city": "Lake of Bays",
+    "area": "Muskoka",
+    "source": "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/",
+    "stations": 4,
+    "reviewNote": "The current municipal list includes Interlaken Station 50, reopened on August 11, 2026 as the home of specialized support unit Squad 55. Include the reopened physical hall; do not treat the old three-hall list as current."
+  },
+  {
+    "city": "Georgian Bay",
+    "area": "Muskoka",
+    "source": "https://www.gbtownship.ca/living-here/fire-and-emergency-services/",
+    "stations": 3
+  },
+  {
+    "city": "Blandford-Blenheim",
+    "area": "Oxford",
+    "source": "https://www.blandfordblenheim.ca/living-here/protective-services/",
+    "stations": 4,
+    "reviewNote": "All four named halls are supported by municipal council minutes and the 2025 facility report. Princeton uses 67 Main Street South from the county station layer and current county civic-address record. The facility report gives 65, which is retained as an alternate source discrepancy rather than interpreted as a relocation."
+  },
+  {
+    "city": "Norwich",
+    "area": "Oxford",
+    "source": "https://www.norwich.ca/our-services/fire-and-protective-services/",
+    "stations": 4
+  },
+  {
+    "city": "East Zorra-Tavistock",
+    "area": "Oxford",
+    "source": "https://www.ezt.ca/living-here/fire-and-emergency-services/fire-department/",
+    "stations": 3
+  },
+  {
+    "city": "Zorra",
+    "area": "Oxford",
+    "source": "https://www.zorra.ca/our-township/facilities/",
+    "stations": 3,
+    "reviewNote": "The current facilities page gives Uniondale as 962992 Road 96; the older county POI says Road 92. The physical hall point remains the Uniondale site, and the current published civic address is retained."
+  },
+  {
+    "city": "South-West Oxford",
+    "area": "Oxford",
+    "source": "https://www.swox.org/living-here/fire-services/",
+    "stations": 3,
+    "reviewNote": "The current three-hall roster is confirmed in the 2026 municipal master fire plan. Brownsville uses 292244 Culloden Line, not the older county number 292238. Mount Elgin is absent from the older county POI; it requires its own reviewed coordinate."
+  },
+  {
+    "city": "Woodstock",
+    "area": "Oxford",
+    "source": "https://www.cityofwoodstock.ca/living-in-woodstock/emergency-services/fire-department/stations-and-equipment/",
+    "stations": 2
+  },
+  {
+    "city": "Tillsonburg",
+    "area": "Oxford",
+    "source": "https://www.tillsonburg.ca/living-here/fire-and-emergency-services/fire-services/",
+    "stations": 1
+  }
+]

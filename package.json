@@ -1,0 +1,47 @@
+{
+  "name": "ontario-fire-stations",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copy-ods-assets.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/copy-ods-assets.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "data:build": "node scripts/build-stations.mjs && node scripts/build-coverage.mjs && node scripts/build-libraries.mjs && node scripts/build-services.mjs && node scripts/build-station-backlog.mjs",
+    "data:fetch": "node scripts/fetch-stations.mjs",
+    "data:fetch:libraries": "node scripts/fetch-libraries.mjs",
+    "data:fetch:serviceontario": "node scripts/fetch-serviceontario.mjs",
+    "data:geocode:drivetest": "node scripts/geocode-drivetest.mjs && node scripts/geocode-drivetest-fallback.mjs",
+    "data:geocode:durham": "node scripts/geocode-durham.mjs",
+    "data:geocode:halton": "node scripts/geocode-addresses.mjs halton",
+    "data:geocode:richmond-hill": "node scripts/geocode-addresses.mjs richmond-hill",
+    "data:check": "node scripts/build-stations.mjs --check && node scripts/build-coverage.mjs --check && node scripts/build-libraries.mjs --check && node scripts/build-services.mjs --check && node scripts/build-station-backlog.mjs --check",
+    "data:fetch:stations:additional": "node scripts/fetch-additional-stations.mjs",
+    "data:fetch:stations:bps": "node scripts/fetch-bps-station-candidates.mjs",
+    "data:fetch:stations:reviewed": "node scripts/fetch-reviewed-station-sources.mjs",
+    "data:geocode:stations:reviewed": "node scripts/geocode-station-expansion.mjs",
+    "data:extract:stations:bps": "python scripts/extract-bps-stations.py 2024 && python scripts/extract-bps-stations.py 2025 && node scripts/build-station-backlog.mjs",
+    "data:geocode:kawartha": "node scripts/geocode-kawartha-lakes.mjs"
+  },
+  "dependencies": {
+    "@ongov/ontario-design-system-component-library-react": "^9.2.2",
+    "@ongov/ontario-design-system-global-styles": "^9.2.2",
+    "mapbox-gl": "^3.36.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2"
+  }
+}

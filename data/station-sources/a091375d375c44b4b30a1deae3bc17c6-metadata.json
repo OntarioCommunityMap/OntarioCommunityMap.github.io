@@ -1,0 +1,513 @@
+{
+  "id": "a091375d375c44b4b30a1deae3bc17c6",
+  "title": "Emergency_Services",
+  "owner": "KitchenerGIS",
+  "url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Emergency_Services/FeatureServer",
+  "description": "<p><strong>Emergency Services</strong></p>Summary: Emergency Services<p><br /><strong>Metadata:</strong> <a href='https://app2.kitchener.ca/appdocs/GISImages/GIS_Web_External/GIS_Metadata_Open_Data/IndividualReports/Emergency_Services.pdf' target='_blank' rel='nofollow ugc noopener noreferrer'>Emergency Services.pdf</a></p><p><strong>Description:</strong></p>Inventory of Emergency Services<p><br />Please check the individual record's CREATE_DATE for date the feature was added and UPDATE_DATE for the last date an attribute was edited. Find other open data layers on the <a href='https://app2.kitchener.ca/appdocs/GISImages/GIS_Web_External/GIS_Metadata_Open_Data/OpenDataHome.html' target='_blank' rel='nofollow ugc noopener noreferrer'>Kitchener Open Data Repository</a>.</p>",
+  "licenseInfo": "\n<div style='font-size: x-small; line-height: 1.2;'>\n<p>\n    <strong>Using information under this licence means:</strong> You accept the terms below. The information provider grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the information, including for commercial purposes, subject to the terms below. You are free to&nbsp;Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any medium, mode or format for any lawful purpose. No credit is required where you do any of the above. You are not required to provide credit to the information provider when using information under this licence; however, if you choose to do so, please use this text in a suitable location: <i><strong>Contains information licensed under the Open Government Licence - The Corporation of the City of Kitchener.</strong></i>\n</p>\n<p>\n    <br />\n    <strong>Exemptions:</strong> This licence does not grant you any right to use: Personal information or records not accessible under the Municipal Freedom of Information and Protection of Privacy Act; Third-party rights the information provider is not authorized to license; the names, crests, logos, or other official symbols of the information provider; and Information subject to other intellectual property rights, including patents, trade-marks and official marks.\n</p>\n<p>\n    <br />\n    <strong>Non-endorsement:</strong> This licence does not grant you any right to use the information in a way that suggests any official status or that the information provider endorses you or your use of the information. No warranty The information is licensed \"as is\" and the information provider excludes all representations, warranties, obligations, and liabilities, whether express or implied, to the maximum extent permitted by law. The information provider is not liable for any errors or omissions in the Information, and will not under any circumstances be liable for any direct, indirect, special, incidental, consequential, or other loss, injury or damage caused by its use or otherwise arising in connection with this licence or the Information, even if specifically advised of the possibility of such loss, injury or damage.\n</p>\n<p>\n    <br />\n    <strong>Governing Law:</strong> This licence is governed by the laws of the Province of Ontario and the applicable laws of Canada. Legal proceedings related to this licence may only be brought in the courts of Ontario. Definitions In this licence, the terms below have the following meanings: \"Information\" means information resources or records protected by copyright or other information or records that are offered for use under the terms of this licence. \"Information provider\" means the Corporation of The City of Kitchener. \"Personal information\" has the meaning set out in section 2 of the Municipal Freedom of Information and Protection of Privacy Act. \"Records\" has the meaning of \"record\" as set out in the Municipal Freedom of Information and Protection of Privacy Act. \"You\" means the natural or legal person, or body of persons corporate or incorporate, acquiring rights under this licence.\n</p>\n<p>\n    <br />\n    <strong>Versioning:</strong> This is version 1.0 of the Open Government Licence - The Corporation of the City of Kitchener. The information provider may make changes to the terms of this licence from time to time and issue a new version of the licence. Your use of the Information will be governed by the terms of the licence in force as of the date you accessed the information. Link to Open data licence on City of Kitchener website - <a target='_blank' href='https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx#' rel='nofollow ugc noopener noreferrer'>Kitchener's Open Data Licence</a>&nbsp;\n</p>\n<p>\n    &nbsp;\n</p>\n</div>\n",
+  "accessInformation": "City of Kitchener - TIS - GeoSpatial Data and Analytics",
+  "modified": 1797270551000,
+  "layers": [
+    {
+      "layerUrl": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Emergency_Services/FeatureServer/0",
+      "name": "Emergency Services",
+      "file": "a091375d375c44b4b30a1deae3bc17c6-0.geojson",
+      "count": 41,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "LANDMARKID",
+          "type": "esriFieldTypeInteger",
+          "alias": "LANDMARKID",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "LANDMARK",
+          "type": "esriFieldTypeString",
+          "alias": "LANDMARK",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "CATEGORY",
+          "type": "esriFieldTypeString",
+          "alias": "CATEGORY",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "CIVIC_NO",
+          "type": "esriFieldTypeInteger",
+          "alias": "CIVIC_NO",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "STREET",
+          "type": "esriFieldTypeString",
+          "alias": "STREET",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "OWNERSHIP",
+          "type": "esriFieldTypeString",
+          "alias": "OWNERSHIP",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": {
+            "type": "codedValue",
+            "name": "OwnershipClass",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Ownership class",
+            "codedValues": [
+              {
+                "name": "WATERLOO",
+                "code": "WATERLOO"
+              },
+              {
+                "name": "WELLESLEY",
+                "code": "WELLESLEY"
+              },
+              {
+                "name": "WILMOT",
+                "code": "WILMOT"
+              },
+              {
+                "name": "DUAL CITY AND REGION",
+                "code": "DUAL CITY AND REGION"
+              },
+              {
+                "name": "DUAL CITY AND WRDSB",
+                "code": "DUAL CITY AND WRDSB"
+              },
+              {
+                "name": "UNKNOWN",
+                "code": "UNKNOWN"
+              },
+              {
+                "name": "NORTH DUMFRIES",
+                "code": "NORTH DUMFRIES"
+              },
+              {
+                "name": "CAMBRIDGE",
+                "code": "CAMBRIDGE"
+              },
+              {
+                "name": "KITCHENER",
+                "code": "KITCHENER"
+              },
+              {
+                "name": "MTO",
+                "code": "MTO"
+              },
+              {
+                "name": "PRIVATE",
+                "code": "PRIVATE"
+              },
+              {
+                "name": "REGION",
+                "code": "REGION"
+              },
+              {
+                "name": "SCHOOL BOARD",
+                "code": "SCHOOL BOARD"
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "CREATE_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "CREATE_DATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "UPDATE_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "UPDATE_DATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "SOURCE",
+          "type": "esriFieldTypeString",
+          "alias": "SOURCE",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "SOURCE_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "SOURCE_DATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "SUBCATEGORY",
+          "type": "esriFieldTypeString",
+          "alias": "SUBCATEGORY",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "STATUS",
+          "type": "esriFieldTypeString",
+          "alias": "STATUS",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": {
+            "type": "codedValue",
+            "name": "GISStatusTempClosed",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Status with a temporarily closed option",
+            "codedValues": [
+              {
+                "name": "ACTIVE",
+                "code": "ACTIVE"
+              },
+              {
+                "name": "PLANNED",
+                "code": "PLANNED"
+              },
+              {
+                "name": "TEMPORARILY CLOSED",
+                "code": "TEMPORARILY CLOSED"
+              },
+              {
+                "name": "HISTORIC",
+                "code": "HISTORIC"
+              }
+            ]
+          },
+          "defaultValue": "ACTIVE"
+        },
+        {
+          "name": "STATUS_DATE",
+          "type": "esriFieldTypeDate",
+          "alias": "STATUS_DATE",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "MUNICIPAL_FACILITY",
+          "type": "esriFieldTypeString",
+          "alias": "MUNICIPAL_FACILITY",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": {
+            "type": "codedValue",
+            "name": "YesNoOnly",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "Yes/no with values of N, Y (No, Yes)",
+            "codedValues": [
+              {
+                "name": "Yes",
+                "code": "Y"
+              },
+              {
+                "name": "No",
+                "code": "N"
+              }
+            ]
+          },
+          "defaultValue": "N"
+        },
+        {
+          "name": "COMMON_LOCATION_REFERENCE",
+          "type": "esriFieldTypeString",
+          "alias": "COMMON_LOCATION_REFERENCE",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "LOCATION_DESCRIPTION",
+          "type": "esriFieldTypeString",
+          "alias": "LOCATION_DESCRIPTION",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DIVISION_RESPONSIBLE",
+          "type": "esriFieldTypeString",
+          "alias": "DIVISION_RESPONSIBLE",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": {
+            "type": "codedValue",
+            "name": "GISDivisionResponsible",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "description": "City division responsible for maintaining an asset",
+            "codedValues": [
+              {
+                "name": "OPERATIONS (CEMETERIES)",
+                "code": "OPERATIONS (CEMETERIES)"
+              },
+              {
+                "name": "OPERATIONS (DOWNTOWN)",
+                "code": "OPERATIONS (DOWNTOWN)"
+              },
+              {
+                "name": "OPERATIONS (HORTICULTURE AND COMMUNITY GARDENS)",
+                "code": "OPERATIONS (HORTICULTURE AND COMMUNITY GARDENS)"
+              },
+              {
+                "name": "OPERATIONS (PARKS)",
+                "code": "OPERATIONS (PARKS)"
+              },
+              {
+                "name": "OPERATIONS (PARKS INFRASTRUCTURE AND AMENITITES)",
+                "code": "OPERATIONS (PARKS INFRASTRUCTURE AND AMENITITES)"
+              },
+              {
+                "name": "OPERATIONS (ROADS)",
+                "code": "OPERATIONS (ROADS)"
+              },
+              {
+                "name": "OPERATIONS (SPORTSFIELDS AND COURTS)",
+                "code": "OPERATIONS (SPORTSFIELDS AND COURTS)"
+              },
+              {
+                "name": "OPERATIONS (TURF)",
+                "code": "OPERATIONS (TURF)"
+              },
+              {
+                "name": "PARKING",
+                "code": "PARKING"
+              },
+              {
+                "name": "PLANNING",
+                "code": "PLANNING"
+              },
+              {
+                "name": "SPORT",
+                "code": "SPORT"
+              },
+              {
+                "name": "TRANSPORTATION PLANNING",
+                "code": "TRANSPORTATION PLANNING"
+              },
+              {
+                "name": "UNKNOWN",
+                "code": "UNKNOWN"
+              },
+              {
+                "name": "FACILITIES MANAGEMENT",
+                "code": "FACILITIES MANAGEMENT"
+              },
+              {
+                "name": "STORM AND SANITARY UTILITY",
+                "code": "STORM AND SANITARY UTILITY"
+              },
+              {
+                "name": "AGREEMENT - INS - PARKING",
+                "code": "AGREEMENT - INS - PARKING"
+              },
+              {
+                "name": "COMMUNITY PROGRAMS & SERVICES",
+                "code": "COMMUNITY PROGRAMS & SERVICES"
+              },
+              {
+                "name": "ECONOMIC DEVELOPMENT",
+                "code": "ECONOMIC DEVELOPMENT"
+              },
+              {
+                "name": "F.M. - AQUATICS",
+                "code": "F.M. - AQUATICS"
+              },
+              {
+                "name": "FIRE DEPARTMENT",
+                "code": "FIRE DEPARTMENT"
+              },
+              {
+                "name": "NON-CITY",
+                "code": "NON-CITY"
+              }
+            ]
+          },
+          "defaultValue": "NON-CITY"
+        },
+        {
+          "name": "ASSOCIATED_LAND_AREA",
+          "type": "esriFieldTypeDouble",
+          "alias": "ASSOCIATED_LAND_AREA",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "CONSTRUCTION_YEAR",
+          "type": "esriFieldTypeString",
+          "alias": "CONSTRUCTION_YEAR",
+          "sqlType": "sqlTypeOther",
+          "length": 4,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "MAP_LABEL",
+          "type": "esriFieldTypeString",
+          "alias": "MAP_LABEL",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.5036707686508,
+              43.4528507404815
+            ]
+          },
+          "properties": {
+            "OBJECTID": 1,
+            "LANDMARKID": 11972,
+            "LANDMARK": "KW MEDIVAC HELIPAD",
+            "CATEGORY": "HELIPORT",
+            "CIVIC_NO": 77,
+            "STREET": "WELLINGTON ST S",
+            "OWNERSHIP": "PRIVATE",
+            "CREATE_DATE": 1537439299000,
+            "UPDATE_DATE": 1747994601000,
+            "SOURCE": "ORTHO 2018",
+            "SOURCE_DATE": 1525132800000,
+            "SUBCATEGORY": "KITCHENER",
+            "STATUS": "ACTIVE",
+            "STATUS_DATE": null,
+            "MUNICIPAL_FACILITY": "N",
+            "COMMON_LOCATION_REFERENCE": null,
+            "LOCATION_DESCRIPTION": null,
+            "DIVISION_RESPONSIBLE": "NON-CITY",
+            "ASSOCIATED_LAND_AREA": null,
+            "CONSTRUCTION_YEAR": null,
+            "MAP_LABEL": "KW Medivac Helipad"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.5279896396016,
+              43.4274777641341
+            ]
+          },
+          "properties": {
+            "OBJECTID": 2,
+            "LANDMARKID": 287,
+            "LANDMARK": "FIRE STATION #5",
+            "CATEGORY": "FIRE STATION",
+            "CIVIC_NO": 1700,
+            "STREET": "QUEENS BLVD",
+            "OWNERSHIP": "KITCHENER",
+            "CREATE_DATE": 1048069533000,
+            "UPDATE_DATE": 1457696169000,
+            "SOURCE": "CITY OF KITCHENER WEBSITE",
+            "SOURCE_DATE": null,
+            "SUBCATEGORY": "KITCHENER",
+            "STATUS": "ACTIVE",
+            "STATUS_DATE": null,
+            "MUNICIPAL_FACILITY": "Y",
+            "COMMON_LOCATION_REFERENCE": "FIRE STATION #5",
+            "LOCATION_DESCRIPTION": "5",
+            "DIVISION_RESPONSIBLE": "FIRE DEPARTMENT",
+            "ASSOCIATED_LAND_AREA": 21687.28,
+            "CONSTRUCTION_YEAR": null,
+            "MAP_LABEL": "Fire Station #5"
+          }
+        }
+      ]
+    }
+  ]
+}

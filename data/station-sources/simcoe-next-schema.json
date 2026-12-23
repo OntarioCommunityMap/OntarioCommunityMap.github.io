@@ -1,0 +1,217 @@
+{
+  "currentVersion": 11.5,
+  "cimVersion": "3.5.0",
+  "id": 8,
+  "name": "Firehall",
+  "type": "Feature Layer",
+  "description": "#LegendGroup=Education_and_Community\n#Category=Education_and_Community\n#LiveLayer=True\n#Description=Are the locations of municipally run Fire halls within the County of Simcoe. This information is updated as needed.",
+  "geometryType": "esriGeometryPoint",
+  "sourceSpatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 10000,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 2,
+    "mTolerance": 0.001,
+    "falseX": -22041258.62706707,
+    "falseY": -33265068.604224768,
+    "xyUnits": 135385249.94349548,
+    "falseZ": 0,
+    "zUnits": 1,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "copyrightText": "",
+  "parentLayer": null,
+  "subLayers": [],
+  "minScale": 0,
+  "maxScale": 0,
+  "referenceScale": 0,
+  "drawingInfo": {
+    "renderer": {
+      "type": "simple",
+      "symbol": {
+        "type": "esriPMS",
+        "url": "ed41d9f063d38ff250014938ae1efc42",
+        "imageData": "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",
+        "contentType": "image/png",
+        "width": 27,
+        "height": 27,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0
+      }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": null
+  },
+  "defaultVisibility": false,
+  "extent": {
+    "xmin": -8933365.9726,
+    "ymin": 5469097.660999998,
+    "xmax": -8813438.8695,
+    "ymax": 5593505.575900003,
+    "spatialReference": {
+      "wkid": 102100,
+      "latestWkid": 3857,
+      "xyTolerance": 0.001,
+      "zTolerance": 2,
+      "mTolerance": 0.001,
+      "falseX": -22041258.62706707,
+      "falseY": -33265068.604224768,
+      "xyUnits": 135385249.94349548,
+      "falseZ": 0,
+      "zUnits": 1,
+      "falseM": -100000,
+      "mUnits": 10000
+    }
+  },
+  "hasAttachments": false,
+  "htmlPopupType": "esriServerHTMLPopupTypeNone",
+  "displayField": "STN_NAME",
+  "typeIdField": null,
+  "subtypeFieldName": null,
+  "subtypeField": null,
+  "defaultSubtypeCode": null,
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "domain": null
+    },
+    {
+      "name": "STN_ID",
+      "type": "esriFieldTypeString",
+      "alias": "STATION_ID",
+      "length": 10,
+      "domain": null
+    },
+    {
+      "name": "STN_ADDR",
+      "type": "esriFieldTypeString",
+      "alias": "Address",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "Muni",
+      "type": "esriFieldTypeString",
+      "alias": "Municipality",
+      "length": 100,
+      "domain": null
+    },
+    {
+      "name": "Shape",
+      "type": "esriFieldTypeGeometry",
+      "alias": "Shape",
+      "domain": null
+    },
+    {
+      "name": "Name",
+      "type": "esriFieldTypeString",
+      "alias": "Name",
+      "length": 255,
+      "domain": null
+    }
+  ],
+  "geometryField": {
+    "name": "Shape",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Shape"
+  },
+  "indexes": [
+    {
+      "name": "FDO_OBJECTID",
+      "fields": "OBJECTID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    },
+    {
+      "name": "FDO_Shape",
+      "fields": "Shape",
+      "isAscending": true,
+      "isUnique": false,
+      "description": ""
+    }
+  ],
+  "subtypes": [],
+  "relationships": [],
+  "canModifyLayer": true,
+  "canScaleSymbols": false,
+  "hasLabels": false,
+  "capabilities": "Query,Map,Data",
+  "maxRecordCount": 2000,
+  "maxSelectionCount": 2000,
+  "supportsStatistics": true,
+  "supportsExceedsLimitStatistics": true,
+  "supportsAdvancedQueries": true,
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "isDataVersioned": false,
+  "ownershipBasedAccessControlForFeatures": {
+    "allowOthersToQuery": true
+  },
+  "useStandardizedQueries": true,
+  "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+  ],
+  "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": false,
+    "supportsCurrentUserQueries": true
+  },
+  "supportsDatumTransformation": true,
+  "dateFieldsTimeReference": null,
+  "preferredTimeReference": null,
+  "datesInUnknownTimezone": false,
+  "hasMetadata": true,
+  "isDataArchived": false,
+  "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+  },
+  "supportsCoordinatesQuantization": true,
+  "supportsDynamicLegends": true,
+  "serviceItemId": "9e3497c88129431ebb80aab35b44b8a4"
+}

@@ -1,0 +1,181 @@
+{
+  "id": "49d00a2f583946f8b625310404e8aaf0",
+  "title": "Quinte West Fire Halls",
+  "owner": "QW_GISAdmin",
+  "url": "https://services3.arcgis.com/cpi3xYswHz1VWunb/arcgis/rest/services/fire_stations/FeatureServer",
+  "description": "Point location of Quinte West Fire Halls.",
+  "licenseInfo": "<span style='font-family: &quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size: 17px; background-color: rgb(255, 255, 255);'>The data is provided under the City of Quinte West Open Data Licence 1.0 which is based on version 1.0 of the Open Government Licence – Ontario, adapted for municipal use and jurisdiction. By using the open data on this site, you are agreeing to the City of Quinte West Open Data Terms of Use.</span>",
+  "accessInformation": "",
+  "modified": 1699985575000,
+  "layers": [
+    {
+      "layerUrl": "https://services3.arcgis.com/cpi3xYswHz1VWunb/arcgis/rest/services/fire_stations/FeatureServer/0",
+      "name": "fire_stations",
+      "file": "49d00a2f583946f8b625310404e8aaf0-0.geojson",
+      "count": 7,
+      "fields": [
+        {
+          "name": "FID",
+          "type": "esriFieldTypeOID",
+          "actualType": "int",
+          "alias": "FID",
+          "sqlType": "sqlTypeInteger",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeInteger",
+          "actualType": "int",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeInteger",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "ID",
+          "type": "esriFieldTypeInteger",
+          "actualType": "int",
+          "alias": "ID",
+          "sqlType": "sqlTypeInteger",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "STATION",
+          "type": "esriFieldTypeString",
+          "actualType": "nvarchar",
+          "alias": "STATION",
+          "sqlType": "sqlTypeNVarchar",
+          "length": 16,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": "NEWID() WITH VALUES"
+        },
+        {
+          "name": "CreationDate",
+          "type": "esriFieldTypeDate",
+          "alias": "CreationDate",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "Creator",
+          "type": "esriFieldTypeString",
+          "alias": "Creator",
+          "sqlType": "sqlTypeOther",
+          "length": 128,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "EditDate",
+          "type": "esriFieldTypeDate",
+          "alias": "EditDate",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "Editor",
+          "type": "esriFieldTypeString",
+          "alias": "Editor",
+          "sqlType": "sqlTypeOther",
+          "length": 128,
+          "nullable": true,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Address",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -77.6181994535086,
+              44.089183352941
+            ]
+          },
+          "properties": {
+            "FID": 2,
+            "OBJECTID": 409,
+            "ID": 2,
+            "STATION": "Station 2",
+            "GlobalID": "90940f64-c034-4d6a-bf63-f30aabe9905a",
+            "CreationDate": 1547498996413,
+            "Creator": "saint1970",
+            "EditDate": 1695150314545,
+            "Editor": "saint1970",
+            "Address": "34 CAMERON AVENUE"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 3,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -77.6620751312936,
+              44.1902089566649
+            ]
+          },
+          "properties": {
+            "FID": 3,
+            "OBJECTID": 411,
+            "ID": 6,
+            "STATION": "Station 6",
+            "GlobalID": "302b5136-930a-459b-a07a-65f83f57c7c5",
+            "CreationDate": 1547498996413,
+            "Creator": "saint1970",
+            "EditDate": 1695150314592,
+            "Editor": "saint1970",
+            "Address": "1074 COUNTY ROAD 5"
+          }
+        }
+      ]
+    }
+  ]
+}

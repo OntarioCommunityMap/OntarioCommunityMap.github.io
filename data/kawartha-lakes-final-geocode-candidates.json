@@ -1,0 +1,601 @@
+[
+  {
+    "query": "14 Mary Street East, Kawartha Lakes, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "14 Mary Street East, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.29868686288544,
+        "lng": -78.55793871931687,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Lakes, Victoria; Durham, Ontario (City)",
+        "province": "Ontario",
+        "category": "City",
+        "lat": 44.5313467,
+        "lng": -78.80253005,
+        "bbox": [
+          -79.2565354,
+          43.9507286,
+          -78.3485247,
+          45.1119648
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street East & Rutland Street East, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.29922859999999,
+        "lng": -78.5562893,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Lakes, Peterborough, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.477110677097144,
+        "lng": -78.46229537394488,
+        "bbox": [
+          -78.9175333,
+          44.2892427,
+          -78.0070574,
+          44.6649787
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street East & Mill Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.299331800000004,
+        "lng": -78.55614939999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hughes Street & Mary Street East, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.29990729999997,
+        "lng": -78.55082700000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street East & Wolfe Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.34783190000002,
+        "lng": -78.7275421,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Street & Mary Street East, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.347278800000026,
+        "lng": -78.7291591,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street East & Mary Street West & Sturgeon Street South, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.29826989999998,
+        "lng": -78.55970760000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Street South & Mary Street East & Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.346949800000004,
+        "lng": -78.7308969,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Division Street South & Mary Street East, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.29926449999999,
+        "lng": -78.55317509999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "George Street South & Mary Street East, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.2986487,
+        "lng": -78.5580812,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street East & Queen Street South, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.29951460000001,
+        "lng": -78.5522474,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "14 Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.29796441428571,
+        "lng": -78.56094154285715,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "14 St Mary Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.19604505833331,
+        "lng": -78.62986711666666,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street West & Mcquarrie Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.339876100000026,
+        "lng": -78.75518779999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street West & Mclaughlin Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.339420200000006,
+        "lng": -78.75959010000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Madill Crescent & Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.34137399999997,
+        "lng": -78.75335660000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hughes Court & Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.34062779999999,
+        "lng": -78.75352349999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "James Street & Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.34622009999998,
+        "lng": -78.7342236,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hamilton Street & Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.34546039999998,
+        "lng": -78.73764999999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lisbeth Crescent & Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.34418210000001,
+        "lng": -78.74198710000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Street West & Wilson Avenue, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.342252900000005,
+        "lng": -78.75196770000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cross Street & Mary Street West, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.29631890000002,
+        "lng": -78.5677819,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "East Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.184449900000004,
+        "lng": -78.55693710000003,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "114 Argyle Street, Kawartha Lakes, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "114 Argyle Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.39950399999998,
+        "lng": -78.9893563,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Lakes, Victoria; Durham, Ontario (City)",
+        "province": "Ontario",
+        "category": "City",
+        "lat": 44.5313467,
+        "lng": -78.80253005,
+        "bbox": [
+          -79.2565354,
+          43.9507286,
+          -78.3485247,
+          45.1119648
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Lakes, Peterborough, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.477110677097144,
+        "lng": -78.46229537394488,
+        "bbox": [
+          -78.9175333,
+          44.2892427,
+          -78.0070574,
+          44.6649787
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Argyle Street & Church Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.39886280000002,
+        "lng": -78.99199900000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Argyle Street & Union Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.39967869999998,
+        "lng": -78.98947099999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Argyle Street & Nappadale Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.39850100000001,
+        "lng": -78.99347169999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Crescent, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.35955760000002,
+        "lng": -78.5111604,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.357483,
+        "lng": -78.72050189999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Argyle Lake, Timiskaming, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.03744076650785,
+        "lng": -80.86100564951488,
+        "bbox": [
+          -80.8813501,
+          48.0160427,
+          -80.8406612,
+          48.0588388
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Route 114, Municipality Of Trent Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.60482330000002,
+        "lng": -78.5176768,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Crescent & Kenedon Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.36116449999997,
+        "lng": -78.51184819999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sideroad, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.73829719999998,
+        "lng": -78.6664336,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kawartha Drive & Logie Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.35686800000002,
+        "lng": -78.7230707,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Douglas Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.72558379999998,
+        "lng": -78.92564950000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sunset Lane, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.59972670000002,
+        "lng": -78.72653209999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "114 Jasper Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.53957587158594,
+        "lng": -78.86557309289927,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 35, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.52720790000001,
+        "lng": -78.78655070000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "114 Iris Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.51412129741045,
+        "lng": -78.85831486707195,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Runway Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.576507600000014,
+        "lng": -78.79605429999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "114 Kagawong Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.523401106123586,
+        "lng": -78.81461972418401,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Loon Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.66981079999999,
+        "lng": -79.10078060000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 7, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.299983499999996,
+        "lng": -78.5554047,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      }
+    ]
+  }
+]

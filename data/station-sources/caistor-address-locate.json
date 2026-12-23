@@ -1,0 +1,307 @@
+[
+  {
+    "key": "locate",
+    "name": "Caistor Centre, Niagara, Ontario (Unincorporated area)",
+    "province": "Ontario",
+    "category": "Unincorporated area",
+    "lat": 43.07064999999999,
+    "lng": -79.65151999999999,
+    "bbox": [
+      -79.67152,
+      43.05065,
+      -79.63152,
+      43.09065
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Caistor Centre Road, Township Of West Lincoln, Ontario",
+    "province": "Ontario",
+    "category": "Street",
+    "lat": 43.0861749,
+    "lng": -79.65185819999999,
+    "bbox": null,
+    "tag": [
+      "INTERPOLATED_CENTROID"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver City, Yukon (Unincorporated area)",
+    "province": "Yukon",
+    "category": "Unincorporated area",
+    "lat": 61.039166699999996,
+    "lng": -138.3902778,
+    "bbox": [
+      -138.4102778,
+      61.0191667,
+      -138.3702778,
+      61.0591667
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Centre, Timiskaming, Ontario (Unincorporated area)",
+    "province": "Ontario",
+    "category": "Unincorporated area",
+    "lat": 47.199830000000006,
+    "lng": -79.50638,
+    "bbox": [
+      -79.52638,
+      47.17983,
+      -79.48638,
+      47.21983
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Caistor Centre Road & Sixteen Road, Township Of West Lincoln, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 43.09764990000002,
+    "lng": -79.6523209,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Caistor Centre Road & Twenty Road, Township Of West Lincoln, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 43.11669499999999,
+    "lng": -79.65752739999999,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Renfrew, Ontario (Unincorporated area)",
+    "province": "Ontario",
+    "category": "Unincorporated area",
+    "lat": 45.51999,
+    "lng": -77.27261,
+    "bbox": [
+      -77.29261,
+      45.49999,
+      -77.25261,
+      45.53999
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Peterborough, Ontario (Unincorporated area)",
+    "province": "Ontario",
+    "category": "Unincorporated area",
+    "lat": 44.654722199999995,
+    "lng": -78.59111109999999,
+    "bbox": [
+      -78.6111111,
+      44.6347222,
+      -78.5711111,
+      44.6747222
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Caistor Centre Road & Concession Road 3, Township Of West Lincoln, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 43.05657070000001,
+    "lng": -79.65153149999998,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Caistor Centre Road & Concession Road 5, Township Of West Lincoln, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 43.08434779999999,
+    "lng": -79.65189720000001,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Caistor Centre Road & Concession Road 2, Township Of West Lincoln, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 43.042607499999974,
+    "lng": -79.65125549999999,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Caistor Centre Road & South Chippawa Road, Township Of West Lincoln, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 43.02573460000002,
+    "lng": -79.65127610000002,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Manitoulin, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 46.04852204408618,
+    "lng": -81.88658112545464,
+    "bbox": [
+      -81.8977548,
+      46.040437,
+      -81.8754075,
+      46.0566071
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Muskoka, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 44.90263735,
+    "lng": -79.31738874999999,
+    "bbox": [
+      -79.3351258,
+      44.8876874,
+      -79.2996517,
+      44.9175873
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Nipissing, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 46.75510934999999,
+    "lng": -80.26120485000001,
+    "bbox": [
+      -80.2828931,
+      46.7369555,
+      -80.2395166,
+      46.7732632
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Waterloo, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 43.46609335,
+    "lng": -80.5287525,
+    "bbox": [
+      -80.5365518,
+      43.46035,
+      -80.5209532,
+      43.4718367
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Haliburton, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 45.39851375,
+    "lng": -78.32952660000001,
+    "bbox": [
+      -78.3409099,
+      45.3883699,
+      -78.3181433,
+      45.4086576
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Bruce, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 44.08507834999999,
+    "lng": -81.41946965,
+    "bbox": [
+      -81.4341139,
+      44.0701982,
+      -81.4048254,
+      44.0999585
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Timiskaming, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 47.340017550000006,
+    "lng": -79.63880995000001,
+    "bbox": [
+      -79.6482719,
+      47.3312273,
+      -79.629348,
+      47.3488078
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Silver Lake, Norfolk, Ontario (Lake)",
+    "province": "Ontario",
+    "category": "Lake",
+    "lat": 42.7948038,
+    "lng": -80.20701134999999,
+    "bbox": [
+      -80.2216263,
+      42.7823359,
+      -80.1923964,
+      42.8072717
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  }
+]

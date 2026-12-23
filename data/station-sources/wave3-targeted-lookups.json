@@ -1,0 +1,2765 @@
+[
+  {
+    "query": "5 Hillwood Drive, Mapleton, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "5 Hillwood Crescent, Halifax, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 44.659063595329656,
+        "lng": -63.64496836087732,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Glenbrook Drive & Hillwood Street, City Of Markham, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.894948,
+        "lng": -79.30394000000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Briarcrest Drive & Hillwood Street, City Of Markham, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.897005999999976,
+        "lng": -79.29498910000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "5 A Road, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.6894552,
+        "lng": -80.73421669999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Concession Road 5, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.7062014,
+        "lng": -80.75655069999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "5 Road North, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.69795260000001,
+        "lng": -80.72250220000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "5 Road South, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.6895634,
+        "lng": -80.72761889999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hillwood Street & Stonebridge Drive, City Of Markham, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.8963622,
+        "lng": -79.2977305,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Amblewood Drive & Hillwood Road, Saanich, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 48.50595670000001,
+        "lng": -123.37023099999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Glenforest Drive & Hillwood Crescent, Halifax, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Intersection",
+        "lat": 44.65725950000001,
+        "lng": -63.64623599999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hillwood Street, City Of Markham, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.896390199999985,
+        "lng": -79.2976074,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hillwood Court, City Of Toronto, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.80238689999999,
+        "lng": -79.32374449999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hillwood Crescent & Southill Drive, Halifax, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Intersection",
+        "lat": 44.659274700000026,
+        "lng": -63.64493279999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Smith Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.75189419999998,
+        "lng": -80.66798510000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Robin Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.754508499999986,
+        "lng": -80.6642339,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bonniewood Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.75122540000001,
+        "lng": -80.66671120000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dales Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.74767680000002,
+        "lng": -80.6735698,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Scenic Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.77256820000002,
+        "lng": -80.6589136,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Beddell Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.7580011,
+        "lng": -80.68065039999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Hillview Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.75081519999998,
+        "lng": -80.66815880000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pioneer Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.75719320000002,
+        "lng": -80.67753729999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Andrews Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.74818570000002,
+        "lng": -80.67256809999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ridgeview Drive, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.75715459999998,
+        "lng": -80.6784179,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mapleton Drive, Winnipeg, Manitoba",
+        "province": "Manitoba",
+        "category": "Street",
+        "lat": 49.948574399999984,
+        "lng": -97.17786089999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Concession Road 5 & Sideroad 15, Township Of Mapleton, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.69991169999997,
+        "lng": -80.74166359999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "19 Allan Street East, Minto, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "19 Allan Street West, Town Of Minto, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.967614920000024,
+        "lng": -80.98038591999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Street East, Town Of Minto, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.97015959999999,
+        "lng": -80.97784150000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Street West & Minto Street North & Minto Street South, Town Of Minto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.96611969999998,
+        "lng": -80.98186229999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Street East & Allan Street West & Elora Street North & Elora Street South & Route 9, Town Of Minto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.96928839999998,
+        "lng": -80.9786949,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Street East & Brown Street North & Brown Street South, Town Of Minto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.97101670000001,
+        "lng": -80.9769738,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto, 19-5-19-W, Manitoba (Unincorporated area)",
+        "province": "Manitoba",
+        "category": "Unincorporated area",
+        "lat": 49.4075,
+        "lng": -100.02110999999998,
+        "bbox": [
+          -100.04111,
+          49.3875,
+          -100.00111,
+          49.4275
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Lake, Nipissing, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 47.01816245,
+        "lng": -80.20633889999999,
+        "bbox": [
+          -80.2280972,
+          47.0054066,
+          -80.1845806,
+          47.0309183
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Lake, Cochrane, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.29761380000001,
+        "lng": -79.88005015000002,
+        "bbox": [
+          -79.8901927,
+          48.2877826,
+          -79.8699076,
+          48.307445
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Lake, Kenora, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 50.0703525680833,
+        "lng": -91.79511234750761,
+        "bbox": [
+          -91.8086437,
+          50.054992,
+          -91.781581,
+          50.0857131
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Street East & William Street North & William Street South, Town Of Minto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.970179599999994,
+        "lng": -80.97782189999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Boulevard Leclerc Est & Rue Allan, Granby, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.40620819999998,
+        "lng": -72.70876670000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Drive & Minto Court, City Of St. Catharines, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.183836299999996,
+        "lng": -79.23205339999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto, Wellington, Ontario (Town)",
+        "province": "Ontario",
+        "category": "Town",
+        "lat": 43.91522675,
+        "lng": -80.86668024999999,
+        "bbox": [
+          -80.9974204,
+          43.7965691,
+          -80.7359401,
+          44.0338844
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Lake, Rainy River, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.40259315,
+        "lng": -91.59375225,
+        "bbox": [
+          -91.6196742,
+          48.3770127,
+          -91.5678303,
+          48.4281736
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.711257149999994,
+        "lng": -88.7252501,
+        "bbox": [
+          -88.7325672,
+          48.7043903,
+          -88.717933,
+          48.718124
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto Lake, Nipissing, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.466664905547596,
+        "lng": -78.74659247851858,
+        "bbox": [
+          -78.7559226,
+          45.4588848,
+          -78.7372624,
+          45.474445
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 47.97184529296908,
+        "lng": -84.75031932422857,
+        "bbox": [
+          -84.757594,
+          47.9655867,
+          -84.7430446,
+          47.9781039
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Street West & Cecelia Street North, Town Of Minto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.96507539999999,
+        "lng": -80.9829097,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Street West & Howick Minto Line & Under Way, Town Of Minto,Township Of Howick, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.9619917,
+        "lng": -80.9859611,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allan Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 58.19540055,
+        "lng": -96.68092074999998,
+        "bbox": [
+          -96.7426203,
+          58.1376954,
+          -96.6192212,
+          58.2531057
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Allan Street East, Clifford, Minto",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 43.969734,
+        "lng": -80.9782584,
+        "bbox": [
+          -80.9786949,
+          43.9692884,
+          -80.9778219,
+          43.9701796
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Clifford Fire Station, Minto, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Clifford Lake, Cochrane, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.314553950000004,
+        "lng": -79.85765984999999,
+        "bbox": [
+          -79.8647509,
+          48.3085878,
+          -79.8505688,
+          48.3205201
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 55.48749062749783,
+        "lng": -95.26672298285123,
+        "bbox": [
+          -95.2916892,
+          55.4734078,
+          -95.2417568,
+          55.5015735
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto, Wellington, Ontario (Town)",
+        "province": "Ontario",
+        "category": "Town",
+        "lat": 43.91522675,
+        "lng": -80.86668024999999,
+        "bbox": [
+          -80.9974204,
+          43.7965691,
+          -80.7359401,
+          44.0338844
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Burrows Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 57.41789984866128,
+        "lng": -99.29505901562882,
+        "bbox": [
+          -99.3180143,
+          57.399706,
+          -99.2721037,
+          57.4360937
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Butler Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 57.38575885,
+        "lng": -95.8706485,
+        "bbox": [
+          -95.890385,
+          57.372287,
+          -95.850912,
+          57.3992307
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Coulson Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 56.551309849999996,
+        "lng": -90.8233541,
+        "bbox": [
+          -90.8407583,
+          56.5351496,
+          -90.8059499,
+          56.5674701
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford McMillan Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.04286884890769,
+        "lng": -96.6450269327886,
+        "bbox": [
+          -96.6631125,
+          59.0266471,
+          -96.6269414,
+          59.0590906
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Hughes Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.464214323550415,
+        "lng": -93.68108921296474,
+        "bbox": [
+          -93.6952158,
+          54.4545803,
+          -93.6669626,
+          54.4738483
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Hadfield Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.56146157505525,
+        "lng": -95.09924002824363,
+        "bbox": [
+          -95.1248795,
+          59.5515926,
+          -95.0736006,
+          59.5713306
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Moir Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.70702950000001,
+        "lng": -101.04800545,
+        "bbox": [
+          -101.0679971,
+          59.6890075,
+          -101.0280138,
+          59.7250515
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Weir Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 56.61616205000001,
+        "lng": -101.26092345,
+        "bbox": [
+          -101.2760213,
+          56.6057358,
+          -101.2458256,
+          56.6265883
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Rowland Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 58.39315662407324,
+        "lng": -95.22644071410498,
+        "bbox": [
+          -95.2408532,
+          58.3842227,
+          -95.2120282,
+          58.4020905
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto Lake, Nipissing, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.466664905547596,
+        "lng": -78.74659247851858,
+        "bbox": [
+          -78.7559226,
+          45.4588848,
+          -78.7372624,
+          45.474445
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 47.97184529296908,
+        "lng": -84.75031932422857,
+        "bbox": [
+          -84.757594,
+          47.9655867,
+          -84.7430446,
+          47.9781039
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Kenora, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 50.041207799999995,
+        "lng": -92.45659365,
+        "bbox": [
+          -92.4751303,
+          50.0292893,
+          -92.438057,
+          50.0531263
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Sudbury, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 46.96507319396953,
+        "lng": -80.90844262447725,
+        "bbox": [
+          -80.9242174,
+          46.9534099,
+          -80.8926678,
+          46.9767365
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford Reid Lake, 70-5E2, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 55.10138899999998,
+        "lng": -93.30111099999999,
+        "bbox": [
+          -93.321111,
+          55.081389,
+          -93.281111,
+          55.121389
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.72039615143648,
+        "lng": -83.98236553363584,
+        "bbox": [
+          -84.0090802,
+          48.6941613,
+          -83.9556509,
+          48.746631
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kenogami Lake Station, Timiskaming, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 48.111388899999994,
+        "lng": -80.16611110000001,
+        "bbox": [
+          -80.1861111,
+          48.0913889,
+          -80.1461111,
+          48.1313889
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Aylen Lake Station, Nipissing, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 45.5522222,
+        "lng": -77.8272222,
+        "bbox": [
+          -77.8472222,
+          45.5322222,
+          -77.8072222,
+          45.5722222
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Anderson Lake Station, Sudbury, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 46.22644,
+        "lng": -81.7115,
+        "bbox": [
+          -81.7315,
+          46.20644,
+          -81.6915,
+          46.24644
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto Lake, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 57.8851370305622,
+        "lng": -109.32910171366382,
+        "bbox": [
+          -109.3656557,
+          57.8547846,
+          -109.2925477,
+          57.9154894
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clifford, Wellington, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 43.9691667,
+        "lng": -80.9791667,
+        "bbox": [
+          -80.9991667,
+          43.9491667,
+          -80.9591667,
+          43.9891667
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Minto Lake, Yukon (Lake)",
+        "province": "Yukon",
+        "category": "Lake",
+        "lat": 63.68713764999999,
+        "lng": -136.16371205000002,
+        "bbox": [
+          -136.2094968,
+          63.6638391,
+          -136.1179273,
+          63.7104362
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Laurier-Station, Laurier-Station; Lotbinière, Quebec (Town)",
+        "province": "Quebec",
+        "category": "Town",
+        "lat": 46.541501327723566,
+        "lng": -71.63646691107337,
+        "bbox": [
+          -71.6969144,
+          46.5266007,
+          -71.5760193,
+          46.556402
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Grand Valley Fire Station, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Grand Sudbury, Sudbury, Ontario (City)",
+        "province": "Ontario",
+        "category": "City",
+        "lat": 46.6006853,
+        "lng": -81.0749666,
+        "bbox": [
+          -81.7116867,
+          46.1332335,
+          -80.4382465,
+          47.0681371
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Kenora, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 50.041207799999995,
+        "lng": -92.45659365,
+        "bbox": [
+          -92.4751303,
+          50.0292893,
+          -92.438057,
+          50.0531263
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Sudbury, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 46.96507319396953,
+        "lng": -80.90844262447725,
+        "bbox": [
+          -80.9242174,
+          46.9534099,
+          -80.8926678,
+          46.9767365
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grand Desert Station Road, Grand Desert, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 44.68803459999998,
+        "lng": -63.26369219999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.72039615143648,
+        "lng": -83.98236553363584,
+        "bbox": [
+          -84.0090802,
+          48.6941613,
+          -83.9556509,
+          48.746631
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grand Valley, Dufferin, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 43.8997222,
+        "lng": -80.31444450000001,
+        "bbox": [
+          -80.3344445,
+          43.8797222,
+          -80.2944445,
+          43.9197222
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kenogami Lake Station, Timiskaming, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 48.111388899999994,
+        "lng": -80.16611110000001,
+        "bbox": [
+          -80.1861111,
+          48.0913889,
+          -80.1461111,
+          48.1313889
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Aylen Lake Station, Nipissing, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 45.5522222,
+        "lng": -77.8272222,
+        "bbox": [
+          -77.8472222,
+          45.5322222,
+          -77.8072222,
+          45.5722222
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Anderson Lake Station, Sudbury, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 46.22644,
+        "lng": -81.7115,
+        "bbox": [
+          -81.7315,
+          46.20644,
+          -81.6915,
+          46.24644
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Laurier-Station, Laurier-Station; Lotbinière, Quebec (Town)",
+        "province": "Quebec",
+        "category": "Town",
+        "lat": 46.541501327723566,
+        "lng": -71.63646691107337,
+        "bbox": [
+          -71.6969144,
+          46.5266007,
+          -71.5760193,
+          46.556402
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.76265807515313,
+        "lng": -89.18611953374362,
+        "bbox": [
+          -89.1982528,
+          48.7563723,
+          -89.1739863,
+          48.7689439
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Fire Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.6326412341871,
+        "lng": -84.0589714936078,
+        "bbox": [
+          -84.0845621,
+          48.6083872,
+          -84.0333809,
+          48.6568953
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Island Lake, Kenora, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 49.16339485,
+        "lng": -91.2927775,
+        "bbox": [
+          -91.3095635,
+          49.1506492,
+          -91.2759915,
+          49.1761405
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Rainy River, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.72729399999999,
+        "lng": -91.47296205,
+        "bbox": [
+          -91.4839953,
+          48.7158359,
+          -91.4619288,
+          48.7387521
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Tower Road, Township Of Bonnechere Valley, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.368323499999974,
+        "lng": -77.25025269999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Valley Station, Colchester, Nova Scotia (Unincorporated area)",
+        "province": "Nova Scotia",
+        "category": "Unincorporated area",
+        "lat": 45.38175299999999,
+        "lng": -63.195415,
+        "bbox": [
+          -63.215415,
+          45.361753,
+          -63.175415,
+          45.401753
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Stanbridge Station, Stanbridge Station; Brome-Missisquoi, Quebec (Village)",
+        "province": "Quebec",
+        "category": "Village",
+        "lat": 45.11251544999999,
+        "lng": -73.0282277,
+        "bbox": [
+          -73.0525733,
+          45.0696477,
+          -73.0038821,
+          45.1553832
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grand Falls Station, Madawaska, New Brunswick (Unincorporated area)",
+        "province": "New Brunswick",
+        "category": "Unincorporated area",
+        "lat": 47.063354000000004,
+        "lng": -67.74468,
+        "bbox": [
+          -67.76468,
+          47.043354,
+          -67.72468,
+          47.083354
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woito Station Road, Township Of Laurentian Valley, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.705572200000006,
+        "lng": -77.14328560000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Station Hill Road, Township Of Laurentian Valley, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.7906256,
+        "lng": -77.30639259999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bolingbroke Station Road, Township Of Tay Valley, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.76572570000002,
+        "lng": -76.53183539999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Maberly Station Road, Township Of Tay Valley, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.83181430000002,
+        "lng": -76.5211564,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Lake, Yukon (Lake)",
+        "province": "Yukon",
+        "category": "Lake",
+        "lat": 61.20446185,
+        "lng": -130.55721164999997,
+        "bbox": [
+          -130.6037432,
+          61.1748631,
+          -130.5106801,
+          61.2340606
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fire Hill Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 49.022474300000006,
+        "lng": -88.1275722,
+        "bbox": [
+          -88.141852,
+          49.0090309,
+          -88.1132924,
+          49.0359177
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "1074 Walkers Point Road, Gravenhurst, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "1074 Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.01057909999997,
+        "lng": -79.50000260000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Point, Muskoka, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 45.01984000000001,
+        "lng": -79.45300999999999,
+        "bbox": [
+          -79.47301,
+          44.99984,
+          -79.43301,
+          45.03984
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Pond, Middlesex, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 42.94962633103882,
+        "lng": -81.22297968607124,
+        "bbox": [
+          -81.2313183,
+          42.9429612,
+          -81.2146411,
+          42.9562914
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Gravenhurst, Muskoka, Ontario (Town)",
+        "province": "Ontario",
+        "category": "Town",
+        "lat": 44.881189,
+        "lng": -79.29613859999999,
+        "bbox": [
+          -79.5440976,
+          44.7483484,
+          -79.0481796,
+          45.0140296
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Point, Muskoka, Ontario (Cape)",
+        "province": "Ontario",
+        "category": "Cape",
+        "lat": 45.016530236035585,
+        "lng": -79.45171532576714,
+        "bbox": [
+          -79.4599609,
+          45.0086057,
+          -79.4434697,
+          45.0244548
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Cove Road, Long Point, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.843518700000004,
+        "lng": -61.489959699999986,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sutherland Point, Town Of Gravenhurst, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.96863430000002,
+        "lng": -79.3680167,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers, Middlesex, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 42.817510000000006,
+        "lng": -81.76373,
+        "bbox": [
+          -81.78373,
+          42.79751,
+          -81.74373,
+          42.83751
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Lake, Cape Breton, Nova Scotia (Lake)",
+        "province": "Nova Scotia",
+        "category": "Lake",
+        "lat": 45.820227599999996,
+        "lng": -60.28650724999999,
+        "bbox": [
+          -60.2983906,
+          45.8081117,
+          -60.2746239,
+          45.8323435
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pine Needle Point Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01468599999998,
+        "lng": -79.49810589999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ann Street & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.025158499999975,
+        "lng": -79.46050059999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Campfire Point Road, Town Of Gravenhurst, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.92799179999997,
+        "lng": -79.36273649999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1074 Birch Point Road, Town Of Gravenhurst, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.953537642109076,
+        "lng": -79.37977855803139,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1074 Parkers Point Road, Town Of Gravenhurst, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.93900357028352,
+        "lng": -79.41204520422997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Loudon Point Road, Town Of Gravenhurst, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.923265300000025,
+        "lng": -79.40164720000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Long Point Drive, Town Of Gravenhurst, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.87419540000002,
+        "lng": -79.44586529999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Evelyn Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.017766800000004,
+        "lng": -79.45375630000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Trillium Trail & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.026871700000015,
+        "lng": -79.46338689999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Barlochan Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.0221439,
+        "lng": -79.48684279999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Corduroy Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.02219680000002,
+        "lng": -79.49219770000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 30 & Walkers Point Road & Wares Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.022310600000026,
+        "lng": -79.4960534,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pauline Street & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.02007659999998,
+        "lng": -79.4857169,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Marina Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.024778000000026,
+        "lng": -79.46433150000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sydney Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01715089999999,
+        "lng": -79.48164379999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rendley Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01995690000001,
+        "lng": -79.49773649999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "1074 Walkers Point Road, Muskoka Lakes, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "1074 Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.01057909999997,
+        "lng": -79.50000260000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Point, Muskoka, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 45.01984000000001,
+        "lng": -79.45300999999999,
+        "bbox": [
+          -79.47301,
+          44.99984,
+          -79.43301,
+          45.03984
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ann Street & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.025158499999975,
+        "lng": -79.46050059999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Evelyn Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.017766800000004,
+        "lng": -79.45375630000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Trillium Trail & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.026871700000015,
+        "lng": -79.46338689999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pauline Street & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.02007659999998,
+        "lng": -79.4857169,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Marina Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.024778000000026,
+        "lng": -79.46433150000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sydney Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01715089999999,
+        "lng": -79.48164379999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bradley Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.014672099999984,
+        "lng": -79.46658150000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Muskoka Road 169 & Route 169 & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.00500149999999,
+        "lng": -79.50301589999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Barlochan Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.0221439,
+        "lng": -79.48684279999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Corduroy Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.02219680000002,
+        "lng": -79.49219770000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 30 & Walkers Point Road & Wares Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.022310600000026,
+        "lng": -79.4960534,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rendley Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01995690000001,
+        "lng": -79.49773649999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pine Needle Point Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01468599999998,
+        "lng": -79.49810589999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Arundel Lodge Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01425949999998,
+        "lng": -79.46778549999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Point, Muskoka, Ontario (Cape)",
+        "province": "Ontario",
+        "category": "Cape",
+        "lat": 45.016530236035585,
+        "lng": -79.45171532576714,
+        "bbox": [
+          -79.4599609,
+          45.0086057,
+          -79.4434697,
+          45.0244548
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allen Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.18958742456171,
+        "lng": -79.0221555622956,
+        "bbox": [
+          -79.034952,
+          45.1807556,
+          -79.0093591,
+          45.1984192
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duffy Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.064573823980396,
+        "lng": -79.6991153383695,
+        "bbox": [
+          -79.7134081,
+          45.0539931,
+          -79.6848226,
+          45.0751545
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pairo Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.168332651606114,
+        "lng": -78.94704533409259,
+        "bbox": [
+          -78.9624753,
+          45.1543238,
+          -78.9316154,
+          45.1823415
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Muldrew Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.90063924833347,
+        "lng": -79.44305491493716,
+        "bbox": [
+          -79.4946246,
+          44.8647098,
+          -79.3914852,
+          44.9365687
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Golden City Lake, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.31469373519007,
+        "lng": -79.4155390243647,
+        "bbox": [
+          -79.4271429,
+          45.3039502,
+          -79.4039352,
+          45.3254373
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Montcalm Point, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.000023399999975,
+        "lng": -79.44955549999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Pond, Middlesex, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 42.94962633103882,
+        "lng": -81.22297968607124,
+        "bbox": [
+          -81.2313183,
+          42.9429612,
+          -81.2146411,
+          42.9562914
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Gospel Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.130585199999985,
+        "lng": -79.73455469999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Walkers Point Road, Muskoka Lakes Township, District Municipality of Muskoka",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 45.0219446,
+        "lng": -79.4568615,
+        "bbox": [
+          -79.4605006,
+          45.0177668,
+          -79.4537406,
+          45.0251585
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Walkers Point Fire Station, Muskoka Lakes, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.016763000000026,
+        "lng": -79.47909140000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Point, Muskoka, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 45.01984000000001,
+        "lng": -79.45300999999999,
+        "bbox": [
+          -79.47301,
+          44.99984,
+          -79.43301,
+          45.03984
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ann Street & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.025158499999975,
+        "lng": -79.46050059999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Evelyn Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.017766800000004,
+        "lng": -79.45375630000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Trillium Trail & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.026871700000015,
+        "lng": -79.46338689999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pauline Street & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.02007659999998,
+        "lng": -79.4857169,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Marina Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.024778000000026,
+        "lng": -79.46433150000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sydney Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01715089999999,
+        "lng": -79.48164379999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bradley Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.014672099999984,
+        "lng": -79.46658150000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Arundel Lodge Road & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01425949999998,
+        "lng": -79.46778549999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Barlochan Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.0221439,
+        "lng": -79.48684279999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Corduroy Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.02219680000002,
+        "lng": -79.49219770000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 30 & Walkers Point Road & Wares Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.022310600000026,
+        "lng": -79.4960534,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rendley Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01995690000001,
+        "lng": -79.49773649999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Point, Muskoka, Ontario (Cape)",
+        "province": "Ontario",
+        "category": "Cape",
+        "lat": 45.016530236035585,
+        "lng": -79.45171532576714,
+        "bbox": [
+          -79.4599609,
+          45.0086057,
+          -79.4434697,
+          45.0244548
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Allen Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.18958742456171,
+        "lng": -79.0221555622956,
+        "bbox": [
+          -79.034952,
+          45.1807556,
+          -79.0093591,
+          45.1984192
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pine Needle Point Road & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.01468599999998,
+        "lng": -79.49810589999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duffy Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.064573823980396,
+        "lng": -79.6991153383695,
+        "bbox": [
+          -79.7134081,
+          45.0539931,
+          -79.6848226,
+          45.0751545
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pairo Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.168332651606114,
+        "lng": -78.94704533409259,
+        "bbox": [
+          -78.9624753,
+          45.1543238,
+          -78.9316154,
+          45.1823415
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Muldrew Lakes, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.90063924833347,
+        "lng": -79.44305491493716,
+        "bbox": [
+          -79.4946246,
+          44.8647098,
+          -79.3914852,
+          44.9365687
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Muskoka Road 169 & Route 169 & Route 30 & Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.00500149999999,
+        "lng": -79.50301589999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Golden City Lake, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.31469373519007,
+        "lng": -79.4155390243647,
+        "bbox": [
+          -79.4271429,
+          45.3039502,
+          -79.4039352,
+          45.3254373
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Montcalm Point, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.000023399999975,
+        "lng": -79.44955549999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Walkers Pond, Middlesex, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 42.94962633103882,
+        "lng": -81.22297968607124,
+        "bbox": [
+          -81.2313183,
+          42.9429612,
+          -81.2146411,
+          42.9562914
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Gospel Point Road, Township Of Muskoka Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.130585199999985,
+        "lng": -79.73455469999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Huntsville Fire Station 1, Huntsville, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "1 Station Road, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.32309470000001,
+        "lng": -79.22651150000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Huntsville, Muskoka, Ontario (Town)",
+        "province": "Ontario",
+        "category": "Town",
+        "lat": 45.30257607052063,
+        "lng": -79.27837726075484,
+        "bbox": [
+          -79.5078469,
+          45.115873,
+          -79.0489076,
+          45.4892791
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Huntsville Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 50.27615089641818,
+        "lng": -86.73488172838302,
+        "bbox": [
+          -86.7523159,
+          50.2654641,
+          -86.7174476,
+          50.2868377
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Gate 1, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.320104300000025,
+        "lng": -79.3259607,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "North Dufferin Street & Station Road, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.32666769999997,
+        "lng": -79.22415410000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Burrow Pit Lane & Station Road, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.32541680000003,
+        "lng": -79.2247547,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Stephenson Road 1 East, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.156679999999994,
+        "lng": -79.3112855,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Brennan Circle & Gate 1, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.321494599999994,
+        "lng": -79.32382569999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Main Street West & Route 3 & Station Road, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.32399240000001,
+        "lng": -79.22519469999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Ontario Street, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.214167499999974,
+        "lng": -79.2735204,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Wilson Drive, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.31340779999999,
+        "lng": -79.27400449999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 King Street, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.32680155,
+        "lng": -79.2175996,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Timothy Lane, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.176189299999976,
+        "lng": -79.29616959999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 592, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.449438199999975,
+        "lng": -79.24479639999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Homestead Lane, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.35781279999998,
+        "lng": -79.20437770000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Frontier Route, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.31591320000001,
+        "lng": -79.24483400000003,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Woods Street, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.22332720000003,
+        "lng": -79.29662919999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 3, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.331998999999996,
+        "lng": -79.20840700000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fairyview Drive, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.33973950000001,
+        "lng": -79.19478779999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 2, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.36027180000002,
+        "lng": -79.31588119999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Autoroute 11, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.35668709999999,
+        "lng": -79.22000409999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Jones Lane, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.33884449999999,
+        "lng": -79.14849659999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mckittrick Trail, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.210416599999974,
+        "lng": -79.23859329999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      }
+    ]
+  }
+]

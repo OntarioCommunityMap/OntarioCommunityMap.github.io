@@ -1,0 +1,34 @@
+[
+  {
+    "place_id": 350781062,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 197957171,
+    "lat": "42.8954578",
+    "lon": "-79.2491568",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.00948535722311487,
+    "addresstype": "amenity",
+    "name": "Port Colborne Fire Station 1",
+    "display_name": "Port Colborne Fire Station 1, Killaly Street West, Port Colborne, Niagara Region, Ontario, L3K 4J2, Canada",
+    "address": {
+      "amenity": "Port Colborne Fire Station 1",
+      "road": "Killaly Street West",
+      "town": "Port Colborne",
+      "county": "Niagara Region",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "L3K 4J2",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "42.8952160",
+      "42.8957180",
+      "-79.2494270",
+      "-79.2488745"
+    ]
+  }
+]

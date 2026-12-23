@@ -1,0 +1,138 @@
+{
+  "id": "7000c201a2a54885af533389db1f8905",
+  "title": "Fire Stations",
+  "owner": "elgingis",
+  "url": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer",
+  "description": null,
+  "licenseInfo": null,
+  "accessInformation": null,
+  "modified": 1682017850000,
+  "layers": [
+    {
+      "layerUrl": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+      "name": "Elgin Fire Stations",
+      "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+      "count": 16,
+      "fields": [
+        {
+          "name": "OBJECTID_1",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID_1",
+          "domain": null,
+          "editable": false,
+          "nullable": false,
+          "defaultValue": null,
+          "modelName": "OBJECTID_1"
+        },
+        {
+          "name": "ADDRESS",
+          "type": "esriFieldTypeString",
+          "alias": "ADDRESS",
+          "domain": null,
+          "editable": true,
+          "nullable": true,
+          "length": 254,
+          "defaultValue": null,
+          "modelName": "ADDRESS"
+        },
+        {
+          "name": "STN_MUNI",
+          "type": "esriFieldTypeString",
+          "alias": "MUNICIPALI",
+          "domain": null,
+          "editable": true,
+          "nullable": true,
+          "length": 254,
+          "defaultValue": null,
+          "modelName": "STN_MUNI"
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "domain": null,
+          "editable": false,
+          "nullable": false,
+          "length": 38,
+          "defaultValue": null,
+          "modelName": "GlobalID"
+        },
+        {
+          "name": "Chief",
+          "type": "esriFieldTypeString",
+          "alias": "Chief",
+          "domain": null,
+          "editable": true,
+          "nullable": true,
+          "length": 255,
+          "defaultValue": null,
+          "modelName": "Chief"
+        },
+        {
+          "name": "Deputy",
+          "type": "esriFieldTypeString",
+          "alias": "Deputy",
+          "domain": null,
+          "editable": true,
+          "nullable": true,
+          "length": 255,
+          "defaultValue": null,
+          "modelName": "Deputy"
+        },
+        {
+          "name": "DEPT_NAME",
+          "type": "esriFieldTypeString",
+          "alias": "DEPT_NAME",
+          "domain": null,
+          "editable": true,
+          "nullable": true,
+          "length": 50,
+          "defaultValue": null,
+          "modelName": "DEPT_NAME"
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.98475363196665,
+              42.72891829728732
+            ]
+          },
+          "properties": {
+            "OBJECTID_1": 1,
+            "ADDRESS": "9036 Springfield Road",
+            "STN_MUNI": "Malahide",
+            "GlobalID": "{A1AE6721-60F5-4729-904B-3DAF1178FA1A}",
+            "Chief": "Jeff Spoor",
+            "Deputy": null,
+            "DEPT_NAME": "Malahide South Fire Department"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.93274554700514,
+              42.82692642217315
+            ]
+          },
+          "properties": {
+            "OBJECTID_1": 2,
+            "ADDRESS": "51221 Ron McNeil Line",
+            "STN_MUNI": "Malahide",
+            "GlobalID": "{D77C21BB-768E-403E-8366-B14D08CBDB28}",
+            "Chief": "Jeff Spoor",
+            "Deputy": null,
+            "DEPT_NAME": "Springfield Fire Department"
+          }
+        }
+      ]
+    }
+  ]
+}

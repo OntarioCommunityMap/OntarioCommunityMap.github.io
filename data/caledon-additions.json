@@ -1,0 +1,18 @@
+[
+  {
+    "number": "302",
+    "address": "14002 Highway 50",
+    "locality": "Bolton",
+    "coordinates": [-79.74999214, 43.8872725],
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0"
+  },
+  {
+    "number": "310",
+    "address": "12357 Chinguacousy Road",
+    "locality": "Caledon",
+    "coordinates": [-79.85605206, 43.72237278],
+    "locationApproximate": true,
+    "coordinateSource": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/Address_Points/FeatureServer/0",
+    "coordinateNote": "Nearby former address 12399 Chinguacousy Road (also reported as 12367 in the station construction notice); verify the new civic point when Peel updates its address data."
+  }
+]

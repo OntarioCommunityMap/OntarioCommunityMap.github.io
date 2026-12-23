@@ -1,0 +1,181 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4493753646184,
+          43.8029683581075
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/c585dea738704ca290b6ddecb89dc46b/data",
+        "Station_Name": "Station 7-1",
+        "Address": "835 Clark Avenue, Thornhill, ON, L4J 7M1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5087889578723,
+          43.8374092530295
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/ef3919c6e1574019bc88bf564b0b61bd/data",
+        "Station_Name": "Station 7-2",
+        "Address": "9290 Keele St, Maple, ON, L6A 1P4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6096382008547,
+          43.7741467500609
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/2dd767eae6984997afc1f36fde1dfc1f/data",
+        "Station_Name": "Station 7-3",
+        "Address": "7690 Martin Grove Rd, Woodbridge, ON, L4L 2C4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6582956981958,
+          43.8419476658251
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/d3dfd0fe5ccf45b8a37ac4863a926cea/data",
+        "Station_Name": "Station 7-4",
+        "Address": "835 Nashville Rd, Kleinburg, ON, L0J 1C0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.549238131921,
+          43.7933280071789
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/08d09f6936734d39b9fd8e36026dae9a/data",
+        "Station_Name": "Station 7-5",
+        "Address": "2 Fieldstone Dr, Woodbridge, ON, L4L 9H2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5138203908856,
+          43.7982009832801
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/fd3dfa59ce0642d78c32e3fa2ed5adb6/data",
+        "Station_Name": "Station 7-6",
+        "Address": "120 Mccleary Crt, Concord, ON, L4K 3L5"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5522675008676,
+          43.8454373228801
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/150e1c690ed74b7ab757e0d1418cb819/data",
+        "Station_Name": "Station 7-7",
+        "Address": "40 Eagleview Hts, Woodbridge, ON, L4H 2V7"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4740578063561,
+          43.815479224382
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/82fe7d48195b480b8996bfa80f74b0b3/data",
+        "Station_Name": "Station 7-8",
+        "Address": "111 Racco Pky, Thornhill, ON, L4J 8X9"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6077919748669,
+          43.8241992337166
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/e58c07dff29c4429adbd247600ecd481/data",
+        "Station_Name": "Station 7-9",
+        "Address": "9601 Islington Ave, Woodbridge, ON, L4H 2T1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.492953028203,
+          43.8802709454012
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "Image_URL": "https://vaughan.maps.arcgis.com/sharing/rest/content/items/6ddc7fd377d2427ca9e81e7df772d16b/data",
+        "Station_Name": "Station 7-10",
+        "Address": "10800 Dufferin St, Maple, ON, L6A 1S2"
+      }
+    }
+  ]
+}

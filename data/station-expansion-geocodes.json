@@ -1,0 +1,2827 @@
+{
+  "essex-2": {
+    "address": "3575 North Malden Road",
+    "query": "3575 North Malden Road, Gesto, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "3575 North Malden Road, Town Of Essex, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.14683798181819,
+      "lng": -82.90862201818184,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "lasalle-2": {
+    "address": "2190 Front Road",
+    "query": "2190 Front Road, LaSalle, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2190 Front Road, Town Of Lasalle, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.22732535340106,
+      "lng": -83.10195521213164,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wellesley-2": {
+    "address": "2671 Herrgott Road",
+    "query": "2671 Herrgott Road, St. Clements, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2671 Herrgott Road, Township Of Wellesley, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.52109356666668,
+      "lng": -80.65236799333333,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wellesley-3": {
+    "address": "1379 Queens Bush Road",
+    "query": "1379 Queens Bush Road, Wellesley, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1379 Queens Bush Road, Township Of Wellesley, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.47851159999999,
+      "lng": -80.776049,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-thomas-1": {
+    "address": "305 Wellington Street",
+    "query": "305 Wellington Street, St. Thomas, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "St. Thomas Fire Station No. 1, 305, Wellington Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 42.7753021,
+      "lng": -81.1743949,
+      "bbox": [
+        -81.1744449,
+        42.7752521,
+        -81.1743449,
+        42.7753521
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-thomas-2": {
+    "address": "235 Burwell Road",
+    "query": "235 Burwell Road, St. Thomas, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "235, Burwell Road, St. Thomas",
+      "province": "Ontario",
+      "category": "Building",
+      "lat": 42.7942848,
+      "lng": -81.1632318,
+      "bbox": [
+        -81.1633721,
+        42.7940728,
+        -81.163093,
+        42.7943601
+      ],
+      "tag": [
+        "building"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wellesley-1": {
+    "address": "32 Adelaide Street",
+    "query": "32 Adelaide Street, Linwood, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "32, Adelaide Street, Linwood",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.5820137,
+      "lng": -80.7262516,
+      "bbox": [
+        -80.7263016,
+        43.5819637,
+        -80.7262016,
+        43.5820637
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "north-dumfries-ayr": {
+    "address": "501 Scott Street",
+    "query": "501 Scott Street, North Dumfries, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "501 Scott Street, Township Of North Dumfries, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.28752064179828,
+      "lng": -80.43973215415964,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sault-ste-marie-1": {
+    "address": "72 Tancred Street",
+    "query": "72 Tancred Street, Sault Ste. Marie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "72 Tancred Street, City Of Sault Ste. Marie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 46.515779399999985,
+      "lng": -84.34097750000001,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sault-ste-marie-2": {
+    "address": "363 Second Line West",
+    "query": "363 Second Line West, Sault Ste. Marie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "363 2nd Line West, City Of Sault Ste. Marie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 46.5373156,
+      "lng": -84.36835735,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sault-ste-marie-3": {
+    "address": "100 Bennett Boulevard",
+    "query": "100 Bennett Boulevard, Sault Ste. Marie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "100 Bennett Boulevard, City Of Sault Ste. Marie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 46.510109899999975,
+      "lng": -84.2733781,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sault-ste-marie-4": {
+    "address": "65 Old Garden River Road",
+    "query": "65 Old Garden River Road, Sault Ste. Marie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "65 Old Garden River Road, City Of Sault Ste. Marie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 46.535831413350564,
+      "lng": -84.31749825345355,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wilmot-1": {
+    "address": "99 Foundry Street",
+    "query": "99 Foundry Street, Baden, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "99, Foundry Street, Baden",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.4015803,
+      "lng": -80.6662531,
+      "bbox": [
+        -80.6663031,
+        43.4015303,
+        -80.6662031,
+        43.4016303
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wilmot-2": {
+    "address": "55 Front Street",
+    "query": "55 Front Street, New Dundee, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Wilmot Township Fire Station 2, 55, Front Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.3501513,
+      "lng": -80.5349685,
+      "bbox": [
+        -80.5352006,
+        43.3499838,
+        -80.5347363,
+        43.3502844
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wilmot-3": {
+    "address": "121 Huron Street",
+    "query": "121 Huron Street, New Hamburg, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "121, Huron Street, New Hamburg",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.378166,
+      "lng": -80.711813,
+      "bbox": [
+        -80.711863,
+        43.378116,
+        -80.711763,
+        43.378216
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "north-bay-1": {
+    "address": "119 Princess Street West",
+    "query": "fire station in North Bay, Ontario",
+    "accepted": true,
+    "reviewedOn": "2026-12-23",
+    "source": "https://nominatim.openstreetmap.org/",
+    "result": {
+      "name": "North Bay Fire Service, Ferguson Street, North Bay, Nipissing District, Northeastern Ontario, Ontario, P1B 1P2, Canada",
+      "key": "nominatim",
+      "province": "Ontario",
+      "lng": -79.4527526,
+      "lat": 46.3145092,
+      "tag": [
+        "OSM_VENUE_MATCH"
+      ],
+      "osmType": "way",
+      "osmId": 333712088
+    }
+  },
+  "north-bay-2": {
+    "address": "900 McKeown Avenue",
+    "query": "fire station in North Bay, Ontario",
+    "accepted": true,
+    "reviewedOn": "2026-12-23",
+    "source": "https://nominatim.openstreetmap.org/",
+    "result": {
+      "name": "North Bay Fire Station 2, Champlain Street, McKeown Commons, North Bay, Nipissing District, Northeastern Ontario, Ontario, P1B 4Y8, Canada",
+      "key": "nominatim",
+      "province": "Ontario",
+      "lng": -79.4705433,
+      "lat": 46.3327801,
+      "tag": [
+        "OSM_VENUE_MATCH"
+      ],
+      "osmType": "way",
+      "osmId": 360443062
+    }
+  },
+  "north-bay-3": {
+    "address": "128 Marshall Avenue East",
+    "query": "fire station in North Bay, Ontario",
+    "accepted": true,
+    "reviewedOn": "2026-12-23",
+    "source": "https://nominatim.openstreetmap.org/",
+    "result": {
+      "name": "North Bay Fire Station 3, Marshall Avenue East, North Bay, Nipissing District, Northeastern Ontario, Ontario, P1B 3L4, Canada",
+      "key": "nominatim",
+      "province": "Ontario",
+      "lng": -79.4336057,
+      "lat": 46.2834926,
+      "tag": [
+        "OSM_VENUE_MATCH"
+      ],
+      "osmType": "way",
+      "osmId": 388348548
+    }
+  },
+  "king-3-4": {
+    "address": "2045 King Road",
+    "query": "2045 King Road, King City, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2045 King Road, Township Of King, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.93072990000002,
+      "lng": -79.51901509999999,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "king-3-8": {
+    "address": "5926 King Road",
+    "query": "5926 King Road, Nobleton, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "5926 King Road, Township Of King, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.90224453893699,
+      "lng": -79.64995395411337,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "georgina-1-4": {
+    "address": "165 The Queensway South",
+    "query": "165 The Queensway South, Keswick, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "165 The Queensway South, Town Of Georgina, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.23424080295076,
+      "lng": -79.46527413076937,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "georgina-1-6": {
+    "address": "37 Snooks Road",
+    "query": "37 Snooks Road, Sutton, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "37 Snooks Road, Town Of Georgina, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.30341199999998,
+      "lng": -79.35339920000001,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "georgina-1-8": {
+    "address": "270 Pefferlaw Road",
+    "query": "270 Pefferlaw Road, Pefferlaw, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "270 Pefferlaw Road, Town Of Georgina, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.31444165429728,
+      "lng": -79.20193658288372,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "aurora-4-3": {
+    "address": "220 Edward Street",
+    "query": "220 Edward Street, Aurora, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "220 Edward Street, Town Of Aurora, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.988294822972186,
+      "lng": -79.45839427891886,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "aurora-4-4": {
+    "address": "1344 Wellington Street East",
+    "query": "1344 Wellington Street East, Aurora, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1344 Wellington Street East, Town Of Aurora, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.00994941869592,
+      "lng": -79.42237903634668,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "newmarket-4-1": {
+    "address": "984 Gorham Street",
+    "query": "984 Gorham Street, Newmarket, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "984 Gorham Street, Town Of Newmarket, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.05604338424551,
+      "lng": -79.43330624820584,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "newmarket-4-2": {
+    "address": "125 McCaffrey Road",
+    "query": "125 McCaffrey Road, Newmarket, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "125 Mccaffrey Road, Town Of Newmarket, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.044769299999984,
+      "lng": -79.48245209999999,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "whitchurch-stouffville-5-1": {
+    "address": "100 Weldon Road",
+    "query": "100 Weldon Road, Stouffville, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "100 Weldon Road, Town Of Whitchurch-Stouffville, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.96559318261265,
+      "lng": -79.25947434769162,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "king-3-6": {
+    "address": "91 Proctor Road",
+    "query": "91 Proctor Road, King, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "91 Proctor Road, Township Of King, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.0090361,
+      "lng": -79.67449269999997,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "east-gwillimbury-2-4": {
+    "address": "19314 Yonge Street",
+    "query": "19314 Yonge Street, East Gwillimbury, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "19314 Yonge Street, Town Of East Gwillimbury, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.09915381768131,
+      "lng": -79.49098028624098,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "east-gwillimbury-2-6": {
+    "address": "22 Princess Street",
+    "query": "22 Princess Street, East Gwillimbury, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "22 Princess Street, Town Of East Gwillimbury, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.13402802588944,
+      "lng": -79.31945729753672,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "east-gwillimbury-2-8": {
+    "address": "1590 Queensville Side Road",
+    "query": "1590 Queensville Side Road, East Gwillimbury, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1590 Queensville Sideroad, Town Of East Gwillimbury, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.139436944826784,
+      "lng": -79.44761432636592,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "aurora-4-5": {
+    "address": "300 Earl Stewart Drive",
+    "query": "300 Earl Stewart Drive, Aurora, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Central York Fire Services Station 4-5, 300, Earl Stewart Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 44.0212756,
+      "lng": -79.4509739,
+      "bbox": [
+        -79.451286,
+        44.0210119,
+        -79.4506345,
+        44.0215308
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "whitchurch-stouffville-5-2": {
+    "address": "15400 Highway 48",
+    "query": "15400 Highway 48, Ballantrae, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "15400, Highway 48, Ballantrae",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.0416692,
+      "lng": -79.2983507,
+      "bbox": [
+        -79.2984007,
+        44.0416192,
+        -79.2983007,
+        44.0417192
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "chatham-kent-9": {
+    "address": "137 Elm Street East",
+    "query": "137 Elm Street East, Bothwell, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "137, Elm Street East, Bothwell",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 42.6311125,
+      "lng": -81.8698463,
+      "bbox": [
+        -81.870034,
+        42.6309871,
+        -81.8696843,
+        42.6312275
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "barrie-1": {
+    "address": "155 Dunlop Street West",
+    "query": "155 Dunlop Street West, Barrie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "155 Dunlop Street West, City Of Barrie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.38664091664703,
+      "lng": -79.69614375932726,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "barrie-3": {
+    "address": "340 Big Bay Point Road",
+    "query": "340 Big Bay Point Road, Barrie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "340 Big Bay Point Road, City Of Barrie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.35435800689654,
+      "lng": -79.65986709655174,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "barrie-4": {
+    "address": "250 Ardagh Road",
+    "query": "250 Ardagh Road, Barrie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "250 Ardagh Road, City Of Barrie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.354251909748626,
+      "lng": -79.71788653602685,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "barrie-5": {
+    "address": "361 King Street",
+    "query": "361 King Street, Barrie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "361 King Street, City Of Barrie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.327298058282004,
+      "lng": -79.69958776195031,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "barrie-6": {
+    "address": "845 Mapleview Drive East",
+    "query": "845 Mapleview Drive East, Barrie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "845 Mapleview Drive East, City Of Barrie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.351760504878065,
+      "lng": -79.61292327317072,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "fort-erie-2": {
+    "address": "444 Central Avenue",
+    "query": "444 Central Avenue, Fort Erie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "444 Central Avenue, Town Of Fort Erie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.92416434883951,
+      "lng": -78.91863748304452,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "fort-erie-3": {
+    "address": "1015 Dominion Road",
+    "query": "1015 Dominion Road, Fort Erie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1015 Dominion Road, Town Of Fort Erie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.88638938928572,
+      "lng": -78.9527342517857,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "fort-erie-4": {
+    "address": "148 Ridge Road South",
+    "query": "148 Ridge Road South, Fort Erie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "148 Ridge Road South, Town Of Fort Erie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.8707937592897,
+      "lng": -79.0521942858079,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "fort-erie-5": {
+    "address": "2654 Stevensville Road",
+    "query": "2654 Stevensville Road, Fort Erie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2654 Stevensville Road, Town Of Fort Erie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.94705668030351,
+      "lng": -79.05479055116844,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "niagara-on-the-lake-1": {
+    "address": "22 Anderson Lane",
+    "query": "22 Anderson Lane, Niagara-on-the-Lake, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "22 Anderson Lane, Town Of Niagara-On-The-Lake, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.24804731644192,
+      "lng": -79.08589875219563,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "niagara-on-the-lake-2": {
+    "address": "745 Warner Road",
+    "query": "745 Warner Road, Niagara-on-the-Lake, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "745 Warner Road, Town Of Niagara-On-The-Lake, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.15693299289732,
+      "lng": -79.10795595758415,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "niagara-on-the-lake-3": {
+    "address": "1391 Concession 6 Road",
+    "query": "1391 Concession 6 Road, Niagara-on-the-Lake, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1391 Concession Road 6, Town Of Niagara-On-The-Lake, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.21351952957482,
+      "lng": -79.13578702199968,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "niagara-on-the-lake-4": {
+    "address": "5 Dumfries Street",
+    "query": "5 Dumfries Street, Niagara-on-the-Lake, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "5 Dumfries Street, Town Of Niagara-On-The-Lake, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.164305158973036,
+      "lng": -79.05696578245595,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "thorold-1": {
+    "address": "1600 McCleary Drive",
+    "query": "1600 McCleary Drive, Thorold, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1600 Mccleary Drive, City Of Thorold, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.111348599999985,
+      "lng": -79.2151078,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "thorold-2": {
+    "address": "701 Allanburg Road",
+    "query": "701 Allanburg Road, Thorold, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "701 Allanburg Road, City Of Thorold, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.08864390000002,
+      "lng": -79.19918100000001,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "pelham-1": {
+    "address": "177 Highway 20 West",
+    "query": "177 Highway 20 West, Pelham, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "177 Highway 20 West, Town Of Pelham, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.043544978930214,
+      "lng": -79.29816267867398,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "pelham-2": {
+    "address": "766 Welland Road",
+    "query": "766 Welland Road, Pelham, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "766 Welland Road, Town Of Pelham, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.02432595198372,
+      "lng": -79.35871536454414,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "pelham-3": {
+    "address": "2355 Cream Street",
+    "query": "2355 Cream Street, Pelham, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2355 Cream Street, Town Of Pelham, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.082454268549675,
+      "lng": -79.34220558606701,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wainfleet-3": {
+    "address": "11603 Lakeshore Road",
+    "query": "11603 Lakeshore Road, Wainfleet, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "11603 Lakeshore Road, Township Of Wainfleet, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.86916688729133,
+      "lng": -79.35533107698924,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wainfleet-4": {
+    "address": "63959 Concession 6 Road",
+    "query": "63959 Concession 6 Road, Wainfleet, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "63959 Concession Road 6, Township Of Wainfleet, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.979556100000025,
+      "lng": -79.47930559999998,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "lincoln-62": {
+    "address": "3970 Fly Road",
+    "query": "3970 Fly Road, Lincoln, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "3970 Fly Road, Town Of Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.13552885859822,
+      "lng": -79.42073025857114,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "lincoln-63": {
+    "address": "3335 Tallman Drive",
+    "query": "3335 Tallman Drive, Lincoln, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "3335 Tallman Drive, Town Of Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.15147715624998,
+      "lng": -79.38930034375,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "west-lincoln-1": {
+    "address": "344 Canborough Street",
+    "query": "344 Canborough Street, West Lincoln, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "344 Canborough Street, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.0933586969697,
+      "lng": -79.54913378484851,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "grimsby-5-1": {
+    "address": "261 Ontario Street",
+    "query": "261 Ontario Street, Grimsby, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "261 Ontario Street, Town Of Grimsby, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.19699548709678,
+      "lng": -79.55698260000001,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-catharines-2": {
+    "address": "192 Linwell Road",
+    "query": "192 Linwell Road, St. Catharines, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "192 Linwell Road, City Of St. Catharines, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.192048391682015,
+      "lng": -79.24811146545682,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-catharines-5": {
+    "address": "149 Martindale Road",
+    "query": "149 Martindale Road, St. Catharines, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "149 Martindale Road, City Of St. Catharines, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.16814566318331,
+      "lng": -79.27067584739136,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-catharines-6": {
+    "address": "465 Scott Street",
+    "query": "465 Scott Street, St. Catharines, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "465 Scott Street, City Of St. Catharines, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.19181259999999,
+      "lng": -79.2210617,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "guelph-1": {
+    "address": "50 Wyndham Street South",
+    "query": "50 Wyndham Street South, Guelph, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "50 Wyndham Street South, City Of Guelph, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.54293709999999,
+      "lng": -80.24388679999998,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "guelph-3": {
+    "address": "115 Stone Road West",
+    "query": "115 Stone Road West, Guelph, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "115 Stone Road West, City Of Guelph, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.52323630000001,
+      "lng": -80.2292607,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "guelph-4": {
+    "address": "21 Imperial Road South",
+    "query": "21 Imperial Road South, Guelph, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "21 Imperial Road South, City Of Guelph, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.52565789415304,
+      "lng": -80.28902660679827,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "guelph-5": {
+    "address": "380 Elizabeth Street",
+    "query": "380 Elizabeth Street, Guelph, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "380 Elizabeth Street, City Of Guelph, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.555518800000016,
+      "lng": -80.22831880000001,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "guelph-6": {
+    "address": "160 Clair Road West",
+    "query": "160 Clair Road West, Guelph, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "160 Clair Road West, City Of Guelph, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.49672975882351,
+      "lng": -80.19380602352942,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "brantford-1": {
+    "address": "60 Clarence Street",
+    "query": "60 Clarence Street, Brantford, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "60 Clarence Street, City Of Brantford, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.141521599999976,
+      "lng": -80.2591678,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "brantford-3": {
+    "address": "7 Lynden Road",
+    "query": "7 Lynden Road, Brantford, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "7 Lynden Road, City Of Brantford, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.172668199999976,
+      "lng": -80.2464104,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "brantford-4": {
+    "address": "400 Colborne Street West",
+    "query": "400 Colborne Street West, Brantford, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "400 Colborne Street West, City Of Brantford, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.13128710000001,
+      "lng": -80.2954674,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sarnia-1": {
+    "address": "240 East Street North",
+    "query": "240 East Street North, Sarnia, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "240 East Street North, City Of Sarnia, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.9752711,
+      "lng": -82.38653600454546,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sarnia-2": {
+    "address": "666 Scott Road",
+    "query": "666 Scott Road, Sarnia, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "666 Scott Road, City Of Sarnia, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.93661456249998,
+      "lng": -82.3967358875,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sarnia-3": {
+    "address": "1133 Colborne Road",
+    "query": "1133 Colborne Road, Sarnia, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1133 Colborne Road, City Of Sarnia, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.99725990000002,
+      "lng": -82.3883083,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sarnia-4": {
+    "address": "1410 Wellington Street",
+    "query": "1410 Wellington Street, Sarnia, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1410 Wellington Street, City Of Sarnia, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 42.97053840000001,
+      "lng": -82.35480869999998,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "sarnia-5": {
+    "address": "6360 Telfer Road",
+    "query": "6360 Telfer Road, Sarnia, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "6360 Telfer Road, City Of Sarnia, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.018610135954034,
+      "lng": -82.29761349276865,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "niagara-on-the-lake-5": {
+    "address": "350 Townline Road",
+    "query": "350 Townline Road, Niagara-on-the-Lake, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "350 Grantham Townline Road, Town Of Niagara-On-The-Lake, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.16198752727273,
+      "lng": -79.15768360909091,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "thorold-4": {
+    "address": "2189 Highway 20",
+    "query": "2189 Highway 20, Thorold, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "2189, Highway 20, Thorold",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.0650185,
+      "lng": -79.2386613,
+      "bbox": [
+        -79.2387113,
+        43.0649685,
+        -79.2386113,
+        43.0650685
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "wainfleet-central": {
+    "address": "42143 Highway 3",
+    "query": "42143 Highway 3, Wainfleet, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "42143, Highway 3, Chambers Corners",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 42.9442211,
+      "lng": -79.3850888,
+      "bbox": [
+        -79.3851388,
+        42.9441711,
+        -79.3850388,
+        42.9442711
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "lincoln-61": {
+    "address": "4594 Ontario Street",
+    "query": "4594 Ontario Street, Lincoln, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "4594, Ontario Street, Beamsville",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.1799472,
+      "lng": -79.4769022,
+      "bbox": [
+        -79.4769522,
+        43.1798972,
+        -79.4768522,
+        43.1799972
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "lincoln-64": {
+    "address": "3763 Nineteenth Street",
+    "query": "3763 Nineteenth Street, Lincoln, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "3763, Nineteenth Street, Jordan",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.1454066,
+      "lng": -79.3686112,
+      "bbox": [
+        -79.3686612,
+        43.1453566,
+        -79.3685612,
+        43.1454566
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "grimsby-5-2": {
+    "address": "167 Mountain Street",
+    "query": "167 Mountain Street, Grimsby, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Fire Station 2, 167, Mountain Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.1761699,
+      "lng": -79.5630928,
+      "bbox": [
+        -79.5633519,
+        43.1758497,
+        -79.5628569,
+        43.1764977
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-catharines-1": {
+    "address": "64 Geneva Street",
+    "query": "64 Geneva Street, St. Catharines, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "St. Catharines Fire Station, 64, Geneva Street",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.1630726,
+      "lng": -79.2397688,
+      "bbox": [
+        -79.2399903,
+        43.162925,
+        -79.2395473,
+        43.1631997
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-catharines-3": {
+    "address": "285 Pelham Road",
+    "query": "285 Pelham Road, St. Catharines, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "285, Pelham Road, St. Catharines",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.1303645,
+      "lng": -79.2591973,
+      "bbox": [
+        -79.2592473,
+        43.1303145,
+        -79.2591473,
+        43.1304145
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "guelph-2": {
+    "address": "74 Speedvale Avenue East",
+    "query": "74 Speedvale Avenue East, Guelph, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "74, Speedvale Avenue East, Waverley",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.5604362,
+      "lng": -80.2660093,
+      "bbox": [
+        -80.2662805,
+        43.5602828,
+        -80.2658289,
+        43.5606014
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "brantford-2": {
+    "address": "21 Fairview Drive",
+    "query": "21 Fairview Drive, Brantford, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Brantford Fire Station 2, 21, Fairview Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 43.1687701,
+      "lng": -80.2739475,
+      "bbox": [
+        -80.2742461,
+        43.1686244,
+        -80.2736465,
+        43.1689036
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "barrie-2": {
+    "address": "15 Bellfarm Road",
+    "query": "15 Bell Farm Road, Barrie, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "15 Bell Farm Road, City Of Barrie, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.407653700000026,
+      "lng": -79.6842216,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "accepted": true,
+    "reviewedOn": "2026-12-23"
+  },
+  "st-catharines-4": {
+    "address": "427 Merritt Street",
+    "query": "fire station in St. Catharines, Ontario",
+    "accepted": true,
+    "reviewedOn": "2026-12-23",
+    "source": "https://nominatim.openstreetmap.org/",
+    "result": {
+      "name": "St. Catharines Fire Station No.4, Merritt Street, Merritton, St. Catharines, Niagara Region, Ontario, L2P 1V8, Canada",
+      "key": "nominatim",
+      "province": "Ontario",
+      "lat": 43.1440032,
+      "lng": -79.2147823,
+      "osmType": "way",
+      "osmId": 325835194,
+      "tag": [
+        "OSM_VENUE_MATCH"
+      ]
+    }
+  },
+  "port-colborne-1": {
+    "address": "3 Killaly Street West",
+    "query": "fire station in Port Colborne, Ontario",
+    "accepted": true,
+    "reviewedOn": "2026-12-23",
+    "source": "https://nominatim.openstreetmap.org/",
+    "result": {
+      "name": "Port Colborne Fire Station 1, Killaly Street West, Port Colborne, Niagara Region, Ontario, L3K 4J2, Canada",
+      "key": "nominatim",
+      "province": "Ontario",
+      "lat": 42.8954578,
+      "lng": -79.2491568,
+      "osmType": "way",
+      "osmId": 197957171,
+      "tag": [
+        "OSM_VENUE_MATCH"
+      ]
+    }
+  },
+  "west-lincoln-2": {
+    "address": "8635 Regional Road 65",
+    "query": "Caistor Centre Road & Route 65, West Lincoln, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "Bismark Road & Caistor Centre Road & Route 65, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.07058439999997,
+      "lng": -79.65180909999998,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    "accepted": true,
+    "coordinatePrecision": "approximate",
+    "reviewedOn": "2026-12-23",
+    "note": "Nearby junction proxy, checked against the township site plan for the station at 8635 Silver Street/Regional Road 65. Directions use the published civic address.",
+    "supportingSource": "https://pub-westlincoln.escribemeetings.com/filestream.ashx?DocumentId=8773"
+  },
+  "clearview-6": {
+    "address": "95 Batteaux Sideroad",
+    "accepted": true,
+    "query": "95 Batteaux Sideroad, Clearview, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "95 Batteaux Road, Township Of Clearview, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.462081574203374,
+      "lng": -80.19726248715283,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "innisfil-5": {
+    "address": "740 Big Bay Point Road",
+    "accepted": true,
+    "query": "740 Big Bay Point Road, Innisfil, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "740 Big Bay Point Road, Town Of Innisfil, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.38302866075615,
+      "lng": -79.55489242127409,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "new-tecumseth-2": {
+    "address": "130 Prospect Street",
+    "accepted": true,
+    "query": "130 Prospect Street, New Tecumseth, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "130 Prospect Street, Town Of New Tecumseth, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.0797158727273,
+      "lng": -79.7927775727273,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "orillia-1": {
+    "address": "500 Gill Street",
+    "accepted": true,
+    "query": "500 Gill Street, Orillia, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "500 Gill Street, City Of Orillia, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.59611021578947,
+      "lng": -79.40023452105262,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "ramara-1": {
+    "address": "3290 County Road 47",
+    "accepted": true,
+    "query": "3290 County Road 47, Ramara, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "3290 County Road 47, Township Of Ramara, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.540103139130444,
+      "lng": -79.17283941086956,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "tay-1": {
+    "address": "4 Fallowfield Lane",
+    "accepted": true,
+    "query": "4 Fallowfield Lane, Tay, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "4 Fallowfield Lane, Township Of Tay, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.7494718300376,
+      "lng": -79.70639537727607,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "tiny-1": {
+    "address": "384 Rue Lafontaine Road West",
+    "accepted": true,
+    "query": "384 Rue Lafontaine Road West, Tiny, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "384 Lafontaine Road West, Township Of Tiny, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.75626348157485,
+      "lng": -80.05698766627582,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "wasaga-beach-2": {
+    "address": "3050 Mosley Street",
+    "accepted": true,
+    "query": "3050 Mosley Street, Wasaga Beach, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "3050 Mosley Street, Town Of Wasaga Beach, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.47069723065682,
+      "lng": -80.09137672758132,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "peterborough-1": {
+    "address": "210 Sherbrooke Street",
+    "accepted": true,
+    "query": "210 Sherbrooke Street, Peterborough, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "210 Sherbrooke Street, City Of Peterborough, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.300689235670376,
+      "lng": -78.32210508719523,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "peterborough-2": {
+    "address": "100 Marina Boulevard",
+    "accepted": true,
+    "query": "100 Marina Boulevard, Peterborough, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "100 Marina Boulevard, City Of Peterborough, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.3349488275548,
+      "lng": -78.31588117675706,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "peterborough-3": {
+    "address": "839 Clonsilla Avenue",
+    "accepted": true,
+    "query": "839 Clonsilla Avenue, Peterborough, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "839 Clonsilla Avenue, City Of Peterborough, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.28492219999998,
+      "lng": -78.35017779999998,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Civic number, street and physical municipality reviewed against the published municipal station address. Address interpolation, not surveyed building geometry."
+  },
+  "tay-5": {
+    "address": "266 Park Street",
+    "accepted": true,
+    "query": "266 Park Street, Tay, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "266, Park Street, Victoria Harbour",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.7536662,
+      "lng": -79.7670557,
+      "bbox": [
+        -79.7671057,
+        44.7536162,
+        -79.7670057,
+        44.7537162
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number and street in the expected community; OpenStreetMap-backed address lookup."
+  },
+  "hanover-1": {
+    "address": "670 1st Street",
+    "accepted": true,
+    "query": "670 1st Street, Hanover, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "670, 1st Street, Hanover",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.1442892,
+      "lng": -81.0098978,
+      "bbox": [
+        -81.0099478,
+        44.1442392,
+        -81.0098478,
+        44.1443392
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number and street in the expected community; OpenStreetMap-backed address lookup."
+  },
+  "north-glengarry-3": {
+    "address": "12 Maxville Catherine Street West",
+    "accepted": true,
+    "query": "12 Catherine Street West, Maxville, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "12 Maxville Catherine Street West, Township Of North Glengarry, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.286563400000006,
+      "lng": -74.85565615000002,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed civic number, street and physical municipality against the municipal station list. Address interpolation."
+  },
+  "south-glengarry-5": {
+    "address": "21136 Concession 5 Road",
+    "accepted": true,
+    "query": "21136 Concession Road 5, South Glengarry, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "21136 Concession Road 5, Township Of South Glengarry, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.24517956593515,
+      "lng": -74.50074456539855,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed civic number, street and physical municipality against the municipal station list. Address interpolation."
+  },
+  "cornwall-1": {
+    "address": "705 Tollgate Road West",
+    "accepted": true,
+    "query": "705 Tollgate Road West, Cornwall, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "705 Tollgate Road West, City Of Cornwall, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.03929559081185,
+      "lng": -74.76242967672702,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed civic number, street and physical municipality against the municipal station list. Address interpolation."
+  },
+  "south-glengarry-1": {
+    "address": "6650 Bray Street",
+    "accepted": true,
+    "query": "6650 Bray Street, Glen Walter, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "6650, Bray Street, Glen Walter",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 45.03637,
+      "lng": -74.6418058,
+      "bbox": [
+        -74.6418558,
+        45.03632,
+        -74.6417558,
+        45.03642
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number and street in Glen Walter or Cornwall. For Station 2, selected the Cornwall result rather than the alternate Glenview Heights result. Address match, not surveyed geometry."
+  },
+  "cornwall-2": {
+    "address": "1351 Second Street East",
+    "accepted": true,
+    "query": "1351 Second Street East, Cornwall, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "1351, Second Street East, Cornwall",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 45.0266725,
+      "lng": -74.7033107,
+      "bbox": [
+        -74.7033607,
+        45.0266225,
+        -74.7032607,
+        45.0267225
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number and street in Glen Walter or Cornwall. For Station 2, selected the Cornwall result rather than the alternate Glenview Heights result. Address match, not surveyed geometry."
+  },
+  "cornwall-3": {
+    "address": "10 Fourth Street West",
+    "accepted": true,
+    "query": "10 Fourth Street West, Cornwall, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "10, Fourth Street West, Downtown Cornwall",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 45.0210578,
+      "lng": -74.730558,
+      "bbox": [
+        -74.730608,
+        45.0210078,
+        -74.730508,
+        45.0211078
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number and street in Glen Walter or Cornwall. For Station 2, selected the Cornwall result rather than the alternate Glenview Heights result. Address match, not surveyed geometry."
+  },
+  "centre-wellington-40": {
+    "address": "250 Queen Street West",
+    "accepted": true,
+    "query": "250 Queen Street West, Centre Wellington, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "250 Queen Street West, Township Of Centre Wellington, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.70263245660375,
+      "lng": -80.37814726037738,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "erin-10": {
+    "address": "2 Erinville Drive",
+    "accepted": true,
+    "query": "2 Erinville Drive, Erin, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2 Erinville Drive, Town Of Erin, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.77992469999998,
+      "lng": -80.07697300000001,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "erin-50": {
+    "address": "2 Station Street",
+    "accepted": true,
+    "query": "2 Station Street, Erin, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2 Station Street, Town Of Erin, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.779389200000026,
+      "lng": -80.15317019999998,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "mapleton-drayton": {
+    "address": "12 Main Street West",
+    "accepted": true,
+    "query": "12 Main Street West, Mapleton, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "12 Main Street West, Township Of Mapleton, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.75605780000001,
+      "lng": -80.67378409999998,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "minto-10": {
+    "address": "845 King Street",
+    "accepted": true,
+    "query": "845 King Street, Minto, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "845 King Street, Town Of Minto, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.825950543181825,
+      "lng": -80.84136952045453,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "minto-11": {
+    "address": "87 Elora Street South",
+    "accepted": true,
+    "query": "87 Elora Street South, Minto, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "87 Elora Street South, Town Of Minto, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.9117177,
+      "lng": -80.86851890000003,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "puslinch-aberfoyle": {
+    "address": "7404 Wellington Road 34",
+    "accepted": true,
+    "query": "7404 Wellington Road 34, Puslinch, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "7404 Wellington Road 34, Township Of Puslinch, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.474502924317115,
+      "lng": -80.15288915342458,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "wellington-north-90": {
+    "address": "103 Smith Street",
+    "accepted": true,
+    "query": "103 Smith Street, Wellington North, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "103 Smith Street, Township Of Wellington North, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.83285755675678,
+      "lng": -80.53983827837838,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "wellington-north-120": {
+    "address": "381 Main Street North",
+    "accepted": true,
+    "query": "381 Main Street North, Wellington North, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "381 Main Street North, Township Of Wellington North, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.9857707285714,
+      "lng": -80.74128574285716,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic number, street direction and municipality against municipal station lists. Address interpolation."
+  },
+  "centre-wellington-60": {
+    "address": "72 Wellington Road 7",
+    "accepted": true,
+    "query": "72 Wellington Road 7, Centre Wellington, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "72, Wellington Road 7, Elora",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.6757286,
+      "lng": -80.4274902,
+      "bbox": [
+        -80.4275402,
+        43.6756786,
+        -80.4274402,
+        43.6757786
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic address and station community against the municipal page; OpenStreetMap-backed address/venue match."
+  },
+  "guelph-eramosa-rockwood": {
+    "address": "5141 Wellington Road 27",
+    "accepted": true,
+    "query": "5141 Wellington Road 27, Guelph/Eramosa, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "5141, Wellington Road 27, Rockcut",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 43.6238712,
+      "lng": -80.1509896,
+      "bbox": [
+        -80.1510396,
+        43.6238212,
+        -80.1509396,
+        43.6239212
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Exact published address on Wellington Road 27; Rockcut is the nearby locality label returned by OpenStreetMap, within Guelph/Eramosa."
+  },
+  "mulmur-honeywood": {
+    "address": "706116 County Road 21",
+    "accepted": true,
+    "query": "706116 County Road 21, Mulmur, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Mulmur-Melancthon Fire Department, 706116, County Road 21",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 44.2221227,
+      "lng": -80.1893277,
+      "bbox": [
+        -80.1896179,
+        44.2217982,
+        -80.1890185,
+        44.2223613
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Reviewed exact civic address and station community against the municipal page; OpenStreetMap-backed address/venue match."
+  },
+  "bracebridge-1": {
+    "address": "225 Taylor Road",
+    "accepted": true,
+    "query": "225 Taylor Road, Bracebridge, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Bracebridge Fire Station #1, 225, Taylor Road",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 45.0471779,
+      "lng": -79.3008889,
+      "bbox": [
+        -79.30129,
+        45.0466626,
+        -79.3005162,
+        45.0474895
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "bracebridge-2": {
+    "address": "3448 Highway 118 East",
+    "accepted": true,
+    "query": "3448 Highway 118 East, Bracebridge, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "3448 Highway 118, Town Of Bracebridge, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.00606924321342,
+      "lng": -79.02505246787445,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "gravenhurst-1": {
+    "address": "190 Harvie Street, Unit 1",
+    "accepted": true,
+    "query": "190 Harvie Street, Gravenhurst, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "190, Harvie Street, Gravenhurst",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.9208209,
+      "lng": -79.3742271,
+      "bbox": [
+        -79.3742771,
+        44.9207709,
+        -79.3741771,
+        44.9208709
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "gravenhurst-2": {
+    "address": "1030 Kilworthy Road",
+    "accepted": true,
+    "query": "1030 Kilworthy Road, Gravenhurst, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "1030, Kilworthy Road, Gravenhurst",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 44.8456181,
+      "lng": -79.3214314,
+      "bbox": [
+        -79.3214814,
+        44.8455681,
+        -79.3213814,
+        44.8456681
+      ],
+      "tag": [
+        "place"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "gravenhurst-3": {
+    "address": "1622 Barkway Road",
+    "accepted": true,
+    "query": "1622 Barkway Road, Gravenhurst, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1622 Barkway Road, Town Of Gravenhurst, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.88162656204014,
+      "lng": -79.180534543274,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "huntsville-1": {
+    "address": "1 Payne Drive",
+    "accepted": true,
+    "query": "1 Payne Drive, Huntsville, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1 Payne Drive, Town Of Huntsville, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.32817410000001,
+      "lng": -79.2208913,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "huntsville-5": {
+    "address": "387 South Mary Lake Road",
+    "accepted": true,
+    "query": "387 South Mary Lake Road, Huntsville, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "387 South Mary Lake Road, Town Of Huntsville, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.202088287763296,
+      "lng": -79.29058745975007,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "muskoka-lakes-foots-bay": {
+    "address": "1006 Buckeye Road",
+    "accepted": true,
+    "query": "1006 Buckeye Road, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1006 Buckeye Road, Township Of Muskoka Lakes, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.13048709999998,
+      "lng": -79.74344100000002,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "muskoka-lakes-glen-orchard": {
+    "address": "3951-2 Muskoka Road 169",
+    "accepted": true,
+    "query": "3951-2 Muskoka Road 169, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "3951 Muskoka Road 169, Township Of Muskoka Lakes, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.085073791845225,
+      "lng": -79.63468025578713,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address. District civic data confirms Unit 2 at 3951 Muskoka Road 169; the geocoder locates the parent address."
+  },
+  "muskoka-lakes-bala": {
+    "address": "1015 Grey Street",
+    "accepted": true,
+    "query": "1015 Grey Street, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1015 Grey Street, Township Of Muskoka Lakes, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.01782634,
+      "lng": -79.61417426,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "muskoka-lakes-torrance": {
+    "address": "1030 Torrance Road",
+    "accepted": true,
+    "query": "1030 Torrance Road, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1030 Torrance Road, Township Of Muskoka Lakes, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.99376657142857,
+      "lng": -79.56979851428572,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address. The OSM house-number result differs from the NRCan street interpolation; retain the address-based NRCan pin, not a claimed surveyed building position."
+  },
+  "muskoka-lakes-walkers-point": {
+    "address": "1074 Walker's Point Road",
+    "accepted": true,
+    "query": "1074 Walkers Point Road, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1074 Walkers Point Road, Township Of Muskoka Lakes, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.01057909999997,
+      "lng": -79.50000260000002,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address. The apostrophe query matched Mortimers Point Road and was rejected; the normalized Walkers Point spelling matches the district civic-address record."
+  },
+  "muskoka-lakes-minett": {
+    "address": "1131 Juddhaven Road",
+    "accepted": true,
+    "query": "1131 Juddhaven Road, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Minett Fire Station, 1131, Juddhaven Road",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 45.1723565,
+      "lng": -79.6473112,
+      "bbox": [
+        -79.6473612,
+        45.1723065,
+        -79.6472612,
+        45.1724065
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "muskoka-lakes-port-carling": {
+    "address": "1 Lee Valley Drive",
+    "accepted": true,
+    "query": "1 Lee Valley Drive, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Muskoka Lakes Township Fire Station 6, 1, Lee Valley Drive",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 45.1167255,
+      "lng": -79.5872196,
+      "bbox": [
+        -79.587385,
+        45.116526,
+        -79.587054,
+        45.116842
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "muskoka-lakes-raymond": {
+    "address": "1002 Spring Street",
+    "accepted": true,
+    "query": "1002 Spring Street, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Muskoka Lakes Township Raymond Fire Station, 1002, Spring Street",
+      "province": "Ontario",
+      "category": "Building",
+      "lat": 45.202102,
+      "lng": -79.42963,
+      "bbox": [
+        -79.429756,
+        45.202009,
+        -79.429504,
+        45.202185
+      ],
+      "tag": [
+        "building"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "muskoka-lakes-windermere": {
+    "address": "2201 Windermere Road",
+    "accepted": true,
+    "query": "2201 Windermere Road, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2201 Windermere Road, Township Of Muskoka Lakes, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.174912046393416,
+      "lng": -79.52456503610063,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "muskoka-lakes-milford-bay": {
+    "address": "1229 Milford Bay Road",
+    "accepted": true,
+    "query": "1229 Milford Bay Road, Muskoka Lakes, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1229 Milford Bay Road, Township Of Muskoka Lakes, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.07344951070393,
+      "lng": -79.47618941791956,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "lake-of-bays-20": {
+    "address": "1230 Fox Point Road",
+    "accepted": true,
+    "query": "1230 Fox Point Road, Lake of Bays, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "1230 Fox Point Road, Township Of Lake Of Bays, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.299255618995346,
+      "lng": -79.0123590767637,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "lake-of-bays-30": {
+    "address": "1007 Limberlost Road",
+    "accepted": true,
+    "query": "1007 Limberlost Road, Lake of Bays, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Lake of Bays Township Fire Station 30, 1007, Limberlost Road",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 45.3599365,
+      "lng": -79.0982096,
+      "bbox": [
+        -79.098355,
+        45.359837,
+        -79.098064,
+        45.360036
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "lake-of-bays-40": {
+    "address": "12 University Street",
+    "accepted": true,
+    "query": "12 University Street, Lake of Bays, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "12 University Street, Township Of Lake Of Bays, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.147525125,
+      "lng": -79.11741372499999,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "lake-of-bays-50": {
+    "address": "2309 Limberlost Road",
+    "accepted": true,
+    "query": "2309 Limberlost Road, Lake of Bays, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "2309 Limberlost Road, Township Of Lake Of Bays, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.44228629999998,
+      "lng": -78.9854621,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "georgian-bay-1": {
+    "address": "2507 Honey Harbour Road",
+    "accepted": true,
+    "query": "2507 Honey Harbour Road, Georgian Bay, Ontario",
+    "result": {
+      "key": "nominatim",
+      "name": "Georgian Bay Township Fire Station 1, 2507, Honey Harbour Road",
+      "province": "Ontario",
+      "category": "Amenity",
+      "lat": 44.8657535,
+      "lng": -79.8145745,
+      "bbox": [
+        -79.814703,
+        44.865677,
+        -79.814446,
+        44.865821
+      ],
+      "tag": [
+        "amenity"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "georgian-bay-2": {
+    "address": "16 Muskoka Road",
+    "accepted": true,
+    "query": "16 Muskoka Road, Georgian Bay, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "16 Muskoka Road, Township Of Georgian Bay, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 45.13673184042254,
+      "lng": -79.7686911028055,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  },
+  "georgian-bay-3": {
+    "address": "14 Bressette Road",
+    "accepted": true,
+    "query": "14 Bressette Road, Georgian Bay, Ontario",
+    "result": {
+      "key": "locate",
+      "name": "14 Bressette Road, Township Of Georgian Bay, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 44.80697815084167,
+      "lng": -79.73614761324602,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "Explicitly reviewed civic number, street, direction and physical municipality against the municipal hall list. Interpolated address matches are labelled as address-based pins; directions use the published civic address."
+  }
+}

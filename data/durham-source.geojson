@@ -1,0 +1,575 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.019680500001,
+          43.880481000003
+        ]
+      },
+      "properties": {
+        "city": "Ajax",
+        "number": "1",
+        "address": "900 Salem Road North",
+        "locality": "Ajax",
+        "source": "https://ajax.ca/town-hall/town-administration/departments/",
+        "geocodedAddress": "900 Salem Road North, Ajax",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.022983500001,
+          43.839135000003
+        ]
+      },
+      "properties": {
+        "city": "Ajax",
+        "number": "2",
+        "address": "435 Monarch Avenue",
+        "locality": "Ajax",
+        "source": "https://ajax.ca/town-hall/town-administration/departments/",
+        "geocodedAddress": "435 Monarch Avenue, Ajax",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.042342500001,
+          43.858755000003
+        ]
+      },
+      "properties": {
+        "city": "Ajax",
+        "number": "3",
+        "address": "40 Westney Road North",
+        "locality": "Ajax",
+        "source": "https://ajax.ca/town-hall/town-administration/departments/",
+        "geocodedAddress": "40 Westney Road North, Ajax",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.072798500001,
+          44.261163000003
+        ]
+      },
+      "properties": {
+        "city": "Brock",
+        "number": "81",
+        "address": "217 River Street",
+        "locality": "Sunderland",
+        "source": "https://www.townshipofbrock.ca/resident-services/emergency-services/fire-services/fire-stations-and-apparatus/",
+        "geocodedAddress": "217 River Street, Brock",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.038063000001,
+          44.349390000003
+        ]
+      },
+      "properties": {
+        "city": "Brock",
+        "number": "82",
+        "address": "30 Laidlaw Street South",
+        "locality": "Cannington",
+        "source": "https://www.townshipofbrock.ca/resident-services/emergency-services/fire-services/fire-stations-and-apparatus/",
+        "geocodedAddress": "30 Laidlaw Street South, Brock",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.154347500001,
+          44.428563000003
+        ]
+      },
+      "properties": {
+        "city": "Brock",
+        "number": "83",
+        "address": "360 Bay Street",
+        "locality": "Beaverton",
+        "source": "https://www.townshipofbrock.ca/resident-services/emergency-services/fire-services/fire-stations-and-apparatus/",
+        "geocodedAddress": "360 Bay Street, Brock",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.705774000001,
+          43.910928000003
+        ]
+      },
+      "properties": {
+        "city": "Clarington",
+        "number": "1",
+        "address": "2430 Highway 2",
+        "locality": "Bowmanville",
+        "source": "https://www.clarington.net/fire",
+        "geocodedAddress": "2430 Highway 2, Clarington",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.606517500001,
+          43.912917000003
+        ]
+      },
+      "properties": {
+        "city": "Clarington",
+        "number": "2",
+        "address": "3333 Highway 2",
+        "locality": "Newcastle",
+        "source": "https://www.clarington.net/fire",
+        "geocodedAddress": "3333 Highway 2, Clarington",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.621052500001,
+          43.984134000003
+        ]
+      },
+      "properties": {
+        "city": "Clarington",
+        "number": "3",
+        "address": "5708 Main Street",
+        "locality": "Orono",
+        "source": "https://www.clarington.net/fire",
+        "geocodedAddress": "5708 Main Street, Clarington",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.785919000001,
+          43.907121000003
+        ]
+      },
+      "properties": {
+        "city": "Clarington",
+        "number": "4",
+        "address": "2611 Trulls Road",
+        "locality": "Courtice",
+        "source": "https://www.clarington.net/fire",
+        "geocodedAddress": "2611 Trulls Road, Clarington",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.759594000001,
+          44.017983000003
+        ]
+      },
+      "properties": {
+        "city": "Clarington",
+        "number": "5",
+        "address": "2354 Concession Road 8",
+        "locality": "Enniskillen",
+        "source": "https://www.clarington.net/fire",
+        "geocodedAddress": "2354 Concession Rd 8, Clarington",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.873093000001,
+          43.901136000003
+        ]
+      },
+      "properties": {
+        "city": "Oshawa",
+        "number": "1",
+        "address": "199 Adelaide Avenue West",
+        "locality": "Oshawa",
+        "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+        "geocodedAddress": "199 Adelaide Avenue West, Oshawa",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.842403000001,
+          43.873101000003
+        ]
+      },
+      "properties": {
+        "city": "Oshawa",
+        "number": "2",
+        "address": "1111 Simcoe Street South",
+        "locality": "Oshawa",
+        "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+        "geocodedAddress": "1111 Simcoe Street South, Oshawa",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.873867000001,
+          43.926984000003
+        ]
+      },
+      "properties": {
+        "city": "Oshawa",
+        "number": "3",
+        "address": "50 Beatrice Street East",
+        "locality": "Oshawa",
+        "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+        "geocodedAddress": "50 Beatrice Street East, Oshawa",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.835180500001,
+          43.905654000003
+        ]
+      },
+      "properties": {
+        "city": "Oshawa",
+        "number": "4",
+        "address": "50 Harmony Road North",
+        "locality": "Oshawa",
+        "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+        "geocodedAddress": "50 Harmony Road North, Oshawa",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.852330000001,
+          43.945029000003
+        ]
+      },
+      "properties": {
+        "city": "Oshawa",
+        "number": "5",
+        "address": "1550 Harmony Road North",
+        "locality": "Oshawa",
+        "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+        "geocodedAddress": "1550 Harmony Road North, Oshawa",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.899085000001,
+          43.956621000003
+        ]
+      },
+      "properties": {
+        "city": "Oshawa",
+        "number": "6",
+        "address": "2339 Simcoe Street North",
+        "locality": "Oshawa",
+        "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+        "geocodedAddress": "2339 Simcoe Street North, Oshawa",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.089241500001,
+          43.880166000003
+        ]
+      },
+      "properties": {
+        "city": "Pickering",
+        "number": "1",
+        "address": "1700 Zents Drive",
+        "locality": "Pickering",
+        "source": "https://www.pickering.ca/property-roads-safety/fire-services/",
+        "geocodedAddress": "1700 Zents Drive, Pickering",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.121596500001,
+          43.813809000003
+        ]
+      },
+      "properties": {
+        "city": "Pickering",
+        "number": "2",
+        "address": "553 Kingston Road",
+        "locality": "Pickering",
+        "source": "https://www.pickering.ca/property-roads-safety/fire-services/",
+        "geocodedAddress": "553 Kingston Road, Pickering",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.127865000001,
+          43.969626000003
+        ]
+      },
+      "properties": {
+        "city": "Pickering",
+        "number": "4",
+        "address": "4941 Old Brock Road",
+        "locality": "Claremont",
+        "source": "https://www.pickering.ca/property-roads-safety/fire-services/",
+        "geocodedAddress": "4941 Brock Road, Pickering",
+        "geocodeScore": 97.81
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.072069500001,
+          43.832682000003
+        ]
+      },
+      "properties": {
+        "city": "Pickering",
+        "number": "5",
+        "address": "1616 Bayly Street",
+        "locality": "Pickering",
+        "source": "https://www.pickering.ca/property-roads-safety/fire-services/",
+        "geocodedAddress": "1616 Bayly Street, Pickering",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.103308500001,
+          43.843356000003
+        ]
+      },
+      "properties": {
+        "city": "Pickering",
+        "number": "6",
+        "address": "1115 Finch Avenue",
+        "locality": "Pickering",
+        "source": "https://www.pickering.ca/property-roads-safety/fire-services/",
+        "geocodedAddress": "1115 Finch Avenue, Pickering",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.947433000001,
+          44.100315000003
+        ]
+      },
+      "properties": {
+        "city": "Scugog",
+        "number": "61",
+        "address": "30 Crandell Street",
+        "locality": "Port Perry",
+        "source": "https://www.scugog.ca/home-property-roads/fire-and-emergency-services/tours-visits-and-requests/",
+        "geocodedAddress": "30 Crandell Street, Scugog",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.830343000001,
+          44.154927000003
+        ]
+      },
+      "properties": {
+        "city": "Scugog",
+        "number": "62",
+        "address": "3550 Regional Road 57",
+        "locality": "Caesarea",
+        "source": "https://www.scugog.ca/home-property-roads/fire-and-emergency-services/tours-visits-and-requests/",
+        "geocodedAddress": "3550 Regional Rd 57, Scugog",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.142431500001,
+          44.104896000003
+        ]
+      },
+      "properties": {
+        "city": "Uxbridge",
+        "number": "1",
+        "address": "301 Brock Street West",
+        "locality": "Uxbridge",
+        "source": "https://www.uxbridge.ca/town-hall/applications-licences-and-permits/open-air-burning-permits",
+        "geocodedAddress": "301 Brock Street West, Uxbridge",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.958156500001,
+          43.968321000003
+        ]
+      },
+      "properties": {
+        "city": "Whitby",
+        "number": "1",
+        "address": "6745 Baldwin Street North",
+        "locality": "Brooklin",
+        "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/",
+        "geocodedAddress": "6745 Baldwin Street North, Whitby",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.916185000001,
+          43.895754000003
+        ]
+      },
+      "properties": {
+        "city": "Whitby",
+        "number": "2",
+        "address": "1600 Manning Road",
+        "locality": "Whitby",
+        "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/",
+        "geocodedAddress": "1600 Manning Road, Whitby",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.933807000001,
+          43.861833000003
+        ]
+      },
+      "properties": {
+        "city": "Whitby",
+        "number": "3",
+        "address": "1501 Brock Street South",
+        "locality": "Whitby",
+        "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/",
+        "geocodedAddress": "1501 Brock Street South, Whitby",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.955591500001,
+          43.877421000003
+        ]
+      },
+      "properties": {
+        "city": "Whitby",
+        "number": "4",
+        "address": "734 Dundas Street West",
+        "locality": "Whitby",
+        "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/",
+        "geocodedAddress": "734 Dundas Street West, Whitby",
+        "geocodeScore": 100
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.951901500001,
+          43.917498000003
+        ]
+      },
+      "properties": {
+        "city": "Whitby",
+        "number": "5",
+        "address": "111 McKinney Drive",
+        "locality": "Whitby",
+        "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/",
+        "geocodedAddress": "111 McKinney Drive, Whitby",
+        "geocodeScore": 100
+      }
+    }
+  ]
+}

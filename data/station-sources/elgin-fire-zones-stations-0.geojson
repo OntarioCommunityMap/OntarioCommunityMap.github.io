@@ -1,0 +1,293 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 1,
+        "DEPT_NAME": "Malahide South Fire Department",
+        "FIRECAD_LA": "MaS2",
+        "ADDRESS": "9036 Springfield Road",
+        "STN_MUNI": "Malahide",
+        "Chief": "Jeff Spoor",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 2,
+        "DEPT_NAME": "Springfield Fire Department",
+        "FIRECAD_LA": "MaS3",
+        "ADDRESS": "51221 Ron McNeil Line",
+        "STN_MUNI": "Malahide",
+        "Chief": "Jeff Spoor",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 3,
+        "DEPT_NAME": "Lyons Fire Department",
+        "FIRECAD_LA": "MaS4",
+        "ADDRESS": "49431 Lyons Line",
+        "STN_MUNI": "Malahide",
+        "Chief": "Jeff Spoor",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 5,
+        "DEPT_NAME": "Rodney Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "22413 Hoskins Line",
+        "STN_MUNI": "West Elgin",
+        "Chief": "Jeff McArthur",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 6,
+        "DEPT_NAME": "West Lorne Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "158 Main Street",
+        "STN_MUNI": "West Elgin",
+        "Chief": "Jeff McArthur",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 7,
+        "DEPT_NAME": "Dutton-Dunwiche Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "227 John Street",
+        "STN_MUNI": "Dutton/Dunwich",
+        "Chief": "Dan Lundy",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 8,
+        "DEPT_NAME": "Port Stanley Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "5120 Sunset Drive, Port Stanley, N5L 1J1 ",
+        "STN_MUNI": "Central Elgin",
+        "Chief": "Raymond Ormerod",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 9,
+        "DEPT_NAME": "Yarmouth Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "9538 Yarmouth Centre Road, St Thomas, N5P 3S7 ",
+        "STN_MUNI": "Central Elgin",
+        "Chief": "Raymond Ormerod",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 10,
+        "DEPT_NAME": "Belmont Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "206 Caesar Road, Belmont, N0L 1B0 ",
+        "STN_MUNI": "Central Elgin",
+        "Chief": "Raymond Ormerod",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 11,
+        "DEPT_NAME": "Aylmer Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "323 John Street South",
+        "STN_MUNI": "Aylmer",
+        "Chief": "Todd McKone",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 12,
+        "DEPT_NAME": "Port Burwell Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "24 Pitt Street",
+        "STN_MUNI": "Bayham",
+        "Chief": "Harry Baranik",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 13,
+        "DEPT_NAME": "Straffordville Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "55764 Third Street",
+        "STN_MUNI": "Bayham",
+        "Chief": "Harry Baranik",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 14,
+        "DEPT_NAME": "Talbotville Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "10586 Sunset Drive",
+        "STN_MUNI": "Southwold",
+        "Chief": "Jeff McArthur",
+        "Deputy": "Barry Smith",
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 15,
+        "DEPT_NAME": "Shedden Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "9579 Union Road",
+        "STN_MUNI": "Southwold",
+        "Chief": "Jeff McArthur",
+        "Deputy": "Stuart Kruppe",
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 16,
+        "DEPT_NAME": "Union Fire Department",
+        "FIRECAD_LA": "N/A",
+        "ADDRESS": "42702 Sparta Line, Union, N0L 2L0",
+        "STN_MUNI": "Central Elgin",
+        "Chief": "Raymond Ormerod",
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": null,
+      "properties": {
+        "OBJECTID_1": 17,
+        "DEPT_NAME": "St. Thomas Fire Department",
+        "FIRECAD_LA": null,
+        "ADDRESS": null,
+        "STN_MUNI": "St. Thomas",
+        "Chief": null,
+        "Deputy": null,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null
+      }
+    }
+  ]
+}

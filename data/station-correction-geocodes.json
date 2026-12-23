@@ -1,0 +1,55 @@
+{
+  "welland-3": {
+    "address": "924 Prince Charles Drive North",
+    "query": "924 Prince Charles Drive North, Welland, Ontario",
+    "accepted": true,
+    "result": {
+      "key": "locate",
+      "name": "924 Prince Charles Drive North, City Of Welland, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.0030439211149,
+      "lng": -79.27004061336369,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-22"
+  },
+  "thunder-bay-7": {
+    "address": "2065 20th Side Road",
+    "query": "2065 20th Sideroad, Thunder Bay, Ontario",
+    "accepted": true,
+    "reviewedOn": "2026-12-22",
+    "result": {
+      "key": "nominatim",
+      "name": "2065, 20th Sideroad, Neebing",
+      "province": "Ontario",
+      "category": "Place",
+      "lat": 48.3642875,
+      "lng": -89.3610861,
+      "tag": [
+        "place"
+      ]
+    }
+  },
+  "thunder-bay-3": {
+    "address": "60 Water Street South",
+    "query": "60 Water Street South, Thunder Bay, Ontario",
+    "accepted": true,
+    "result": {
+      "key": "locate",
+      "name": "60 South Water Street, City Of Thunder Bay, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 48.43187419999998,
+      "lng": -89.22105084999998,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_POSITION"
+      ]
+    },
+    "reviewedOn": "2026-12-22"
+  }
+}

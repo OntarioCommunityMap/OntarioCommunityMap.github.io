@@ -1,0 +1,1067 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 950,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.71716549152785,
+          44.354795218078884
+        ]
+      },
+      "properties": {
+        "OBJECTID": 950,
+        "STN_ID": "BA4",
+        "STN_ADDR": "250 ARDAGH RD",
+        "Muni": "Barrie",
+        "Name": "Barrie Fire Station 4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 951,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.66084451345543,
+          44.354519144266405
+        ]
+      },
+      "properties": {
+        "OBJECTID": 951,
+        "STN_ID": "BA3",
+        "STN_ADDR": "340 BIG BAY POINT RD",
+        "Muni": "Barrie",
+        "Name": "Barrie Fire Station 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 952,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.68400113483082,
+          44.40744031931987
+        ]
+      },
+      "properties": {
+        "OBJECTID": 952,
+        "STN_ID": "BA2",
+        "STN_ADDR": "15 BELL FARM RD",
+        "Muni": "Barrie",
+        "Name": "Barrie Fire Station 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 953,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7618645057305,
+          44.581140477650806
+        ]
+      },
+      "properties": {
+        "OBJECTID": 953,
+        "STN_ID": "SW4",
+        "STN_ADDR": "1 ALBERT STREET EAST",
+        "Muni": "Springwater",
+        "Name": "Springwater Fire Station 4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 954,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.86450979918787,
+          44.58351129729056
+        ]
+      },
+      "properties": {
+        "OBJECTID": 954,
+        "STN_ID": "SW5",
+        "STN_ADDR": "7 PATTERSON STREET",
+        "Muni": "Springwater",
+        "Name": "Springwater Fire Station 5"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 955,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0914378143987,
+          44.47124568765582
+        ]
+      },
+      "properties": {
+        "OBJECTID": 955,
+        "STN_ID": "WB2",
+        "STN_ADDR": "3041 MOSLEY STREET",
+        "Muni": "Wasaga Beach",
+        "Name": "Wasaga Beach Fire Station 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 956,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.54172820232692,
+          44.64088615527199
+        ]
+      },
+      "properties": {
+        "OBJECTID": 956,
+        "STN_ID": "OR5",
+        "STN_ADDR": "1885 WARMINSTER ROAD",
+        "Muni": "Oro-Medonte",
+        "Name": "Oro-Medonte Fire Station 5 (Warminster)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 957,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.86731043273171,
+          44.148286399453674
+        ]
+      },
+      "properties": {
+        "OBJECTID": 957,
+        "STN_ID": "NT1",
+        "STN_ADDR": "130 CHURCH STREET SOUTH",
+        "Muni": "New Tecumseth",
+        "Name": "New Tecumseth Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 958,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8017987694279,
+          44.02361677290546
+        ]
+      },
+      "properties": {
+        "OBJECTID": 958,
+        "STN_ID": "NT3",
+        "STN_ADDR": "44 MILL STREET EAST",
+        "Muni": "New Tecumseth",
+        "Name": "New Tecumseth Fire Station 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 959,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.79232647313474,
+          44.08006686012778
+        ]
+      },
+      "properties": {
+        "OBJECTID": 959,
+        "STN_ID": "NT2",
+        "STN_ADDR": "PROSPECT STREET",
+        "Muni": "New Tecumseth",
+        "Name": "New Tecumseth Fire Station 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 960,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.87490529589516,
+          44.320414599094704
+        ]
+      },
+      "properties": {
+        "OBJECTID": 960,
+        "STN_ID": "ES2",
+        "STN_ADDR": "135 KING STREET",
+        "Muni": "Essa",
+        "Name": "Essa Fire Station 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 961,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0115955079287,
+          44.11901559352556
+        ]
+      },
+      "properties": {
+        "OBJECTID": 961,
+        "STN_ID": "RM 1",
+        "STN_ADDR": "955716 7TH LINE EHS",
+        "Muni": "Mono",
+        "Name": "Rosemount Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 962,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.89816100414133,
+          44.282817852697114
+        ]
+      },
+      "properties": {
+        "OBJECTID": 962,
+        "STN_ID": "BO1",
+        "STN_ADDR": "FALAISE ROAD",
+        "Muni": "CFB Borden",
+        "Name": "CFB Borden Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 963,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.96801549543109,
+          44.35943179685577
+        ]
+      },
+      "properties": {
+        "OBJECTID": 963,
+        "STN_ID": "CV3",
+        "STN_ADDR": "5212 COUNTY ROAD 9",
+        "Muni": "Clearview",
+        "Name": "Clearview Fire Station 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 964,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.24979191819834,
+          44.34667797216938
+        ]
+      },
+      "properties": {
+        "OBJECTID": 964,
+        "STN_ID": "CV5",
+        "STN_ADDR": "794055 COUNTY ROAD 124",
+        "Muni": "Clearview",
+        "Name": "Clearview Fire Station 5"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 965,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8813344674167,
+          44.692965332699764
+        ]
+      },
+      "properties": {
+        "OBJECTID": 965,
+        "STN_ID": "TN4",
+        "STN_ADDR": "8186 HIGHWAY 93",
+        "Muni": "Tiny",
+        "Name": "Tiny Fire Station 4 (Wyebridge)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 966,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.05671501004115,
+          44.75683301662602
+        ]
+      },
+      "properties": {
+        "OBJECTID": 966,
+        "STN_ID": "TN1",
+        "STN_ADDR": "380 RUE LAFONTAINE ROAD WEST",
+        "Muni": "Tiny",
+        "Name": "Tiny Fire Station 1 (Lafontaine)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 967,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95026477733207,
+          44.8112686850084
+        ]
+      },
+      "properties": {
+        "OBJECTID": 967,
+        "STN_ID": "TN3",
+        "STN_ADDR": "7 TOANCHE TRAIL",
+        "Muni": "Tiny",
+        "Name": "Tiny Fire Station 3 (Toanche)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 968,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.76706435524359,
+          44.753234416687036
+        ]
+      },
+      "properties": {
+        "OBJECTID": 968,
+        "STN_ID": "TA5",
+        "STN_ADDR": "280 PARK STREET",
+        "Muni": "Tay",
+        "Name": "Tay Fire Station 5 (Victoria Harbour)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 969,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.70611940434907,
+          44.749990822725714
+        ]
+      },
+      "properties": {
+        "OBJECTID": 969,
+        "STN_ID": "TA1",
+        "STN_ADDR": "445 PINE STREET",
+        "Muni": "Tay",
+        "Name": "Tay Fire Station 1 (Waubaushene)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 970,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.36491389730506,
+          44.596153237342925
+        ]
+      },
+      "properties": {
+        "OBJECTID": 970,
+        "STN_ID": "RA2",
+        "STN_ADDR": "85 PATRICIA DRIVE",
+        "Muni": "Ramara",
+        "Name": "Ramara Fire Station 2 (Atherley)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 971,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28713423052524,
+          44.72828271826018
+        ]
+      },
+      "properties": {
+        "OBJECTID": 971,
+        "STN_ID": "RA3",
+        "STN_ADDR": "7305 COUNTY ROAD 169",
+        "Muni": "Ramara",
+        "Name": "Ramara Fire Station 3 (Washago)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 972,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.99060931958603,
+          44.58400979695064
+        ]
+      },
+      "properties": {
+        "OBJECTID": 972,
+        "STN_ID": "TN5",
+        "STN_ADDR": "2020 TINY BEACHES ROAD SOUTH",
+        "Muni": "Tiny",
+        "Name": "Tiny Fire Station 5 (Tiny Beaches)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 973,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37655398378736,
+          44.72633394807478
+        ]
+      },
+      "properties": {
+        "OBJECTID": 973,
+        "STN_ID": "SE1",
+        "STN_ADDR": "3216 SOUTH SPARROW LAKE ROAD",
+        "Muni": "Severn",
+        "Name": "Severn Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 974,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35036480901461,
+          44.65034759285526
+        ]
+      },
+      "properties": {
+        "OBJECTID": 974,
+        "STN_ID": "MF1",
+        "STN_ADDR": "RAMA ROAD",
+        "Muni": "Chippewas Of Rama First Nation",
+        "Name": "M'njikaning First Nations Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 975,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.62716717471372,
+          44.32300765260558
+        ]
+      },
+      "properties": {
+        "OBJECTID": 975,
+        "STN_ID": "IF3",
+        "STN_ADDR": "2394 VICTORIA STREET",
+        "Muni": "Innisfil",
+        "Name": "Innisfil Fire Station 3 (Stroud)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 976,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.70178780620247,
+          44.19231101373302
+        ]
+      },
+      "properties": {
+        "OBJECTID": 976,
+        "STN_ID": "IF4",
+        "STN_ADDR": "23 KING STREET NORTH",
+        "Muni": "Innisfil",
+        "Name": "Innisfil Fire Station 4 (Cookstown)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 977,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53880875311201,
+          44.31724780087274
+        ]
+      },
+      "properties": {
+        "OBJECTID": 977,
+        "STN_ID": "IF1",
+        "STN_ADDR": "780 INNISFIL BEACH ROAD",
+        "Muni": "Innisfil",
+        "Name": "Innisfil Fire Headquarters (Alcona)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 978,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.67693938495756,
+          44.64912165376773
+        ]
+      },
+      "properties": {
+        "OBJECTID": 978,
+        "STN_ID": "OR6",
+        "STN_ADDR": "5668 LINE 7 NORTH",
+        "Muni": "Oro-Medonte",
+        "Name": "Oro-Medonte Fire Station 6 (Moonstone)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 979,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.19562770888483,
+          44.461954421551965
+        ]
+      },
+      "properties": {
+        "OBJECTID": 979,
+        "STN_ID": "CV6",
+        "STN_ADDR": "81 BATTEAUX ROAD",
+        "Muni": "Clearview",
+        "Name": "Clearview Fire Station 6"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 980,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.80829363384785,
+          44.74834464788504
+        ]
+      },
+      "properties": {
+        "OBJECTID": 980,
+        "STN_ID": "TA4",
+        "STN_ADDR": "714 THIRD AVENUE",
+        "Muni": "Tay",
+        "Name": "Tay Fire Station 4 (Port NcNicoll)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 981,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.63312197198486,
+          44.764070184534305
+        ]
+      },
+      "properties": {
+        "OBJECTID": 981,
+        "STN_ID": "SE4",
+        "STN_ADDR": "2060 NORTH RIVER DRIVE",
+        "Muni": "Severn",
+        "Name": "Severn Fire Station 4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 982,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.11286980697251,
+          44.32894159545616
+        ]
+      },
+      "properties": {
+        "OBJECTID": 982,
+        "STN_ID": "CV4",
+        "STN_ADDR": "7655 County Road 9",
+        "Muni": "Clearview",
+        "Name": "Clearview Fire Station 4"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 983,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43258522463793,
+          44.6250375997044
+        ]
+      },
+      "properties": {
+        "OBJECTID": 983,
+        "STN_ID": "OL2",
+        "STN_ADDR": "1 COMMERCE ROAD",
+        "Muni": "Orillia",
+        "Name": "Orillia Fire Station 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 984,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.92855193636616,
+          44.657774129101625
+        ]
+      },
+      "properties": {
+        "OBJECTID": 984,
+        "STN_ID": "TN2",
+        "STN_ADDR": "817 COUNTY ROAD 6 SOUTH",
+        "Muni": "Tiny",
+        "Name": "Tiny Fire Station 2 (Wyevale)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 985,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88975490478414,
+          44.75096506497455
+        ]
+      },
+      "properties": {
+        "OBJECTID": 985,
+        "STN_ID": "MI1",
+        "STN_ADDR": "550 BAYSHORE DRIVE",
+        "Muni": "Midland",
+        "Name": "Midland Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 986,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.17246842124926,
+          44.540555034874004
+        ]
+      },
+      "properties": {
+        "OBJECTID": 986,
+        "STN_ID": "RA1",
+        "STN_ADDR": "2115 HIGHWAY 12",
+        "Muni": "Ramara",
+        "Name": "Ramara Fire Station 1 (Brechin)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 987,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.83670753672739,
+          44.44448516020485
+        ]
+      },
+      "properties": {
+        "OBJECTID": 987,
+        "STN_ID": "SW3",
+        "STN_ADDR": "2303 RONALD ROAD",
+        "Muni": "Springwater",
+        "Name": "Springwater Fire Station 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 988,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.64178133696336,
+          44.709552329921124
+        ]
+      },
+      "properties": {
+        "OBJECTID": 988,
+        "STN_ID": "SE3",
+        "STN_ADDR": "1 FIREHALL LANE",
+        "Muni": "Severn",
+        "Name": "Severn Fire Station 3"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 989,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88977847208562,
+          44.04899030124665
+        ]
+      },
+      "properties": {
+        "OBJECTID": 989,
+        "STN_ID": "AT2",
+        "STN_ADDR": "2821 COUNTY ROAD 50",
+        "Muni": "Adjala-Tosorontio",
+        "Name": "Loretto Fire Hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 990,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9421805048153,
+          44.19553969248832
+        ]
+      },
+      "properties": {
+        "OBJECTID": 990,
+        "STN_ID": "AT1",
+        "STN_ADDR": "6234 COUNTY ROAD 13",
+        "Muni": "Adjala-Tosorontio",
+        "Name": "Everett Fire Hall"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 991,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.72762901675331,
+          44.26915984927608
+        ]
+      },
+      "properties": {
+        "OBJECTID": 991,
+        "STN_ID": "ES1",
+        "STN_ADDR": "34 ROBERT STREET",
+        "Muni": "Essa",
+        "Name": "Essa Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 992,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39987514238682,
+          44.59631409782424
+        ]
+      },
+      "properties": {
+        "OBJECTID": 992,
+        "STN_ID": "OL1",
+        "STN_ADDR": "68 WEST ST S",
+        "Muni": "Orillia",
+        "Name": "Orillia Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 993,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.65648918451399,
+          44.55716475065246
+        ]
+      },
+      "properties": {
+        "OBJECTID": 993,
+        "STN_ID": "OR3",
+        "STN_ADDR": "3375 LINE 4 NORTH",
+        "Muni": "Oro-Medonte",
+        "Name": "Oro-Medonte Fire Headquarters (Horseshoe Valley)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 994,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45294101663674,
+          44.64706506139224
+        ]
+      },
+      "properties": {
+        "OBJECTID": 994,
+        "STN_ID": "SE2",
+        "STN_ADDR": "3958 BURNSIDE LINE",
+        "Muni": "Severn",
+        "Name": "Severn Fire Station 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 995,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.17637760196529,
+          44.821765219930526
+        ]
+      },
+      "properties": {
+        "OBJECTID": 995,
+        "STN_ID": "BS1",
+        "STN_ADDR": "82 KATE KEGWIN STREET",
+        "Muni": "Beausoleil First Nation",
+        "Name": "Christian Island Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 996,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.23314800178444,
+          44.49759936833853
+        ]
+      },
+      "properties": {
+        "OBJECTID": 996,
+        "STN_ID": "CO1",
+        "STN_ADDR": "45 HIGH STREET",
+        "Muni": "Collingwood",
+        "Name": "Collingwood Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 997,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.01393011706273,
+          44.51991326076847
+        ]
+      },
+      "properties": {
+        "OBJECTID": 997,
+        "STN_ID": "WB1",
+        "STN_ADDR": "966 RIVER ROAD WEST",
+        "Muni": "Wasaga Beach",
+        "Name": "Wasaga Beach Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 998,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.07012911020776,
+          44.42309067564464
+        ]
+      },
+      "properties": {
+        "OBJECTID": 998,
+        "STN_ID": "CV1",
+        "STN_ADDR": "6993 HIGHWAY 26",
+        "Muni": "Clearview",
+        "Name": "Clearview Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 999,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6993317250791,
+          44.32793429410577
+        ]
+      },
+      "properties": {
+        "OBJECTID": 999,
+        "STN_ID": "BA5",
+        "STN_ADDR": "361 KING ST",
+        "Muni": "Barrie",
+        "Name": "Barrie Fire Station 5"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1000,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.69704767043433,
+          44.38580601734288
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1000,
+        "STN_ID": "BA1",
+        "STN_ADDR": "155 DUNLOP ST W",
+        "Muni": "Barrie",
+        "Name": "Barrie Fire Headquarters"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1001,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.91563982915332,
+          44.783842250400745
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1001,
+        "STN_ID": "PE1",
+        "STN_ADDR": "2 ROBILLARD DRIVE",
+        "Muni": "Penetanguishene",
+        "Name": "Penetanguishene Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1002,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5906448535009,
+          44.44639659278058
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1002,
+        "STN_ID": "OR1",
+        "STN_ADDR": "300 LINE 3 SOUTH",
+        "Muni": "Oro-Medonte",
+        "Name": "Oro-Medonte Fire Station 1 (Shanty Bay)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1003,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48855613822727,
+          44.522491604267366
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1003,
+        "STN_ID": "OR2",
+        "STN_ADDR": "529 LINE 11 NORTH",
+        "Muni": "Oro-Medonte",
+        "Name": "Oro-Medonte Fire Station 2 (East Oro)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1004,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8104728622855,
+          44.70948455429014
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1004,
+        "STN_ID": "TA2",
+        "STN_ADDR": "2201 OLD FORT ROAD",
+        "Muni": "Tay",
+        "Name": "Tay Fire Station 2 (Old Fort)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1005,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5686150949876,
+          44.2726225753379
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1005,
+        "STN_ID": "IF2",
+        "STN_ADDR": "1214 20 SIDEROAD",
+        "Muni": "Innisfil",
+        "Name": "Innisfil Fire Station 2 (Lefroy)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1006,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.57822881664922,
+          44.1088299526956
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1006,
+        "STN_ID": "BW1",
+        "STN_ADDR": "77 MELBOURNE DRIVE",
+        "Muni": "Bradford West Gwillimbury",
+        "Name": "Bradford West Gwillimbury Fire Station 1"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1007,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.73686731718632,
+          44.43938234337095
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1007,
+        "STN_ID": "SW2",
+        "STN_ADDR": "1116 SNOW VALLEY ROAD",
+        "Muni": "Springwater",
+        "Name": "Springwater Fire Station 2"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1008,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53809009100324,
+          44.392714069210335
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1008,
+        "STN_ID": "IF5",
+        "STN_ADDR": "FRIDAY DRIVE & SEA RAY AVENUE",
+        "Muni": "Innisfil",
+        "Name": "Innisfil Fire Station 5 (BBP)"
+      }
+    }
+  ]
+}

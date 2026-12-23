@@ -1,0 +1,125 @@
+{
+  "query": "Caistor Centre Road & Route 65, West Lincoln, Ontario",
+  "candidates": [
+    {
+      "key": "locate",
+      "name": "Bismark Road & Caistor Centre Road & Route 65, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.07058439999997,
+      "lng": -79.65180909999998,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Caistor Centre Road, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.0861749,
+      "lng": -79.65185819999999,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_CENTROID"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Bismark Road & Caistor Gainsborough Townline Road & Route 65, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.04157670000001,
+      "lng": -79.5851518,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Caistor Centre Road & Sixteen Road, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.09764990000002,
+      "lng": -79.6523209,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Caistor Centre Road & Twenty Road, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.11669499999999,
+      "lng": -79.65752739999999,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Caistor Centre Road & Concession Road 3, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.05657070000001,
+      "lng": -79.65153149999998,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Caistor Centre Road & Concession Road 5, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.08434779999999,
+      "lng": -79.65189720000001,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Caistor Centre Road & Concession Road 2, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.042607499999974,
+      "lng": -79.65125549999999,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Caistor Centre Road & South Chippawa Road, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Intersection",
+      "lat": 43.02573460000002,
+      "lng": -79.65127610000002,
+      "bbox": null,
+      "tag": [
+        "LOCATION"
+      ]
+    },
+    {
+      "key": "locate",
+      "name": "Route 65, Township Of West Lincoln, Ontario",
+      "province": "Ontario",
+      "category": "Street",
+      "lat": 43.09766760000002,
+      "lng": -79.7244455,
+      "bbox": null,
+      "tag": [
+        "INTERPOLATED_CENTROID"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.0912440871613,
+          42.4139592075448
+        ]
+      },
+      "properties": {
+        "FID": 1,
+        "ID": 12,
+        "NAME": "FIRE STATION #12",
+        "STREET_NUM": "9906",
+        "STREET": "MAYNARD",
+        "SUF": "LN",
+        "DIRECTION": " ",
+        "COMMUNITY": "HARWICH",
+        "GLOBALID": "{2D3437E9-971B-47E1-9290-ED688E14BE8C}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2300951535151,
+          42.2403449978834
+        ]
+      },
+      "properties": {
+        "FID": 2,
+        "ID": 17,
+        "NAME": "FIRE STATION #17",
+        "STREET_NUM": "108",
+        "STREET": "BLAKE",
+        "SUF": "ST",
+        "DIRECTION": " ",
+        "COMMUNITY": "MERLIN",
+        "GLOBALID": "{FA196241-8B87-4AAD-8E9F-E68C78CEE746}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3553020108232,
+          42.4397024172452
+        ]
+      },
+      "properties": {
+        "FID": 3,
+        "ID": 4,
+        "NAME": "FIRE STATION #4",
+        "STREET_NUM": "7112",
+        "STREET": "ST PHILLIPE",
+        "SUF": "LINE",
+        "DIRECTION": " ",
+        "COMMUNITY": "DOVER TWSP",
+        "GLOBALID": "{8DECC833-0490-4202-9B18-C077F715E17D}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2033978627035,
+          42.3538684477625
+        ]
+      },
+      "properties": {
+        "FID": 4,
+        "ID": 15,
+        "NAME": "FIRE STATION #15",
+        "STREET_NUM": "7584",
+        "STREET": "SIXTH",
+        "SUF": "LINE",
+        "DIRECTION": " ",
+        "COMMUNITY": "RALEIGH",
+        "GLOBALID": "{3D0097E3-744E-40CF-8D99-EBE885E4E0FF}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.8877671191581,
+          42.4377760815927
+        ]
+      },
+      "properties": {
+        "FID": 5,
+        "ID": 11,
+        "NAME": "FIRE STATION #11",
+        "STREET_NUM": "19",
+        "STREET": "EBENEZER",
+        "SUF": "ST",
+        "DIRECTION": "W",
+        "COMMUNITY": "RIDGETOWN",
+        "GLOBALID": "{007ACCB6-88E0-4D4A-AB29-DCAB96A617C9}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.8165441002342,
+          42.5015190063049
+        ]
+      },
+      "properties": {
+        "FID": 6,
+        "ID": 10,
+        "NAME": "FIRE STATION #10",
+        "STREET_NUM": "257",
+        "STREET": "KING",
+        "SUF": "ST",
+        "DIRECTION": " ",
+        "COMMUNITY": "HIGHGATE",
+        "GLOBALID": "{3CCB4402-449B-492E-A526-3AA5E8274BDF}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4675344777922,
+          42.0934958928134
+        ]
+      },
+      "properties": {
+        "FID": 7,
+        "ID": 20,
+        "NAME": "FIRE STATION #20",
+        "STREET_NUM": "130",
+        "STREET": "TALBOT",
+        "SUF": "TRAIL",
+        "DIRECTION": " ",
+        "COMMUNITY": "WHEATLEY",
+        "GLOBALID": "{C1DC5481-BD14-4621-AA73-FF04190874CF}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.1916504925385,
+          42.404581005167
+        ]
+      },
+      "properties": {
+        "FID": 8,
+        "ID": 1,
+        "NAME": "FIRE STATION #1",
+        "STREET_NUM": "5",
+        "STREET": "SECOND",
+        "SUF": "ST",
+        "DIRECTION": " ",
+        "COMMUNITY": "CHATHAM",
+        "GLOBALID": "{872B078F-99E0-4C78-83CA-059E35C4D600}",
+        "Photo_Link": "https://www.chatham-kent.ca/Pages/default.aspx"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.1314766026229,
+          42.4628514228525
+        ]
+      },
+      "properties": {
+        "FID": 9,
+        "ID": 7,
+        "NAME": "FIRE STATION #7",
+        "STREET_NUM": "10133",
+        "STREET": "LONGWOODS",
+        "SUF": "RD",
+        "DIRECTION": " ",
+        "COMMUNITY": "CHATHAM TWSP",
+        "GLOBALID": "{87A0EBF1-5F8A-473C-9AFE-1F7BBDFC2020}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2670594305802,
+          42.5897505192522
+        ]
+      },
+      "properties": {
+        "FID": 10,
+        "ID": 5,
+        "NAME": "FIRE STATION #5",
+        "STREET_NUM": "3",
+        "STREET": "JOHN PARK",
+        "SUF": "LINE",
+        "DIRECTION": " ",
+        "COMMUNITY": "CHATHAM TWSP",
+        "GLOBALID": "{C625881F-9359-4F69-98F1-F0048FD5CF9B}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.8698596539106,
+          42.6310929150102
+        ]
+      },
+      "properties": {
+        "FID": 11,
+        "ID": 9,
+        "NAME": "FIRE STATION #9",
+        "STREET_NUM": "122",
+        "STREET": "ELM",
+        "SUF": "ST",
+        "DIRECTION": " ",
+        "COMMUNITY": "BOTHWELL",
+        "GLOBALID": "{BC148FCE-A1F9-48CC-8478-EB13F24986F9}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.1783562950139,
+          42.591557111335
+        ]
+      },
+      "properties": {
+        "FID": 12,
+        "ID": 6,
+        "NAME": "FIRE STATION #6",
+        "STREET_NUM": "185",
+        "STREET": "LINDSLEY",
+        "SUF": "ST",
+        "DIRECTION": "E",
+        "COMMUNITY": "DRESDEN",
+        "GLOBALID": "{4EC8C1B0-D41C-410B-A78E-2F7A99EE34C7}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9199172942265,
+          42.2612164752481
+        ]
+      },
+      "properties": {
+        "FID": 13,
+        "ID": 14,
+        "NAME": "FIRE STATION #14",
+        "STREET_NUM": "780",
+        "STREET": "ROSS",
+        "SUF": "LN",
+        "DIRECTION": " ",
+        "COMMUNITY": "ERIEAU",
+        "GLOBALID": "{E8D624DF-D0A9-4711-BD90-18DD5E0E5F0B}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.1324756209262,
+          42.2587460210369
+        ]
+      },
+      "properties": {
+        "FID": 14,
+        "ID": 16,
+        "NAME": "FIRE STATION #16",
+        "STREET_NUM": "20218",
+        "STREET": "DILLON",
+        "SUF": "RD",
+        "DIRECTION": " ",
+        "COMMUNITY": "RALEIGH",
+        "GLOBALID": "{D7BC0D1D-8B9B-4133-B604-FBF3537B4DFA}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9828050346295,
+          42.5548425254881
+        ]
+      },
+      "properties": {
+        "FID": 15,
+        "ID": 8,
+        "NAME": "FIRE STATION #8",
+        "STREET_NUM": "48",
+        "STREET": "JANE",
+        "SUF": "RD",
+        "DIRECTION": " ",
+        "COMMUNITY": "THAMESVILLE",
+        "GLOBALID": "{C2165D8E-4D92-4153-BA86-3E0C024809A0}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3877054765277,
+          42.5930127971219
+        ]
+      },
+      "properties": {
+        "FID": 16,
+        "ID": 3,
+        "NAME": "FIRE STATION #3",
+        "STREET_NUM": "786",
+        "STREET": "DUFFERIN",
+        "SUF": "AVE",
+        "DIRECTION": " ",
+        "COMMUNITY": "WALLACEBURG",
+        "GLOBALID": "{48869765-BAD1-4FD0-8017-1187396A265D}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2041440466661,
+          42.4106364592206
+        ]
+      },
+      "properties": {
+        "FID": 17,
+        "ID": 2,
+        "NAME": "FIRE STATION #2",
+        "STREET_NUM": "270",
+        "STREET": "SANDYS",
+        "SUF": "ST",
+        "DIRECTION": " ",
+        "COMMUNITY": "CHATHAM",
+        "GLOBALID": "{B2B42F20-798D-4C02-A5EF-9A9E23EB4B04}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4331471806153,
+          42.2610919498451
+        ]
+      },
+      "properties": {
+        "FID": 18,
+        "ID": 19,
+        "NAME": "FIRE STATION #19",
+        "STREET_NUM": "9",
+        "STREET": "SUPERIOR",
+        "SUF": "ST",
+        "DIRECTION": " ",
+        "COMMUNITY": "TILBURY",
+        "GLOBALID": "{E2FDAE53-2F08-4A5C-A4E1-E930B6429897}",
+        "Photo_Link": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9934673780619,
+          42.3340258913072
+        ]
+      },
+      "properties": {
+        "FID": 19,
+        "ID": 18,
+        "NAME": "FIRE STATION #18",
+        "STREET_NUM": "2",
+        "STREET": "CHARLES",
+        "SUF": "ST",
+        "DIRECTION": " ",
+        "COMMUNITY": "BLENHEIM",
+        "GLOBALID": "{73760830-B285-4099-BDBB-D24EF18E6E4A}",
+        "Photo_Link": null
+      }
+    }
+  ]
+}

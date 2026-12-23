@@ -1,0 +1,1077 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1530",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.71716549,
+          44.35479522
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Barrie Fire Station 4",
+        "Address": "250 Ardagh Road",
+        "Phone Number": "705-739-4220 ext. 3256",
+        "Municipality": "Barrie"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-152f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.66084451,
+          44.35451914
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Barrie Fire Station 3",
+        "Address": "340 Big Bay Point Road",
+        "Phone Number": "705-739-4220 ext. 3256",
+        "Municipality": "Barrie"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-152e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.68400113,
+          44.40744032
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Barrie Fire Station 2",
+        "Address": "15 Bell Farm Road",
+        "Phone Number": "705-739-4220 ext. 3256",
+        "Municipality": "Barrie"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-152d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.76186451,
+          44.58114048
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Springwater Fire Station 4",
+        "Address": "1 Albert Street East",
+        "Phone Number": "705-728-4784 ext. 2016",
+        "Municipality": "Springwater"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-152c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8645098,
+          44.5835113
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Springwater Fire Station 5",
+        "Address": "7 Patterson Street",
+        "Phone Number": "705-728-4784 ext. 2016",
+        "Municipality": "Springwater"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-152b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.09143781,
+          44.47124569
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Wasaga Beach Fire Station 2",
+        "Address": "3041 Mosley Street",
+        "Phone Number": "705 429-5281",
+        "Municipality": "Wasaga Beach"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-152a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5417282,
+          44.64088616
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Oro-Medonte Fire Station 5 (Warminster)",
+        "Address": "1885 Warminster Road",
+        "Phone Number": "705-835-5568",
+        "Municipality": "Oro-Medonte"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1529",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.86731043,
+          44.1482864
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "New Tecumseth Fire Station 1",
+        "Address": "130 Church Street South",
+        "Phone Number": "905-729-1270",
+        "Municipality": "New Tecumseth"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1528",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.80179877,
+          44.02361677
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "New Tecumseth Fire Station 3",
+        "Address": "44 Mill Street East",
+        "Phone Number": "905-729-1270",
+        "Municipality": "New Tecumseth"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1527",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.79232647,
+          44.08006686
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "New Tecumseth Fire Station 2",
+        "Address": "Prospect Street",
+        "Phone Number": "905-729-1270",
+        "Municipality": "New Tecumseth"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1526",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8749053,
+          44.3204146
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Essa Fire Station 2",
+        "Address": "135 King Street",
+        "Phone Number": "705-424-5828",
+        "Municipality": "Essa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1525",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.01159551,
+          44.11901559
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Rosemount Station 1",
+        "Address": "955716 7th Line EHS",
+        "Phone Number": null,
+        "Municipality": "Mono"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1524",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.898161,
+          44.28281785
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "CFB Borden Fire Station 1",
+        "Address": "Falaise Road",
+        "Phone Number": null,
+        "Municipality": "CFB Borden"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1523",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9680155,
+          44.3594318
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Clearview Fire Station 3",
+        "Address": "5212 County Road 9",
+        "Phone Number": "705-428-6230 ext. 245",
+        "Municipality": "Clearview"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1522",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.24979192,
+          44.34667797
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Clearview Fire Station 5",
+        "Address": "794055 County Road 124",
+        "Phone Number": "705-428-6230 ext. 245",
+        "Municipality": "Clearview"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1521",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88133447,
+          44.69296533
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tiny Fire Station 4 (Wyebridge)",
+        "Address": "8186 Highway 93",
+        "Phone Number": "705-322-1161",
+        "Municipality": "Tiny"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1520",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.05671501,
+          44.75683302
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tiny Fire Station 1 (Lafontaine)",
+        "Address": "380 Rue Lafontaine Road West",
+        "Phone Number": "705-322-1161",
+        "Municipality": "Tiny"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-151f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.95026478,
+          44.81126869
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tiny Fire Station 3 (Toanche)",
+        "Address": "7 Toanche Trail",
+        "Phone Number": "705-322-1161",
+        "Municipality": "Tiny"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-151e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.76706436,
+          44.75323442
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tay Fire Station 5 (Victoria Harbour)",
+        "Address": "280 Park Street",
+        "Phone Number": "705-534-7248",
+        "Municipality": "Tay"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-151d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7061194,
+          44.74999082
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tay Fire Station 1 (Waubaushene)",
+        "Address": "445 Pine Street",
+        "Phone Number": "705-534-7248",
+        "Municipality": "Tay"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-151c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3649139,
+          44.59615324
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Ramara Fire Station 2 (Atherley)",
+        "Address": "85 Patricia Drive",
+        "Phone Number": "705-325-3611 ext. 1217",
+        "Municipality": "Ramara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-151b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28713423,
+          44.72828272
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Ramara Fire Station 3 (Washago)",
+        "Address": "7305 County Road 169",
+        "Phone Number": "705-325-3611 ext. 1217",
+        "Municipality": "Ramara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-151a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.99060932,
+          44.5840098
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tiny Fire Station 5 (Tiny Beaches)",
+        "Address": "2020 Tiny Beaches Road West",
+        "Phone Number": "705-322-1161",
+        "Municipality": "Tiny"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1519",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.37655398,
+          44.72633395
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Severn Fire Station 1",
+        "Address": "3216 South Sparrow Lake Road",
+        "Phone Number": "705-325-9131",
+        "Municipality": "Severn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1518",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35036481,
+          44.65034759
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "M'njikaning First Nations Fire Station 1",
+        "Address": "Rama Road",
+        "Phone Number": "705-325-3611 ext. 1217",
+        "Municipality": "Chippewas Of Rama First Nation"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1517",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.62716717,
+          44.32300765
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Innisfil Fire Station 3 (Stroud)",
+        "Address": "2394 Victoria Street",
+        "Phone Number": "705-436-2763",
+        "Municipality": "Innisfil"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1516",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.70178781,
+          44.19231101
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Innisfil Fire Station 4 (Cookstown)",
+        "Address": "23 King Street North",
+        "Phone Number": "705-436-2763",
+        "Municipality": "Innisfil"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1515",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53880875,
+          44.3172478
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Innisfil Fire Headquarters (Alcona)",
+        "Address": "780 Innisfil Beach Road",
+        "Phone Number": "705-436-2763",
+        "Municipality": "Innisfil"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1514",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.67693938,
+          44.64912165
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Oro-Medonte Fire Station 6 (Moonstone)",
+        "Address": "5668 Line 7 North",
+        "Phone Number": "705-835-5568",
+        "Municipality": "Oro-Medonte"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1513",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.19562771,
+          44.46195442
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Clearview Fire Station 6",
+        "Address": "81 Batteaux Road",
+        "Phone Number": "705-428-6230 ext. 245",
+        "Municipality": "Clearview"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1512",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.80829363,
+          44.74834465
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tay Fire Station 4 (Port NcNicoll)",
+        "Address": "714 Third Avenue",
+        "Phone Number": "705-534-7248",
+        "Municipality": "Tay"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1511",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.63312197,
+          44.76407018
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Severn Fire Station 4",
+        "Address": "2060 North River Drive",
+        "Phone Number": "705-325-9131",
+        "Municipality": "Severn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1510",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.11286981,
+          44.3289416
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Clearview Fire Station 4",
+        "Address": "7655 County Road 9",
+        "Phone Number": "705-428-6230 ext. 245",
+        "Municipality": "Clearview"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-150f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43258522,
+          44.6250376
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Orillia Fire Station 2",
+        "Address": "1 Commerce Road",
+        "Phone Number": "705-325-5201",
+        "Municipality": "Orillia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-150e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.92855194,
+          44.65777413
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tiny Fire Station 2 (Wyevale)",
+        "Address": "817 County Road 6 South",
+        "Phone Number": "705-322-1161",
+        "Municipality": "Tiny"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-150d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8897549,
+          44.75096506
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Midland Fire Station 1",
+        "Address": "550 Bayshore Drive",
+        "Phone Number": "705-526-4279 ext. 2239",
+        "Municipality": "Midland"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-150c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.17246842,
+          44.54055503
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Ramara Fire Station 1 (Brechin)",
+        "Address": "2115 Highway 12",
+        "Phone Number": "705-325-3611 ext. 1217",
+        "Municipality": "Ramara"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-150b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.83670754,
+          44.44448516
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Springwater Fire Station 3",
+        "Address": "2303 Ronald Road",
+        "Phone Number": "705-728-4784 ext. 2016",
+        "Municipality": "Springwater"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-150a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.64178134,
+          44.70955233
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Severn Fire Station 3",
+        "Address": "1 Firehall Lane",
+        "Phone Number": "705-325-9131",
+        "Municipality": "Severn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1509",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88977847,
+          44.0489903
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Loretto Fire Hall",
+        "Address": "2821 County Road 50",
+        "Phone Number": "705-434-5055 ext. 250",
+        "Municipality": "Adjala-Tosorontio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1508",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9421805,
+          44.19553969
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Everett Fire Hall",
+        "Address": "6234 County Road 13",
+        "Phone Number": "705-434-5055 ext. 250",
+        "Municipality": "Adjala-Tosorontio"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1507",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.72762902,
+          44.26915985
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Essa Fire Station 1",
+        "Address": "34 Robert Street",
+        "Phone Number": "705-424-5828",
+        "Municipality": "Essa"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1506",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39987514,
+          44.5963141
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Orillia Fire Station 1",
+        "Address": "68 West Street South",
+        "Phone Number": "705-325-5201",
+        "Municipality": "Orillia"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1505",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.65648918,
+          44.55716475
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Oro-Medonte Fire Headquarters (Horseshoe Valley)",
+        "Address": "3375 Line 4 North",
+        "Phone Number": "705-835-5568",
+        "Municipality": "Oro-Medonte"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1504",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45294102,
+          44.64706506
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Severn Fire Station 2",
+        "Address": "3958 Burnside Line",
+        "Phone Number": "705-325-9131",
+        "Municipality": "Severn"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1503",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.1763776,
+          44.82176522
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Christian Island Fire Station 1",
+        "Address": "82 Kate Kegwin Street",
+        "Phone Number": "705-247-2122",
+        "Municipality": "Beausoleil First Nation"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1502",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.233148,
+          44.49759937
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Collingwood Fire Station 1",
+        "Address": "45 High Street",
+        "Phone Number": "705-445-3920",
+        "Municipality": "Collingwood"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1501",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.01393012,
+          44.51991326
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Wasaga Beach Fire Station 1",
+        "Address": "966 River Road West",
+        "Phone Number": "705 429-5281",
+        "Municipality": "Wasaga Beach"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-1500",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.07012911,
+          44.42309068
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Clearview Fire Station 1",
+        "Address": "6993 Highway 26",
+        "Phone Number": "705-428-4355",
+        "Municipality": "Clearview"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14ff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.69933173,
+          44.32793429
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Barrie Fire Station 5",
+        "Address": "361 King Street",
+        "Phone Number": "705-739-4220 ext. 3256",
+        "Municipality": "Barrie"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14fe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.69704767,
+          44.38580602
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Barrie Fire Headquarters",
+        "Address": "155 Dunlop Street West",
+        "Phone Number": "705-739-4220 ext. 3256",
+        "Municipality": "Barrie"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14fd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.91563983,
+          44.78384225
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Penetanguishene Fire Station 1",
+        "Address": "2 Robillard Drive",
+        "Phone Number": "705-549-9470",
+        "Municipality": "Penetanguishene"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14fc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.59064485,
+          44.44639659
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Oro-Medonte Fire Station 1 (Shanty Bay)",
+        "Address": "300 Line 3 South",
+        "Phone Number": "705-835-5568",
+        "Municipality": "Oro-Medonte"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14fb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48855614,
+          44.5224916
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Oro-Medonte Fire Station 2 (East Oro)",
+        "Address": "529 Line 11 North",
+        "Phone Number": "705-835-5568",
+        "Municipality": "Oro-Medonte"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14fa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.81047286,
+          44.70948455
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Tay Fire Station 2 (Old Fort)",
+        "Address": "2201 Old Fort Road",
+        "Phone Number": "705-526-3122",
+        "Municipality": "Tay"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14f9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.56861509,
+          44.27262258
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Innisfil Fire Station 2 (Lefroy)",
+        "Address": "1214 20 Sideroad",
+        "Phone Number": "705-436-2763",
+        "Municipality": "Innisfil"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14f8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.57822882,
+          44.10882995
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Bradford West Gwillimbury Fire Station 1",
+        "Address": "77 Melbourne Drive",
+        "Phone Number": "905-775-7311",
+        "Municipality": "Bradford West Gwillimbury"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14f7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.73686732,
+          44.43938234
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Springwater Fire Station 2",
+        "Address": "1116 Snow Valley Road",
+        "Phone Number": "705-728-4784 ext. 2016",
+        "Municipality": "Springwater"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Fire_Hall.fid--6e435780_1a2a1ceb7ed_-14f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53809009,
+          44.39271407
+        ]
+      },
+      "geometry_name": "geom",
+      "properties": {
+        "Name": "Innisfil Fire Station 5 (BBP)",
+        "Address": "Friday Drive & Sea Ray Avenue",
+        "Phone Number": "705-436-2763",
+        "Municipality": "Innisfil"
+      }
+    }
+  ],
+  "totalFeatures": 59,
+  "numberMatched": 59,
+  "numberReturned": 59,
+  "timeStamp": "2026-12-23T07:33:33.526Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  }
+}

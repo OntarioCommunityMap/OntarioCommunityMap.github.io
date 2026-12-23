@@ -1,0 +1,17 @@
+{
+  "url": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/0",
+  "where": "(ADDRESS_NUMBER IN (333269,292244,434696,962992) OR (MU='B' AND ADDRESS_NUMBER IN (65,67) AND Community='PRINCETON')) AND END_DATE IS NULL",
+  "outFields": [
+    "OBJECTID",
+    "ADDRESSID",
+    "ADDRESS_NUMBER",
+    "ROADNAME",
+    "MU",
+    "Community",
+    "COMMUNITY_ADDRESS",
+    "END_DATE",
+    "Province"
+  ],
+  "fetchedOn": "2026-12-23",
+  "expectedFeatures": 7
+}

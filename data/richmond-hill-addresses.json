@@ -1,0 +1,8 @@
+[
+  { "city": "Richmond Hill", "number": "8-1", "address": "191 Major Mackenzie Dr W", "locality": "Richmond Hill", "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/" },
+  { "city": "Richmond Hill", "number": "8-2", "address": "13067 Yonge St", "locality": "Richmond Hill", "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/" },
+  { "city": "Richmond Hill", "number": "8-3", "address": "1371 16th Ave", "locality": "Richmond Hill", "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/" },
+  { "city": "Richmond Hill", "number": "8-4", "address": "1365 Elgin Mills Rd E", "locality": "Richmond Hill", "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/" },
+  { "city": "Richmond Hill", "number": "8-5", "address": "150 High Tech Rd", "locality": "Richmond Hill", "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/" },
+  { "city": "Richmond Hill", "number": "8-6", "address": "101 Gamble Rd", "locality": "Richmond Hill", "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/" }
+]

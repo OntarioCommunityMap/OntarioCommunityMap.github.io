@@ -1,0 +1,99 @@
+{
+  "id": "0d4b1b8a09ea492bba9815d958d11438",
+  "title": "ES Fire Stations view",
+  "owner": "opendata_Thunderbay",
+  "url": "https://services5.arcgis.com/h9xShea49ZANgOtx/arcgis/rest/services/ES_Fire_Stations_view/FeatureServer",
+  "description": null,
+  "licenseInfo": null,
+  "accessInformation": null,
+  "modified": 1783441893000,
+  "layers": [
+    {
+      "layerUrl": "https://services5.arcgis.com/h9xShea49ZANgOtx/arcgis/rest/services/ES_Fire_Stations_view/FeatureServer/2",
+      "name": "ES Fire Stations",
+      "file": "0d4b1b8a09ea492bba9815d958d11438-2.geojson",
+      "count": 9,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "NAME",
+          "type": "esriFieldTypeString",
+          "alias": "NAME",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Address",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -89.2507087170607,
+              48.3886442683958
+            ]
+          },
+          "properties": {
+            "OBJECTID": 1,
+            "NAME": "STATION 1",
+            "Address": "330 VICKERS ST N",
+            "GlobalID": "2182331b-2936-40a0-ab50-e531537307ad"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -89.1818246661491,
+              48.4610104013276
+            ]
+          },
+          "properties": {
+            "OBJECTID": 2,
+            "NAME": "STATION 5",
+            "Address": "300 HODDER AVE",
+            "GlobalID": "a00cf754-870f-4b1c-a949-61877cdbee03"
+          }
+        }
+      ]
+    }
+  ]
+}

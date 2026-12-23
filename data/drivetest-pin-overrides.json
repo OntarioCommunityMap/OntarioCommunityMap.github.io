@@ -1,0 +1,20 @@
+[
+  { "name": "Cochrane", "coordinates": [-81.028625, 49.062233], "coordinatePrecision": "approximate", "note": "Nearby ServiceOntario point in Cochrane; street address did not resolve." },
+  { "name": "Rainy River", "coordinates": [-94.568, 48.7212], "coordinatePrecision": "approximate", "note": "Nearby ServiceOntario point on the same street; street address did not resolve." },
+  { "name": "Parry Sound", "coordinates": [-80.03784999999999, 45.338837], "coordinatePrecision": "approximate", "note": "Nearby ServiceOntario point in Parry Sound; geocoder returned a different road in Seguin." },
+  { "name": "Hearst", "coordinates": [-83.658455, 49.6884], "coordinatePrecision": "approximate", "note": "Nearby ServiceOntario point in Hearst; street address did not resolve." },
+  { "name": "Hornepayne", "coordinates": [-84.77484, 49.218304], "coordinatePrecision": "approximate", "note": "Nearby ServiceOntario point in Hornepayne; street address did not resolve." },
+  { "name": "Little Current", "coordinates": [-81.92772, 45.97873], "coordinatePrecision": "approximate", "note": "NRCan locality centroid; arena address did not resolve." },
+  { "name": "Geraldton", "coordinates": [-86.9498377, 49.7210255], "coordinatePrecision": "address", "note": "OpenStreetMap result for 522 Main Street, Greenstone." },
+  { "name": "New Liskeard", "coordinates": [-79.6726517, 47.5243649], "coordinatePrecision": "address", "note": "OpenStreetMap Timiskaming Square venue point." },
+  { "name": "Red Lake", "coordinates": [-93.8214593, 51.0162496], "coordinatePrecision": "address", "note": "OpenStreetMap Royal Canadian Legion Branch 102 venue point." },
+  { "name": "Orangeville", "coordinates": [-80.0941811, 43.9263355], "coordinatePrecision": "approximate", "note": "OpenStreetMap Fourth Avenue point; NRCan matched a different street." },
+  { "name": "Owen Sound", "coordinates": [-80.9908373, 44.5635622], "coordinatePrecision": "approximate", "note": "OpenStreetMap Jason Street in Springmount, Georgian Bluffs; NRCan matched a street in Southgate." },
+  { "name": "Fort Frances", "coordinates": [-93.3986219, 48.6109645], "coordinatePrecision": "approximate", "note": "OpenStreetMap Mowat Avenue point; NRCan matched a different street." },
+  { "name": "Marathon", "coordinates": [-86.3755486, 48.7212023], "coordinatePrecision": "address", "note": "OpenStreetMap point for 37 Peninsula Road." },
+  { "name": "Nipigon", "coordinates": [-88.2664748, 49.0090667], "coordinatePrecision": "approximate", "note": "OpenStreetMap Wadsworth Drive point; NRCan matched a different street." },
+  { "name": "Pickle Lake", "coordinates": [-90.19169, 51.46709], "coordinatePrecision": "address", "note": "Official ServiceOntario point at the same 2 Anne Street South address." },
+  { "name": "Schreiber", "coordinates": [-87.2653884, 48.8032731], "coordinatePrecision": "address", "note": "OpenStreetMap point for 204 Alberta Street." },
+  { "name": "Sioux Lookout", "coordinates": [-91.9192306, 50.099294], "coordinatePrecision": "address", "note": "OpenStreetMap Sioux Lookout Public Library venue point." },
+  { "name": "Wawa", "coordinates": [-84.7807713, 47.9870408], "coordinatePrecision": "approximate", "note": "OpenStreetMap Chris Simon Drive point; NRCan matched a different street." }
+]

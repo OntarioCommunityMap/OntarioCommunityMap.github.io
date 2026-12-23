@@ -1,0 +1,1092 @@
+{
+  "metadata": {
+    "id": "d842e534790f477f80e8337f185a5113",
+    "owner": "shreyes.shiv_vaughan",
+    "ownerId": "66edea7b50b94d72a7d1d3d503d10851",
+    "created": 1717699960000,
+    "modified": 1774899170000,
+    "guid": null,
+    "name": null,
+    "title": "FireStation_location_webmap",
+    "type": "Web Map",
+    "typeKeywords": [
+      "ArcGIS API for JavaScript",
+      "ArcGIS Online",
+      "Explorer Web Map",
+      "Map",
+      "Online Map",
+      "Web Map"
+    ],
+    "description": "",
+    "tags": [
+      "Emergency",
+      "Fire"
+    ],
+    "snippet": "Fire station web map",
+    "thumbnail": "thumbnail/ago_downloaded.png",
+    "documentation": null,
+    "extent": [
+      [
+        -79.84621991121072,
+        43.68917379713906
+      ],
+      [
+        -79.2395686050592,
+        43.99078716216959
+      ]
+    ],
+    "categories": [],
+    "spatialReference": "",
+    "accessInformation": "",
+    "classification": null,
+    "licenseInfo": "",
+    "culture": "en-us",
+    "properties": null,
+    "advancedSettings": null,
+    "url": "",
+    "proxyFilter": null,
+    "access": "public",
+    "size": 8716,
+    "subInfo": 0,
+    "appCategories": [],
+    "industries": [],
+    "languages": [],
+    "largeThumbnail": null,
+    "banner": null,
+    "screenshots": [],
+    "listed": false,
+    "commentsEnabled": true,
+    "numComments": 0,
+    "numRatings": 0,
+    "avgRating": 0,
+    "numViews": 14318,
+    "scoreCompleteness": 48,
+    "groupDesignations": null,
+    "apiToken1ExpirationDate": -1,
+    "apiToken2ExpirationDate": -1,
+    "lastViewed": 1797976800000
+  },
+  "data": {
+    "operationalLayers": [
+      {
+        "id": "1904ad095a0-layer-2",
+        "disablePopup": true,
+        "title": "Municipal Boundary",
+        "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Municipal_Boundary/FeatureServer/0",
+        "visibility": true,
+        "itemId": "1623d4337c5c453b969f9609ef458163",
+        "layerType": "ArcGISFeatureLayer",
+        "layerDefinition": {
+          "featureReduction": null,
+          "fieldConfigurations": [
+            {
+              "name": "PLN_MunicipalBdry_AREA",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "PERIMETER",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "GEO_ID",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "FCODE",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "YKTOWNSH_",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "YKTOWNSH_I",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "YRK_FCODE",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "MU_CODE",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "Shape__Area",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            },
+            {
+              "name": "Shape__Length",
+              "fieldFormat": {
+                "type": "number",
+                "useGrouping": "always"
+              }
+            }
+          ],
+          "drawingInfo": {
+            "renderer": {
+              "type": "simple",
+              "symbol": {
+                "type": "esriSFS",
+                "color": [
+                  239,
+                  186,
+                  252,
+                  0
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    104,
+                    104,
+                    104,
+                    179
+                  ],
+                  "width": 2.752,
+                  "style": "esriSLSShortDashDot"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        },
+        "popupInfo": {
+          "popupElements": [
+            {
+              "type": "fields",
+              "description": "",
+              "fieldInfos": [
+                {
+                  "fieldName": "OBJECTID",
+                  "isEditable": false,
+                  "label": "OBJECTID",
+                  "visible": true
+                },
+                {
+                  "fieldName": "PLN_MunicipalBdry_AREA",
+                  "isEditable": true,
+                  "label": "PLN.MunicipalBdry.AREA",
+                  "visible": true
+                },
+                {
+                  "fieldName": "PERIMETER",
+                  "isEditable": true,
+                  "label": "PERIMETER",
+                  "visible": true
+                },
+                {
+                  "fieldName": "GEO_ID",
+                  "isEditable": true,
+                  "label": "GEO_ID",
+                  "visible": true
+                },
+                {
+                  "fieldName": "STATUS",
+                  "isEditable": true,
+                  "label": "STATUS",
+                  "visible": true
+                },
+                {
+                  "fieldName": "FCODE",
+                  "isEditable": true,
+                  "label": "FCODE",
+                  "visible": true
+                },
+                {
+                  "fieldName": "YKTOWNSH_",
+                  "isEditable": true,
+                  "label": "YKTOWNSH_",
+                  "visible": true
+                },
+                {
+                  "fieldName": "YKTOWNSH_I",
+                  "isEditable": true,
+                  "label": "YKTOWNSH_I",
+                  "visible": true
+                },
+                {
+                  "fieldName": "YRK_FCODE",
+                  "isEditable": true,
+                  "label": "YRK_FCODE",
+                  "visible": true
+                },
+                {
+                  "fieldName": "MU_CODE",
+                  "isEditable": true,
+                  "label": "MU_CODE",
+                  "visible": true
+                },
+                {
+                  "fieldName": "TYPE",
+                  "isEditable": true,
+                  "label": "TYPE",
+                  "visible": true
+                },
+                {
+                  "fieldName": "DESCRIP",
+                  "isEditable": true,
+                  "label": "DESCRIP",
+                  "visible": true
+                },
+                {
+                  "fieldName": "Shape__Area",
+                  "isEditable": true,
+                  "label": "Shape__Area",
+                  "visible": true
+                },
+                {
+                  "fieldName": "Shape__Length",
+                  "isEditable": true,
+                  "label": "Shape__Length",
+                  "visible": true
+                }
+              ],
+              "title": ""
+            }
+          ],
+          "expressionInfos": [],
+          "fieldInfos": [
+            {
+              "fieldName": "OBJECTID",
+              "isEditable": false,
+              "label": "OBJECTID",
+              "visible": true
+            },
+            {
+              "fieldName": "PLN_MunicipalBdry_AREA",
+              "isEditable": true,
+              "label": "PLN.MunicipalBdry.AREA",
+              "visible": true
+            },
+            {
+              "fieldName": "PERIMETER",
+              "isEditable": true,
+              "label": "PERIMETER",
+              "visible": true
+            },
+            {
+              "fieldName": "GEO_ID",
+              "isEditable": true,
+              "label": "GEO_ID",
+              "visible": true
+            },
+            {
+              "fieldName": "STATUS",
+              "isEditable": true,
+              "label": "STATUS",
+              "visible": true
+            },
+            {
+              "fieldName": "FCODE",
+              "isEditable": true,
+              "label": "FCODE",
+              "visible": true
+            },
+            {
+              "fieldName": "YKTOWNSH_",
+              "isEditable": true,
+              "label": "YKTOWNSH_",
+              "visible": true
+            },
+            {
+              "fieldName": "YKTOWNSH_I",
+              "isEditable": true,
+              "label": "YKTOWNSH_I",
+              "visible": true
+            },
+            {
+              "fieldName": "YRK_FCODE",
+              "isEditable": true,
+              "label": "YRK_FCODE",
+              "visible": true
+            },
+            {
+              "fieldName": "MU_CODE",
+              "isEditable": true,
+              "label": "MU_CODE",
+              "visible": true
+            },
+            {
+              "fieldName": "TYPE",
+              "isEditable": true,
+              "label": "TYPE",
+              "visible": true
+            },
+            {
+              "fieldName": "DESCRIP",
+              "isEditable": true,
+              "label": "DESCRIP",
+              "visible": true
+            },
+            {
+              "fieldName": "Shape__Area",
+              "isEditable": true,
+              "label": "Shape__Area",
+              "visible": true
+            },
+            {
+              "fieldName": "Shape__Length",
+              "isEditable": true,
+              "label": "Shape__Length",
+              "visible": true
+            }
+          ],
+          "title": "{PLN_MunicipalBdry_AREA}"
+        }
+      },
+      {
+        "id": "190bc2ac9ef-layer-3",
+        "title": "Fire Stations",
+        "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "itemId": "6c3b1461a2aa40fcb1a57e12074d1fb6",
+        "layerType": "ArcGISFeatureLayer",
+        "popupInfo": {
+          "popupElements": [
+            {
+              "type": "media",
+              "description": "",
+              "mediaInfos": [
+                {
+                  "altText": "",
+                  "caption": "",
+                  "title": "",
+                  "type": "image",
+                  "refreshInterval": 0,
+                  "value": {
+                    "linkURL": "",
+                    "sourceURL": "{Image_URL}"
+                  }
+                }
+              ],
+              "title": "{Address}"
+            }
+          ],
+          "mediaInfos": [
+            {
+              "altText": "",
+              "caption": "",
+              "title": "",
+              "type": "image",
+              "refreshInterval": 0,
+              "value": {
+                "linkURL": "",
+                "sourceURL": "{Image_URL}"
+              }
+            }
+          ],
+          "fieldInfos": [
+            {
+              "fieldName": "OBJECTID",
+              "isEditable": false,
+              "label": "OBJECTID",
+              "visible": false
+            },
+            {
+              "fieldName": "Address",
+              "isEditable": true,
+              "label": "Address",
+              "visible": true
+            },
+            {
+              "fieldName": "Image_URL",
+              "isEditable": true,
+              "label": "Image URL",
+              "visible": true
+            },
+            {
+              "fieldName": "Station_Name",
+              "isEditable": true,
+              "label": "Station Name",
+              "visible": true
+            }
+          ],
+          "title": "{Station_Name}"
+        },
+        "layerDefinition": {
+          "drawingInfo": {
+            "renderer": {
+              "type": "simple",
+              "symbol": {
+                "type": "CIMSymbolReference",
+                "symbol": {
+                  "type": "CIMPointSymbol",
+                  "symbolLayers": [
+                    {
+                      "type": "CIMVectorMarker",
+                      "enable": true,
+                      "anchorPointUnits": "Relative",
+                      "dominantSizeAxis3D": "Y",
+                      "size": 22.347972972972972,
+                      "billboardMode3D": "FaceNearPlane",
+                      "frame": {
+                        "xmin": 0,
+                        "ymin": 0,
+                        "xmax": 21,
+                        "ymax": 21
+                      },
+                      "markerGraphics": [
+                        {
+                          "type": "CIMMarkerGraphic",
+                          "geometry": {
+                            "rings": [
+                              [
+                                [
+                                  17,
+                                  16.38
+                                ],
+                                [
+                                  17,
+                                  12.28
+                                ],
+                                [
+                                  16.93,
+                                  10.23
+                                ],
+                                [
+                                  16.69,
+                                  8.59
+                                ],
+                                [
+                                  16.24,
+                                  7.13
+                                ],
+                                [
+                                  15.59,
+                                  5.84
+                                ],
+                                [
+                                  14.69,
+                                  4.68
+                                ],
+                                [
+                                  13.54,
+                                  3.65
+                                ],
+                                [
+                                  12.15,
+                                  2.76
+                                ],
+                                [
+                                  10.5,
+                                  2
+                                ],
+                                [
+                                  8.85,
+                                  2.76
+                                ],
+                                [
+                                  7.46,
+                                  3.65
+                                ],
+                                [
+                                  6.31,
+                                  4.68
+                                ],
+                                [
+                                  5.41,
+                                  5.84
+                                ],
+                                [
+                                  4.76,
+                                  7.13
+                                ],
+                                [
+                                  4.31,
+                                  8.59
+                                ],
+                                [
+                                  4.07,
+                                  10.23
+                                ],
+                                [
+                                  4,
+                                  12.28
+                                ],
+                                [
+                                  4,
+                                  16.38
+                                ],
+                                [
+                                  5.87,
+                                  16.53
+                                ],
+                                [
+                                  7.62,
+                                  17.03
+                                ],
+                                [
+                                  9.22,
+                                  17.88
+                                ],
+                                [
+                                  10.5,
+                                  19
+                                ],
+                                [
+                                  11.78,
+                                  17.88
+                                ],
+                                [
+                                  13.38,
+                                  17.03
+                                ],
+                                [
+                                  15.13,
+                                  16.53
+                                ],
+                                [
+                                  17,
+                                  16.38
+                                ]
+                              ],
+                              [
+                                [
+                                  10.5,
+                                  6
+                                ],
+                                [
+                                  11.14,
+                                  6.06
+                                ],
+                                [
+                                  11.77,
+                                  6.23
+                                ],
+                                [
+                                  12.35,
+                                  6.52
+                                ],
+                                [
+                                  12.88,
+                                  6.91
+                                ],
+                                [
+                                  13.32,
+                                  7.37
+                                ],
+                                [
+                                  13.66,
+                                  7.9
+                                ],
+                                [
+                                  13.89,
+                                  8.48
+                                ],
+                                [
+                                  13.99,
+                                  9.08
+                                ],
+                                [
+                                  13.81,
+                                  11.16
+                                ],
+                                [
+                                  13.99,
+                                  11.84
+                                ],
+                                [
+                                  14.54,
+                                  12.46
+                                ],
+                                [
+                                  13.82,
+                                  12.2
+                                ],
+                                [
+                                  13.23,
+                                  11.82
+                                ],
+                                [
+                                  12.83,
+                                  11.38
+                                ],
+                                [
+                                  12.61,
+                                  10.87
+                                ],
+                                [
+                                  12.4,
+                                  9.99
+                                ],
+                                [
+                                  12.17,
+                                  9.57
+                                ],
+                                [
+                                  11.77,
+                                  9.32
+                                ],
+                                [
+                                  11.08,
+                                  9.16
+                                ],
+                                [
+                                  10.33,
+                                  9.23
+                                ],
+                                [
+                                  10.09,
+                                  9.41
+                                ],
+                                [
+                                  9.94,
+                                  9.67
+                                ],
+                                [
+                                  9.91,
+                                  9.99
+                                ],
+                                [
+                                  10,
+                                  10.35
+                                ],
+                                [
+                                  10.51,
+                                  11.09
+                                ],
+                                [
+                                  11.64,
+                                  12.48
+                                ],
+                                [
+                                  11.92,
+                                  13.11
+                                ],
+                                [
+                                  12.12,
+                                  13.91
+                                ],
+                                [
+                                  12.14,
+                                  14.47
+                                ],
+                                [
+                                  12,
+                                  15.02
+                                ],
+                                [
+                                  11.7,
+                                  15.55
+                                ],
+                                [
+                                  11.27,
+                                  16
+                                ],
+                                [
+                                  11.37,
+                                  15.49
+                                ],
+                                [
+                                  11.31,
+                                  14.87
+                                ],
+                                [
+                                  11.08,
+                                  14.22
+                                ],
+                                [
+                                  10.69,
+                                  13.53
+                                ],
+                                [
+                                  9.97,
+                                  12.73
+                                ],
+                                [
+                                  8.07,
+                                  11.27
+                                ],
+                                [
+                                  7.44,
+                                  10.51
+                                ],
+                                [
+                                  7.13,
+                                  9.71
+                                ],
+                                [
+                                  7.06,
+                                  8.73
+                                ],
+                                [
+                                  7.48,
+                                  7.65
+                                ],
+                                [
+                                  8.27,
+                                  6.77
+                                ],
+                                [
+                                  9.31,
+                                  6.2
+                                ],
+                                [
+                                  10.5,
+                                  6
+                                ]
+                              ]
+                            ]
+                          },
+                          "symbol": {
+                            "type": "CIMPolygonSymbol",
+                            "symbolLayers": [
+                              {
+                                "type": "CIMSolidStroke",
+                                "enable": true,
+                                "capStyle": "Round",
+                                "joinStyle": "Round",
+                                "lineStyle3D": "Strip",
+                                "miterLimit": 10,
+                                "width": 0,
+                                "height3D": 1,
+                                "anchor3D": "Center",
+                                "color": [
+                                  0,
+                                  0,
+                                  0,
+                                  255
+                                ]
+                              },
+                              {
+                                "type": "CIMSolidFill",
+                                "animations": [
+                                  {
+                                    "type": "CIMSymbolAnimationColor",
+                                    "animatedSymbolProperties": {
+                                      "type": "CIMAnimatedSymbolProperties",
+                                      "playAnimation": true,
+                                      "duration": 2,
+                                      "endingDuration": 3,
+                                      "repeatType": "Oscillate",
+                                      "easing": "EaseInOut"
+                                    },
+                                    "toColor": [
+                                      245,
+                                      225,
+                                      10,
+                                      255
+                                    ]
+                                  }
+                                ],
+                                "enable": true,
+                                "color": [
+                                  201,
+                                  49,
+                                  0,
+                                  255
+                                ]
+                              }
+                            ],
+                            "angleAlignment": "Map"
+                          }
+                        }
+                      ],
+                      "scaleSymbolsProportionally": true,
+                      "respectFrame": true,
+                      "rotation": 360
+                    },
+                    {
+                      "type": "CIMVectorMarker",
+                      "enable": true,
+                      "colorLocked": true,
+                      "anchorPointUnits": "Relative",
+                      "dominantSizeAxis3D": "Y",
+                      "size": 26.25,
+                      "billboardMode3D": "FaceNearPlane",
+                      "frame": {
+                        "xmin": -5,
+                        "ymin": -5,
+                        "xmax": 5,
+                        "ymax": 5
+                      },
+                      "markerGraphics": [
+                        {
+                          "type": "CIMMarkerGraphic",
+                          "geometry": {
+                            "rings": [
+                              [
+                                [
+                                  0,
+                                  5
+                                ],
+                                [
+                                  0.87,
+                                  4.92
+                                ],
+                                [
+                                  1.71,
+                                  4.7
+                                ],
+                                [
+                                  2.5,
+                                  4.33
+                                ],
+                                [
+                                  3.21,
+                                  3.83
+                                ],
+                                [
+                                  3.83,
+                                  3.21
+                                ],
+                                [
+                                  4.33,
+                                  2.5
+                                ],
+                                [
+                                  4.7,
+                                  1.71
+                                ],
+                                [
+                                  4.92,
+                                  0.87
+                                ],
+                                [
+                                  5,
+                                  0
+                                ],
+                                [
+                                  4.92,
+                                  -0.87
+                                ],
+                                [
+                                  4.7,
+                                  -1.71
+                                ],
+                                [
+                                  4.33,
+                                  -2.5
+                                ],
+                                [
+                                  3.83,
+                                  -3.21
+                                ],
+                                [
+                                  3.21,
+                                  -3.83
+                                ],
+                                [
+                                  2.5,
+                                  -4.33
+                                ],
+                                [
+                                  1.71,
+                                  -4.7
+                                ],
+                                [
+                                  0.87,
+                                  -4.92
+                                ],
+                                [
+                                  0,
+                                  -5
+                                ],
+                                [
+                                  -0.87,
+                                  -4.92
+                                ],
+                                [
+                                  -1.71,
+                                  -4.7
+                                ],
+                                [
+                                  -2.5,
+                                  -4.33
+                                ],
+                                [
+                                  -3.21,
+                                  -3.83
+                                ],
+                                [
+                                  -3.83,
+                                  -3.21
+                                ],
+                                [
+                                  -4.33,
+                                  -2.5
+                                ],
+                                [
+                                  -4.7,
+                                  -1.71
+                                ],
+                                [
+                                  -4.92,
+                                  -0.87
+                                ],
+                                [
+                                  -5,
+                                  0
+                                ],
+                                [
+                                  -4.92,
+                                  0.87
+                                ],
+                                [
+                                  -4.7,
+                                  1.71
+                                ],
+                                [
+                                  -4.33,
+                                  2.5
+                                ],
+                                [
+                                  -3.83,
+                                  3.21
+                                ],
+                                [
+                                  -3.21,
+                                  3.83
+                                ],
+                                [
+                                  -2.5,
+                                  4.33
+                                ],
+                                [
+                                  -1.71,
+                                  4.7
+                                ],
+                                [
+                                  -0.87,
+                                  4.92
+                                ],
+                                [
+                                  0,
+                                  5
+                                ]
+                              ]
+                            ]
+                          },
+                          "symbol": {
+                            "type": "CIMPolygonSymbol",
+                            "symbolLayers": [
+                              {
+                                "type": "CIMSolidStroke",
+                                "enable": true,
+                                "capStyle": "Round",
+                                "joinStyle": "Round",
+                                "lineStyle3D": "Strip",
+                                "miterLimit": 10,
+                                "width": 0.25,
+                                "height3D": 1,
+                                "anchor3D": "Center",
+                                "color": [
+                                  167,
+                                  169,
+                                  172,
+                                  255
+                                ]
+                              },
+                              {
+                                "type": "CIMSolidFill",
+                                "enable": true,
+                                "color": [
+                                  255,
+                                  255,
+                                  255,
+                                  255
+                                ]
+                              }
+                            ],
+                            "angleAlignment": "Map"
+                          }
+                        }
+                      ],
+                      "scaleSymbolsProportionally": true,
+                      "respectFrame": true,
+                      "rotation": 360
+                    }
+                  ],
+                  "haloSize": 1,
+                  "scaleX": 1,
+                  "angleAlignment": "Display",
+                  "angle": 360
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "baseMap": {
+      "baseMapLayers": [
+        {
+          "id": "VectorTile_6361",
+          "opacity": 1,
+          "title": "World Navigation Map",
+          "visibility": true,
+          "layerType": "VectorTileLayer",
+          "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/63c47b7177f946b49902c24129b87252/resources/styles/root.json"
+        }
+      ],
+      "title": "Navigation"
+    },
+    "applicationProperties": {
+      "viewing": {
+        "search": {
+          "disablePlaceFinder": false,
+          "enabled": true,
+          "hintText": "Place or Address"
+        }
+      }
+    },
+    "authoringApp": "ArcGISMapViewer",
+    "authoringAppVersion": "2026.1",
+    "background": {
+      "color": [
+        255,
+        255,
+        255,
+        255
+      ]
+    },
+    "initialState": {
+      "viewpoint": {
+        "rotation": 16.52477677552922,
+        "scale": 144447.638572,
+        "targetGeometry": {
+          "spatialReference": {
+            "latestWkid": 3857,
+            "wkid": 102100
+          },
+          "xmin": -8888440.54228372,
+          "ymin": 5417466.435897501,
+          "xmax": -8820908.427793859,
+          "ymax": 5464016.586123111
+        }
+      }
+    },
+    "spatialReference": {
+      "latestWkid": 3857,
+      "wkid": 102100
+    },
+    "timeZone": "system",
+    "version": "2.36"
+  }
+}

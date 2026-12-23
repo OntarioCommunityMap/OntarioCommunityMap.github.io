@@ -1,0 +1,23 @@
+[
+  {
+    "city": "Ingersoll",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Ingersoll Fire Services",
+    "source": "https://www.ingersoll.ca/residential-services/emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "The current municipal emergency page and Ontario Heritage Trust venue page use 110 Mutual Street; the county firehall point uses 20 Wilson Street, and the 2025 facility report uses 30 Wilson Street. Keep pending until the department frontage and civic address are reconciled.",
+    "reviewSources": [
+      "https://www.doorsopenontario.on.ca/oxford-ingersoll/ingersoll-fire-station-and-safety-village"
+    ],
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Ingersoll",
+        "address": "110 Mutual Street",
+        "name": "Ingersoll Fire Station"
+      }
+    ]
+  }
+]

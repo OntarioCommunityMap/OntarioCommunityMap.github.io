@@ -1,0 +1,292 @@
+[
+  {
+    "municipality": "Vaughan",
+    "area": "York",
+    "reviewedOn": "2026-12-23",
+    "note": "The current city station page and linked dashboard list ten stations. Station 7-12 at 9511 Weston Road was scheduled to become operational in December 2026; construction completion does not confirm it has opened. Verify before adding it.",
+    "sources": [
+      "https://www.vaughan.ca/residential/vaughan-fire-and-rescue/fire-stations",
+      "https://www.vaughan.ca/news/fire-station-7-12-now-complete"
+    ]
+  },
+  {
+    "municipality": "Amherstburg",
+    "area": "Essex",
+    "reviewedOn": "2026-12-23",
+    "note": "The county layer contains three older stations and a new South Station point with an intersection-only address. Municipal contact pages still show the older three. Reconcile the new hall opening and consolidation before publishing a station list.",
+    "sources": [
+      "https://www.amherstburg.ca/fire/requests-and-applications/",
+      "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1"
+    ]
+  },
+  {
+    "municipality": "Central Elgin",
+    "area": "Elgin",
+    "reviewedOn": "2026-12-23",
+    "note": "The municipal list has four stations. Port Stanley references use both 5120 Sunset Drive and 4980 Sunset Drive. Resolve the current civic address and building position before importing the full list.",
+    "sources": [
+      "https://www.centralelgin.org/community-safety-support/central-elgin-fire-rescue/fire-stations",
+      "https://www.frimedia.org/fri-newsletter-12-april-fsow.html"
+    ]
+  },
+  {
+    "municipality": "Southwold",
+    "area": "Elgin",
+    "reviewedOn": "2026-12-23",
+    "note": "The municipal page lists Shedden at 9331 Union Road and Talbotville at 10586 Sunset Road. The county layer uses 9579 Union Road for Shedden, and the county fire-school page lists Talbotville at 40155 Talbot Line. Reconcile relocated facilities and positions.",
+    "sources": [
+      "https://www.southwold.ca/living-here/fire-and-emergency-services/fire",
+      "https://www.elgincounty.ca/living-here/elgin-middlesex-regional-fire-school/"
+    ]
+  },
+  {
+    "municipality": "Stone Mills",
+    "area": "Lennox and Addington",
+    "reviewedOn": "2026-12-23",
+    "note": "Four stations are documented, but Tamworth is 684 County Road 4 West in the 2026 fire master plan versus 630 County Road 4 in the GIS and 2025 tanker accreditation. Resolve that address and venue before importing.",
+    "sources": [
+      "https://media-001-ca.cdn.govstack.com/stonemills-006-ca/media/ievldiga/2026-fmp-stonemills-final.pdf",
+      "https://www.stonemills.com/media/jbtpo5dh/2025-stone-mills-township.pdf"
+    ]
+  },
+  {
+    "municipality": "Addington Highlands",
+    "area": "Lennox and Addington",
+    "reviewedOn": "2026-12-23",
+    "note": "Reconcile Denbigh and the joint Kaladar-Barrie stations with North Frontenac. Record physical municipality independently of operator and service area; do not duplicate a shared station in both municipalities.",
+    "sources": [
+      "https://www.northfrontenac.com/our-community/emergency-services/"
+    ]
+  },
+  {
+    "municipality": "North Frontenac",
+    "area": "Frontenac",
+    "reviewedOn": "2026-12-23",
+    "note": "The township has North Frontenac Fire Department stations and joint Kaladar-Barrie coverage. The three NFFD GIS points alone do not settle the physical station inventory for the entire township. Review the shared stations and municipal boundary.",
+    "sources": [
+      "https://www.northfrontenac.com/our-community/emergency-services/"
+    ]
+  },
+  {
+    "municipality": "Timmins",
+    "area": "Cochrane",
+    "reviewedOn": "2026-12-23",
+    "note": "The station coverage page identifies six numbered stations, while older summaries describe six volunteer stations plus a primary hall. The BPS inventory includes older Porcupine premises at 114 Dixon Street as well as the Whitney replacement. Reconcile current physical sites and addresses before importing.",
+    "sources": [
+      "https://www.timmins.ca/our_services/emergency_services/timmins_fire_department/coverage_area"
+    ]
+  },
+  {
+    "municipality": "Essa",
+    "area": "Simcoe",
+    "reviewedOn": "2026-12-23",
+    "note": "Replacement Angus Station 2 at 14 Huron Street was under construction in the April 2026 municipal announcement; no confirmed opening was found. Retain the existing King Street hall pending confirmation.",
+    "sources": [
+      "https://essatownship.on.ca/living-in-essa/fire-department/"
+    ]
+  },
+  {
+    "municipality": "New Tecumseth",
+    "area": "Simcoe",
+    "reviewedOn": "2026-12-23",
+    "note": "Station 4 at 6365 14th Line appears in the tours/apparatus section, but the current municipal project page still says three operating halls and describes operational handover. Opening status is unresolved; do not publish Station 4 yet.",
+    "sources": [
+      "https://www.newtecumseth.ca/live-here/services/fire-emergency-services/"
+    ]
+  },
+  {
+    "municipality": "The Blue Mountains",
+    "area": "Grey",
+    "reviewedOn": "2026-12-23",
+    "note": "The replacement Craigleith Station 2 is still labelled under construction by the municipal station page; only the currently listed existing station is included.",
+    "sources": [
+      "https://www.thebluemountains.ca/resident-services/fire-services-law-enforcement/fire-services-safety/fire-station-locations"
+    ]
+  },
+  {
+    "municipality": "Owen Sound",
+    "area": "Grey",
+    "reviewedOn": "2026-12-23",
+    "note": "Inter-Township Fire Department is physically in Owen Sound but serves Georgian Bluffs and the Sydenham area of Meaford. It is published once with its separate operator; Georgian Bluffs is not marked as having no station or complete coverage.",
+    "sources": [
+      "https://www.owensound.ca/living-here/emergency-services-and-safety/owen-sound-fire-and-emergency-services/fire-department/"
+    ]
+  },
+  {
+    "municipality": "West Grey",
+    "area": "Grey",
+    "reviewedOn": "2026-12-23",
+    "note": "West Grey also participates in joint Elmwood Fire Department coverage. Reconcile that hall with Brockton using its physical location; do not duplicate it as a second West Grey point.",
+    "sources": [
+      "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf"
+    ]
+  },
+  {
+    "municipality": "South Stormont",
+    "area": "Stormont, Dundas and Glengarry",
+    "reviewedOn": "2026-12-23",
+    "note": "The older municipal department page still shows 1 Maple Avenue for Ingleside. The new hall at 10 45th Parallel Drive is confirmed by the municipal road-closure address, municipal grand-opening posts and July/August 2026 opening coverage. Exclude the Maple Avenue hall.",
+    "sources": [
+      "https://www.southstormont.ca/fire-emergency-services/"
+    ]
+  },
+  {
+    "municipality": "Mono",
+    "area": "Dufferin",
+    "reviewedOn": "2026-12-23",
+    "note": "Rosemont is physically in Mono. Other departments serving Mono have halls elsewhere and are not duplicated in this physical station list.",
+    "sources": [
+      "https://mulmur.ca/live/fire"
+    ]
+  },
+  {
+    "municipality": "Mapleton",
+    "area": "Wellington",
+    "note": "Both station addresses are confirmed. Drayton has an accepted pin; Moorefield at 5 Hilwood Drive still needs a reliable address/venue match. Keep the two-station list in station-expansion-wave2-pending.json until both pins are reviewed.",
+    "sources": [
+      "https://www.mapleton.ca/services-and-resources/emergency-services/fire-departments/"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Minto",
+    "area": "Wellington",
+    "note": "Three municipal halls are confirmed. Palmerston and Harriston have accepted address pins. Clifford at 19 Allan Street East is unresolved: the NRCan result for Allan Street West and the OSM road midpoint were rejected. Keep the complete list pending.",
+    "sources": [
+      "https://www.town.minto.on.ca/residents/fire-and-emergency-services/minto-fire"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Grand Valley",
+    "area": "Dufferin",
+    "note": "The current municipal department address is 2 Watson Road; the county station point still says 2 Industrial Drive. The geocoder result in Bonnechere Valley was rejected. Reconcile the road/address and building before publishing.",
+    "sources": [
+      "https://www.townofgrandvalley.ca/living-here/emergency-services/grand-valley-and-district-fire-department/"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Orangeville",
+    "area": "Dufferin",
+    "note": "Reconcile the existing 10 Dawson Road hall with the Centennial/Commerce replacement project. Construction reporting does not confirm an opening; the current department page did not provide a station address during review.",
+    "sources": [
+      "https://www.orangeville.ca/services-payments/fire-services",
+      "https://pub-orangeville.escribemeetings.com/filestream.ashx?DocumentId=7215"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Bonnechere Valley",
+    "area": "Renfrew",
+    "note": "Two halls are confirmed, but Sebastopol/Foymount is 121 Janet Drive on the department page versus 122 Janet Road in the facility report and GIS. Resolve the current address and building before importing.",
+    "sources": [
+      "https://www.bonnecherevalleytwp.com/departments/fire-department/"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Brudenell, Lyndoch and Raglan",
+    "area": "Renfrew",
+    "note": "Four halls are confirmed. Palmer Rapids is 5945 Palmer Road on the current municipal page versus 5962 Palmer Road in the older GIS. Resolve the correct building point before publishing the full list.",
+    "sources": [
+      "https://blrtownship.ca/fire/"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Killaloe, Hagarty and Richards",
+    "area": "Renfrew",
+    "note": "The 2021 replacement Killaloe hall at Highway 60/Round Lake Road must be reconciled with the old Civic Street hall, the 15 Round Lake Road GIS point, the Round Lake hall and the separate truck-storage point. Do not import the three GIS points as three current halls.",
+    "sources": [
+      "https://www.killaloe-hagarty-richards.ca/municipal-office/department-contacts",
+      "https://www.eganvilleleader.ca/breaking-news/killaloe-unveils-new-fire-hall/"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Georgian Bluffs",
+    "area": "Grey",
+    "note": "Inter-Township Fire Department serves Georgian Bluffs and part of Meaford from its physical hall in Owen Sound. That point is published once under Owen Sound with its separate operator. A sourced shared-service coverage status is still needed before treating Georgian Bluffs as accounted for.",
+    "sources": [
+      "https://www.georgianbluffs.ca/media/fexfgwlf/volunteer-firefighters-june-2025-recruitment.pdf"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Laurentian Valley",
+    "area": "Renfrew",
+    "note": "The current township contact page confirms 620 Lorne Street East, Pembroke. Reconcile the physical municipal boundary independently of its Laurentian Valley operator before adding the hall.",
+    "sources": [
+      "https://www.lvtownship.ca/contacts-directory/"
+    ],
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "municipality": "Huntsville",
+    "area": "Muskoka",
+    "reviewedOn": "2026-12-23",
+    "note": "The department now operates two halls, Huntsville and Port Sydney. Lake of Bays operates its own four halls. Station addresses are provided by the department's linked address maps; the old six-station joint-service list is not used.",
+    "sources": [
+      "https://www.huntsvillefire.ca/about-us/stations-and-equipment/"
+    ]
+  },
+  {
+    "municipality": "Muskoka Lakes",
+    "area": "Muskoka",
+    "reviewedOn": "2026-12-23",
+    "note": "The current department page lists ten physical halls. The planned seven-station network will close Glen Orchard, Torrance and Raymond over a phased capital program; the transition page does not establish that these closures have occurred. Retain the ten currently listed halls, and use locality-based IDs because current operational station numbers are shared.",
+    "sources": [
+      "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+      "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/transitioning-to-a-7-station-model-network/"
+    ]
+  },
+  {
+    "municipality": "Lake of Bays",
+    "area": "Muskoka",
+    "reviewedOn": "2026-12-23",
+    "note": "The current municipal list includes Interlaken Station 50, reopened on August 11, 2026 as the home of specialized support unit Squad 55. Include the reopened physical hall; do not treat the old three-hall list as current.",
+    "sources": [
+      "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/"
+    ]
+  },
+  {
+    "municipality": "Blandford-Blenheim",
+    "area": "Oxford",
+    "reviewedOn": "2026-12-23",
+    "note": "All four named halls are supported by municipal council minutes and the 2025 facility report. Princeton uses 67 Main Street South from the county station layer and current county civic-address record. The facility report gives 65, which is retained as an alternate source discrepancy rather than interpreted as a relocation.",
+    "sources": [
+      "https://www.blandfordblenheim.ca/living-here/protective-services/",
+      "https://www.blandfordblenheim.ca/media/ksbhypxs/july-3-2024-minutes.pdf"
+    ]
+  },
+  {
+    "municipality": "Zorra",
+    "area": "Oxford",
+    "reviewedOn": "2026-12-23",
+    "note": "The current facilities page gives Uniondale as 962992 Road 96; the older county POI says Road 92. The physical hall point remains the Uniondale site, and the current published civic address is retained.",
+    "sources": [
+      "https://www.zorra.ca/our-township/facilities/"
+    ]
+  },
+  {
+    "municipality": "South-West Oxford",
+    "area": "Oxford",
+    "reviewedOn": "2026-12-23",
+    "note": "The current three-hall roster is confirmed in the 2026 municipal master fire plan. Brownsville uses 292244 Culloden Line, not the older county number 292238. Mount Elgin is absent from the older county POI; it requires its own reviewed coordinate.",
+    "sources": [
+      "https://www.swox.org/living-here/fire-services/",
+      "https://www.swox.org/media/kluf1ni3/mfp-south-west-oxford-2026-final.pdf"
+    ]
+  },
+  {
+    "municipality": "Ingersoll",
+    "area": "Oxford",
+    "reviewedOn": "2026-12-23",
+    "note": "The current municipal emergency page and Ontario Heritage Trust venue page use 110 Mutual Street; the county firehall point uses 20 Wilson Street, and the 2025 facility report uses 30 Wilson Street. Keep pending until the department frontage and civic address are reconciled.",
+    "sources": [
+      "https://www.ingersoll.ca/residential-services/emergency-services/",
+      "https://www.doorsopenontario.on.ca/oxford-ingersoll/ingersoll-fire-station-and-safety-village"
+    ]
+  }
+]

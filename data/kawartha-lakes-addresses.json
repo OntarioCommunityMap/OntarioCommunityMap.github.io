@@ -1,0 +1,21 @@
+[
+  {"number":"1","address":"9 Cambridge Street North","locality":"Lindsay"},
+  {"number":"2","address":"14 Mary Street","locality":"Omemee"},
+  {"number":"3","address":"1 Duke Street","locality":"Bobcaygeon"},
+  {"number":"4","address":"2571 Highway 7","locality":"Lindsay"},
+  {"number":"5","address":"48 Community Centre Road","locality":"Dunsford"},
+  {"number":"6","address":"599 Centre Line Road","locality":"Emily"},
+  {"number":"7","address":"88 Ski Hill Road","locality":"Bethany"},
+  {"number":"8","address":"287 John Street","locality":"Pontypool"},
+  {"number":"9","address":"669 Janetville Road","locality":"Janetville"},
+  {"number":"12","address":"16 Cameron Road","locality":"Cameron"},
+  {"number":"14","address":"114 Argyle Street","locality":"Woodville"},
+  {"number":"15","address":"16 Monroe Street","locality":"Kirkfield"},
+  {"number":"16","address":"12 Lake Dalrymple Road","locality":"Sebright"},
+  {"number":"17","address":"7481 Highway 35","locality":"Norland"},
+  {"number":"18","address":"24 Majestic Street","locality":"Kinmount"},
+  {"number":"19","address":"47 Grandy Road","locality":"Coboconk"},
+  {"number":"20","address":"186 Burnt River Road","locality":"Burnt River"},
+  {"number":"21","address":"552 Eldon Road","locality":"Little Britain"},
+  {"number":"22","address":"9 John Street","locality":"Fenelon Falls"}
+]

@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "tpl-ag",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Agincourt Library",
+    "address": "155 Bonis Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.29349,
+      43.78522
+    ],
+    "website": "https://www.tpl.ca/agincourt",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-acd",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Albert Campbell Library",
+    "address": "496 Birchmount Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.26911,
+      43.70814
+    ],
+    "website": "https://www.tpl.ca/albertcampbell",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ab",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Albion Library",
+    "address": "1515 Albion Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.5845,
+      43.73999
+    ],
+    "website": "https://www.tpl.ca/albion",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ad",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Alderwood Library",
+    "address": "2 Orianna Drive",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.54714,
+      43.60168
+    ],
+    "website": "https://www.tpl.ca/alderwood",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ap",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Amesbury Park Library",
+    "address": "1565 Lawrence Avenue West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.48582,
+      43.70646
+    ],
+    "website": "https://www.tpl.ca/amesburypark",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-an",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Annette Street Library",
+    "address": "145 Annette Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.46637,
+      43.6634
+    ],
+    "website": "https://www.tpl.ca/annette",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ah",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Armour Heights Library",
+    "address": "2140 Avenue Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.42178,
+      43.73922
+    ],
+    "website": "https://www.tpl.ca/armourheights",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-bf",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Barbara Frum Library",
+    "address": "20 Covington Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.43215,
+      43.72071
+    ],
+    "website": "https://www.tpl.ca/barbarafrum",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-be",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Beaches Library",
+    "address": "2161 Queen Street East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.29848,
+      43.67011
+    ],
+    "website": "https://www.tpl.ca/beaches",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-bd",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Bendale Library",
+    "address": "1515 Danforth Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.24403,
+      43.75109
+    ],
+    "website": "https://www.tpl.ca/bendale",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-bc",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Black Creek Library",
+    "address": "North York Sheridan Mall, 1700 Wilson Avenue Unit 63-64",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.5113,
+      43.72156
+    ],
+    "website": "https://www.tpl.ca/blackcreek",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-bl",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Bloor/Gladstone Library",
+    "address": "1101 Bloor Street West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.43399,
+      43.65992
+    ],
+    "website": "https://www.tpl.ca/bloorgladstone",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-br",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Brentwood Library",
+    "address": "36 Brentwood Road North",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.51417,
+      43.64747
+    ],
+    "website": "https://www.tpl.ca/brentwood",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-brw",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Bridlewood Library",
+    "address": "Bridlewood Mall, 230-2900 Warden Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.31878,
+      43.79976
+    ],
+    "website": "https://www.tpl.ca/bridlewood",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-bb",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Brookbanks Library",
+    "address": "210 Brookbanks Drive",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.3258,
+      43.75952
+    ],
+    "website": "https://www.tpl.ca/brookbanks",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-bur",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Burrows Hall Library",
+    "address": "1081 Progress Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.2341,
+      43.79395
+    ],
+    "website": "https://www.tpl.ca/burrowshall",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ced",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Cedarbrae Library",
+    "address": "545 Markham Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.22409,
+      43.75754
+    ],
+    "website": "https://www.tpl.ca/cedarbrae",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ce",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Centennial Library",
+    "address": "578 Finch Avenue West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.44963,
+      43.77301
+    ],
+    "website": "https://www.tpl.ca/centennial",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ch",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "City Hall Library",
+    "address": "Nathan Phillips Square, 100 Queen Street West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.38383,
+      43.65337
+    ],
+    "website": "https://www.tpl.ca/cityhall",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-cc",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Cliffcrest Library",
+    "address": "3017 Kingston Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.23049,
+      43.72566
+    ],
+    "website": "https://www.tpl.ca/cliffcrest",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-cs",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "College/Shaw Library",
+    "address": "766 College Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.42019,
+      43.65513
+    ],
+    "website": "https://www.tpl.ca/collegeshaw",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-da",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Danforth/Coxwell Library",
+    "address": "1675 Danforth Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.32143,
+      43.68368
+    ],
+    "website": "https://www.tpl.ca/danforthcoxwell",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-dgh",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Daniel G. Hill (formely Jane/Dundas) Library",
+    "address": "620 Jane Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.49145,
+      43.66548
+    ],
+    "website": "https://www.tpl.ca.ca/danielghill/",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-dt",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Davenport Library",
+    "address": "1246 Shaw Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.42839,
+      43.67458
+    ],
+    "website": "https://www.tpl.ca/davenport",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-dr",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Dawes Road Library",
+    "address": "416 Dawes Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.29696,
+      43.70169
+    ],
+    "website": "https://www.tpl.ca/dawesroad",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-dp",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Deer Park Library",
+    "address": "40 St. Clair Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.39242,
+      43.68863
+    ],
+    "website": "https://www.tpl.ca/deerpark",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-dm",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Don Mills Library",
+    "address": "888 Lawrence Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.34729,
+      43.73671
+    ],
+    "website": "https://www.tpl.ca/donmills",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-do",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Downsview Library",
+    "address": "2793 Keele Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.48202,
+      43.72885
+    ],
+    "website": "https://www.tpl.ca/downsview",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-du",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Dufferin/St. Clair Library",
+    "address": "1625 Dufferin Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.44241,
+      43.67701
+    ],
+    "website": "https://www.tpl.ca/dufferinstclair",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ea",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Eatonville Library",
+    "address": "430 Burnhamthorpe Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.5591,
+      43.64616
+    ],
+    "website": "https://www.tpl.ca/eatonville",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-es",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Eglinton Square Library",
+    "address": "Eglinton Square Shopping Centre, 1 Eglinton Square, Unit 126",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.30166,
+      43.72358
+    ],
+    "website": "https://www.tpl.ca/eglintonsquare",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-eb",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Elmbrook Park Library",
+    "address": "2 Elmbrook Crescent",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.58391,
+      43.66014
+    ],
+    "website": "https://www.tpl.ca/elmbrookpark",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-en",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Ethennonnhawahstihnen' (formely Bayview)  Library",
+    "address": "100 Ethennonnhawahstihnen' Lane",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.37572,
+      43.76874
+    ],
+    "website": "https://www.tpl.ca/ethennonnhawahstihnen",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-eg",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Evelyn Gregory Library",
+    "address": "120 Trowell Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.47233,
+      43.68631
+    ],
+    "website": "https://www.tpl.ca/evelyngregory",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-fv",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Fairview Library",
+    "address": "35 Fairview Mall Drive",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.34674,
+      43.77909
+    ],
+    "website": "https://www.tpl.ca/fairview",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-fp",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Flemingdon Park Library",
+    "address": "29 St. Dennis Drive",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.33169,
+      43.718
+    ],
+    "website": "https://www.tpl.ca/flemingdonpark",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-fh",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Forest Hill Library",
+    "address": "700 Eglinton Avenue West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.42073,
+      43.70233
+    ],
+    "website": "https://www.tpl.ca/foresthill",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-fo",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Fort York Library",
+    "address": "190 Fort York Boulevard",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.40039,
+      43.63923
+    ],
+    "website": "https://www.tpl.ca/fortyork",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ge",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Gerrard/Ashdale Library",
+    "address": "1432 Gerrard Street East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.32204,
+      43.67245
+    ],
+    "website": "https://www.tpl.ca/gerrardashdale",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ghp",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Goldhawk Park Library",
+    "address": "295 Alton Towers Circle",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.27799,
+      43.82404
+    ],
+    "website": "https://www.tpl.ca/goldhawkpark",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-gw",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Guildwood Library",
+    "address": "Guildwood Plaza, 123 Guildwood Parkway",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.19954,
+      43.74704
+    ],
+    "website": "https://www.tpl.ca/guildwood",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-hp",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "High Park Library",
+    "address": "228 Roncesvalles Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.44887,
+      43.64513
+    ],
+    "website": "https://www.tpl.ca/highpark",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-hc",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Highland Creek Library",
+    "address": "3550 Ellesmere Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.17516,
+      43.79003
+    ],
+    "website": "https://www.tpl.ca/highlandcreek",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-hil",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Hillcrest Library",
+    "address": "5801 Leslie Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.36904,
+      43.79707
+    ],
+    "website": "https://www.tpl.ca/hillcrest",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-hb",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Humber Bay Library",
+    "address": "200 Park Lawn Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.49124,
+      43.63032
+    ],
+    "website": "https://www.tpl.ca/humberbay",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-hs",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Humber Summit Library",
+    "address": "2990 Islington Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.57161,
+      43.75906
+    ],
+    "website": "https://www.tpl.ca/humbersummit",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-hw",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Humberwood Library",
+    "address": "850 Humberwood Boulevard",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.61946,
+      43.72873
+    ],
+    "website": "https://www.tpl.ca/humberwood",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-js",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Jane/Sheppard Library",
+    "address": "1906 Sheppard Avenue West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.5101,
+      43.73996
+    ],
+    "website": "https://www.tpl.ca/janesheppard",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-jo",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Jones Library",
+    "address": "118 Jones Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.33451,
+      43.66598
+    ],
+    "website": "https://www.tpl.ca/jones",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-jt",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Junction Triangle (formely Perth/Dupont) Library",
+    "address": "305 Campbell Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.44964,
+      43.66566
+    ],
+    "website": "https://www.tpl.ca/junctiontriangle/",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ke",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Kennedy/Eglinton Library",
+    "address": "Liberty Square Plaza, 2380 Eglinton Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.27044,
+      43.73221
+    ],
+    "website": "https://www.tpl.ca/kennedyeglinton",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-le",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Leaside Library",
+    "address": "165 McRae Drive",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.36761,
+      43.70641
+    ],
+    "website": "https://www.tpl.ca/leaside",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ls",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Lillian H. Smith Library",
+    "address": "239 College Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.39839,
+      43.65798
+    ],
+    "website": "https://www.tpl.ca/lillianhsmith",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-lo",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Locke Library",
+    "address": "3083 Yonge Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.40176,
+      43.72488
+    ],
+    "website": "https://www.tpl.ca/locke",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-lb",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Long Branch Library",
+    "address": "3500 Lake Shore Boulevard West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.53142,
+      43.59529
+    ],
+    "website": "https://www.tpl.ca/longbranch",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ma",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Main Street Library",
+    "address": "137 Main Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.29946,
+      43.68341
+    ],
+    "website": "https://www.tpl.ca/mainstreet",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-mal",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Malvern Library",
+    "address": "30 Sewells Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.21624,
+      43.80824
+    ],
+    "website": "https://www.tpl.ca/malvern",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-mas",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Maria A. Shchuka Library",
+    "address": "1745 Eglinton Avenue W",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.44727,
+      43.69614
+    ],
+    "website": "https://www.tpl.ca/mariaashchuka",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-mrv",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Maryvale Library",
+    "address": "Parkway Mall, 85 Ellesmere Road, Unit 22",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.31158,
+      43.75719
+    ],
+    "website": "https://www.tpl.ca/maryvale",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-mcg",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "McGregor Park Library",
+    "address": "2219 Lawrence Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.28086,
+      43.74794
+    ],
+    "website": "https://www.tpl.ca/mcgregorpark",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-mi",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Mimico Centennial Library",
+    "address": "47 Station Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.49369,
+      43.61486
+    ],
+    "website": "https://www.tpl.ca/mimico",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ms",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Morningside Library",
+    "address": "4279 Lawrence Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.1784,
+      43.76988
+    ],
+    "website": "https://www.tpl.ca/morningside",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-md",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Mount Dennis Library",
+    "address": "1123 Weston Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.48828,
+      43.68659
+    ],
+    "website": "https://www.tpl.ca/mountdennis",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-mp",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Mount Pleasant Library",
+    "address": "599 Mt. Pleasant Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.38819,
+      43.70396
+    ],
+    "website": "https://www.tpl.ca/mountpleasant",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-nt",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "New Toronto Library",
+    "address": "110 Eleventh Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.50986,
+      43.59905
+    ],
+    "website": "https://www.tpl.ca/newtoronto",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-cl",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "North York Central Library",
+    "address": "5120 Yonge Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.41451,
+      43.76817
+    ],
+    "website": "https://www.tpl.ca/northyorkcentral",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-nd",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Northern District Library",
+    "address": "40 Orchard View Boulevard",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.39979,
+      43.70824
+    ],
+    "website": "https://www.tpl.ca/northerndistrict",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ne",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Northern Elms Library",
+    "address": "123B Rexdale Boulevard, Unit 5",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.56541,
+      43.71089
+    ],
+    "website": "https://www.tpl.ca/northernelms",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ov",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Oakwood Village Library and Arts Centre",
+    "address": "341 Oakwood Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.43826,
+      43.68656
+    ],
+    "website": "https://www.tpl.ca/oakwood",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-pm",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Palmerston Library",
+    "address": "560 Palmerston Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.41414,
+      43.66511
+    ],
+    "website": "https://www.tpl.ca/palmerston",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-pa",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Pape/Danforth Library",
+    "address": "701 Pape Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.34459,
+      43.67862
+    ],
+    "website": "https://www.tpl.ca/papedanforth",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-pk",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Parkdale Library",
+    "address": "1303 Queen Street West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.43265,
+      43.64127
+    ],
+    "website": "https://www.tpl.ca/parkdale",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-pl",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Parliament Street Library",
+    "address": "269 Gerrard Street East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.36803,
+      43.66183
+    ],
+    "website": "https://www.tpl.ca/parliament",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-pv",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Pleasant View Library",
+    "address": "575 Van Horne Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.33545,
+      43.78761
+    ],
+    "website": "https://www.tpl.ca/pleasantview",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-pu",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Port Union Library",
+    "address": "5450 Lawrence Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.14024,
+      43.7795
+    ],
+    "website": "https://www.tpl.ca/portunion",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-qs",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Queen/Saulter Library",
+    "address": "765 Queen Street East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.3476,
+      43.65928
+    ],
+    "website": "https://www.tpl.ca/queensaulter",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-rx",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Rexdale Library",
+    "address": "2243 Kipling Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.57323,
+      43.72614
+    ],
+    "website": "https://www.tpl.ca/rexdale",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ri",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Richview Library",
+    "address": "1806 Islington Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.54113,
+      43.68344
+    ],
+    "website": "https://www.tpl.ca/richview",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-rd",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Riverdale Library",
+    "address": "370 Broadview Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.35309,
+      43.66571
+    ],
+    "website": "https://www.tpl.ca/riverdale",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-rn",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Runnymede Library",
+    "address": "2178 Bloor Street West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.47388,
+      43.65188
+    ],
+    "website": "https://www.tpl.ca/runnymede",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-sws",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "S. Walter Stewart Library",
+    "address": "170 Memorial Park Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.32972,
+      43.69217
+    ],
+    "website": "https://www.tpl.ca/swalterstewart",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-sa",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Sanderson Library",
+    "address": "327 Bathurst Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.40551,
+      43.65214
+    ],
+    "website": "https://www.tpl.ca/sanderson",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-sc",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Scarborough Civic Centre Library",
+    "address": "156 Borough Drive",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.25704,
+      43.77237
+    ],
+    "website": "https://www.tpl.ca/scarborough",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-sp",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Spadina Road Library",
+    "address": "10 Spadina Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.40462,
+      43.66767
+    ],
+    "website": "https://www.tpl.ca/spadina",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-si",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "St. Clair/Silverthorn Library",
+    "address": "1748 St. Clair Avenue West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.46061,
+      43.67429
+    ],
+    "website": "https://www.tpl.ca/stclairsilverthorn",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-sj",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "St. James Town Library",
+    "address": "495 Sherbourne Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.3744,
+      43.66749
+    ],
+    "website": "https://www.tpl.ca/stjamestown",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-sl",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "St. Lawrence Library",
+    "address": "171 Front Street East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.36832,
+      43.65012
+    ],
+    "website": "https://www.tpl.ca/stlawrence",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-st",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Steeles Library",
+    "address": "Bamburgh Gardens Shopping Plaza, C107-375 Bamburgh Circle",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.32243,
+      43.81555
+    ],
+    "website": "https://www.tpl.ca/steeles",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-sw",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Swansea Memorial Library",
+    "address": "95 Lavinia Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.47785,
+      43.64758
+    ],
+    "website": "https://www.tpl.ca/swansea",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ta",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Taylor Memorial Library",
+    "address": "1440 Kingston Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.2713,
+      43.68789
+    ],
+    "website": "https://www.tpl.ca/taylor",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-th",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Thorncliffe Library",
+    "address": "48 Thorncliffe Park Drive",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.34252,
+      43.70297
+    ],
+    "website": "https://www.tpl.ca/thorncliffe",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-tod",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Todmorden Room Library",
+    "address": "1081 1/2 Pape Ave (at Torrens)",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.34943,
+      43.69163
+    ],
+    "website": "https://www.tpl.ca/todmorden",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-trl",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Toronto Reference Library",
+    "address": "789 Yonge Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.38674,
+      43.67195
+    ],
+    "website": "https://www.tpl.ca/torontoreferencelibrary",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-vv",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Victoria Village Library",
+    "address": "184 Sloane Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.31292,
+      43.73605
+    ],
+    "website": "https://www.tpl.ca/victoriavillage",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-we",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Weston Library",
+    "address": "2 King Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.52071,
+      43.70171
+    ],
+    "website": "https://www.tpl.ca/weston",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-ws",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Woodside Square Library",
+    "address": "Woodside Square Mall, 1571 Sandhurst Circle",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.27031,
+      43.8088
+    ],
+    "website": "https://www.tpl.ca/woodside",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-wp",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Woodview Park Library",
+    "address": "16 Bradstock Road",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.53836,
+      43.73977
+    ],
+    "website": "https://www.tpl.ca/woodview",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-wy",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Wychwood Library",
+    "address": "1431 Bathurst Street",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.41755,
+      43.68222
+    ],
+    "website": "https://www.tpl.ca/wychwood",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-yw",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "York Woods Library",
+    "address": "1785 Finch Avenue West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.50731,
+      43.75892
+    ],
+    "website": "https://www.tpl.ca/yorkwoods",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  },
+  {
+    "id": "tpl-yo",
+    "kind": "library",
+    "city": "Toronto",
+    "area": "Toronto",
+    "system": "Toronto Public Library",
+    "name": "Yorkville Library",
+    "address": "22 Yorkville Avenue",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.38864,
+      43.67192
+    ],
+    "website": "https://www.tpl.ca/yorkville",
+    "source": "https://open.toronto.ca/dataset/library-branch-general-information/",
+    "reviewedOn": "2026-12-10",
+    "coordinatePrecision": "mapped"
+  }
+]

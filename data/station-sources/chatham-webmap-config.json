@@ -1,0 +1,387 @@
+{
+  "operationalLayers": [
+    {
+      "id": "Find_my_Fire_Station_1132",
+      "opacity": 1,
+      "title": "Fire Department",
+      "url": "https://services1.arcgis.com/BlSm9A1poQIGIz9S/arcgis/rest/services/Find_my_Fire_Station/FeatureServer/0",
+      "visibility": true,
+      "itemId": "bf10df2c354940a688cc236d7a9973c4",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "fieldConfigurations": [
+          {
+            "name": "ID",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriPMS",
+              "angle": 0,
+              "xoffset": 0,
+              "yoffset": 0,
+              "contentType": "image/png",
+              "imageData": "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",
+              "url": "https://static.arcgis.com/images/Symbols/Emergency-Management/Infrastructure-Fire-Station-Circle.png",
+              "height": 15,
+              "width": 15
+            }
+          }
+        }
+      },
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          },
+          {
+            "type": "attachments",
+            "displayType": "list"
+          }
+        ],
+        "showAttachments": true,
+        "fieldInfos": [
+          {
+            "fieldName": "FID",
+            "isEditable": true,
+            "label": "FID",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "ID",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "ID",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "NAME",
+            "isEditable": true,
+            "label": "NAME",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "STREET_NUM",
+            "isEditable": true,
+            "label": "STREET_NUM",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "STREET",
+            "isEditable": true,
+            "label": "STREET",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "SUF",
+            "isEditable": true,
+            "label": "SUF",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "DIRECTION",
+            "isEditable": true,
+            "label": "DIRECTION",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "COMMUNITY",
+            "isEditable": true,
+            "label": "COMMUNITY",
+            "tooltip": "",
+            "visible": false
+          },
+          {
+            "fieldName": "GLOBALID",
+            "isEditable": true,
+            "label": "GLOBALID",
+            "tooltip": "",
+            "visible": false
+          }
+        ],
+        "title": "Fire Station: {ID}"
+      }
+    },
+    {
+      "id": "Find_my_Fire_Station_8113",
+      "showLegend": false,
+      "opacity": 0.5,
+      "title": "Fire Service Area",
+      "url": "https://services1.arcgis.com/BlSm9A1poQIGIz9S/arcgis/rest/services/Find_my_Fire_Station/FeatureServer/1",
+      "visibility": true,
+      "itemId": "bf10df2c354940a688cc236d7a9973c4",
+      "layerType": "ArcGISFeatureLayer",
+      "layerDefinition": {
+        "minScale": 36666,
+        "maxScale": 0,
+        "fieldConfigurations": [
+          {
+            "name": "FACILITYID",
+            "fieldFormat": {
+              "type": "number",
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "FSA",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "SHAPE_AREA",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "SHAPE_LEN",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Area",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          },
+          {
+            "name": "Shape__Length",
+            "fieldFormat": {
+              "type": "number",
+              "minimumFractionDigits": 2,
+              "useGrouping": "always"
+            }
+          }
+        ],
+        "drawingInfo": {
+          "labelingInfo": [
+            {
+              "labelExpression": "[NAME]",
+              "labelExpressionInfo": {
+                "expression": "$feature[\"NAME\"]"
+              },
+              "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+              "maxScale": 0,
+              "minScale": 194712,
+              "repeatLabel": true,
+              "symbol": {
+                "type": "esriTS",
+                "color": [
+                  139,
+                  0,
+                  0,
+                  255
+                ],
+                "font": {
+                  "family": "Arial",
+                  "size": 9.75,
+                  "weight": "bold"
+                },
+                "horizontalAlignment": "center",
+                "kerning": true,
+                "haloColor": [
+                  255,
+                  255,
+                  255,
+                  255
+                ],
+                "haloSize": 0.75,
+                "rightToLeft": false,
+                "rotated": false,
+                "text": "",
+                "verticalAlignment": "baseline",
+                "xoffset": 0,
+                "yoffset": 0,
+                "angle": 0
+              },
+              "useCodedValues": true
+            }
+          ],
+          "renderer": {
+            "type": "simple",
+            "symbol": {
+              "type": "esriSFS",
+              "color": null,
+              "outline": {
+                "type": "esriSLS",
+                "color": [
+                  168,
+                  0,
+                  0,
+                  185
+                ],
+                "width": 1.5,
+                "style": "esriSLSSolid"
+              },
+              "style": "esriSFSSolid"
+            }
+          }
+        }
+      },
+      "showLabels": true,
+      "popupInfo": {
+        "popupElements": [
+          {
+            "type": "fields"
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "FID",
+            "isEditable": true,
+            "label": "FID",
+            "visible": false
+          },
+          {
+            "fieldName": "FACILITYID",
+            "format": {
+              "digitSeparator": true,
+              "places": 0
+            },
+            "isEditable": true,
+            "label": "FACILITYID",
+            "visible": false
+          },
+          {
+            "fieldName": "NAME",
+            "isEditable": true,
+            "label": "NAME",
+            "visible": false
+          },
+          {
+            "fieldName": "FSA",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "FSA",
+            "visible": false
+          },
+          {
+            "fieldName": "STN_TYPE",
+            "isEditable": true,
+            "label": "STN_TYPE",
+            "visible": false
+          },
+          {
+            "fieldName": "GLOBALID",
+            "isEditable": true,
+            "label": "GLOBALID",
+            "visible": false
+          },
+          {
+            "fieldName": "SHAPE_AREA",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "SHAPE_AREA",
+            "visible": false
+          },
+          {
+            "fieldName": "SHAPE_LEN",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "SHAPE_LEN",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape__Area",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape__Area",
+            "visible": false
+          },
+          {
+            "fieldName": "Shape__Length",
+            "format": {
+              "digitSeparator": true,
+              "places": 2
+            },
+            "isEditable": true,
+            "label": "Shape__Length",
+            "visible": false
+          }
+        ],
+        "title": "Fire Service Area: {NAME}"
+      }
+    }
+  ],
+  "baseMap": {
+    "baseMapLayers": [
+      {
+        "id": "World_Hillshade_3805",
+        "opacity": 1,
+        "title": "World Hillshade",
+        "url": "https://services.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer",
+        "visibility": true,
+        "layerType": "ArcGISTiledMapServiceLayer"
+      },
+      {
+        "id": "VectorTile_2333",
+        "opacity": 1,
+        "title": "World Topographic Map",
+        "visibility": true,
+        "layerType": "VectorTileLayer",
+        "styleUrl": "https://cdn.arcgis.com/sharing/rest/content/items/7dc6cea0b1764a1f9af2e679f642f0f5/resources/styles/root.json"
+      }
+    ],
+    "title": "Topographic"
+  },
+  "authoringApp": "ArcGISMapViewer",
+  "authoringAppVersion": "2026.1",
+  "initialState": {
+    "viewpoint": {
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3857,
+          "wkid": 102100
+        },
+        "xmin": -9250623.243484372,
+        "ymin": 5144409.550471408,
+        "xmax": -9030790.350136122,
+        "ymax": 5280314.586762505
+      }
+    }
+  },
+  "spatialReference": {
+    "latestWkid": 3857,
+    "wkid": 102100
+  },
+  "timeZone": "system",
+  "version": "2.36"
+}

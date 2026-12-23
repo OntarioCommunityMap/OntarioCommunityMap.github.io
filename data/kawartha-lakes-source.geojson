@@ -1,0 +1,367 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7396130979999,
+          44.3549960170001
+        ]
+      },
+      "properties": {
+        "number": "1",
+        "address": "9 Cambridge Street North",
+        "locality": "Lindsay",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "9 Cambridge St N, Lindsay, Kawartha Lakes, Ontario, K9V 4C4"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.55793871931687,
+          44.29868686288544
+        ]
+      },
+      "properties": {
+        "number": "2",
+        "address": "14 Mary Street",
+        "locality": "Omemee",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://geolocator.api.geo.ca/",
+        "coordinatePrecision": "address",
+        "geocodeName": "14 Mary Street East, City Of Kawartha Lakes, Ontario"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5421966479999,
+          44.545097078
+        ]
+      },
+      "properties": {
+        "number": "3",
+        "address": "1 Duke Street",
+        "locality": "Bobcaygeon",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "1 Duke St, Bobcaygeon, Kawartha Lakes, Ontario, K0M"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.6966962,
+          44.3354934
+        ]
+      },
+      "properties": {
+        "number": "4",
+        "address": "2571 Highway 7",
+        "locality": "Lindsay",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)",
+        "coordinatePrecision": "address",
+        "geocodeName": "2571, Highway 7, Reaboro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.6384670799999,
+          44.4554657420001
+        ]
+      },
+      "properties": {
+        "number": "5",
+        "address": "48 Community Centre Road",
+        "locality": "Dunsford",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "48 Community Centre Rd, Dunsford, Kawartha Lakes, Ontario, K0M 1L0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.556157043,
+          44.393862567
+        ]
+      },
+      "properties": {
+        "number": "6",
+        "address": "599 Centre Line Road",
+        "locality": "Emily",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "599 Centreline Rd, Lindsay, Kawartha Lakes, Ontario, K9V 4R5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5719008189999,
+          44.188979659
+        ]
+      },
+      "properties": {
+        "number": "7",
+        "address": "88 Ski Hill Road",
+        "locality": "Bethany",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "88 Ski Hill Rd, Bethany, Kawartha Lakes, Ontario, L0A 1A0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.630990748,
+          44.1039515510001
+        ]
+      },
+      "properties": {
+        "number": "8",
+        "address": "287 John Street",
+        "locality": "Pontypool",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "287 John St, Pontypool, Kawartha Lakes, Ontario, L0A"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7242458009999,
+          44.21240966
+        ]
+      },
+      "properties": {
+        "number": "9",
+        "address": "669 Janetville Road",
+        "locality": "Janetville",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "669 Janetville Rd, Janetville, Kawartha Lakes, Ontario, L0B 1K0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7755109949999,
+          44.440355434
+        ]
+      },
+      "properties": {
+        "number": "12",
+        "address": "16 Cameron Road",
+        "locality": "Cameron",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "16 Cameron Rd, Cameron, Kawartha Lakes, Ontario, K0M 1G0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.989537883,
+          44.3994658560001
+        ]
+      },
+      "properties": {
+        "number": "14",
+        "address": "114 Argyle Street",
+        "locality": "Woodville",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "approximate",
+        "geocodeName": "115 Argyle St, Woodville, Kawartha Lakes, Ontario, K0M",
+        "coordinateNote": "Published address is 114 Argyle Street; the municipal GIS address point uses 115 Argyle Street. Pin is approximate. Directions use the published address."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.977743051,
+          44.5625629530001
+        ]
+      },
+      "properties": {
+        "number": "15",
+        "address": "16 Monroe Street",
+        "locality": "Kirkfield",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "16 Munroe St, Kirkfield, Kawartha Lakes, Ontario, K0M 2B0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1047796729999,
+          44.6404223980001
+        ]
+      },
+      "properties": {
+        "number": "16",
+        "address": "12 Lake Dalrymple Road",
+        "locality": "Sebright",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "12 Lake Dalrymple Rd, Sebright, Kawartha Lakes, Ontario, L0K 1W0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.810676229,
+          44.7272758880001
+        ]
+      },
+      "properties": {
+        "number": "17",
+        "address": "7481 Highway 35",
+        "locality": "Norland",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "7481 HWY-35, Norland, Kawartha Lakes, Ontario, K0M 2L0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.650164274,
+          44.7775418900001
+        ]
+      },
+      "properties": {
+        "number": "18",
+        "address": "24 Majestic Street",
+        "locality": "Kinmount",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "24 Majestic St, Kinmount, Kawartha Lakes, Ontario, K0M"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.803751505,
+          44.6576458380001
+        ]
+      },
+      "properties": {
+        "number": "19",
+        "address": "47 Grandy Road",
+        "locality": "Coboconk",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "47 Grandy Rd, Coboconk, Kawartha Lakes, Ontario, K0M"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.697636611,
+          44.6736439150001
+        ]
+      },
+      "properties": {
+        "number": "20",
+        "address": "186 Burnt River Road",
+        "locality": "Burnt River",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+        "coordinatePrecision": "address",
+        "geocodeName": "186 Burnt River Rd, Burnt River, Kawartha Lakes, Ontario, K0M 1C0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.8643916,
+          44.2969263
+        ]
+      },
+      "properties": {
+        "number": "21",
+        "address": "552 Eldon Road",
+        "locality": "Little Britain",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)",
+        "coordinatePrecision": "address",
+        "geocodeName": "552, Eldon Road, Little Britain"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7391747,
+          44.5387763
+        ]
+      },
+      "properties": {
+        "number": "22",
+        "address": "9 John Street",
+        "locality": "Fenelon Falls",
+        "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+        "coordinateSource": "https://geolocator.api.geo.ca/ (OpenStreetMap source)",
+        "coordinatePrecision": "address",
+        "geocodeName": "Kawartha Lakes Fire Station 22 (Fenelon Falls), 9, John Street"
+      }
+    }
+  ]
+}

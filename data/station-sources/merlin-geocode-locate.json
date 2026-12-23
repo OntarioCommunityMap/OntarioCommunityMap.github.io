@@ -1,0 +1,163 @@
+[
+  {
+    "key": "locate",
+    "name": "22 Erie Street South, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Street",
+    "lat": 42.09462637500001,
+    "lng": -82.46294666666667,
+    "bbox": null,
+    "tag": [
+      "INTERPOLATED_POSITION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Chatham-Kent, Kent, Ontario (City)",
+    "province": "Ontario",
+    "category": "City",
+    "lat": 42.311444050000006,
+    "lng": -82.120952,
+    "bbox": [
+      -82.8692428,
+      41.6333729,
+      -81.3726612,
+      42.9895152
+    ],
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Erie Street South & Route 1, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 42.06353039999999,
+    "lng": -82.46312619999998,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Erie Street, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Street",
+    "lat": 42.39015239999998,
+    "lng": -81.83799859999999,
+    "bbox": null,
+    "tag": [
+      "INTERPOLATED_CENTROID"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Route 22, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Street",
+    "lat": 42.63065069999999,
+    "lng": -81.86644480000001,
+    "bbox": null,
+    "tag": [
+      "INTERPOLATED_CENTROID"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "22 Erie Street North, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Street",
+    "lat": 42.24250276764704,
+    "lng": -82.23313612941176,
+    "bbox": null,
+    "tag": [
+      "INTERPOLATED_POSITION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Erie Shore Drive, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Street",
+    "lat": 42.26468569999997,
+    "lng": -81.96818990000003,
+    "bbox": null,
+    "tag": [
+      "INTERPOLATED_CENTROID"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Erie Street South & James Lane & Route 17, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 42.43743169999999,
+    "lng": -81.88481359999997,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Erie Street South & Robinson Street & Route 1, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 42.091567399999974,
+    "lng": -82.46315750000002,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Chestnut Street & Erie Street South & Route 17, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 42.43542439999999,
+    "lng": -81.88229919999998,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Chestnut Street & Erie Street South & Route 1, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 42.09406130000002,
+    "lng": -82.46298469999999,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Erie Street South & Myrtle Street & Route 17, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 42.43456359999999,
+    "lng": -81.88121430000001,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  },
+  {
+    "key": "locate",
+    "name": "Coulson Street & Erie Street South & Route 1, Municipality Of Chatham-Kent, Ontario",
+    "province": "Ontario",
+    "category": "Intersection",
+    "lat": 42.08867559999999,
+    "lng": -82.46334150000001,
+    "bbox": null,
+    "tag": [
+      "LOCATION"
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "id": "a01339e2917345b5a0e69a0741df4aaf",
+    "owner": "WoolwichGIS",
+    "ownerId": "4be2971899e0b8e93b8b9b400006af1f",
+    "orgId": "ExP11I9o3OS7Krz9",
+    "created": 1494249114000,
+    "modified": 1629830510000,
+    "guid": null,
+    "name": "Community_info",
+    "title": "Community_info",
+    "type": "Feature Service",
+    "typeKeywords": [
+      "ArcGIS Server",
+      "Data",
+      "Feature Access",
+      "Feature Service",
+      "Multilayer",
+      "Service",
+      "Hosted Service"
+    ],
+    "description": null,
+    "tags": [
+      "Fire halls",
+      " parks",
+      " trails",
+      " churches",
+      " schools",
+      " library",
+      " tourist information",
+      " cemetery"
+    ],
+    "snippet": "Community Sites",
+    "thumbnail": "thumbnail/thumbnail.png",
+    "documentation": null,
+    "extent": [
+      [
+        -80.81287940700354,
+        43.262675547851686
+      ],
+      [
+        -80.27550858370057,
+        43.66814844645711
+      ]
+    ],
+    "categories": [],
+    "spatialReference": "NAD_1983_UTM_Zone_17N",
+    "accessInformation": null,
+    "classification": null,
+    "licenseInfo": null,
+    "culture": "en-us",
+    "properties": null,
+    "advancedSettings": null,
+    "url": "https://services.arcgis.com/ExP11I9o3OS7Krz9/arcgis/rest/services/Community_info/FeatureServer",
+    "proxyFilter": null,
+    "access": "public",
+    "size": 933888,
+    "subInfo": 0,
+    "appCategories": [],
+    "industries": [],
+    "languages": [],
+    "largeThumbnail": null,
+    "banner": null,
+    "screenshots": [],
+    "listed": false,
+    "commentsEnabled": true,
+    "numComments": 0,
+    "numRatings": 0,
+    "avgRating": 0,
+    "numViews": 193857,
+    "scoreCompleteness": 53,
+    "groupDesignations": null,
+    "apiToken1ExpirationDate": -1,
+    "apiToken2ExpirationDate": -1,
+    "lastViewed": 1798005600000
+  },
+  "layers": [
+    {
+      "id": 4,
+      "name": "Community_FireHalls",
+      "url": "https://services.arcgis.com/ExP11I9o3OS7Krz9/arcgis/rest/services/Community_info/FeatureServer/4",
+      "file": "woolwich-community-4.geojson",
+      "count": 7
+    }
+  ]
+}

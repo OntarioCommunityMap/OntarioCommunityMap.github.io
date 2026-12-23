@@ -1,0 +1,5061 @@
+[
+  {
+    "city": "Essex",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "operator": "Essex Fire and Rescue Services",
+    "source": "https://www.essex.ca/live/fire-and-rescue-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Essex",
+        "address": "55 Alice Street North",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 4,
+          "expectedProperties": {
+            "Name": "Essex - Station #1",
+            "Address": "55 Alice St N."
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Gesto",
+        "address": "3575 North Malden Road"
+      },
+      {
+        "number": "3",
+        "locality": "Harrow",
+        "address": "25 Centre Street East",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "Name": "Essex - Station #3",
+            "Address": "25 Centre St E"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Lakeshore",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "operator": "Lakeshore Fire Department",
+    "source": "https://www.lakeshore.ca/living-here/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Emeryville",
+        "address": "1031 County Road 22",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 9,
+          "expectedProperties": {
+            "Name": "Lakeshore - Station #1",
+            "Address": "1031 County Rd 22"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Maidstone",
+        "address": "1465 Lakeshore Road 203",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 10,
+          "expectedProperties": {
+            "Name": "Lakeshore - Station #2",
+            "Address": "1465 Lakeshore Road 203"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Belle River",
+        "address": "592 St. Charles Street",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 12,
+          "expectedProperties": {
+            "Name": "Lakeshore - Station #3",
+            "Address": "592 St Charles St"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Ruscom",
+        "address": "2095 County Road 31",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 11,
+          "expectedProperties": {
+            "Name": "Lakeshore - Station #4",
+            "Address": "2095 County Road 31"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Comber",
+        "address": "6400 Main Street",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 13,
+          "expectedProperties": {
+            "Name": "Lakeshore - Station #5",
+            "Address": "6400 Main St"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Kingsville",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "operator": "Kingsville Fire Department",
+    "source": "https://www.kingsville.ca/resident-services/emergency-services/fire/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "stations": [
+      {
+        "number": "south",
+        "locality": "Kingsville",
+        "address": "1720 Division Road North",
+        "name": "South Station",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 7,
+          "expectedProperties": {
+            "Name": "Kingsville - South Station",
+            "Address": "1720 Division Rd N"
+          }
+        }
+      },
+      {
+        "number": "north",
+        "locality": "Cottam",
+        "address": "120 Fox Street",
+        "name": "North Station — Cottam",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 8,
+          "expectedProperties": {
+            "Name": "Kingsville - North Station",
+            "Address": "120 Fox St"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Leamington",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "operator": "Leamington Fire Services",
+    "source": "https://www.leamington.ca/our-community/emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Leamington",
+        "address": "5 Clark Street West",
+        "name": "Leamington Fire Station",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 15,
+          "expectedProperties": {
+            "Name": "Leamington",
+            "Address": "5 Clark St W"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Tecumseh",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "operator": "Tecumseh Fire Rescue Service",
+    "source": "https://www.tecumseh.ca/live-work-and-explore/community-safety-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Tecumseh",
+        "address": "985 Lesperance Road",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 16,
+          "expectedProperties": {
+            "Name": "Tecumseh - Station #1",
+            "Address": "985 Lesperance Rd"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Oldcastle",
+        "address": "5520 Walker Road",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 17,
+          "expectedProperties": {
+            "Name": "Tecumseh - Station #2",
+            "Address": "5520 Walker Rd"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Windsor",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "operator": "Windsor Fire & Rescue Services",
+    "source": "https://www.windsorfire.com/divisions/fire-rescue/fire-stations/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Windsor",
+        "address": "815 Goyeau Street",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 18,
+          "expectedProperties": {
+            "Name": "Windsor Fire - Station #1",
+            "Address": "815 Goyeau St"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Windsor",
+        "address": "3121 Milloy Street",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 19,
+          "expectedProperties": {
+            "Name": "Windsor Fire - Station #2",
+            "Address": "3121 Milloy St"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Windsor",
+        "address": "2750 Ouellette Avenue",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 20,
+          "expectedProperties": {
+            "Name": "Windsor Fire - Station #3",
+            "Address": "2750 Ouellette Ave"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Windsor",
+        "address": "2600 College Avenue",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 21,
+          "expectedProperties": {
+            "Name": "Windsor Fire - Station #4",
+            "Address": "2600 College Ave"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Windsor",
+        "address": "2650 Northwood Street",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 23,
+          "expectedProperties": {
+            "Name": "Windsor Fire - Station #5",
+            "Address": "2650 Northwood St"
+          }
+        }
+      },
+      {
+        "number": "6",
+        "locality": "Windsor",
+        "address": "1587 Provincial Road",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 25,
+          "expectedProperties": {
+            "Name": "Windsor Fire - Station #6",
+            "Address": "1587 Provincial Rd"
+          }
+        }
+      },
+      {
+        "number": "7",
+        "locality": "Windsor",
+        "address": "1380 Matthew Brady Boulevard",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 24,
+          "expectedProperties": {
+            "Name": "Windsor Fire - Station #7",
+            "Address": "1380 Matthew Brady Blvd"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "LaSalle",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "operator": "LaSalle Fire Service",
+    "source": "https://www.lasalle.ca/town-hall/plans-reports-and-studies/completed-projects/three-fire-station-model/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "LaSalle",
+        "address": "1900 Normandy Street",
+        "point": {
+          "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+          "id": 14,
+          "expectedProperties": {
+            "Name": "LaSalle Fire Services",
+            "Address": "1900 Normandy St"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "LaSalle",
+        "address": "2190 Front Road"
+      }
+    ]
+  },
+  {
+    "city": "West Elgin",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "operator": "West Elgin Fire Department",
+    "source": "https://www.westelgin.net/living-here/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Rodney",
+        "address": "22413 Hoskins Line",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 5,
+          "expectedProperties": {
+            "ADDRESS": "22413 Hoskins Line",
+            "DEPT_NAME": "Rodney Fire Department"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "West Lorne",
+        "address": "158 Main Street",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "ADDRESS": "158 Main Street",
+            "DEPT_NAME": "West Lorne Fire Department"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Malahide",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "operator": "Malahide Fire Services",
+    "source": "https://www.malahide.ca/landing-page/emergency-services/fire-services",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "3",
+        "locality": "Springfield",
+        "address": "51221 Ron McNeil Line",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 2,
+          "expectedProperties": {
+            "ADDRESS": "51221 Ron McNeil Line",
+            "DEPT_NAME": "Springfield Fire Department"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Lyons",
+        "address": "49431 Lyons Line",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 3,
+          "expectedProperties": {
+            "ADDRESS": "49431 Lyons Line",
+            "DEPT_NAME": "Lyons Fire Department"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Malahide",
+        "address": "7355 Imperial Road",
+        "name": "Station 5 — South",
+        "point": {
+          "file": "malahide-south-doors-open.geojson",
+          "id": 81895,
+          "expectedProperties": {
+            "Name": "Malahide South Fire Station",
+            "Address": "7355 Imperial Road"
+          }
+        },
+        "coordinateSource": "https://www.doorsopenontario.on.ca/aylmer-and-malahide/malahide-south-fire-station"
+      }
+    ]
+  },
+  {
+    "city": "Aylmer",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "operator": "Aylmer Fire Department",
+    "source": "https://aylmer.ca/home-property/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Aylmer",
+        "address": "323 John Street South",
+        "name": "Aylmer Fire Station",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 11,
+          "expectedProperties": {
+            "ADDRESS": "323 John Street South",
+            "DEPT_NAME": "Aylmer Fire Department"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Bayham",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "operator": "Bayham Fire & Emergency Services",
+    "source": "https://www.bayham.on.ca/municipal-office/fire-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Port Burwell",
+        "address": "24 Pitt Street",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 12,
+          "expectedProperties": {
+            "ADDRESS": "24 Pitt Street",
+            "DEPT_NAME": "Port Burwell Fire Department"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Straffordville",
+        "address": "55764 Third Street",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 13,
+          "expectedProperties": {
+            "ADDRESS": "55764 Third Street",
+            "DEPT_NAME": "Straffordville Fire Department"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Dutton/Dunwich",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "operator": "Dutton Dunwich Fire Department",
+    "source": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Dutton",
+        "address": "227 John Street",
+        "name": "Dutton Dunwich Fire Station",
+        "point": {
+          "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+          "id": 7,
+          "expectedProperties": {
+            "ADDRESS": "227 John Street",
+            "DEPT_NAME": "Dutton-Dunwiche Fire Department"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "St. Thomas",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "operator": "St. Thomas Fire Department",
+    "source": "https://www.stthomas.ca/living-in-st-thomas/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "St. Thomas",
+        "address": "305 Wellington Street",
+        "name": "Station 1 — Central"
+      },
+      {
+        "number": "2",
+        "locality": "St. Thomas",
+        "address": "235 Burwell Road",
+        "name": "Station 2 — Captain Dennis Redman Memorial"
+      }
+    ]
+  },
+  {
+    "city": "Loyalist",
+    "area": "Lennox and Addington",
+    "areaLabel": "Lennox and Addington County",
+    "operator": "Loyalist Township Emergency Services",
+    "source": "https://www.loyalist.ca/emergencyservices",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer/65",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Odessa",
+        "address": "51 Main Street",
+        "point": {
+          "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+          "id": 96061,
+          "expectedProperties": {
+            "POI_NAME": "LOY STATION 1 ODESSA",
+            "ADDRESS": "51 Main St Oddessa"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Stella",
+        "address": "955 Stella Forty-Foot Road",
+        "name": "Station 2 — Amherst Island",
+        "point": {
+          "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+          "id": 96367,
+          "expectedProperties": {
+            "POI_NAME": "LOY STATION 2 AMHERST ISLAND",
+            "ADDRESS": "955 Stella 40 Foot Rd"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Bath",
+        "address": "241 Church Street",
+        "point": {
+          "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+          "id": 96366,
+          "expectedProperties": {
+            "POI_NAME": "LOY STATION 3 BATH",
+            "ADDRESS": "241 Church Street, Bath"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Amherstview",
+        "address": "363 Amherst Drive",
+        "point": {
+          "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+          "id": 96060,
+          "expectedProperties": {
+            "POI_NAME": "LOY STATION 4 AMHERSTVIEW",
+            "ADDRESS": "363 Amherst Dr"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Greater Napanee",
+    "area": "Lennox and Addington",
+    "areaLabel": "Lennox and Addington County",
+    "operator": "Greater Napanee Fire Services",
+    "source": "https://www.greaternapanee.com/live/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer/65",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Napanee",
+        "address": "66 Advance Avenue",
+        "point": {
+          "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+          "id": 96368,
+          "expectedProperties": {
+            "POI_NAME": "NAP STATION 1 HQ NAPANEE",
+            "ADDRESS": "66 Advance Ave "
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Roblin",
+        "address": "3266 Highway 41",
+        "point": {
+          "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+          "id": 96369,
+          "expectedProperties": {
+            "POI_NAME": "NAP STATION 2 ROBLIN",
+            "ADDRESS": "3266 County Rd 41"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Dorland",
+        "address": "2956 South Shore Road",
+        "point": {
+          "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+          "id": 96370,
+          "expectedProperties": {
+            "POI_NAME": "NAP STATION 3 DORLAND",
+            "ADDRESS": "2956 South Shore Rd"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Wellesley",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "operator": "Wellesley Fire Department",
+    "source": "https://www.wellesley.ca/home-property-and-roads/emergency-services-and-preparedness/fire/who-we-are/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Linwood",
+        "address": "32 Adelaide Street"
+      },
+      {
+        "number": "2",
+        "locality": "St. Clements",
+        "address": "2671 Herrgott Road"
+      },
+      {
+        "number": "3",
+        "locality": "Wellesley",
+        "address": "1379 Queens Bush Road"
+      }
+    ]
+  },
+  {
+    "city": "North Dumfries",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "operator": "North Dumfries Fire Department",
+    "source": "https://www.northdumfries.ca/township-services/departments/fire-services-emergency-management/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "ayr",
+        "locality": "Ayr",
+        "address": "501 Scott Street",
+        "name": "Ayr Fire Station",
+        "geocodeQuery": "501 Scott Street, North Dumfries, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Wilmot",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "operator": "Wilmot Fire Department",
+    "source": "https://www.wilmot.ca/living-here/fire-department/about-the-fire-department/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Baden",
+        "address": "99 Foundry Street"
+      },
+      {
+        "number": "2",
+        "locality": "New Dundee",
+        "address": "55 Front Street"
+      },
+      {
+        "number": "3",
+        "locality": "New Hamburg",
+        "address": "121 Huron Street"
+      }
+    ]
+  },
+  {
+    "city": "Woolwich",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "operator": "Woolwich Fire Department",
+    "source": "https://www.woolwich.ca/learn-about/fire-services-and-emergency-management/fire-services/fire-stations/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services.arcgis.com/ExP11I9o3OS7Krz9/arcgis/rest/services/Community_info/FeatureServer/4",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Elmira",
+        "address": "44 Howard Avenue",
+        "point": {
+          "file": "woolwich-community-4.geojson",
+          "id": 1,
+          "expectedProperties": {
+            "FACILITY": "Elmira Fire Station"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "St. Jacobs",
+        "address": "3 Water Street",
+        "point": {
+          "file": "woolwich-community-4.geojson",
+          "id": 2,
+          "expectedProperties": {
+            "FACILITY": "St Jacobs Fire Station"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Maryhill",
+        "address": "17 St. Charles Street East",
+        "point": {
+          "file": "woolwich-community-4.geojson",
+          "id": 4,
+          "expectedProperties": {
+            "FACILITY": "Maryhill Fire Station"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Conestogo",
+        "address": "1869 Sawmill Road",
+        "point": {
+          "file": "woolwich-community-4.geojson",
+          "id": 5,
+          "expectedProperties": {
+            "FACILITY": "Conestogo Fire Station"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Floradale",
+        "address": "50 Florapine Road",
+        "point": {
+          "file": "woolwich-community-4.geojson",
+          "id": 3,
+          "expectedProperties": {
+            "FACILITY": "Floradale Fire Station"
+          }
+        }
+      },
+      {
+        "number": "6",
+        "locality": "Breslau",
+        "address": "51 Beacon Point Court",
+        "point": {
+          "file": "woolwich-community-4.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "FACILITY": "Breslau Fire Station"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Greater Sudbury",
+    "area": "Sudbury",
+    "areaLabel": "Sudbury District and Greater Sudbury",
+    "operator": "Greater Sudbury Fire Services",
+    "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/about-us/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services.arcgis.com/q3mIlR87lZlZsds3/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Sudbury",
+        "address": "193 Van Horne Street",
+        "name": "Station 1 — Van Horne (Main Station)",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 1,
+          "expectedProperties": {
+            "AMENITYNAME": "Van Horne (Main Station)",
+            "FULLADDRESSTEXT": "193 Van Horne Street",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-1-van-horne-main-station/"
+      },
+      {
+        "number": "3",
+        "locality": "Sudbury",
+        "address": "1190 Leon Avenue",
+        "name": "Station 3 — New Sudbury",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 2,
+          "expectedProperties": {
+            "AMENITYNAME": "New Sudbury Station",
+            "FULLADDRESSTEXT": "1190 Leon Avenue",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-3-new-sudbury/"
+      },
+      {
+        "number": "4",
+        "locality": "Sudbury",
+        "address": "2069 Long Lake Road",
+        "name": "Station 4 — Long Lake Road",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 3,
+          "expectedProperties": {
+            "AMENITYNAME": "Long Lake Road Station",
+            "FULLADDRESSTEXT": "2069 Long Lake Road",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-4-long-lake/"
+      },
+      {
+        "number": "23",
+        "locality": "Coniston",
+        "address": "7 Second Avenue",
+        "name": "Station 23 — Coniston",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "AMENITYNAME": "Coniston Station",
+            "FULLADDRESSTEXT": "7 Second Avenue",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-23-coniston/"
+      },
+      {
+        "number": "20",
+        "locality": "Garson",
+        "address": "206 Church Street",
+        "name": "Station 20 — Garson",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 7,
+          "expectedProperties": {
+            "AMENITYNAME": "Garson Station",
+            "FULLADDRESSTEXT": "206 Church Street",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-20-garson"
+      },
+      {
+        "number": "17",
+        "locality": "Hanmer",
+        "address": "4680 Lafontaine Street",
+        "name": "Station 17 — Hanmer",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 8,
+          "expectedProperties": {
+            "AMENITYNAME": "Hanmer Station",
+            "FULLADDRESSTEXT": "4680 Lafontaine Street",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-4/station-17-hanmer/"
+      },
+      {
+        "number": "16",
+        "locality": "Val Therese",
+        "address": "4200 Municipal Road 80",
+        "name": "Station 16 — Val Therese",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 9,
+          "expectedProperties": {
+            "AMENITYNAME": "Val Therese Station",
+            "FULLADDRESSTEXT": "4200 Municipal Road 80",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-4/station-16-val-therese/"
+      },
+      {
+        "number": "2",
+        "locality": "Sudbury",
+        "address": "144 Second Avenue South",
+        "name": "Station 2 — Minnow Lake",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 11,
+          "expectedProperties": {
+            "AMENITYNAME": "Minnow Lake Station",
+            "FULLADDRESSTEXT": "144 Second Avenue South",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-1/station-2-minnow-lake"
+      },
+      {
+        "number": "7",
+        "locality": "Lively",
+        "address": "229 Ninth Avenue",
+        "name": "Station 7 — Lively",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 12,
+          "expectedProperties": {
+            "AMENITYNAME": "Lively Station",
+            "FULLADDRESSTEXT": "229 Ninth Avenue",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-2/station-7-lively"
+      },
+      {
+        "number": "24",
+        "locality": "Wahnapitae",
+        "address": "162 Hill Street",
+        "name": "Station 24 — Wahnapitae",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 13,
+          "expectedProperties": {
+            "AMENITYNAME": "Wahnapitae Station",
+            "FULLADDRESSTEXT": "162 Hill Street",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-24-wahnapitae/"
+      },
+      {
+        "number": "11",
+        "locality": "Chelmsford",
+        "address": "3400 Highway 144",
+        "name": "Station 11 — Chelmsford",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 15,
+          "expectedProperties": {
+            "AMENITYNAME": "Chelmsford Station",
+            "FULLADDRESSTEXT": "3400 Highway 144",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-11-chelmsford/"
+      },
+      {
+        "number": "14",
+        "locality": "Levack",
+        "address": "50 Nickel Street",
+        "name": "Station 14 — Levack",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 17,
+          "expectedProperties": {
+            "AMENITYNAME": "Levack Station",
+            "FULLADDRESSTEXT": "50 Nickel Street",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-14-levack/"
+      },
+      {
+        "number": "22",
+        "locality": "Skead",
+        "address": "20 Maclennan Drive",
+        "name": "Station 22 — Skead",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 18,
+          "expectedProperties": {
+            "AMENITYNAME": "Skead Station",
+            "FULLADDRESSTEXT": "20 Maclennan Drive",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-5/station-22-skead/"
+      },
+      {
+        "number": "18",
+        "locality": "Capreol",
+        "address": "65 Railway Avenue",
+        "name": "Station 18 — Capreol (Railway Avenue)",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 20,
+          "expectedProperties": {
+            "AMENITYNAME": "Capreol Station (Railway Avenue)",
+            "FULLADDRESSTEXT": "65 Railway Avenue",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-4/station-18-capreol/"
+      },
+      {
+        "number": "8",
+        "locality": "Whitefish",
+        "address": "4895 Regional Road 55",
+        "name": "Station 8 — Whitefish",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 24,
+          "expectedProperties": {
+            "AMENITYNAME": "Whitefish Station",
+            "FULLADDRESSTEXT": "4895 Regional Road 55",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-2/station-8-whitefish/"
+      },
+      {
+        "number": "12",
+        "locality": "Dowling",
+        "address": "65 Main Street",
+        "name": "Station 12 — Dowling",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 25,
+          "expectedProperties": {
+            "AMENITYNAME": "Dowling Station",
+            "FULLADDRESSTEXT": "65 Main Street",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-12-dowling/"
+      },
+      {
+        "number": "6",
+        "locality": "Lively",
+        "address": "25 Black Lake Road",
+        "name": "Station 6 — Waters (Black Lake Road)",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 26,
+          "expectedProperties": {
+            "AMENITYNAME": "Waters (Black Lake Road) Station",
+            "FULLADDRESSTEXT": "25 Black Lake Road",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-2/station-6-waters"
+      },
+      {
+        "number": "10",
+        "locality": "Azilda",
+        "address": "239 Montee Principale",
+        "name": "Station 10 — Azilda",
+        "point": {
+          "file": "sudbury-stations-0.geojson",
+          "id": 30,
+          "expectedProperties": {
+            "AMENITYNAME": "Azilda Station",
+            "FULLADDRESSTEXT": "239 Montee Principale",
+            "LifeCycleStatus": "Active"
+          }
+        },
+        "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/fire-stations/district-3/station-10-azilda/"
+      }
+    ]
+  },
+  {
+    "city": "North Bay",
+    "area": "Nipissing",
+    "areaLabel": "Nipissing District",
+    "operator": "North Bay Fire and Emergency Services",
+    "source": "https://northbay.ca/city-government/departments/north-bay-fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "North Bay",
+        "address": "119 Princess Street West"
+      },
+      {
+        "number": "2",
+        "locality": "North Bay",
+        "address": "900 McKeown Avenue"
+      },
+      {
+        "number": "3",
+        "locality": "North Bay",
+        "address": "128 Marshall Avenue East"
+      }
+    ]
+  },
+  {
+    "city": "Sault Ste. Marie",
+    "area": "Algoma",
+    "areaLabel": "Algoma District",
+    "operator": "Sault Ste. Marie Fire Services",
+    "source": "https://saultstemarie.ca/wp-content/uploads/2025/05/Budget-2025-Preliminary.pdf",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Sault Ste. Marie",
+        "address": "72 Tancred Street"
+      },
+      {
+        "number": "2",
+        "locality": "Sault Ste. Marie",
+        "address": "363 Second Line West"
+      },
+      {
+        "number": "3",
+        "locality": "Sault Ste. Marie",
+        "address": "100 Bennett Boulevard"
+      },
+      {
+        "number": "4",
+        "locality": "Sault Ste. Marie",
+        "address": "65 Old Garden River Road",
+        "name": "Station 4 — Regional Emergency Services Complex"
+      }
+    ]
+  },
+  {
+    "city": "King",
+    "area": "York",
+    "areaLabel": "York Region",
+    "operator": "King Fire & Emergency Services",
+    "source": "https://www.king.ca/firefighterrecruitment",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "3-4",
+        "locality": "King City",
+        "address": "2045 King Road"
+      },
+      {
+        "number": "3-6",
+        "locality": "Schomberg",
+        "address": "91 Proctor Road",
+        "geocodeQuery": "91 Proctor Road, King, Ontario"
+      },
+      {
+        "number": "3-8",
+        "locality": "Nobleton",
+        "address": "5926 King Road"
+      }
+    ]
+  },
+  {
+    "city": "Georgina",
+    "area": "York",
+    "areaLabel": "York Region",
+    "operator": "Georgina Fire and Rescue Services",
+    "source": "https://www.georgina.ca/living-here/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1-4",
+        "locality": "Keswick",
+        "address": "165 The Queensway South"
+      },
+      {
+        "number": "1-6",
+        "locality": "Sutton",
+        "address": "37 Snooks Road"
+      },
+      {
+        "number": "1-8",
+        "locality": "Pefferlaw",
+        "address": "270 Pefferlaw Road"
+      }
+    ]
+  },
+  {
+    "city": "East Gwillimbury",
+    "area": "York",
+    "areaLabel": "York Region",
+    "operator": "East Gwillimbury Fire and Emergency Services",
+    "source": "https://www.eastgwillimbury.ca/ECSS",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "2-4",
+        "locality": "Holland Landing",
+        "address": "19314 Yonge Street",
+        "geocodeQuery": "19314 Yonge Street, East Gwillimbury, Ontario"
+      },
+      {
+        "number": "2-6",
+        "locality": "Mount Albert",
+        "address": "22 Princess Street",
+        "geocodeQuery": "22 Princess Street, East Gwillimbury, Ontario"
+      },
+      {
+        "number": "2-8",
+        "locality": "Queensville",
+        "address": "1590 Queensville Side Road",
+        "geocodeQuery": "1590 Queensville Side Road, East Gwillimbury, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Aurora",
+    "area": "York",
+    "areaLabel": "York Region",
+    "operator": "Central York Fire Services",
+    "source": "https://cyfs.ca/book-a-visit",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "4-3",
+        "locality": "Aurora",
+        "address": "220 Edward Street"
+      },
+      {
+        "number": "4-4",
+        "locality": "Aurora",
+        "address": "1344 Wellington Street East"
+      },
+      {
+        "number": "4-5",
+        "locality": "Aurora",
+        "address": "300 Earl Stewart Drive"
+      }
+    ]
+  },
+  {
+    "city": "Newmarket",
+    "area": "York",
+    "areaLabel": "York Region",
+    "operator": "Central York Fire Services",
+    "source": "https://cyfs.ca/book-a-visit",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "4-1",
+        "locality": "Newmarket",
+        "address": "984 Gorham Street"
+      },
+      {
+        "number": "4-2",
+        "locality": "Newmarket",
+        "address": "125 McCaffrey Road"
+      }
+    ]
+  },
+  {
+    "city": "Whitchurch-Stouffville",
+    "area": "York",
+    "areaLabel": "York Region",
+    "operator": "Whitchurch-Stouffville Fire and Emergency Services",
+    "source": "https://townofws.ca/media/uymluaz2/2025-emergency-services-annual-report.pdf",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "5-1",
+        "locality": "Stouffville",
+        "address": "100 Weldon Road"
+      },
+      {
+        "number": "5-2",
+        "locality": "Ballantrae",
+        "address": "15400 Highway 48"
+      }
+    ]
+  },
+  {
+    "city": "Chatham-Kent",
+    "area": "Chatham-Kent",
+    "areaLabel": "Chatham-Kent",
+    "operator": "Chatham-Kent Fire & Rescue",
+    "source": "https://chatham-kent.maps.arcgis.com/apps/instant/lookup/index.html?appid=9318707cf4284a31bdc8758b2fa49682",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/BlSm9A1poQIGIz9S/arcgis/rest/services/Find_my_Fire_Station/FeatureServer/0",
+    "stations": [
+      {
+        "number": "12",
+        "locality": "Harwich",
+        "address": "9906 Maynard Lane",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 1,
+          "expectedProperties": {
+            "ID": 12,
+            "NAME": "FIRE STATION #12",
+            "STREET_NUM": "9906",
+            "STREET": "MAYNARD",
+            "SUF": "LN",
+            "DIRECTION": " ",
+            "COMMUNITY": "HARWICH"
+          }
+        }
+      },
+      {
+        "number": "17",
+        "locality": "Merlin",
+        "address": "22 Erie Street South",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 2,
+          "expectedProperties": {
+            "ID": 17,
+            "NAME": "FIRE STATION #17",
+            "STREET_NUM": "108",
+            "STREET": "BLAKE",
+            "SUF": "ST",
+            "DIRECTION": " ",
+            "COMMUNITY": "MERLIN"
+          }
+        },
+        "source": "https://data.ontario.ca/en/dataset/energy-use-and-greenhouse-gas-emissions-for-the-broader-public-sector",
+        "coordinatePrecision": "approximate",
+        "coordinateNote": "Retains the municipal map point near Blake Street. Published facility address is 22 Erie Street South; the address lookup incorrectly matched Wheatley, so it was rejected. Directions use the Merlin address."
+      },
+      {
+        "number": "4",
+        "locality": "Grande Pointe",
+        "address": "7112 St Phillipe Line",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 3,
+          "expectedProperties": {
+            "ID": 4,
+            "NAME": "FIRE STATION #4",
+            "STREET_NUM": "7112",
+            "STREET": "ST PHILLIPE",
+            "SUF": "LINE",
+            "DIRECTION": " ",
+            "COMMUNITY": "DOVER TWSP"
+          }
+        }
+      },
+      {
+        "number": "15",
+        "locality": "Raleigh",
+        "address": "7584 Sixth Line",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 4,
+          "expectedProperties": {
+            "ID": 15,
+            "NAME": "FIRE STATION #15",
+            "STREET_NUM": "7584",
+            "STREET": "SIXTH",
+            "SUF": "LINE",
+            "DIRECTION": " ",
+            "COMMUNITY": "RALEIGH"
+          }
+        }
+      },
+      {
+        "number": "11",
+        "locality": "Ridgetown",
+        "address": "19 Ebenezer Street West",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 5,
+          "expectedProperties": {
+            "ID": 11,
+            "NAME": "FIRE STATION #11",
+            "STREET_NUM": "19",
+            "STREET": "EBENEZER",
+            "SUF": "ST",
+            "DIRECTION": "W",
+            "COMMUNITY": "RIDGETOWN"
+          }
+        }
+      },
+      {
+        "number": "10",
+        "locality": "Highgate",
+        "address": "257 King Street South",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "ID": 10,
+            "NAME": "FIRE STATION #10",
+            "STREET_NUM": "257",
+            "STREET": "KING",
+            "SUF": "ST",
+            "DIRECTION": " ",
+            "COMMUNITY": "HIGHGATE"
+          }
+        }
+      },
+      {
+        "number": "20",
+        "locality": "Wheatley",
+        "address": "130 Talbot Trail West",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 7,
+          "expectedProperties": {
+            "ID": 20,
+            "NAME": "FIRE STATION #20",
+            "STREET_NUM": "130",
+            "STREET": "TALBOT",
+            "SUF": "TRAIL",
+            "DIRECTION": " ",
+            "COMMUNITY": "WHEATLEY"
+          }
+        }
+      },
+      {
+        "number": "1",
+        "locality": "Chatham",
+        "address": "5 Second Street",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 8,
+          "expectedProperties": {
+            "ID": 1,
+            "NAME": "FIRE STATION #1",
+            "STREET_NUM": "5",
+            "STREET": "SECOND",
+            "SUF": "ST",
+            "DIRECTION": " ",
+            "COMMUNITY": "CHATHAM"
+          }
+        }
+      },
+      {
+        "number": "7",
+        "locality": "Louisville",
+        "address": "10133 Longwoods Road",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 9,
+          "expectedProperties": {
+            "ID": 7,
+            "NAME": "FIRE STATION #7",
+            "STREET_NUM": "10133",
+            "STREET": "LONGWOODS",
+            "SUF": "RD",
+            "DIRECTION": " ",
+            "COMMUNITY": "CHATHAM TWSP"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Tupperville",
+        "address": "3 John Park Line",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 10,
+          "expectedProperties": {
+            "ID": 5,
+            "NAME": "FIRE STATION #5",
+            "STREET_NUM": "3",
+            "STREET": "JOHN PARK",
+            "SUF": "LINE",
+            "DIRECTION": " ",
+            "COMMUNITY": "CHATHAM TWSP"
+          }
+        }
+      },
+      {
+        "number": "9",
+        "locality": "Bothwell",
+        "address": "137 Elm Street East",
+        "source": "https://pub-chatham-kent.escribemeetings.com/filestream.ashx?DocumentId=18699"
+      },
+      {
+        "number": "6",
+        "locality": "Dresden",
+        "address": "185 Lindsley Street East",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 12,
+          "expectedProperties": {
+            "ID": 6,
+            "NAME": "FIRE STATION #6",
+            "STREET_NUM": "185",
+            "STREET": "LINDSLEY",
+            "SUF": "ST",
+            "DIRECTION": "E",
+            "COMMUNITY": "DRESDEN"
+          }
+        }
+      },
+      {
+        "number": "14",
+        "locality": "Erieau",
+        "address": "780 Ross Lane",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 13,
+          "expectedProperties": {
+            "ID": 14,
+            "NAME": "FIRE STATION #14",
+            "STREET_NUM": "780",
+            "STREET": "ROSS",
+            "SUF": "LN",
+            "DIRECTION": " ",
+            "COMMUNITY": "ERIEAU"
+          }
+        }
+      },
+      {
+        "number": "16",
+        "locality": "Raleigh",
+        "address": "20218 Dillon Road",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 14,
+          "expectedProperties": {
+            "ID": 16,
+            "NAME": "FIRE STATION #16",
+            "STREET_NUM": "20218",
+            "STREET": "DILLON",
+            "SUF": "RD",
+            "DIRECTION": " ",
+            "COMMUNITY": "RALEIGH"
+          }
+        }
+      },
+      {
+        "number": "8",
+        "locality": "Thamesville",
+        "address": "48 Jane Road",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 15,
+          "expectedProperties": {
+            "ID": 8,
+            "NAME": "FIRE STATION #8",
+            "STREET_NUM": "48",
+            "STREET": "JANE",
+            "SUF": "RD",
+            "DIRECTION": " ",
+            "COMMUNITY": "THAMESVILLE"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Wallaceburg",
+        "address": "786 Dufferin Avenue",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 16,
+          "expectedProperties": {
+            "ID": 3,
+            "NAME": "FIRE STATION #3",
+            "STREET_NUM": "786",
+            "STREET": "DUFFERIN",
+            "SUF": "AVE",
+            "DIRECTION": " ",
+            "COMMUNITY": "WALLACEBURG"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Chatham",
+        "address": "270 Sandys Street",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 17,
+          "expectedProperties": {
+            "ID": 2,
+            "NAME": "FIRE STATION #2",
+            "STREET_NUM": "270",
+            "STREET": "SANDYS",
+            "SUF": "ST",
+            "DIRECTION": " ",
+            "COMMUNITY": "CHATHAM"
+          }
+        }
+      },
+      {
+        "number": "19",
+        "locality": "Tilbury",
+        "address": "9 Superior Street",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 18,
+          "expectedProperties": {
+            "ID": 19,
+            "NAME": "FIRE STATION #19",
+            "STREET_NUM": "9",
+            "STREET": "SUPERIOR",
+            "SUF": "ST",
+            "DIRECTION": " ",
+            "COMMUNITY": "TILBURY"
+          }
+        }
+      },
+      {
+        "number": "18",
+        "locality": "Blenheim",
+        "address": "2 Charles Street",
+        "point": {
+          "file": "chatham-stations-0.geojson",
+          "id": 19,
+          "expectedProperties": {
+            "ID": 18,
+            "NAME": "FIRE STATION #18",
+            "STREET_NUM": "2",
+            "STREET": "CHARLES",
+            "SUF": "ST",
+            "DIRECTION": " ",
+            "COMMUNITY": "BLENHEIM"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Vaughan",
+    "area": "York",
+    "areaLabel": "York Region",
+    "operator": "Vaughan Fire and Rescue Service",
+    "source": "https://www.vaughan.ca/residential/vaughan-fire-and-rescue/fire-stations",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "7-1",
+        "locality": "Thornhill",
+        "address": "835 Clark Avenue West",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 1,
+          "expectedProperties": {
+            "Station_Name": "Station 7-1",
+            "Address": "835 Clark Avenue, Thornhill, ON, L4J 7M1"
+          }
+        }
+      },
+      {
+        "number": "7-2",
+        "locality": "Maple",
+        "address": "9290 Keele St",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 2,
+          "expectedProperties": {
+            "Station_Name": "Station 7-2",
+            "Address": "9290 Keele St, Maple, ON, L6A 1P4"
+          }
+        }
+      },
+      {
+        "number": "7-3",
+        "locality": "Woodbridge",
+        "address": "7690 Martin Grove Rd",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 3,
+          "expectedProperties": {
+            "Station_Name": "Station 7-3",
+            "Address": "7690 Martin Grove Rd, Woodbridge, ON, L4L 2C4"
+          }
+        }
+      },
+      {
+        "number": "7-4",
+        "locality": "Kleinburg",
+        "address": "835 Nashville Rd",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 4,
+          "expectedProperties": {
+            "Station_Name": "Station 7-4",
+            "Address": "835 Nashville Rd, Kleinburg, ON, L0J 1C0"
+          }
+        }
+      },
+      {
+        "number": "7-5",
+        "locality": "Woodbridge",
+        "address": "2 Fieldstone Dr",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 5,
+          "expectedProperties": {
+            "Station_Name": "Station 7-5",
+            "Address": "2 Fieldstone Dr, Woodbridge, ON, L4L 9H2"
+          }
+        }
+      },
+      {
+        "number": "7-6",
+        "locality": "Concord",
+        "address": "120 Mccleary Crt",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "Station_Name": "Station 7-6",
+            "Address": "120 Mccleary Crt, Concord, ON, L4K 3L5"
+          }
+        }
+      },
+      {
+        "number": "7-7",
+        "locality": "Woodbridge",
+        "address": "40 Eagleview Hts",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 7,
+          "expectedProperties": {
+            "Station_Name": "Station 7-7",
+            "Address": "40 Eagleview Hts, Woodbridge, ON, L4H 2V7"
+          }
+        }
+      },
+      {
+        "number": "7-8",
+        "locality": "Thornhill",
+        "address": "111 Racco Pky",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 8,
+          "expectedProperties": {
+            "Station_Name": "Station 7-8",
+            "Address": "111 Racco Pky, Thornhill, ON, L4J 8X9"
+          }
+        }
+      },
+      {
+        "number": "7-9",
+        "locality": "Woodbridge",
+        "address": "9601 Islington Ave",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 9,
+          "expectedProperties": {
+            "Station_Name": "Station 7-9",
+            "Address": "9601 Islington Ave, Woodbridge, ON, L4H 2T1"
+          }
+        }
+      },
+      {
+        "number": "7-10",
+        "locality": "Maple",
+        "address": "10800 Dufferin St",
+        "point": {
+          "file": "vaughan-stations-0.geojson",
+          "id": 10,
+          "expectedProperties": {
+            "Station_Name": "Station 7-10",
+            "Address": "10800 Dufferin St, Maple, ON, L6A 1S2"
+          }
+        }
+      }
+    ],
+    "reviewNote": "Ten stations appear in both the current municipal page and linked dashboard. Station 7-12 at 9511 Weston Road was scheduled to become operational in December 2026; opening confirmation remains pending and the station is excluded."
+  },
+  {
+    "city": "Barrie",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Barrie Fire and Emergency Service",
+    "source": "https://www.barrie.ca/services-payments/emergency-services/barrie-fire/about-barrie-fire",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Barrie",
+        "address": "155 Dunlop Street West"
+      },
+      {
+        "number": "2",
+        "locality": "Barrie",
+        "address": "15 Bellfarm Road",
+        "geocodeQuery": "15 Bell Farm Road, Barrie, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "Barrie",
+        "address": "340 Big Bay Point Road"
+      },
+      {
+        "number": "4",
+        "locality": "Barrie",
+        "address": "250 Ardagh Road"
+      },
+      {
+        "number": "5",
+        "locality": "Barrie",
+        "address": "361 King Street"
+      },
+      {
+        "number": "6",
+        "locality": "Barrie",
+        "address": "845 Mapleview Drive East"
+      }
+    ]
+  },
+  {
+    "city": "Fort Erie",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Fort Erie Fire and Emergency Services",
+    "source": "https://www.forterie.ca/fire-and-emergency-services/fire-stations/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "2",
+        "locality": "Fort Erie",
+        "address": "444 Central Avenue",
+        "geocodeQuery": "444 Central Avenue, Fort Erie, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "Fort Erie",
+        "address": "1015 Dominion Road",
+        "geocodeQuery": "1015 Dominion Road, Fort Erie, Ontario"
+      },
+      {
+        "number": "4",
+        "locality": "Ridgeway",
+        "address": "148 Ridge Road South",
+        "geocodeQuery": "148 Ridge Road South, Fort Erie, Ontario"
+      },
+      {
+        "number": "5",
+        "locality": "Stevensville",
+        "address": "2654 Stevensville Road",
+        "geocodeQuery": "2654 Stevensville Road, Fort Erie, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Niagara-on-the-Lake",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Niagara-on-the-Lake Fire & Emergency Services",
+    "source": "https://www.notl.com/town-services/fire-emergency-services/fire-department",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Old Town",
+        "address": "22 Anderson Lane",
+        "geocodeQuery": "22 Anderson Lane, Niagara-on-the-Lake, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "St. Davids",
+        "address": "745 Warner Road",
+        "geocodeQuery": "745 Warner Road, Niagara-on-the-Lake, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "Virgil",
+        "address": "1391 Concession 6 Road",
+        "geocodeQuery": "1391 Concession 6 Road, Niagara-on-the-Lake, Ontario"
+      },
+      {
+        "number": "4",
+        "locality": "Queenston",
+        "address": "5 Dumfries Street",
+        "geocodeQuery": "5 Dumfries Street, Niagara-on-the-Lake, Ontario"
+      },
+      {
+        "number": "5",
+        "locality": "Glendale",
+        "address": "350 Townline Road",
+        "geocodeQuery": "350 Townline Road, Niagara-on-the-Lake, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Thorold",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Thorold Fire and Emergency Services",
+    "source": "https://www.thorold.ca/home-property-utilities/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Thorold",
+        "address": "1600 McCleary Drive",
+        "geocodeQuery": "1600 McCleary Drive, Thorold, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Allanburg",
+        "address": "701 Allanburg Road",
+        "geocodeQuery": "701 Allanburg Road, Thorold, Ontario"
+      },
+      {
+        "number": "4",
+        "locality": "Thorold",
+        "address": "2189 Highway 20",
+        "geocodeQuery": "2189 Highway 20, Thorold, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Pelham",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Pelham Fire Services",
+    "source": "https://www.pelham.ca/living-in-pelham/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Fonthill",
+        "address": "177 Highway 20 West",
+        "geocodeQuery": "177 Highway 20 West, Pelham, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Fenwick",
+        "address": "766 Welland Road",
+        "geocodeQuery": "766 Welland Road, Pelham, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "North Pelham",
+        "address": "2355 Cream Street",
+        "geocodeQuery": "2355 Cream Street, Pelham, Ontario"
+      }
+    ],
+    "reviewNote": "Station 1 continues emergency operations at the existing site during phased construction. The temporary administrative office at 2 Pelham Town Square is excluded."
+  },
+  {
+    "city": "Wainfleet",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Wainfleet Fire & Emergency Services",
+    "source": "https://www.wainfleet.ca/fire/about-our-fire-department",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "central",
+        "locality": "Wainfleet",
+        "address": "42143 Highway 3",
+        "name": "Central Fire Station",
+        "geocodeQuery": "42143 Highway 3, Wainfleet, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "Burnaby",
+        "address": "11603 Lakeshore Road",
+        "geocodeQuery": "11603 Lakeshore Road, Wainfleet, Ontario"
+      },
+      {
+        "number": "4",
+        "locality": "Wellandport",
+        "address": "63959 Concession 6 Road",
+        "geocodeQuery": "63959 Concession 6 Road, Wainfleet, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Lincoln",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Town of Lincoln",
+    "source": "https://www.lincoln.ca/services/fire-emergency-services/fire-department/fire-station-locations",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "61",
+        "locality": "Beamsville",
+        "address": "4594 Ontario Street",
+        "geocodeQuery": "4594 Ontario Street, Lincoln, Ontario"
+      },
+      {
+        "number": "62",
+        "locality": "Campden",
+        "address": "3970 Fly Road",
+        "geocodeQuery": "3970 Fly Road, Lincoln, Ontario"
+      },
+      {
+        "number": "63",
+        "locality": "Vineland",
+        "address": "3335 Tallman Drive",
+        "geocodeQuery": "3335 Tallman Drive, Lincoln, Ontario"
+      },
+      {
+        "number": "64",
+        "locality": "Jordan",
+        "address": "3763 Nineteenth Street",
+        "geocodeQuery": "3763 Nineteenth Street, Lincoln, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "West Lincoln",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "West Lincoln Fire and Emergency Services",
+    "source": "https://www.westlincoln.ca/living-here/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Smithville",
+        "address": "344 Canborough Street",
+        "geocodeQuery": "344 Canborough Street, West Lincoln, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Caistor Centre",
+        "address": "8635 Regional Road 65",
+        "geocodeQuery": "8635 Silver Street, West Lincoln, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Grimsby",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Grimsby Fire Department",
+    "source": "https://www.grimsby.ca/living-in/emergency-services-and-safety/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "5-1",
+        "locality": "Grimsby",
+        "address": "261 Ontario Street"
+      },
+      {
+        "number": "5-2",
+        "locality": "Grimsby",
+        "address": "167 Mountain Street"
+      }
+    ]
+  },
+  {
+    "city": "St. Catharines",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "St. Catharines Fire Services",
+    "source": "https://www.iaff485.org/home/about-us/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "St. Catharines",
+        "address": "64 Geneva Street"
+      },
+      {
+        "number": "2",
+        "locality": "St. Catharines",
+        "address": "192 Linwell Road"
+      },
+      {
+        "number": "3",
+        "locality": "St. Catharines",
+        "address": "285 Pelham Road"
+      },
+      {
+        "number": "4",
+        "locality": "St. Catharines",
+        "address": "427 Merritt Street"
+      },
+      {
+        "number": "5",
+        "locality": "St. Catharines",
+        "address": "149 Martindale Road"
+      },
+      {
+        "number": "6",
+        "locality": "St. Catharines",
+        "address": "465 Scott Street"
+      }
+    ]
+  },
+  {
+    "city": "Port Colborne",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "operator": "Port Colborne Fire & Emergency Services",
+    "source": "https://www.portcolborne.ca/services-payments/facilities-hours",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Port Colborne",
+        "address": "3 Killaly Street West"
+      }
+    ]
+  },
+  {
+    "city": "Guelph",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Guelph Fire Department",
+    "source": "https://guelph.ca/living/emergency-services/fire-service/station-locations/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Guelph",
+        "address": "50 Wyndham Street South"
+      },
+      {
+        "number": "2",
+        "locality": "Guelph",
+        "address": "74 Speedvale Avenue East"
+      },
+      {
+        "number": "3",
+        "locality": "Guelph",
+        "address": "115 Stone Road West"
+      },
+      {
+        "number": "4",
+        "locality": "Guelph",
+        "address": "21 Imperial Road South"
+      },
+      {
+        "number": "5",
+        "locality": "Guelph",
+        "address": "380 Elizabeth Street"
+      },
+      {
+        "number": "6",
+        "locality": "Guelph",
+        "address": "160 Clair Road West"
+      }
+    ]
+  },
+  {
+    "city": "Brantford",
+    "area": "Brant",
+    "areaLabel": "Brant County and Brantford",
+    "operator": "Brantford Fire Department",
+    "source": "https://www.brantford.ca/en/your-government/resources/Documents/AnnualReporting/BrantfordFireDepartment-AnnualReport-2020.pdf",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Brantford",
+        "address": "60 Clarence Street"
+      },
+      {
+        "number": "2",
+        "locality": "Brantford",
+        "address": "21 Fairview Drive"
+      },
+      {
+        "number": "3",
+        "locality": "Brantford",
+        "address": "7 Lynden Road"
+      },
+      {
+        "number": "4",
+        "locality": "Brantford",
+        "address": "400 Colborne Street West"
+      }
+    ]
+  },
+  {
+    "city": "Sarnia",
+    "area": "Lambton",
+    "areaLabel": "Lambton County",
+    "operator": "Sarnia Fire Rescue Services",
+    "source": "https://www.sarnia.ca/app/uploads/2025/04/Sarnia-Emission-Report-2024.pdf",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Sarnia",
+        "address": "240 East Street North"
+      },
+      {
+        "number": "2",
+        "locality": "Sarnia",
+        "address": "666 Scott Road"
+      },
+      {
+        "number": "3",
+        "locality": "Sarnia",
+        "address": "1133 Colborne Road"
+      },
+      {
+        "number": "4",
+        "locality": "Sarnia",
+        "address": "1410 Wellington Street"
+      },
+      {
+        "number": "5",
+        "locality": "Sarnia",
+        "address": "6360 Telfer Road"
+      }
+    ]
+  },
+  {
+    "city": "Adjala-Tosorontio",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Adjala-Tosorontio Fire Department",
+    "source": "https://adjtos.ca/firefighter-recruitment-now-open-in-adjala-tosorontio/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Everett",
+        "address": "6234 County Road 13",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 990,
+          "expectedProperties": {
+            "STN_ID": "AT1",
+            "Muni": "Adjala-Tosorontio",
+            "Name": "Everett Fire Hall",
+            "STN_ADDR": "6234 COUNTY ROAD 13"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Loretto",
+        "address": "2821 County Road 50",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 989,
+          "expectedProperties": {
+            "STN_ID": "AT2",
+            "Muni": "Adjala-Tosorontio",
+            "Name": "Loretto Fire Hall",
+            "STN_ADDR": "2821 COUNTY ROAD 50"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Bradford West Gwillimbury",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Bradford West Gwillimbury Fire and Emergency Services",
+    "source": "https://www.townofbwg.com/living-in-bwg/fire-and-emergency-services/emergency-management-and-preparedness/emergency-preparedness-week/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Bradford",
+        "address": "77 Melbourne Drive",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 1006,
+          "expectedProperties": {
+            "STN_ID": "BW1",
+            "Muni": "Bradford West Gwillimbury",
+            "Name": "Bradford West Gwillimbury Fire Station 1",
+            "STN_ADDR": "77 MELBOURNE DRIVE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Clearview",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Clearview Fire and Emergency Services",
+    "source": "https://www.clearview.ca/municipal-services/emergency-services/fire-stations-equipment",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Stayner",
+        "address": "6993 Highway 26",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 998,
+          "expectedProperties": {
+            "STN_ID": "CV1",
+            "Muni": "Clearview",
+            "Name": "Clearview Fire Station 1",
+            "STN_ADDR": "6993 HIGHWAY 26"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "New Lowell",
+        "address": "5212 County Road 9",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 963,
+          "expectedProperties": {
+            "STN_ID": "CV3",
+            "Muni": "Clearview",
+            "Name": "Clearview Fire Station 3",
+            "STN_ADDR": "5212 COUNTY ROAD 9"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Creemore",
+        "address": "7655 County Road 9",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 982,
+          "expectedProperties": {
+            "STN_ID": "CV4",
+            "Muni": "Clearview",
+            "Name": "Clearview Fire Station 4",
+            "STN_ADDR": "7655 County Road 9"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Singhampton",
+        "address": "794055 County Road 124",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 964,
+          "expectedProperties": {
+            "STN_ID": "CV5",
+            "Muni": "Clearview",
+            "Name": "Clearview Fire Station 5",
+            "STN_ADDR": "794055 COUNTY ROAD 124"
+          }
+        }
+      },
+      {
+        "number": "6",
+        "locality": "Nottawa",
+        "address": "95 Batteaux Sideroad",
+        "geocodeQuery": "95 Batteaux Sideroad, Clearview, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Collingwood",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Collingwood Fire Department",
+    "source": "https://www.collingwood.ca/fire",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Collingwood",
+        "address": "45 High Street",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 996,
+          "expectedProperties": {
+            "STN_ID": "CO1",
+            "Muni": "Collingwood",
+            "Name": "Collingwood Fire Station 1",
+            "STN_ADDR": "45 HIGH STREET"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Essa",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Essa Fire Department",
+    "source": "https://essatownship.on.ca/living-in-essa/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Thornton",
+        "address": "34 Robert Street",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 991,
+          "expectedProperties": {
+            "STN_ID": "ES1",
+            "Muni": "Essa",
+            "Name": "Essa Fire Station 1",
+            "STN_ADDR": "34 ROBERT STREET"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Angus",
+        "address": "135 King Street",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 960,
+          "expectedProperties": {
+            "STN_ID": "ES2",
+            "Muni": "Essa",
+            "Name": "Essa Fire Station 2",
+            "STN_ADDR": "135 KING STREET"
+          }
+        }
+      }
+    ],
+    "reviewNote": "Replacement Angus Station 2 at 14 Huron Street was under construction in the April 2026 municipal announcement; no confirmed opening was found. Retain the existing King Street hall pending confirmation."
+  },
+  {
+    "city": "Innisfil",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Innisfil Fire and Rescue Services",
+    "source": "https://www.innisfil.ca/resident-services/fire-emergency-services",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Alcona",
+        "address": "780 Innisfil Beach Road",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 977,
+          "expectedProperties": {
+            "STN_ID": "IF1",
+            "Muni": "Innisfil",
+            "Name": "Innisfil Fire Headquarters (Alcona)",
+            "STN_ADDR": "780 INNISFIL BEACH ROAD"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Lefroy",
+        "address": "1214 20th Sideroad",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 1005,
+          "expectedProperties": {
+            "STN_ID": "IF2",
+            "Muni": "Innisfil",
+            "Name": "Innisfil Fire Station 2 (Lefroy)",
+            "STN_ADDR": "1214 20 SIDEROAD"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Stroud",
+        "address": "2394 Victoria Street",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 975,
+          "expectedProperties": {
+            "STN_ID": "IF3",
+            "Muni": "Innisfil",
+            "Name": "Innisfil Fire Station 3 (Stroud)",
+            "STN_ADDR": "2394 VICTORIA STREET"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Cookstown",
+        "address": "23 King Street North",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 976,
+          "expectedProperties": {
+            "STN_ID": "IF4",
+            "Muni": "Innisfil",
+            "Name": "Innisfil Fire Station 4 (Cookstown)",
+            "STN_ADDR": "23 KING STREET NORTH"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Innisfil",
+        "address": "740 Big Bay Point Road",
+        "geocodeQuery": "740 Big Bay Point Road, Innisfil, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Midland",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Midland Fire Department",
+    "source": "https://www.midland.ca/your-government/town-administration/departments/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Midland",
+        "address": "550 Bayshore Drive",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 985,
+          "expectedProperties": {
+            "STN_ID": "MI1",
+            "Muni": "Midland",
+            "Name": "Midland Fire Station 1",
+            "STN_ADDR": "550 BAYSHORE DRIVE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "New Tecumseth",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "New Tecumseth Fire Rescue",
+    "source": "https://www.newtecumseth.ca/live-here/services/fire-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Alliston",
+        "address": "130 Church Street South",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 957,
+          "expectedProperties": {
+            "STN_ID": "NT1",
+            "Muni": "New Tecumseth",
+            "Name": "New Tecumseth Fire Station 1",
+            "STN_ADDR": "130 CHURCH STREET SOUTH"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Beeton",
+        "address": "130 Prospect Street",
+        "geocodeQuery": "130 Prospect Street, New Tecumseth, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "Tottenham",
+        "address": "44 Mill Street East",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 958,
+          "expectedProperties": {
+            "STN_ID": "NT3",
+            "Muni": "New Tecumseth",
+            "Name": "New Tecumseth Fire Station 3",
+            "STN_ADDR": "44 MILL STREET EAST"
+          }
+        }
+      }
+    ],
+    "reviewNote": "Station 4 at 6365 14th Line appears in the tours/apparatus section, but the current municipal project page still says three operating halls and describes operational handover. Opening status is unresolved; do not publish Station 4 yet."
+  },
+  {
+    "city": "Orillia",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Orillia Fire Department",
+    "source": "https://www.orillia.ca/living-here/fire-and-emergency-services/orillia-fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Orillia",
+        "address": "500 Gill Street",
+        "geocodeQuery": "500 Gill Street, Orillia, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Orillia",
+        "address": "1 Commerce Road",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 983,
+          "expectedProperties": {
+            "STN_ID": "OL2",
+            "Muni": "Orillia",
+            "Name": "Orillia Fire Station 2",
+            "STN_ADDR": "1 COMMERCE ROAD"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Oro-Medonte",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Oro-Medonte Fire and Emergency Services",
+    "source": "https://www.oro-medonte.ca/living-here/fire-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Shanty Bay",
+        "address": "300 Line 3 South",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 1002,
+          "expectedProperties": {
+            "STN_ID": "OR1",
+            "Muni": "Oro-Medonte",
+            "Name": "Oro-Medonte Fire Station 1 (Shanty Bay)",
+            "STN_ADDR": "300 LINE 3 SOUTH"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "East Oro",
+        "address": "529 Line 11 North",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 1003,
+          "expectedProperties": {
+            "STN_ID": "OR2",
+            "Muni": "Oro-Medonte",
+            "Name": "Oro-Medonte Fire Station 2 (East Oro)",
+            "STN_ADDR": "529 LINE 11 NORTH"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Horseshoe Valley",
+        "address": "3375 Line 4 North",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 993,
+          "expectedProperties": {
+            "STN_ID": "OR3",
+            "Muni": "Oro-Medonte",
+            "Name": "Oro-Medonte Fire Headquarters (Horseshoe Valley)",
+            "STN_ADDR": "3375 LINE 4 NORTH"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Warminster",
+        "address": "1885 Warminster Sideroad",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 956,
+          "expectedProperties": {
+            "STN_ID": "OR5",
+            "Muni": "Oro-Medonte",
+            "Name": "Oro-Medonte Fire Station 5 (Warminster)",
+            "STN_ADDR": "1885 WARMINSTER ROAD"
+          }
+        }
+      },
+      {
+        "number": "6",
+        "locality": "Moonstone",
+        "address": "5668 Line 7 North",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 978,
+          "expectedProperties": {
+            "STN_ID": "OR6",
+            "Muni": "Oro-Medonte",
+            "Name": "Oro-Medonte Fire Station 6 (Moonstone)",
+            "STN_ADDR": "5668 LINE 7 NORTH"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Penetanguishene",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Penetanguishene Fire Department",
+    "source": "https://www.penetanguishene.ca/news/penetanguishene-fire-department-invites-community-to-a-fire-prevention-open-house/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Penetanguishene",
+        "address": "2 Robillard Drive",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 1001,
+          "expectedProperties": {
+            "STN_ID": "PE1",
+            "Muni": "Penetanguishene",
+            "Name": "Penetanguishene Fire Station 1",
+            "STN_ADDR": "2 ROBILLARD DRIVE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Ramara",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Ramara Fire and Rescue Services",
+    "source": "https://www.ramara.ca/vff",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Brechin",
+        "address": "3290 County Road 47",
+        "geocodeQuery": "3290 County Road 47, Ramara, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Atherley",
+        "address": "85 Patricia Drive",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 970,
+          "expectedProperties": {
+            "STN_ID": "RA2",
+            "Muni": "Ramara",
+            "Name": "Ramara Fire Station 2 (Atherley)",
+            "STN_ADDR": "85 PATRICIA DRIVE"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Washago",
+        "address": "7305 County Road 169",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 971,
+          "expectedProperties": {
+            "STN_ID": "RA3",
+            "Muni": "Ramara",
+            "Name": "Ramara Fire Station 3 (Washago)",
+            "STN_ADDR": "7305 COUNTY ROAD 169"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Severn",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Severn Fire and Emergency Services",
+    "source": "https://www.severn.ca/our-community/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Severn",
+        "address": "3216 South Sparrow Lake Road",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 973,
+          "expectedProperties": {
+            "STN_ID": "SE1",
+            "Muni": "Severn",
+            "Name": "Severn Fire Station 1",
+            "STN_ADDR": "3216 SOUTH SPARROW LAKE ROAD"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Severn",
+        "address": "3958 Burnside Line",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 994,
+          "expectedProperties": {
+            "STN_ID": "SE2",
+            "Muni": "Severn",
+            "Name": "Severn Fire Station 2",
+            "STN_ADDR": "3958 BURNSIDE LINE"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Coldwater",
+        "address": "1 Firehall Lane",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 988,
+          "expectedProperties": {
+            "STN_ID": "SE3",
+            "Muni": "Severn",
+            "Name": "Severn Fire Station 3",
+            "STN_ADDR": "1 FIREHALL LANE"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Severn",
+        "address": "2060 North River Drive",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 981,
+          "expectedProperties": {
+            "STN_ID": "SE4",
+            "Muni": "Severn",
+            "Name": "Severn Fire Station 4",
+            "STN_ADDR": "2060 NORTH RIVER DRIVE"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Springwater",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Springwater Fire and Emergency Services",
+    "source": "https://www.springwater.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "2",
+        "locality": "Midhurst",
+        "address": "1116 Snow Valley Road",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 1007,
+          "expectedProperties": {
+            "STN_ID": "SW2",
+            "Muni": "Springwater",
+            "Name": "Springwater Fire Station 2",
+            "STN_ADDR": "1116 SNOW VALLEY ROAD"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Minesing",
+        "address": "2303 Ronald Road",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 987,
+          "expectedProperties": {
+            "STN_ID": "SW3",
+            "Muni": "Springwater",
+            "Name": "Springwater Fire Station 3",
+            "STN_ADDR": "2303 RONALD ROAD"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Hillsdale",
+        "address": "1 Albert Street East",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 953,
+          "expectedProperties": {
+            "STN_ID": "SW4",
+            "Muni": "Springwater",
+            "Name": "Springwater Fire Station 4",
+            "STN_ADDR": "1 ALBERT STREET EAST"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Elmvale",
+        "address": "7 Patterson Street",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 954,
+          "expectedProperties": {
+            "STN_ID": "SW5",
+            "Muni": "Springwater",
+            "Name": "Springwater Fire Station 5",
+            "STN_ADDR": "7 PATTERSON STREET"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Tay",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Tay Fire and Emergency Services",
+    "source": "https://tay.civicweb.net/document/44263/PDS-2026-003%20Schedule%202.pdf?handle=118A1FC5E3F3410D8D8D011C36A3DA3B",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Waubaushene",
+        "address": "4 Fallowfield Lane",
+        "geocodeQuery": "4 Fallowfield Lane, Tay, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Tay",
+        "address": "2201 Old Fort Road",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 1004,
+          "expectedProperties": {
+            "STN_ID": "TA2",
+            "Muni": "Tay",
+            "Name": "Tay Fire Station 2 (Old Fort)",
+            "STN_ADDR": "2201 OLD FORT ROAD"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Port McNicoll",
+        "address": "714 Third Avenue",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 980,
+          "expectedProperties": {
+            "STN_ID": "TA4",
+            "Muni": "Tay",
+            "Name": "Tay Fire Station 4 (Port NcNicoll)",
+            "STN_ADDR": "714 THIRD AVENUE"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Victoria Harbour",
+        "address": "266 Park Street",
+        "geocodeQuery": "266 Park Street, Tay, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Tiny",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Tiny Fire and Emergency Services",
+    "source": "https://www.tiny.ca/services/fire-emergency-services/fire-stations",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Lafontaine",
+        "address": "384 Rue Lafontaine Road West",
+        "geocodeQuery": "384 Rue Lafontaine Road West, Tiny, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Wyevale",
+        "address": "817 County Road 6 South",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 984,
+          "expectedProperties": {
+            "STN_ID": "TN2",
+            "Muni": "Tiny",
+            "Name": "Tiny Fire Station 2 (Wyevale)",
+            "STN_ADDR": "817 COUNTY ROAD 6 SOUTH"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "North West Basin",
+        "address": "7 Toanche Trail",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 967,
+          "expectedProperties": {
+            "STN_ID": "TN3",
+            "Muni": "Tiny",
+            "Name": "Tiny Fire Station 3 (Toanche)",
+            "STN_ADDR": "7 TOANCHE TRAIL"
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Wyebridge",
+        "address": "8186 Highway 93",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 965,
+          "expectedProperties": {
+            "STN_ID": "TN4",
+            "Muni": "Tiny",
+            "Name": "Tiny Fire Station 4 (Wyebridge)",
+            "STN_ADDR": "8186 HIGHWAY 93"
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "Woodland Beach",
+        "address": "2020 Tiny Beaches Road South",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 972,
+          "expectedProperties": {
+            "STN_ID": "TN5",
+            "Muni": "Tiny",
+            "Name": "Tiny Fire Station 5 (Tiny Beaches)",
+            "STN_ADDR": "2020 TINY BEACHES ROAD SOUTH"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Wasaga Beach",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "operator": "Wasaga Beach Fire Department",
+    "source": "https://www.wasagabeach.com/programs-services/fire-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Wasaga Beach",
+        "address": "966 River Road West",
+        "point": {
+          "file": "simcoe-next-8.geojson",
+          "id": 997,
+          "expectedProperties": {
+            "STN_ID": "WB1",
+            "Muni": "Wasaga Beach",
+            "Name": "Wasaga Beach Fire Station 1",
+            "STN_ADDR": "966 RIVER ROAD WEST"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Wasaga Beach",
+        "address": "3050 Mosley Street",
+        "geocodeQuery": "3050 Mosley Street, Wasaga Beach, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Peterborough",
+    "area": "Peterborough",
+    "areaLabel": "Peterborough County and Peterborough",
+    "operator": "Peterborough Fire Services",
+    "source": "https://www.peterborough.ca/fire",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Peterborough",
+        "address": "210 Sherbrooke Street",
+        "geocodeQuery": "210 Sherbrooke Street, Peterborough, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Peterborough",
+        "address": "100 Marina Boulevard",
+        "geocodeQuery": "100 Marina Boulevard, Peterborough, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "Peterborough",
+        "address": "839 Clonsilla Avenue",
+        "geocodeQuery": "839 Clonsilla Avenue, Peterborough, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Grey Highlands",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "Grey Highlands Fire and Emergency Services",
+    "source": "https://www.greyhighlands.ca/my-home/fire-services/fire-halls/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Flesherton",
+        "address": "54 Durham Street",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 24,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Flesherton-Artemesia Fire Department",
+            "Street_Address": "54 Durham Street",
+            "Municipality": "Municipality of Grey Highlands"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Markdale",
+        "address": "200 Isla Street",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 25,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Markdale & Area Fire Department",
+            "Street_Address": "200 Isla Street",
+            "Municipality": "Municipality of Grey Highlands"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "The Blue Mountains",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "The Blue Mountains Fire Department",
+    "source": "https://www.thebluemountains.ca/resident-services/fire-services-law-enforcement/fire-services-safety/fire-station-locations",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Clarksburg",
+        "address": "496916 Grey Road 2",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 71,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Blue Mountains Fire Department (Thornbury)",
+            "Street_Address": "496916 Grey Road 2",
+            "Municipality": "Town of The Blue Mountains"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Craigleith",
+        "address": "796338 Grey Road 19",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 191,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Blue Mountains Fire Department (Thornbury)",
+            "Street_Address": "796338 Grey Road 19",
+            "Municipality": "Town of The Blue Mountains"
+          }
+        }
+      }
+    ],
+    "reviewNote": "The replacement Craigleith Station 2 is still labelled under construction by the municipal station page; only the currently listed existing station is included."
+  },
+  {
+    "city": "Chatsworth",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "Chatsworth Fire Department",
+    "source": "https://chatsworth.ca/wp-content/uploads/2025/07/2016-07-Burn-Bylaw-Regulate-Setting-of-Fires.pdf",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Chatsworth",
+        "address": "75 McNab Street",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 76,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Chatsworth & Area Fire Department",
+            "Street_Address": "75 McNab Street",
+            "Municipality": "Township of Chatsworth"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Hanover",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "Hanover Fire Department",
+    "source": "https://www.hanover.ca/news/media-release-hanover-fire-department-hosting-recruitment-open-house-september-16th",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Hanover",
+        "address": "670 1st Street",
+        "name": "Hanover Fire Station",
+        "geocodeQuery": "670 1st Street, Hanover, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Meaford",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "Meaford Fire Department",
+    "source": "https://www.meaford.ca/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Meaford",
+        "address": "81 Stewart Street",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 78,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Meaford & District Fire Department",
+            "Street_Address": "81 Stewart Street",
+            "Municipality": "Municipality of Meaford"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Owen Sound",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "Owen Sound Fire and Emergency Services",
+    "source": "https://www.owensound.ca/living-here/emergency-services-and-safety/owen-sound-fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Owen Sound",
+        "address": "1209 3rd Avenue East",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 27,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Owen Sound Fire Department",
+            "Street_Address": "1209 3rd Avenue East",
+            "Municipality": "City of Owen Sound"
+          }
+        }
+      },
+      {
+        "number": "inter-township",
+        "locality": "Owen Sound",
+        "address": "180 12th Street West",
+        "name": "Inter-Township Fire Department",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 26,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Inter Township Fire Department (Owen Sound)",
+            "Street_Address": "180 12th Street West",
+            "Municipality": "City of Owen Sound"
+          }
+        },
+        "operator": "Inter-Township Fire Department",
+        "source": "https://www.georgianbluffs.ca/media/fexfgwlf/volunteer-firefighters-june-2025-recruitment.pdf"
+      }
+    ],
+    "reviewNote": "Inter-Township Fire Department is physically in Owen Sound but serves Georgian Bluffs and the Sydenham area of Meaford. It is published once with its separate operator; Georgian Bluffs is not marked as having no station or complete coverage."
+  },
+  {
+    "city": "Southgate",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "Southgate Fire Department",
+    "source": "https://www.southgate.ca/media/1aqpjntn/c17-24-southgate-fire-department-comments-july-25-2024.pdf",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Dundalk",
+        "address": "85 Dundalk Street",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 80,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "Dundalk Fire Department",
+            "Street_Address": "85 Dundalk Street",
+            "Municipality": "Township of Southgate"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "West Grey",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "operator": "West Grey Fire Department",
+    "source": "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "stations": [
+      {
+        "number": "durham",
+        "locality": "Durham",
+        "address": "179 George Street West",
+        "name": "Durham Fire Station",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 93,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "West Grey Fire-Durham Station",
+            "Street_Address": "179 George Street West",
+            "Municipality": "Municipality of West Grey"
+          }
+        }
+      },
+      {
+        "number": "ayton",
+        "locality": "Ayton",
+        "address": "610 Alfred Street",
+        "name": "Ayton Fire Station",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 108,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "West Grey Fire-Ayton Station",
+            "Street_Address": "610 Alfred Street",
+            "Municipality": "Municipality of West Grey"
+          }
+        }
+      },
+      {
+        "number": "neustadt",
+        "locality": "Neustadt",
+        "address": "319 David Winkler Parkway",
+        "name": "Neustadt Fire Station",
+        "point": {
+          "file": "grey-next-0.geojson",
+          "id": 109,
+          "expectedProperties": {
+            "Service_Type": "Fire Station",
+            "Service_Name": "West Grey Fire-Neustadt Station",
+            "Street_Address": "319 David Winkler Parkway",
+            "Municipality": "Municipality of West Grey"
+          }
+        }
+      }
+    ],
+    "reviewNote": "West Grey also participates in joint Elmwood Fire Department coverage. Reconcile that hall with Brockton using its physical location; do not duplicate it as a second West Grey point."
+  },
+  {
+    "city": "North Stormont",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "operator": "North Stormont Fire and Rescue",
+    "source": "https://www.northstormont.ca/municipal-services/north-stormont-fire-department",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/zEv9BLFdYq38maPG/arcgis/rest/services/SDG_POI_EmergencyServicesView/FeatureServer/0",
+    "stations": [
+      {
+        "number": "finch",
+        "locality": "Finch",
+        "address": "11 John Street",
+        "name": "Finch Fire Station",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2497,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Finch Fire Hall",
+            "Address1": "11 John St",
+            "Township": "North Stormont",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "crysler",
+        "locality": "Crysler",
+        "address": "18 Second Street",
+        "name": "Crysler Fire Station",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2502,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Crysler Fire Hall",
+            "Address1": "18 2nd St",
+            "Township": "North Stormont",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "avonmore",
+        "locality": "Avonmore",
+        "address": "16307 County Road 43",
+        "name": "Avonmore Fire Station",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2499,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Avonmore Fire Hall",
+            "Address1": "16307 County Rd 43",
+            "Township": "North Stormont",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "moose-creek",
+        "locality": "Moose Creek",
+        "address": "60 Sabourin Street",
+        "name": "Moose Creek Fire Station",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2500,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Moose Creek Fire Hall",
+            "Address1": "60 Sabourin St",
+            "Township": "North Stormont",
+            "Historical": null
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "South Stormont",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "operator": "South Stormont Fire and Rescue",
+    "source": "https://www.southstormont.ca/fire-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/zEv9BLFdYq38maPG/arcgis/rest/services/SDG_POI_EmergencyServicesView/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Long Sault",
+        "address": "50 Mille Roches Road",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2496,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Long Sault Fire Hall",
+            "Address1": "50 Mille Roches Rd",
+            "Township": "South Stormont",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Ingleside",
+        "address": "10 45th Parallel Drive",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2503,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Ingleside Fire Hall",
+            "Address1": "10 45th Parallel Dr",
+            "Township": "South Stormont",
+            "Historical": null
+          }
+        },
+        "source": "https://www.southstormont.ca/news/posts/farran-drive-road-closure/"
+      },
+      {
+        "number": "3",
+        "locality": "Newington",
+        "address": "3931 County Road 12",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2504,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Newington Fire Hall",
+            "Address1": "3931 County Rd 12",
+            "Township": "South Stormont",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "St. Andrews West",
+        "address": "5205 Highway 138",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2505,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "St. Andrews West Fire Hall",
+            "Address1": "5205 Highway 138",
+            "Township": "South Stormont",
+            "Historical": null
+          }
+        }
+      }
+    ],
+    "reviewNote": "The older municipal department page still shows 1 Maple Avenue for Ingleside. The new hall at 10 45th Parallel Drive is confirmed by the municipal road-closure address, municipal grand-opening posts and July/August 2026 opening coverage. Exclude the Maple Avenue hall."
+  },
+  {
+    "city": "North Dundas",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "operator": "North Dundas Fire Service",
+    "source": "https://www.northdundas.com/local-government-bylaws/staff-listing",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/zEv9BLFdYq38maPG/arcgis/rest/services/SDG_POI_EmergencyServicesView/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Morewood",
+        "address": "21 Russell Street",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2518,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Morewood Fire Hall",
+            "Address1": "21 Russell St",
+            "Township": "North Dundas",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "2A",
+        "locality": "Hallville",
+        "address": "1650 County Road 1",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2519,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Mountain Fire Hall",
+            "Address1": "1650 County Rd 1",
+            "Township": "North Dundas",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "2B",
+        "locality": "South Mountain",
+        "address": "2947 Lough Road",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2516,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Mountain Fire Hall",
+            "Address1": "2947 Lough Rd",
+            "Township": "North Dundas",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Winchester",
+        "address": "547 St. Lawrence Street",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2515,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Winchester Fire Hall",
+            "Address1": "547 St Lawrence St ",
+            "Township": "North Dundas",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Chesterville",
+        "address": "1 Industrial Drive",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2501,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Chesterville Fire Hall",
+            "Address1": "1 Industrial Dr",
+            "Township": "North Dundas",
+            "Historical": null
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "South Dundas",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "operator": "South Dundas Fire and Emergency Services",
+    "source": "https://www.southdundas.com/residential-services/fire-emergency-services",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/zEv9BLFdYq38maPG/arcgis/rest/services/SDG_POI_EmergencyServicesView/FeatureServer/0",
+    "stations": [
+      {
+        "number": "iroquois",
+        "locality": "Iroquois",
+        "address": "1 Dundas Street",
+        "name": "Iroquois Fire Station",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2512,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Iroquois Fire Hall",
+            "Address1": "1 Dundas St",
+            "Township": "South Dundas",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "morrisburg",
+        "locality": "Morrisburg",
+        "address": "6 Fifth Street West",
+        "name": "Morrisburg Fire Station",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2514,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Morrisburg Fire Hall",
+            "Address1": "6 5th St W",
+            "Township": "South Dundas",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "williamsburg",
+        "locality": "Williamsburg",
+        "address": "4334 Villa Drive",
+        "name": "Williamsburg Fire Station",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2513,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Williamsburg Fire Hall",
+            "Address1": "4334 Villa Dr",
+            "Township": "South Dundas",
+            "Historical": null
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "North Glengarry",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "operator": "North Glengarry Fire Department",
+    "source": "https://www.northglengarry.ca/residents/emergency-protective-services/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/zEv9BLFdYq38maPG/arcgis/rest/services/SDG_POI_EmergencyServicesView/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Alexandria",
+        "address": "188 Kenyon Street West",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2506,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Alexandria Fire Hall",
+            "Address1": "188 Kenyon St W",
+            "Township": "North Glengarry",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Apple Hill",
+        "address": "18494 Hughie Munro Street",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2517,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Apple Hill Fire Hall",
+            "Address1": "18494 Hughie Munro St",
+            "Township": "North Glengarry",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Maxville",
+        "address": "12 Maxville Catherine Street West",
+        "geocodeQuery": "12 Catherine Street West, Maxville, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "South Glengarry",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "operator": "South Glengarry Fire Services",
+    "source": "https://www.southglengarry.com/municipal-services/emergency-and-protective-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/zEv9BLFdYq38maPG/arcgis/rest/services/SDG_POI_EmergencyServicesView/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Glen Walter",
+        "address": "6650 Bray Street",
+        "geocodeQuery": "6650 Bray Street, Glen Walter, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Martintown",
+        "address": "4850 County Road 20",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2507,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Martintown Fire Hall",
+            "Address1": "4850 County Rd 20",
+            "Township": "South Glengarry",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Williamstown",
+        "address": "19686 William Street",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2508,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Williamstown Fire Hall",
+            "Address1": "19686 William St",
+            "Township": "South Glengarry",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "4",
+        "locality": "Lancaster",
+        "address": "221 Military Road",
+        "point": {
+          "file": "sdg-next-0.geojson",
+          "id": 2498,
+          "expectedProperties": {
+            "Type_": "Fire Station",
+            "Name": "Lancaster Fire Hall",
+            "Address1": "221 Military Rd N",
+            "Township": "South Glengarry",
+            "Historical": null
+          }
+        }
+      },
+      {
+        "number": "5",
+        "locality": "North Lancaster",
+        "address": "21136 Concession 5 Road",
+        "geocodeQuery": "21136 Concession Road 5, South Glengarry, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Cornwall",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "operator": "Cornwall Fire Services",
+    "source": "https://www.cornwall.ca/en/public-safety-transportation/fire-services/stations-and-tours/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Cornwall",
+        "address": "705 Tollgate Road West",
+        "geocodeQuery": "705 Tollgate Road West, Cornwall, Ontario"
+      },
+      {
+        "number": "2",
+        "locality": "Cornwall",
+        "address": "1351 Second Street East",
+        "geocodeQuery": "1351 Second Street East, Cornwall, Ontario"
+      },
+      {
+        "number": "3",
+        "locality": "Cornwall",
+        "address": "10 Fourth Street West",
+        "geocodeQuery": "10 Fourth Street West, Cornwall, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Centre Wellington",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Centre Wellington Fire Rescue",
+    "source": "https://www.centrewellington.ca/living-here/centre-wellington-fire-rescue/about-centre-wellington-fire-rescue/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "40",
+        "locality": "Fergus",
+        "address": "250 Queen Street West",
+        "geocodeQuery": "250 Queen Street West, Centre Wellington, Ontario"
+      },
+      {
+        "number": "60",
+        "locality": "Elora",
+        "address": "72 Wellington Road 7",
+        "geocodeQuery": "72 Wellington Road 7, Centre Wellington, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Erin",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Erin Fire and Emergency Services",
+    "source": "https://www.erin.ca/living-here/emergency-services/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "10",
+        "locality": "Erin",
+        "address": "2 Erinville Drive",
+        "geocodeQuery": "2 Erinville Drive, Erin, Ontario"
+      },
+      {
+        "number": "50",
+        "locality": "Hillsburgh",
+        "address": "2 Station Street",
+        "geocodeQuery": "2 Station Street, Erin, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Guelph/Eramosa",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Guelph/Eramosa Fire Department",
+    "source": "https://www.get.on.ca/living-here/fire-department",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "rockwood",
+        "locality": "Rockwood",
+        "address": "5141 Wellington Road 27",
+        "name": "Rockwood Fire Station",
+        "geocodeQuery": "5141 Wellington Road 27, Guelph/Eramosa, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Puslinch",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Puslinch Fire and Rescue Services",
+    "source": "https://puslinch.ca/directory/puslinch-fire-and-rescue-services/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "aberfoyle",
+        "locality": "Aberfoyle",
+        "address": "7404 Wellington Road 34",
+        "name": "Puslinch Fire Station",
+        "geocodeQuery": "7404 Wellington Road 34, Puslinch, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Wellington North",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Wellington North Fire Service",
+    "source": "https://www.wellington-north.com/contact-us",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "90",
+        "locality": "Arthur",
+        "address": "103 Smith Street",
+        "geocodeQuery": "103 Smith Street, Wellington North, Ontario"
+      },
+      {
+        "number": "120",
+        "locality": "Mount Forest",
+        "address": "381 Main Street North",
+        "geocodeQuery": "381 Main Street North, Wellington North, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Shelburne",
+    "area": "Dufferin",
+    "areaLabel": "Dufferin County",
+    "operator": "Shelburne and District Fire Department",
+    "source": "https://www.shelburne.ca/living-here/emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/C0BEdgagVaXzcw0W/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Shelburne",
+        "address": "114 O'Flynn Street",
+        "name": "Shelburne and District Fire Station",
+        "point": {
+          "file": "dufferin-next-0.geojson",
+          "id": 1,
+          "expectedProperties": {
+            "Name": "Shelburne Fire Hall",
+            "Address": "114 O'Flynn Street, Shelburne, Ontario L9V 2W9"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Mulmur",
+    "area": "Dufferin",
+    "areaLabel": "Dufferin County",
+    "operator": "Mulmur-Melancthon Fire Department",
+    "source": "https://mulmur.ca/live/fire",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "honeywood",
+        "locality": "Honeywood",
+        "address": "706116 County Road 21",
+        "name": "Mulmur-Melancthon Fire Station",
+        "geocodeQuery": "706116 County Road 21, Mulmur, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Mono",
+    "area": "Dufferin",
+    "areaLabel": "Dufferin County",
+    "operator": "Rosemont District Fire Department",
+    "source": "https://mulmur.ca/live/fire",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services5.arcgis.com/C0BEdgagVaXzcw0W/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+    "stations": [
+      {
+        "number": "rosemont",
+        "locality": "Rosemont",
+        "address": "955716 7th Line East",
+        "name": "Rosemont District Fire Station",
+        "point": {
+          "file": "dufferin-next-0.geojson",
+          "id": 5,
+          "expectedProperties": {
+            "Name": "Rosemont Fire Hall",
+            "Address": "955716 7th Line, Rosemont, Ontario L9V 1C8"
+          }
+        }
+      }
+    ],
+    "reviewNote": "Rosemont is physically in Mono. Other departments serving Mono have halls elsewhere and are not duplicated in this physical station list."
+  },
+  {
+    "city": "Arnprior",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Arnprior Fire Department",
+    "source": "https://www.arnprior.ca/contacts-directory/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Arnprior",
+        "address": "67 Meehan Street",
+        "name": "Arnprior Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 31,
+          "expectedProperties": {
+            "MUNICIPALI": "Arnprior",
+            "CIVICADDRE": "67 Meehan Street",
+            "STATIONNAM": "Arnprior Fire Station"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Pembroke",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Pembroke Fire Department",
+    "source": "https://www.pembroke.ca/living-here/emergencies/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Pembroke",
+        "address": "200 International Drive",
+        "name": "Pembroke Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 4,
+          "expectedProperties": {
+            "MUNICIPALI": "City of Pembroke",
+            "CIVICADDRE": "200 International Drive",
+            "STATIONNAM": "Pembroke Fire Station"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Deep River",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Deep River Fire Department",
+    "source": "https://www.deepriver.ca/departments/fire-departmen",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Deep River",
+        "address": "100 Deep River Road",
+        "name": "Deep River Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 3,
+          "expectedProperties": {
+            "MUNICIPALI": "Deep River",
+            "CIVICADDRE": "100 Deep River Rd",
+            "STATIONNAM": "Deep River Fire Station"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Renfrew",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Renfrew Fire Department",
+    "source": "https://www.renfrew.ca/en/resident-services/fire-services-by-law-enforcement/fire-departement-safety",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Renfrew",
+        "address": "152 Plaunt Street South",
+        "name": "Renfrew Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 20,
+          "expectedProperties": {
+            "MUNICIPALI": "Renfrew",
+            "CIVICADDRE": "152 Plaunt St South",
+            "STATIONNAM": "Renfrew Fire Station"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Petawawa",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Petawawa Fire Department",
+    "source": "https://petawawa.ca/living-here/fire-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Petawawa",
+        "address": "23 Schwanz Road",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 30,
+          "expectedProperties": {
+            "MUNICIPALI": "Petawawa",
+            "CIVICADDRE": "23 Schwanz Rd",
+            "STATIONNAM": "Petawawa - Station 1"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Petawawa",
+        "address": "1111 Victoria Street",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 29,
+          "expectedProperties": {
+            "MUNICIPALI": "Petawawa",
+            "CIVICADDRE": "1111 Victoria St",
+            "STATIONNAM": "Petawawa - Station 2"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "McNab/Braeside",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "McNab/Braeside Fire Department",
+    "source": "https://mcnabbraeside.publicweb.ca/municipal-services/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Glasgow Station",
+        "address": "2494 Russett Drive",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 27,
+          "expectedProperties": {
+            "MUNICIPALI": "McNab/Braeside",
+            "CIVICADDRE": "2494 Russett Drive",
+            "STATIONNAM": "Glasgow Fire Hall - Station 1"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "White Lake",
+        "address": "142 Burnstown Road",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 32,
+          "expectedProperties": {
+            "MUNICIPALI": "McNab/Braeside",
+            "CIVICADDRE": "142 Burnstown Road",
+            "STATIONNAM": "McNab/Braeside - Station 2"
+          }
+        }
+      },
+      {
+        "number": "3",
+        "locality": "Braeside",
+        "address": "912 Centre Street",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 28,
+          "expectedProperties": {
+            "MUNICIPALI": "McNab/Braeside",
+            "CIVICADDRE": "912 Centre St",
+            "STATIONNAM": "Braeside Fire Hall- Station 3"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Greater Madawaska",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Greater Madawaska Fire Department",
+    "source": "https://greatermadawaska.civicweb.net/document/86411/Regular%20Council%20-%2020%20Jun%202024.pdf?handle=E256D14698164C618F37D7E109DBF7BC",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Calabogie",
+        "address": "12470A Lanark Road",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 19,
+          "expectedProperties": {
+            "MUNICIPALI": "Greater Madawaska",
+            "CIVICADDRE": "12470 A Lanark Rd",
+            "STATIONNAM": "Calabogie (Station 1)"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Griffith",
+        "address": "25991C Highway 41",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 34,
+          "expectedProperties": {
+            "MUNICIPALI": "Greater Madawaska",
+            "CIVICADDRE": "25991 C Highway 41",
+            "STATIONNAM": "Griffith (Station 2)"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Horton",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Horton Fire Department",
+    "source": "https://www.hortontownship.ca/userfiles/file/cs/1684249986_415321810.pdf",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Horton",
+        "address": "2253 Johnston Road",
+        "name": "Horton Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 25,
+          "expectedProperties": {
+            "MUNICIPALI": "Horton",
+            "CIVICADDRE": "2253 Johnston Rd",
+            "STATIONNAM": "Horton Fire Station"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Laurentian Hills",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Laurentian Hills Fire Department",
+    "source": "https://www.laurentianhills.ca/town-services/emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "chalk-river",
+        "locality": "Chalk River",
+        "address": "31061 Highway 17",
+        "name": "Chalk River Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 6,
+          "expectedProperties": {
+            "MUNICIPALI": "Laurentian Hills",
+            "CIVICADDRE": "31061 Highway 17",
+            "STATIONNAM": "Laurentian Hills East Fire Hall"
+          }
+        }
+      },
+      {
+        "number": "point-alexander",
+        "locality": "Point Alexander",
+        "address": "34479 Highway 17",
+        "name": "Point Alexander Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 21,
+          "expectedProperties": {
+            "MUNICIPALI": "Laurentian Hills",
+            "CIVICADDRE": "34479 Highway 17",
+            "STATIONNAM": "Laurenttian Hills West Fire Ha"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Whitewater Region",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "operator": "Whitewater Region Fire Department",
+    "source": "https://www.whitewaterregion.ca/download.php?dl=YToyOntzOjI6ImlkIjtzOjM6IjE0MCI7czozOiJrZXkiO2k6NDt9",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "stations": [
+      {
+        "number": "haley",
+        "locality": "Haley Station",
+        "address": "17 Firehall Lane",
+        "name": "Haley Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 37,
+          "expectedProperties": {
+            "MUNICIPALI": "Whitewater Region",
+            "CIVICADDRE": "17 Firehall Lane",
+            "STATIONNAM": "Haley Fire Station"
+          }
+        }
+      },
+      {
+        "number": "cobden",
+        "locality": "Cobden",
+        "address": "44 Gould Street",
+        "name": "Cobden Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 18,
+          "expectedProperties": {
+            "MUNICIPALI": "Whitewater Region",
+            "CIVICADDRE": "44 Gould Street",
+            "STATIONNAM": "Cobden Fire Station"
+          }
+        }
+      },
+      {
+        "number": "foresters-falls",
+        "locality": "Foresters Falls",
+        "address": "2038 Foresters Falls Road",
+        "name": "Foresters Falls Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 24,
+          "expectedProperties": {
+            "MUNICIPALI": "Whitewater Region",
+            "CIVICADDRE": "2038 Foresters Falls Rd",
+            "STATIONNAM": "Foresters Falls Fire Station"
+          }
+        }
+      },
+      {
+        "number": "beachburg",
+        "locality": "Beachburg",
+        "address": "17 Hannah Street",
+        "name": "Beachburg Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 16,
+          "expectedProperties": {
+            "MUNICIPALI": "Whitewater Region",
+            "CIVICADDRE": "17 Hannah St",
+            "STATIONNAM": "Beachburg Fire Station"
+          }
+        }
+      },
+      {
+        "number": "westmeath",
+        "locality": "Westmeath",
+        "address": "127 Synton Street",
+        "name": "Westmeath Fire Station",
+        "point": {
+          "file": "renfrew-next-0.geojson",
+          "id": 17,
+          "expectedProperties": {
+            "MUNICIPALI": "Whitewater Region",
+            "CIVICADDRE": "127 Synton Street",
+            "STATIONNAM": "Westmeath Fire Station"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Bracebridge",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Bracebridge Fire Department",
+    "source": "https://www.bracebridge.ca/town-services/bracebridge-fire-department/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "address": "225 Taylor Road",
+        "locality": "Bracebridge"
+      },
+      {
+        "number": "2",
+        "address": "3448 Highway 118 East",
+        "locality": "Vankoughnet"
+      }
+    ]
+  },
+  {
+    "city": "Gravenhurst",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Gravenhurst Fire Department",
+    "source": "https://www.gravenhurst.ca/fire/about-us/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "address": "190 Harvie Street, Unit 1",
+        "locality": "Gravenhurst"
+      },
+      {
+        "number": "2",
+        "address": "1030 Kilworthy Road",
+        "locality": "Kilworthy"
+      },
+      {
+        "number": "3",
+        "address": "1622 Barkway Road",
+        "locality": "Barkway"
+      }
+    ]
+  },
+  {
+    "city": "Huntsville",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Huntsville Fire Department",
+    "source": "https://www.huntsvillefire.ca/about-us/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "The department now operates two halls, Huntsville and Port Sydney. Lake of Bays operates its own four halls. Station addresses are provided by the department's linked address maps; the old six-station joint-service list is not used.",
+    "stations": [
+      {
+        "number": "1",
+        "address": "1 Payne Drive",
+        "locality": "Huntsville"
+      },
+      {
+        "number": "5",
+        "address": "387 South Mary Lake Road",
+        "locality": "Port Sydney"
+      }
+    ]
+  },
+  {
+    "city": "Muskoka Lakes",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Muskoka Lakes Fire Department",
+    "source": "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "The current department page lists ten physical halls. The planned seven-station network will close Glen Orchard, Torrance and Raymond over a phased capital program; the transition page does not establish that these closures have occurred. Retain the ten currently listed halls, and use locality-based IDs because current operational station numbers are shared.",
+    "reviewSources": [
+      "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/transitioning-to-a-7-station-model-network/"
+    ],
+    "stations": [
+      {
+        "number": "foots-bay",
+        "address": "1006 Buckeye Road",
+        "locality": "Foot's Bay",
+        "name": "Station 1 — Foot's Bay"
+      },
+      {
+        "number": "glen-orchard",
+        "address": "3951-2 Muskoka Road 169",
+        "locality": "Glen Orchard",
+        "name": "Station 1 — Glen Orchard"
+      },
+      {
+        "number": "bala",
+        "address": "1015 Grey Street",
+        "locality": "Bala",
+        "name": "Station 3 — Bala"
+      },
+      {
+        "number": "torrance",
+        "address": "1030 Torrance Road",
+        "locality": "Torrance",
+        "name": "Station 4 — Torrance"
+      },
+      {
+        "number": "walkers-point",
+        "address": "1074 Walker's Point Road",
+        "locality": "Walker's Point",
+        "name": "Station 4 — Walker's Point"
+      },
+      {
+        "number": "minett",
+        "address": "1131 Juddhaven Road",
+        "locality": "Minett",
+        "name": "Station 5 — Minett"
+      },
+      {
+        "number": "port-carling",
+        "address": "1 Lee Valley Drive",
+        "locality": "Port Carling",
+        "name": "Station 6 — Port Carling"
+      },
+      {
+        "number": "raymond",
+        "address": "1002 Spring Street",
+        "locality": "Raymond",
+        "name": "Station 7 — Raymond"
+      },
+      {
+        "number": "windermere",
+        "address": "2201 Windermere Road",
+        "locality": "Windermere",
+        "name": "Station 7 — Windermere"
+      },
+      {
+        "number": "milford-bay",
+        "address": "1229 Milford Bay Road",
+        "locality": "Milford Bay",
+        "name": "Station 9 — Milford Bay"
+      }
+    ]
+  },
+  {
+    "city": "Lake of Bays",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Lake of Bays Fire Rescue",
+    "source": "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/",
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "The current municipal list includes Interlaken Station 50, reopened on August 11, 2026 as the home of specialized support unit Squad 55. Include the reopened physical hall; do not treat the old three-hall list as current.",
+    "stations": [
+      {
+        "number": "20",
+        "address": "1230 Fox Point Road",
+        "locality": "Port Cunnington"
+      },
+      {
+        "number": "30",
+        "address": "1007 Limberlost Road",
+        "locality": "Hillside"
+      },
+      {
+        "number": "40",
+        "address": "12 University Street",
+        "locality": "Baysville"
+      },
+      {
+        "number": "50",
+        "address": "2309 Limberlost Road",
+        "locality": "Interlaken"
+      }
+    ]
+  },
+  {
+    "city": "Georgian Bay",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Georgian Bay Fire and Emergency Services",
+    "source": "https://www.gbtownship.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "reviewSources": [
+      "https://www.gbtownship.ca/media/tqvmlq4h/2025-fmp-georgianbay-final-june-17-2025.pdf"
+    ],
+    "stations": [
+      {
+        "number": "1",
+        "address": "2507 Honey Harbour Road",
+        "locality": "Honey Harbour"
+      },
+      {
+        "number": "2",
+        "address": "16 Muskoka Road",
+        "locality": "MacTier"
+      },
+      {
+        "number": "3",
+        "address": "14 Bressette Road",
+        "locality": "Port Severn"
+      }
+    ]
+  },
+  {
+    "city": "Blandford-Blenheim",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Blandford-Blenheim Fire Department",
+    "source": "https://www.blandfordblenheim.ca/living-here/protective-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "All four named halls are supported by municipal council minutes and the 2025 facility report. Princeton uses 67 Main Street South from the county station layer and current county civic-address record. The facility report gives 65, which is retained as an alternate source discrepancy rather than interpreted as a relocation.",
+    "reviewSources": [
+      "https://www.blandfordblenheim.ca/media/ksbhypxs/july-3-2024-minutes.pdf"
+    ],
+    "stations": [
+      {
+        "number": "bright",
+        "locality": "Bright",
+        "address": "886277 Oxford Road 8",
+        "name": "Bright Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 138,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "886277 Oxford Rd 8",
+            "CITY": "BRIGHT",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "drumbo",
+        "locality": "Drumbo",
+        "address": "96 Oxford Street West",
+        "name": "Drumbo Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 136,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "96 Oxford St W",
+            "CITY": "DRUMBO",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "plattsville",
+        "locality": "Plattsville",
+        "address": "112 Albert Street East",
+        "name": "Plattsville Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 146,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "112 Albert St E",
+            "CITY": "PLATTSVILLE",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "princeton",
+        "locality": "Princeton",
+        "address": "67 Main Street South",
+        "name": "Princeton Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 135,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "67 MAIN ST S",
+            "CITY": "PRINCETON",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Norwich",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Norwich Fire Service",
+    "source": "https://www.norwich.ca/our-services/fire-and-protective-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "oxford-centre",
+        "locality": "Oxford Centre",
+        "address": "485373 Firehall Road",
+        "name": "Oxford Centre Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 451,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "485373 FIREHALL RD",
+            "CITY": "OXFORD CENTRE",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "otterville",
+        "locality": "Otterville",
+        "address": "309 Main Street East",
+        "name": "Otterville Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 134,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "309 Main St E",
+            "CITY": "OTTERVILLE",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "norwich",
+        "locality": "Norwich",
+        "address": "81 Main Street West",
+        "name": "Norwich Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 133,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "81 Main St W",
+            "CITY": "NORWICH",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "burgessville",
+        "locality": "Burgessville",
+        "address": "385435 Highway 59",
+        "name": "Burgessville Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 131,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "385435 HIGHWAY 59",
+            "CITY": "BURGESSVILLE",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "East Zorra-Tavistock",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "East Zorra-Tavistock Fire Department",
+    "source": "https://www.ezt.ca/living-here/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "hickson",
+        "locality": "Hickson",
+        "address": "43 Loveys Street East",
+        "name": "Hickson Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 139,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "43 LOVEYS ST E",
+            "CITY": "HICKSON",
+            "MAF": "EAST ZORRA-TAVISTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "innerkip",
+        "locality": "Innerkip",
+        "address": "204 Stonegate Road",
+        "name": "Innerkip Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 365,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "204 STONEGATE ROAD",
+            "CITY": "INNERKIP",
+            "MAF": "EAST ZORRA-TAVISTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "tavistock",
+        "locality": "Tavistock",
+        "address": "260 Woodstock Street South",
+        "name": "Tavistock Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 140,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "260 WOODSTOCK ST S",
+            "CITY": "TAVISTOCK",
+            "MAF": "EAST ZORRA-TAVISTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Zorra",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Zorra Fire and Emergency Services",
+    "source": "https://www.zorra.ca/our-township/facilities/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "The current facilities page gives Uniondale as 962992 Road 96; the older county POI says Road 92. The physical hall point remains the Uniondale site, and the current published civic address is retained.",
+    "stations": [
+      {
+        "number": "embro",
+        "locality": "Embro",
+        "address": "90 Union Street",
+        "name": "Embro Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 142,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "90 UNION STREET",
+            "CITY": "EMBRO",
+            "MAF": "ZORRA",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "thamesford",
+        "locality": "Thamesford",
+        "address": "682820 Road 68",
+        "name": "Thamesford Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 143,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "682820 ROAD 68",
+            "CITY": "THAMESFORD",
+            "MAF": "ZORRA",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "uniondale",
+        "locality": "Uniondale",
+        "address": "962992 Road 96",
+        "name": "Uniondale Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 428,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "962992 ROAD 92",
+            "CITY": "UNIONDALE",
+            "MAF": "ZORRA",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "South-West Oxford",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "South-West Oxford Fire and Emergency Services",
+    "source": "https://www.swox.org/living-here/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "The current three-hall roster is confirmed in the 2026 municipal master fire plan. Brownsville uses 292244 Culloden Line, not the older county number 292238. Mount Elgin is absent from the older county POI; it requires its own reviewed coordinate.",
+    "reviewSources": [
+      "https://www.swox.org/media/kluf1ni3/mfp-south-west-oxford-2026-final.pdf"
+    ],
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Brownsville",
+        "address": "292244 Culloden Line",
+        "point": {
+          "file": "oxford-wave3-civic-points.geojson",
+          "id": 1959,
+          "expectedProperties": {
+            "ADDRESS_NUMBER": 292244,
+            "ROADNAME": "CULLODEN LINE",
+            "MU": "S",
+            "Community": "BROWNSVILLE",
+            "END_DATE": null
+          }
+        },
+        "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "2",
+        "locality": "Mount Elgin",
+        "address": "333269 Plank Line",
+        "point": {
+          "file": "oxford-wave3-civic-points.geojson",
+          "id": 42253,
+          "expectedProperties": {
+            "ADDRESS_NUMBER": 333269,
+            "ROADNAME": "PLANK LINE",
+            "MU": "S",
+            "Community": "MOUNT ELGIN",
+            "END_DATE": null
+          }
+        },
+        "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/0",
+        "coordinatePrecision": "address"
+      },
+      {
+        "number": "3",
+        "locality": "Beachville",
+        "address": "434696 West Hill Line",
+        "point": {
+          "file": "oxford-wave3-civic-points.geojson",
+          "id": 31964,
+          "expectedProperties": {
+            "ADDRESS_NUMBER": 434696,
+            "ROADNAME": "WEST HILL LINE",
+            "MU": "S",
+            "Community": "BEACHVILLE",
+            "END_DATE": null
+          }
+        },
+        "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/0",
+        "coordinatePrecision": "address"
+      }
+    ]
+  },
+  {
+    "city": "Woodstock",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Woodstock Fire Department",
+    "source": "https://www.cityofwoodstock.ca/living-in-woodstock/emergency-services/fire-department/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Woodstock",
+        "address": "1203 Parkinson Road",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 113,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "1203 PARKINSON RD",
+            "CITY": "WOODSTOCK",
+            "MAF": "WOODSTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Woodstock",
+        "address": "251 Vansittart Avenue",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 420,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "251 Vansittart Ave",
+            "CITY": "WOODSTOCK",
+            "MAF": "WOODSTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Tillsonburg",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Tillsonburg Fire and Rescue Services",
+    "source": "https://www.tillsonburg.ca/living-here/fire-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Tillsonburg",
+        "address": "80 Concession Street East",
+        "name": "Tillsonburg Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 13,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "80 CONCESSION ST E",
+            "CITY": "TILLSONBURG",
+            "MAF": "TILLSONBURG",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  }
+]

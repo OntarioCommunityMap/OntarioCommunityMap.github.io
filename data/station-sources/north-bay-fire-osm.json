@@ -1,0 +1,135 @@
+[
+  {
+    "place_id": 370264798,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 333712088,
+    "lat": "46.3145092",
+    "lon": "-79.4527526",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.009602671925050403,
+    "addresstype": "amenity",
+    "name": "North Bay Fire Service",
+    "display_name": "North Bay Fire Service, Ferguson Street, North Bay, Nipissing District, Northeastern Ontario, Ontario, P1B 1P2, Canada",
+    "address": {
+      "amenity": "North Bay Fire Service",
+      "road": "Ferguson Street",
+      "city": "North Bay",
+      "county": "Nipissing District",
+      "state_district": "Northeastern Ontario",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "P1B 1P2",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "46.3142745",
+      "46.3146487",
+      "-79.4529488",
+      "-79.4525611"
+    ]
+  },
+  {
+    "place_id": 367874709,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 360443062,
+    "lat": "46.3327801",
+    "lon": "-79.4705433",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.025517809555677097,
+    "addresstype": "amenity",
+    "name": "North Bay Fire Station 2",
+    "display_name": "North Bay Fire Station 2, Champlain Street, McKeown Commons, North Bay, Nipissing District, Northeastern Ontario, Ontario, P1B 4Y8, Canada",
+    "address": {
+      "amenity": "North Bay Fire Station 2",
+      "road": "Champlain Street",
+      "retail": "McKeown Commons",
+      "city": "North Bay",
+      "county": "Nipissing District",
+      "state_district": "Northeastern Ontario",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "P1B 4Y8",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "46.3326844",
+      "46.3328917",
+      "-79.4707155",
+      "-79.4703712"
+    ]
+  },
+  {
+    "place_id": 367872194,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 388348548,
+    "lat": "46.2834926",
+    "lon": "-79.4336057",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.03740200734199078,
+    "addresstype": "amenity",
+    "name": "North Bay Fire Station 3",
+    "display_name": "North Bay Fire Station 3, Marshall Avenue East, North Bay, Nipissing District, Northeastern Ontario, Ontario, P1B 3L4, Canada",
+    "address": {
+      "amenity": "North Bay Fire Station 3",
+      "road": "Marshall Avenue East",
+      "city": "North Bay",
+      "county": "Nipissing District",
+      "state_district": "Northeastern Ontario",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "P1B 3L4",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "46.2833883",
+      "46.2836347",
+      "-79.4338341",
+      "-79.4333773"
+    ]
+  },
+  {
+    "place_id": 368029579,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 795398564,
+    "lat": "46.3609570",
+    "lon": "-79.4161261",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.06833691211644059,
+    "addresstype": "amenity",
+    "name": "North Bay Fire Hall",
+    "display_name": "North Bay Fire Hall, Duxford Road, North Bay, Nipissing District, Northeastern Ontario, Ontario, P0H 1P0, Canada",
+    "address": {
+      "amenity": "North Bay Fire Hall",
+      "road": "Duxford Road",
+      "city": "North Bay",
+      "county": "Nipissing District",
+      "state_district": "Northeastern Ontario",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "P0H 1P0",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "46.3608512",
+      "46.3611999",
+      "-79.4163195",
+      "-79.4159669"
+    ]
+  }
+]

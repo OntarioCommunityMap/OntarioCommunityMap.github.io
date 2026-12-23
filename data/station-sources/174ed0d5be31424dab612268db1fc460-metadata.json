@@ -1,0 +1,123 @@
+{
+  "id": "174ed0d5be31424dab612268db1fc460",
+  "title": "Emergency Services",
+  "owner": "opendata_London",
+  "url": "https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/1",
+  "description": "Emergency Services contains locations, addresses and names of Fire Stations, Emergency Medical Service Stations, and Police Stations. ",
+  "licenseInfo": "<p><a href='https://london.maps.arcgis.com/sharing/rest/content/items/e31458fd0c7e41dd9f93144a9550781d/data' target='_blank'>Terms of Use</a></p>",
+  "accessInformation": "Corporation of the City of London  Produced By: Development Services",
+  "modified": 1773842879000,
+  "layers": [
+    {
+      "layerUrl": "https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/1",
+      "name": "Emergency Services",
+      "file": "174ed0d5be31424dab612268db1fc460-layer.geojson",
+      "count": 27,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECT ID",
+          "domain": null
+        },
+        {
+          "name": "GIS_ID",
+          "type": "esriFieldTypeInteger",
+          "alias": "GIS ID",
+          "domain": null
+        },
+        {
+          "name": "GIS_FeatureKey",
+          "type": "esriFieldTypeString",
+          "alias": "GIS Feature Key",
+          "length": 100,
+          "domain": null
+        },
+        {
+          "name": "ShortName",
+          "type": "esriFieldTypeString",
+          "alias": "Short Name",
+          "length": 100,
+          "domain": null
+        },
+        {
+          "name": "Address",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "LastEditDate",
+          "type": "esriFieldTypeDate",
+          "alias": "Last Edit Date",
+          "length": 8,
+          "domain": null
+        },
+        {
+          "name": "TypeDescription",
+          "type": "esriFieldTypeString",
+          "alias": "Type Description",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "Type",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "Type",
+          "domain": null
+        },
+        {
+          "name": "Shape",
+          "type": "esriFieldTypeGeometry",
+          "alias": "Shape",
+          "domain": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 37,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -81.23798246175798,
+              42.98193272492747
+            ]
+          },
+          "properties": {
+            "OBJECTID": 37,
+            "GIS_ID": 2,
+            "GIS_FeatureKey": "Fire Headquarters Station #1",
+            "ShortName": "Fire Station #1",
+            "Address": "400 Horton St E",
+            "LastEditDate": 1613692800000,
+            "TypeDescription": "Fire Services",
+            "Type": 2
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 38,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -81.19572637199573,
+              42.96271311811693
+            ]
+          },
+          "properties": {
+            "OBJECTID": 38,
+            "GIS_ID": 3,
+            "GIS_FeatureKey": "Fire Station #5",
+            "ShortName": "Fire Station #5",
+            "Address": "751 Deveron Cres",
+            "LastEditDate": 1613692800000,
+            "TypeDescription": "Fire Services",
+            "Type": 2
+          }
+        }
+      ]
+    }
+  ]
+}

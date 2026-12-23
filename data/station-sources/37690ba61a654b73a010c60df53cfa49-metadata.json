@@ -1,0 +1,610 @@
+{
+  "id": "37690ba61a654b73a010c60df53cfa49",
+  "title": "Fire Stations",
+  "owner": "kingstonarcgisadmin",
+  "url": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer",
+  "description": "<div style='text-align:Left;'><div style='font-size:12pt;'><p><span>Locations of </span><span>F</span><span>ire </span><span>S</span><span>tations in the City of Kingston managed by Kingston Fire &amp; Rescue.</span><span> </span><span>Fire stations are c</span><span>lassified as critical facilities for public safety and used for emergency planning. </span></p><p><span>Data </span><span style='font-size:12pt;'>source: Points of Interest</span></p><p><span></span></p><p><span>For further information please see the City </span><a href='https://www.cityofkingston.ca/residents/emergency-services/kingston-fire-rescue' rel='nofollow ugc' style='text-decoration:underline;'><span>Website<br /></span></a></p></div></div>",
+  "licenseInfo": "<p>By downloading or accessing the data in this dataset, you agree to the&nbsp;<a href='https://www.cityofkingston.ca/documents/10180/144997/CityofKingston_OpenDataLicense.pdf' rel='nofollow ugc' target='_blank'>City of Kingston's Open Data License</a>&nbsp;and the following additional terms and conditions:</p><p>The Corporation of the City of Kingston assumes no responsibility for inaccurate or inconsistent data set out in this map product. The City does not accept any responsibility for reliance thereon. The City does not make any representations or warranty, express or implied, in relation to the website including without limitations, as to the quality, merchantability and fitness for any use. Further, the City does not accept any responsibility for the accuracy of this information, nor is it responsible for any expenses or damages incurred, directly or indirectly, resulting from the use of this information.</p>",
+  "accessInformation": "Corporation of the City of Kingston",
+  "modified": 1736434413000,
+  "layers": [
+    {
+      "layerUrl": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer/65",
+      "name": "Fire Station",
+      "file": "37690ba61a654b73a010c60df53cfa49-65.geojson",
+      "count": 42,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "Object ID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "POI_ID",
+          "type": "esriFieldTypeInteger",
+          "alias": "POI ID",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "POI_NAME",
+          "type": "esriFieldTypeString",
+          "alias": "POI Name",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "ADDRESS",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "sqlType": "sqlTypeOther",
+          "length": 80,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "POI_TYPE",
+          "type": "esriFieldTypeSmallInteger",
+          "alias": "POI Type",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": {
+            "type": "codedValue",
+            "name": "POI_TYPE",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDuplicate",
+            "codedValues": [
+              {
+                "name": "Ambulance Station",
+                "code": 0
+              },
+              {
+                "name": "Arena",
+                "code": 1
+              },
+              {
+                "name": "Ball Diamond",
+                "code": 2
+              },
+              {
+                "name": "Basketball Court",
+                "code": 3
+              },
+              {
+                "name": "Beach Volleyball Court",
+                "code": 4
+              },
+              {
+                "name": "Bike Track",
+                "code": 5
+              },
+              {
+                "name": "Boat Ramp",
+                "code": 6
+              },
+              {
+                "name": "Cemetery",
+                "code": 7
+              },
+              {
+                "name": "Childcare Facility",
+                "code": 8
+              },
+              {
+                "name": "Driving Range",
+                "code": 9
+              },
+              {
+                "name": "Education Facility",
+                "code": 10
+              },
+              {
+                "name": "Fire Station",
+                "code": 11
+              },
+              {
+                "name": "Gallery",
+                "code": 12
+              },
+              {
+                "name": "Golf Course",
+                "code": 13
+              },
+              {
+                "name": "Heritage Site",
+                "code": 14
+              },
+              {
+                "name": "Historic Site",
+                "code": 15
+              },
+              {
+                "name": "Hospital",
+                "code": 16
+              },
+              {
+                "name": "Library",
+                "code": 17
+              },
+              {
+                "name": "Long Term Care",
+                "code": 18
+              },
+              {
+                "name": "Marina",
+                "code": 19
+              },
+              {
+                "name": "Museum",
+                "code": 20
+              },
+              {
+                "name": "Outdoor Rink",
+                "code": 21
+              },
+              {
+                "name": "Park",
+                "code": 22
+              },
+              {
+                "name": "Penitentiary",
+                "code": 23
+              },
+              {
+                "name": "Place of Worship",
+                "code": 24
+              },
+              {
+                "name": "Playground",
+                "code": 25
+              },
+              {
+                "name": "Police Station",
+                "code": 26
+              },
+              {
+                "name": "Queen's University",
+                "code": 27
+              },
+              {
+                "name": "Recreation Facility",
+                "code": 28
+              },
+              {
+                "name": "Running Track",
+                "code": 29
+              },
+              {
+                "name": "Shopping Centre",
+                "code": 30
+              },
+              {
+                "name": "Skateboard Park",
+                "code": 31
+              },
+              {
+                "name": "Soccer Field",
+                "code": 32
+              },
+              {
+                "name": "Swimming Pool",
+                "code": 34
+              },
+              {
+                "name": "Tennis Court",
+                "code": 35
+              },
+              {
+                "name": "Theatre",
+                "code": 36
+              },
+              {
+                "name": "Town",
+                "code": 37
+              },
+              {
+                "name": "Trail",
+                "code": 38
+              },
+              {
+                "name": "Village",
+                "code": 40
+              },
+              {
+                "name": "Batting Cage",
+                "code": 41
+              },
+              {
+                "name": "Beach",
+                "code": 42
+              },
+              {
+                "name": "Change Room",
+                "code": 43
+              },
+              {
+                "name": "Fountain",
+                "code": 44
+              },
+              {
+                "name": "Info Centre",
+                "code": 45
+              },
+              {
+                "name": "Monument",
+                "code": 46
+              },
+              {
+                "name": "Multi-Use Court",
+                "code": 47
+              },
+              {
+                "name": "Picnic Facility",
+                "code": 48
+              },
+              {
+                "name": "Splash Pad",
+                "code": 49
+              },
+              {
+                "name": "Washroom",
+                "code": 50
+              },
+              {
+                "name": "Entertainment Facility",
+                "code": 51
+              },
+              {
+                "name": "Airport",
+                "code": 52
+              },
+              {
+                "name": "Bus Station",
+                "code": 53
+              },
+              {
+                "name": "Bus Transfer Station",
+                "code": 54
+              },
+              {
+                "name": "Ferry Dock",
+                "code": 55
+              },
+              {
+                "name": "Ferry Terminal",
+                "code": 56
+              },
+              {
+                "name": "Taxi Stand",
+                "code": 57
+              },
+              {
+                "name": "Train Station",
+                "code": 58
+              },
+              {
+                "name": "Parking Lot",
+                "code": 59
+              },
+              {
+                "name": "Drink Fountain",
+                "code": 60
+              },
+              {
+                "name": "Local Government",
+                "code": 61
+              },
+              {
+                "name": "Provincial Government",
+                "code": 62
+              },
+              {
+                "name": "Federal Government",
+                "code": 63
+              },
+              {
+                "name": "Significant Industrial",
+                "code": 64
+              },
+              {
+                "name": "Off-Leash Dog Park",
+                "code": 65
+              },
+              {
+                "name": "Coast Guard",
+                "code": 66
+              },
+              {
+                "name": "Government Centre",
+                "code": 67
+              },
+              {
+                "name": "Court House",
+                "code": 68
+              },
+              {
+                "name": "Post Office",
+                "code": 69
+              },
+              {
+                "name": "Post-Secondary Education",
+                "code": 70
+              },
+              {
+                "name": "Helipad",
+                "code": 71
+              },
+              {
+                "name": "Energy Distribution",
+                "code": 72
+              },
+              {
+                "name": "Bridge",
+                "code": 73
+              },
+              {
+                "name": "Lock",
+                "code": 74
+              },
+              {
+                "name": "Health Centre",
+                "code": 75
+              },
+              {
+                "name": "Transmitter",
+                "code": 76
+              },
+              {
+                "name": "Communication Tower",
+                "code": 77
+              },
+              {
+                "name": "Print Media",
+                "code": 78
+              },
+              {
+                "name": "Radio Site",
+                "code": 79
+              },
+              {
+                "name": "Radio Station",
+                "code": 80
+              },
+              {
+                "name": "Television Station",
+                "code": 81
+              },
+              {
+                "name": "RCMP",
+                "code": 82
+              },
+              {
+                "name": "Emergency Response Facility",
+                "code": 83
+              },
+              {
+                "name": "CFB",
+                "code": 84
+              },
+              {
+                "name": "Fire Training Facility",
+                "code": 85
+              },
+              {
+                "name": "Park and Ride",
+                "code": 87
+              },
+              {
+                "name": "Municipal Government Facility",
+                "code": 88
+              },
+              {
+                "name": "Amusement / Water Park",
+                "code": 86
+              },
+              {
+                "name": "Hotel / Motel",
+                "code": 89
+              },
+              {
+                "name": "Cell Antenna",
+                "code": 90
+              },
+              {
+                "name": "Community Service",
+                "code": 91
+              },
+              {
+                "name": "Community Centre",
+                "code": 92
+              },
+              {
+                "name": "Pickleball Court",
+                "code": 93
+              },
+              {
+                "name": "Quarry",
+                "code": 94
+              },
+              {
+                "name": "Parkette",
+                "code": 95
+              },
+              {
+                "name": "Retirement Residence",
+                "code": 96
+              },
+              {
+                "name": "Community Garden",
+                "code": 97
+              }
+            ]
+          },
+          "defaultValue": null
+        },
+        {
+          "name": "POI_TYPE_DESC",
+          "type": "esriFieldTypeString",
+          "alias": "POI Type Description",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "MAP_LABEL",
+          "type": "esriFieldTypeString",
+          "alias": "Map Label",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "SUB_DESCRIPTION",
+          "type": "esriFieldTypeString",
+          "alias": "Sub Description",
+          "sqlType": "sqlTypeOther",
+          "length": 80,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "GLOBALID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "Gloval ID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "OWNERSHIP",
+          "type": "esriFieldTypeString",
+          "alias": "Ownership",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": {
+            "type": "codedValue",
+            "name": "ParkOwnership",
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue",
+            "codedValues": [
+              {
+                "name": "CFB",
+                "code": "CFB"
+              },
+              {
+                "name": "Federal",
+                "code": "Federal"
+              },
+              {
+                "name": "Municipal",
+                "code": "Municipal"
+              },
+              {
+                "name": "Private",
+                "code": "Private"
+              },
+              {
+                "name": "Provincial",
+                "code": "Provincial"
+              },
+              {
+                "name": "Board of Education",
+                "code": "Board of Education"
+              }
+            ]
+          },
+          "defaultValue": "Municipal"
+        },
+        {
+          "name": "URL",
+          "type": "esriFieldTypeString",
+          "alias": "URL",
+          "sqlType": "sqlTypeOther",
+          "length": 254,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 27466,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -76.5020433547886,
+              44.3197869168625
+            ]
+          },
+          "properties": {
+            "OBJECTID": 27466,
+            "POI_ID": 8455,
+            "POI_NAME": "KFR FIRE STATION 8",
+            "ADDRESS": "1485 UNITY RD",
+            "POI_TYPE": 11,
+            "POI_TYPE_DESC": "Fire Station",
+            "MAP_LABEL": "KFR Fire Station 8",
+            "SUB_DESCRIPTION": "KFR Fire Station 8",
+            "GLOBALID": "c926b75a-156c-4b05-804b-c2a5de523c42",
+            "OWNERSHIP": "Municipal",
+            "URL": "https://www.cityofkingston.ca/residents/emergency-services/kingston-fire-rescue"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 27467,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -76.4898244469378,
+              44.2320759059225
+            ]
+          },
+          "properties": {
+            "OBJECTID": 27467,
+            "POI_ID": 8167,
+            "POI_NAME": "KFR FIRE STATION 4",
+            "ADDRESS": "271 BROCK ST",
+            "POI_TYPE": 11,
+            "POI_TYPE_DESC": "Fire Station",
+            "MAP_LABEL": "KFR Fire Station 4",
+            "SUB_DESCRIPTION": "KFR Fire Station 4",
+            "GLOBALID": "fab23d92-0878-49d7-9bc4-76d20d34d5dd",
+            "OWNERSHIP": "Municipal",
+            "URL": "https://www.cityofkingston.ca/residents/emergency-services/kingston-fire-rescue"
+          }
+        }
+      ]
+    }
+  ]
+}

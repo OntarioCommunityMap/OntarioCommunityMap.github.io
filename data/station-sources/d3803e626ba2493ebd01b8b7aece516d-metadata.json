@@ -1,0 +1,175 @@
+{
+  "id": "d3803e626ba2493ebd01b8b7aece516d",
+  "title": "Fire Stations",
+  "owner": "kawarthaopendata",
+  "url": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer",
+  "description": "This layer represents point locations of fire halls within the City of Kawartha Lakes.<div><div><br /></div><div><i>This data is shared with the City of Kawartha Lakes Geomatics Open Data Portal. </i></div></div>",
+  "licenseInfo": "<div><font color='#000000' size='4'><b>Disclaimer and Terms of Service:</b></font></div><div>The information provided herein by the City of Kawartha Lakes® maps and map services is provided 'as is' and is for reference only. The user expressly agrees that the use of the City of Kawartha Lakes’ web site is at the user's sole risk.</div><div>The City of Kawartha Lakes does not warrant that the service will be uninterrupted or error free. Any information published on this server could contain technical inaccuracies or typographical errors. These maps and map services are not a substitute for legal documentation and cannot be used as such. Changes may be made periodically to administrative boundaries, information release policies and similar materials; these changes may or may not be incorporated in any new materials on the web site</div><div>The City of Kawartha Lakes makes reasonable effort to produce and publish the most current and accurate information possible. However, no warranties, expressed or implied, are provided for the data provided, its use, or its interpretation.</div><div>The City of Kawartha Lakes does not guarantee the accuracy of the material contained herein and is not responsible for any misuse or misrepresentation of this information or of its derivatives. If you have obtained information from a source other than the City of Kawartha Lakes, be aware that electronic data can be altered subsequent to original distribution. Data can also quickly become out-of-date. It is recommended that careful attention be paid to the contents of any data associated with a file, and that the originator of the data or information be contacted with any questions regarding appropriate use. You should always use the original recorded documents for legal transactions.</div><div>In no event shall the City of Kawartha Lakes become liable to users of this data, or any other party, for any loss or damages, direct, indirect, consequential or otherwise, including but not limited to time, money, loss of profit or goodwill, arising from the use, misuse, operation or modification of the data. In using the data, users further agree to indemnify, defend, and hold harmless the City of Kawartha Lakes for any and all claims, liability of any nature whatsoever arising out of or resulting from the lack of accuracy, currency or completeness, or correctness of the data, the use or misuse of the data.</div><div>In addition, the information on this server, or site, is subject to change or discontinuance without notice and does not represent a commitment of any nature whatsoever on the part of the City of Kawartha Lakes in the future.</div>",
+  "accessInformation": "© 2020 City of Kawartha Lakes",
+  "modified": 1603200874000,
+  "layers": [
+    {
+      "layerUrl": "https://services3.arcgis.com/RQBDTPtsbT0jebs7/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+      "name": "Firehalls_2020",
+      "file": "d3803e626ba2493ebd01b8b7aece516d-0.geojson",
+      "count": 21,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Match_addr",
+          "type": "esriFieldTypeString",
+          "alias": "Match_addr",
+          "sqlType": "sqlTypeOther",
+          "length": 500,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "ShortLabel",
+          "type": "esriFieldTypeString",
+          "alias": "ShortLabel",
+          "sqlType": "sqlTypeOther",
+          "length": 500,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "City",
+          "type": "esriFieldTypeString",
+          "alias": "City",
+          "sqlType": "sqlTypeOther",
+          "length": 120,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "X",
+          "type": "esriFieldTypeDouble",
+          "alias": "X",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Y",
+          "type": "esriFieldTypeDouble",
+          "alias": "Y",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Station",
+          "type": "esriFieldTypeString",
+          "alias": "Station",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Street",
+          "type": "esriFieldTypeString",
+          "alias": "Street",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Town",
+          "type": "esriFieldTypeString",
+          "alias": "Town",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "PostalCode",
+          "type": "esriFieldTypeString",
+          "alias": "PostalCode",
+          "sqlType": "sqlTypeOther",
+          "length": 255,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -78.551232525,
+              44.53417469
+            ]
+          },
+          "properties": {
+            "OBJECTID": 1,
+            "Match_addr": "Park St, Bobcaygeon, Kawartha Lakes, Ontario, K0M",
+            "ShortLabel": "Park St",
+            "City": "Kawartha Lakes",
+            "X": -78.5512325248422,
+            "Y": 44.534174689662535,
+            "Station": "Fire EVT Division",
+            "Street": "Emily Park Rd.",
+            "Town": "Emily",
+            "PostalCode": "K0M 1L0"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -78.7396130979999,
+              44.3549960170001
+            ]
+          },
+          "properties": {
+            "OBJECTID": 2,
+            "Match_addr": "9 Cambridge St N, Lindsay, Kawartha Lakes, Ontario, K9V 4C4",
+            "ShortLabel": "9 Cambridge St N",
+            "City": "Kawartha Lakes",
+            "X": -78.73961309843683,
+            "Y": 44.35499601734567,
+            "Station": "Firehall Station 1 and Headquarters",
+            "Street": "Cambridge St. N.",
+            "Town": "Lindsay",
+            "PostalCode": "K9V 4C4"
+          }
+        }
+      ]
+    }
+  ]
+}

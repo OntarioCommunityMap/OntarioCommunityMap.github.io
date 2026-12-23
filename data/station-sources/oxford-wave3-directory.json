@@ -1,0 +1,42 @@
+{
+  "currentVersion": 11.5,
+  "folders": [
+    "Cache",
+    "CloudPermit",
+    "CommunityPlanning",
+    "Finance",
+    "FutureOxford",
+    "GIS",
+    "Gtel",
+    "HumanServices",
+    "Ingersoll",
+    "Locators",
+    "OC_Burnside",
+    "OMS",
+    "OpenData",
+    "PublicHealth",
+    "PublicWorks",
+    "Tillsonburg",
+    "Utilities",
+    "WasteManagement",
+    "Woodstock"
+  ],
+  "services": [
+    {
+      "name": "Muni511_hydrantsWM",
+      "type": "MapServer"
+    },
+    {
+      "name": "Oxford_Wards",
+      "type": "MapServer"
+    },
+    {
+      "name": "Plow_Test",
+      "type": "MapServer"
+    },
+    {
+      "name": "SampleWorldCities",
+      "type": "MapServer"
+    }
+  ]
+}

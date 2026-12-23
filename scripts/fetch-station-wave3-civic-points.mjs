@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+const base='https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/0';
+const where="(ADDRESS_NUMBER IN (333269,292244,434696,962992) OR (MU='B' AND ADDRESS_NUMBER IN (65,67) AND Community='PRINCETON')) AND END_DATE IS NULL";
+const fields=['OBJECTID','ADDRESSID','ADDRESS_NUMBER','ROADNAME','MU','Community','COMMUNITY_ADDRESS','END_DATE','Province'];
+const url=new URL(base+'/query');url.search=new URLSearchParams({where,outFields:fields.join(','),outSR:'4326',f:'geojson'});
+const response=await fetch(url,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw new Error(`HTTP ${response.status}`);
+const data=await response.json();if(data.error||data.exceededTransferLimit||data.properties?.exceededTransferLimit||data.type!=='FeatureCollection')throw new Error('Review civic query response');
+await fs.writeFile('data/station-sources/oxford-wave3-civic-points.geojson',JSON.stringify(data,null,2)+'\n');
+await fs.writeFile('data/station-sources/oxford-wave3-civic-query.json',JSON.stringify({url:base,where,outFields:fields,fetchedOn:'2026-12-23',expectedFeatures:data.features.length},null,2)+'\n');
+for(const point of data.features)console.log(JSON.stringify(point));
+const license=await fetch('https://webresources.oxfordcounty.ca/documents/mapping/OpenGovernmentLicence-OxfordCounty.pdf',{signal:AbortSignal.timeout(20000)});if(!license.ok)throw new Error(`Licence HTTP ${license.status}`);
+await fs.writeFile('data/station-sources/oxford-wave3-open-licence.pdf',Buffer.from(await license.arrayBuffer()));

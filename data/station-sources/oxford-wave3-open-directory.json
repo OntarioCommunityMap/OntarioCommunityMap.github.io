@@ -1,0 +1,10 @@
+{
+  "currentVersion": 11.5,
+  "folders": [],
+  "services": [
+    {
+      "name": "OpenData/OXFORD_OpenData",
+      "type": "MapServer"
+    }
+  ]
+}

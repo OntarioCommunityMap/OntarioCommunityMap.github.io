@@ -1,0 +1,5128 @@
+{
+  "id": "c2f33f29bd3d4ec2a0f3e3be68a0dfa4",
+  "title": "Emergency Services",
+  "owner": "cambridge.ca",
+  "url": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData2/MapServer/10",
+  "description": "Data includes the Cambridge Memorial Hospital, Fire Stations, Ambulance Stations, Police Services.",
+  "licenseInfo": "<a href='https://maps.cambridge.ca/images/opendata/Open data licence.pdf' target='_blank'>Open Data Licence</a>",
+  "accessInformation": null,
+  "modified": 1734480847000,
+  "layers": [
+    {
+      "layerUrl": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData2/MapServer/10",
+      "name": "Emergency Services",
+      "file": "c2f33f29bd3d4ec2a0f3e3be68a0dfa4-layer.geojson",
+      "count": 12,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "HOUSE_NUMBER",
+          "type": "esriFieldTypeInteger",
+          "alias": "HOUSE_NUMBER",
+          "domain": null
+        },
+        {
+          "name": "STREET_NAME",
+          "type": "esriFieldTypeString",
+          "alias": "STREET_NAME",
+          "length": 100,
+          "domain": {
+            "type": "codedValue",
+            "name": "STREET_NAME_13",
+            "description": "FULLNAME",
+            "codedValues": [
+              {
+                "name": "(NOT NAMED)",
+                "code": "(NOT NAMED)"
+              },
+              {
+                "name": "ABBOTSFORD ST",
+                "code": "ABBOTSFORD ST"
+              },
+              {
+                "name": "ABBOTT CRES",
+                "code": "ABBOTT CRES"
+              },
+              {
+                "name": "ABERDEEN LANE",
+                "code": "ABERDEEN LANE"
+              },
+              {
+                "name": "ABERDEEN RD N",
+                "code": "ABERDEEN RD N"
+              },
+              {
+                "name": "ABERDEEN RD S",
+                "code": "ABERDEEN RD S"
+              },
+              {
+                "name": "ABRAHAM ST",
+                "code": "ABRAHAM ST"
+              },
+              {
+                "name": "ACORN WAY",
+                "code": "ACORN WAY"
+              },
+              {
+                "name": "ADAM ST",
+                "code": "ADAM ST"
+              },
+              {
+                "name": "ADDISON CRT",
+                "code": "ADDISON CRT"
+              },
+              {
+                "name": "ADLER DR",
+                "code": "ADLER DR"
+              },
+              {
+                "name": "AGNES ST",
+                "code": "AGNES ST"
+              },
+              {
+                "name": "AINSLIE ST N",
+                "code": "AINSLIE ST N"
+              },
+              {
+                "name": "AINSLIE ST S",
+                "code": "AINSLIE ST S"
+              },
+              {
+                "name": "ALBANY CRT",
+                "code": "ALBANY CRT"
+              },
+              {
+                "name": "ALBERT ST",
+                "code": "ALBERT ST"
+              },
+              {
+                "name": "ALDERSON DR",
+                "code": "ALDERSON DR"
+              },
+              {
+                "name": "ALDERWOOD CRES",
+                "code": "ALDERWOOD CRES"
+              },
+              {
+                "name": "ALDRIDGE CRES",
+                "code": "ALDRIDGE CRES"
+              },
+              {
+                "name": "ALEXANDER AVE",
+                "code": "ALEXANDER AVE"
+              },
+              {
+                "name": "ALISON AVE",
+                "code": "ALISON AVE"
+              },
+              {
+                "name": "ALLEGRO COMMON",
+                "code": "ALLEGRO COMMON"
+              },
+              {
+                "name": "ALLENDALE RD",
+                "code": "ALLENDALE RD"
+              },
+              {
+                "name": "ALONA AVE",
+                "code": "ALONA AVE"
+              },
+              {
+                "name": "ALPINE ST",
+                "code": "ALPINE ST"
+              },
+              {
+                "name": "AMANDA WALK",
+                "code": "AMANDA WALK"
+              },
+              {
+                "name": "AMBER RD",
+                "code": "AMBER RD"
+              },
+              {
+                "name": "ANDERSON DR",
+                "code": "ANDERSON DR"
+              },
+              {
+                "name": "ANGELA CRES",
+                "code": "ANGELA CRES"
+              },
+              {
+                "name": "ANGLEROCK DR",
+                "code": "ANGLEROCK DR"
+              },
+              {
+                "name": "ANNE ST",
+                "code": "ANNE ST"
+              },
+              {
+                "name": "APPLE DR",
+                "code": "APPLE DR"
+              },
+              {
+                "name": "APPLEWOOD CRES",
+                "code": "APPLEWOOD CRES"
+              },
+              {
+                "name": "ARBOR CRT",
+                "code": "ARBOR CRT"
+              },
+              {
+                "name": "ARCHWOOD CRES",
+                "code": "ARCHWOOD CRES"
+              },
+              {
+                "name": "ARDOCH MEWS",
+                "code": "ARDOCH MEWS"
+              },
+              {
+                "name": "ARGYLE ST N",
+                "code": "ARGYLE ST N"
+              },
+              {
+                "name": "ARGYLE ST S",
+                "code": "ARGYLE ST S"
+              },
+              {
+                "name": "ARLINGTON ST",
+                "code": "ARLINGTON ST"
+              },
+              {
+                "name": "ARMSTRONG AVE",
+                "code": "ARMSTRONG AVE"
+              },
+              {
+                "name": "ARTHUR FACH DR",
+                "code": "ARTHUR FACH DR"
+              },
+              {
+                "name": "ARTHUR WHITE AVE",
+                "code": "ARTHUR WHITE AVE"
+              },
+              {
+                "name": "ASH ST",
+                "code": "ASH ST"
+              },
+              {
+                "name": "ASHFORD ST",
+                "code": "ASHFORD ST"
+              },
+              {
+                "name": "ASHTON ST",
+                "code": "ASHTON ST"
+              },
+              {
+                "name": "ASHWOOD DR",
+                "code": "ASHWOOD DR"
+              },
+              {
+                "name": "ASPEN RIDGE CRT",
+                "code": "ASPEN RIDGE CRT"
+              },
+              {
+                "name": "ATHLONE RD",
+                "code": "ATHLONE RD"
+              },
+              {
+                "name": "ATTWATER DR",
+                "code": "ATTWATER DR"
+              },
+              {
+                "name": "ATTWOOD DR",
+                "code": "ATTWOOD DR"
+              },
+              {
+                "name": "AUGUSTA ST",
+                "code": "AUGUSTA ST"
+              },
+              {
+                "name": "AURORA COMMON",
+                "code": "AURORA COMMON"
+              },
+              {
+                "name": "AUSTIN AVE",
+                "code": "AUSTIN AVE"
+              },
+              {
+                "name": "AVENUE RD",
+                "code": "AVENUE RD"
+              },
+              {
+                "name": "AVONDALE RD",
+                "code": "AVONDALE RD"
+              },
+              {
+                "name": "AVONLEA RD",
+                "code": "AVONLEA RD"
+              },
+              {
+                "name": "AZORES CRES",
+                "code": "AZORES CRES"
+              },
+              {
+                "name": "BAGGS CRES",
+                "code": "BAGGS CRES"
+              },
+              {
+                "name": "BAILEY DR",
+                "code": "BAILEY DR"
+              },
+              {
+                "name": "BAINTREE WAY",
+                "code": "BAINTREE WAY"
+              },
+              {
+                "name": "BAKERSFIELD DR",
+                "code": "BAKERSFIELD DR"
+              },
+              {
+                "name": "BALDWIN DR",
+                "code": "BALDWIN DR"
+              },
+              {
+                "name": "BALL AVE",
+                "code": "BALL AVE"
+              },
+              {
+                "name": "BALLANTYNE AVE",
+                "code": "BALLANTYNE AVE"
+              },
+              {
+                "name": "BALMORAL RD",
+                "code": "BALMORAL RD"
+              },
+              {
+                "name": "BANAT RD",
+                "code": "BANAT RD"
+              },
+              {
+                "name": "BANNISTER CRT",
+                "code": "BANNISTER CRT"
+              },
+              {
+                "name": "BARBARA CRT",
+                "code": "BARBARA CRT"
+              },
+              {
+                "name": "BARBERRY PL",
+                "code": "BARBERRY PL"
+              },
+              {
+                "name": "BARNES RD",
+                "code": "BARNES RD"
+              },
+              {
+                "name": "BARNICKE DR",
+                "code": "BARNICKE DR"
+              },
+              {
+                "name": "BARRETT AVE",
+                "code": "BARRETT AVE"
+              },
+              {
+                "name": "BARRIE LANE",
+                "code": "BARRIE LANE"
+              },
+              {
+                "name": "BARRIE ST",
+                "code": "BARRIE ST"
+              },
+              {
+                "name": "BARTLEMAN CRES",
+                "code": "BARTLEMAN CRES"
+              },
+              {
+                "name": "BASTIEN ST",
+                "code": "BASTIEN ST"
+              },
+              {
+                "name": "BAUMAN ST",
+                "code": "BAUMAN ST"
+              },
+              {
+                "name": "BAYNE CRES",
+                "code": "BAYNE CRES"
+              },
+              {
+                "name": "BEASLEY CRES",
+                "code": "BEASLEY CRES"
+              },
+              {
+                "name": "BEATTIE CRES",
+                "code": "BEATTIE CRES"
+              },
+              {
+                "name": "BEAUCHAMP DR",
+                "code": "BEAUCHAMP DR"
+              },
+              {
+                "name": "BEAULY PL",
+                "code": "BEAULY PL"
+              },
+              {
+                "name": "BEAVER ST",
+                "code": "BEAVER ST"
+              },
+              {
+                "name": "BEAVERBROOK CRES",
+                "code": "BEAVERBROOK CRES"
+              },
+              {
+                "name": "BEAVERDALE RD",
+                "code": "BEAVERDALE RD"
+              },
+              {
+                "name": "BECHTEL ST",
+                "code": "BECHTEL ST"
+              },
+              {
+                "name": "BECK ST",
+                "code": "BECK ST"
+              },
+              {
+                "name": "BEECH AVE",
+                "code": "BEECH AVE"
+              },
+              {
+                "name": "BEECHWOOD RD",
+                "code": "BEECHWOOD RD"
+              },
+              {
+                "name": "BELLA ST",
+                "code": "BELLA ST"
+              },
+              {
+                "name": "BENN DR",
+                "code": "BENN DR"
+              },
+              {
+                "name": "BERGEY ST",
+                "code": "BERGEY ST"
+              },
+              {
+                "name": "BERKLEY RD",
+                "code": "BERKLEY RD"
+              },
+              {
+                "name": "BERMUDA LANE",
+                "code": "BERMUDA LANE"
+              },
+              {
+                "name": "BERNHARDT ST",
+                "code": "BERNHARDT ST"
+              },
+              {
+                "name": "BERRY PATCH LANE",
+                "code": "BERRY PATCH LANE"
+              },
+              {
+                "name": "BEVERLY ST",
+                "code": "BEVERLY ST"
+              },
+              {
+                "name": "BILLINGTON ST",
+                "code": "BILLINGTON ST"
+              },
+              {
+                "name": "BIRCH ST",
+                "code": "BIRCH ST"
+              },
+              {
+                "name": "BIRCHLAWN AVE",
+                "code": "BIRCHLAWN AVE"
+              },
+              {
+                "name": "BIRCHWOOD AVE",
+                "code": "BIRCHWOOD AVE"
+              },
+              {
+                "name": "BIRD CRT",
+                "code": "BIRD CRT"
+              },
+              {
+                "name": "BIRDSNEST CRT",
+                "code": "BIRDSNEST CRT"
+              },
+              {
+                "name": "BIRKINSHAW RD",
+                "code": "BIRKINSHAW RD"
+              },
+              {
+                "name": "BIRMINGHAM DR",
+                "code": "BIRMINGHAM DR"
+              },
+              {
+                "name": "BISCAYNE DR",
+                "code": "BISCAYNE DR"
+              },
+              {
+                "name": "BISHOP ST N",
+                "code": "BISHOP ST N"
+              },
+              {
+                "name": "BISHOP ST S",
+                "code": "BISHOP ST S"
+              },
+              {
+                "name": "BISMARK DR",
+                "code": "BISMARK DR"
+              },
+              {
+                "name": "BITZER CRT",
+                "code": "BITZER CRT"
+              },
+              {
+                "name": "BLACK BRIDGE RD",
+                "code": "BLACK BRIDGE RD"
+              },
+              {
+                "name": "BLACK ST",
+                "code": "BLACK ST"
+              },
+              {
+                "name": "BLACKBIRD CIR",
+                "code": "BLACKBIRD CIR"
+              },
+              {
+                "name": "BLACKBURN ST",
+                "code": "BLACKBURN ST"
+              },
+              {
+                "name": "BLACKFRIARS PL",
+                "code": "BLACKFRIARS PL"
+              },
+              {
+                "name": "BLACKLOCK ST",
+                "code": "BLACKLOCK ST"
+              },
+              {
+                "name": "BLAIN AVE",
+                "code": "BLAIN AVE"
+              },
+              {
+                "name": "BLAIR LANE",
+                "code": "BLAIR LANE"
+              },
+              {
+                "name": "BLAIR RD",
+                "code": "BLAIR RD"
+              },
+              {
+                "name": "BLAIR RD TO REG RD 42",
+                "code": "BLAIR RD TO REG RD 42"
+              },
+              {
+                "name": "BLEILER ST",
+                "code": "BLEILER ST"
+              },
+              {
+                "name": "BLENHEIM RD",
+                "code": "BLENHEIM RD"
+              },
+              {
+                "name": "BLOOMFIELD CRES",
+                "code": "BLOOMFIELD CRES"
+              },
+              {
+                "name": "BLOOMINGTON DR",
+                "code": "BLOOMINGTON DR"
+              },
+              {
+                "name": "BLOSSOMFIELD CRES",
+                "code": "BLOSSOMFIELD CRES"
+              },
+              {
+                "name": "BLUE HERON RIDGE",
+                "code": "BLUE HERON RIDGE"
+              },
+              {
+                "name": "BLUEBIRD CRT",
+                "code": "BLUEBIRD CRT"
+              },
+              {
+                "name": "BLUEROCK CRES",
+                "code": "BLUEROCK CRES"
+              },
+              {
+                "name": "BLUEWATER DR",
+                "code": "BLUEWATER DR"
+              },
+              {
+                "name": "BOND ST",
+                "code": "BOND ST"
+              },
+              {
+                "name": "BOOTY LANE",
+                "code": "BOOTY LANE"
+              },
+              {
+                "name": "BORDEN ST",
+                "code": "BORDEN ST"
+              },
+              {
+                "name": "BOWIE DR",
+                "code": "BOWIE DR"
+              },
+              {
+                "name": "BOXWOOD DR",
+                "code": "BOXWOOD DR"
+              },
+              {
+                "name": "BOYCHUK DR",
+                "code": "BOYCHUK DR"
+              },
+              {
+                "name": "BRADBURY CRES",
+                "code": "BRADBURY CRES"
+              },
+              {
+                "name": "BRAEMAR RD",
+                "code": "BRAEMAR RD"
+              },
+              {
+                "name": "BRAGA DR",
+                "code": "BRAGA DR"
+              },
+              {
+                "name": "BRANCHTON RD",
+                "code": "BRANCHTON RD"
+              },
+              {
+                "name": "BRANT PL",
+                "code": "BRANT PL"
+              },
+              {
+                "name": "BRANT RD N",
+                "code": "BRANT RD N"
+              },
+              {
+                "name": "BRANT RD S",
+                "code": "BRANT RD S"
+              },
+              {
+                "name": "BRAYSHAW DR",
+                "code": "BRAYSHAW DR"
+              },
+              {
+                "name": "BREEZE AVE",
+                "code": "BREEZE AVE"
+              },
+              {
+                "name": "BRENDA ST",
+                "code": "BRENDA ST"
+              },
+              {
+                "name": "BRETZ AVE",
+                "code": "BRETZ AVE"
+              },
+              {
+                "name": "BREWSTER PL",
+                "code": "BREWSTER PL"
+              },
+              {
+                "name": "BRIAR HILL AVE",
+                "code": "BRIAR HILL AVE"
+              },
+              {
+                "name": "BRIARDEAN RD",
+                "code": "BRIARDEAN RD"
+              },
+              {
+                "name": "BRIARWOOD DR",
+                "code": "BRIARWOOD DR"
+              },
+              {
+                "name": "BRIERCREST AVE",
+                "code": "BRIERCREST AVE"
+              },
+              {
+                "name": "BRIERDALE RD",
+                "code": "BRIERDALE RD"
+              },
+              {
+                "name": "BROADOAKS DR",
+                "code": "BROADOAKS DR"
+              },
+              {
+                "name": "BROADVIEW AVE",
+                "code": "BROADVIEW AVE"
+              },
+              {
+                "name": "BROCK RD",
+                "code": "BROCK RD"
+              },
+              {
+                "name": "BRONSON AVE",
+                "code": "BRONSON AVE"
+              },
+              {
+                "name": "BROOK ST",
+                "code": "BROOK ST"
+              },
+              {
+                "name": "BROOKLYNE RD",
+                "code": "BROOKLYNE RD"
+              },
+              {
+                "name": "BROWER ST",
+                "code": "BROWER ST"
+              },
+              {
+                "name": "BROWN ST",
+                "code": "BROWN ST"
+              },
+              {
+                "name": "BRUCE PARK CRT",
+                "code": "BRUCE PARK CRT"
+              },
+              {
+                "name": "BRUCE ST",
+                "code": "BRUCE ST"
+              },
+              {
+                "name": "BUCHANAN LANE",
+                "code": "BUCHANAN LANE"
+              },
+              {
+                "name": "BUGDALE DR",
+                "code": "BUGDALE DR"
+              },
+              {
+                "name": "BUR OAK COMMON",
+                "code": "BUR OAK COMMON"
+              },
+              {
+                "name": "BURNETT AVE",
+                "code": "BURNETT AVE"
+              },
+              {
+                "name": "BURNHAM CRES",
+                "code": "BURNHAM CRES"
+              },
+              {
+                "name": "BURROWS ST",
+                "code": "BURROWS ST"
+              },
+              {
+                "name": "BUSHNELL DR",
+                "code": "BUSHNELL DR"
+              },
+              {
+                "name": "BUTTERFLY CRT",
+                "code": "BUTTERFLY CRT"
+              },
+              {
+                "name": "BYNG AVE",
+                "code": "BYNG AVE"
+              },
+              {
+                "name": "BYRON AVE",
+                "code": "BYRON AVE"
+              },
+              {
+                "name": "BYTON LANE",
+                "code": "BYTON LANE"
+              },
+              {
+                "name": "CADENCE COMMON",
+                "code": "CADENCE COMMON"
+              },
+              {
+                "name": "CAEN ST",
+                "code": "CAEN ST"
+              },
+              {
+                "name": "CAESAR DR",
+                "code": "CAESAR DR"
+              },
+              {
+                "name": "CALEDON CRT",
+                "code": "CALEDON CRT"
+              },
+              {
+                "name": "CALEDONIAN VIEW",
+                "code": "CALEDONIAN VIEW"
+              },
+              {
+                "name": "CALIFORNIA RD",
+                "code": "CALIFORNIA RD"
+              },
+              {
+                "name": "CALLANDER CRT",
+                "code": "CALLANDER CRT"
+              },
+              {
+                "name": "CALLAWAY DR",
+                "code": "CALLAWAY DR"
+              },
+              {
+                "name": "CALVIN CRT",
+                "code": "CALVIN CRT"
+              },
+              {
+                "name": "CAMBRIDGE ST",
+                "code": "CAMBRIDGE ST"
+              },
+              {
+                "name": "CAMERON ST",
+                "code": "CAMERON ST"
+              },
+              {
+                "name": "CAN-AMERA PKY",
+                "code": "CAN-AMERA PKY"
+              },
+              {
+                "name": "CANNING CRES",
+                "code": "CANNING CRES"
+              },
+              {
+                "name": "CANT AVE",
+                "code": "CANT AVE"
+              },
+              {
+                "name": "CARDINAL ST",
+                "code": "CARDINAL ST"
+              },
+              {
+                "name": "CARLOS CRT",
+                "code": "CARLOS CRT"
+              },
+              {
+                "name": "CARMINE CRES",
+                "code": "CARMINE CRES"
+              },
+              {
+                "name": "CAROLINIAN LANE",
+                "code": "CAROLINIAN LANE"
+              },
+              {
+                "name": "CARPENTER RD",
+                "code": "CARPENTER RD"
+              },
+              {
+                "name": "CARTER CRES",
+                "code": "CARTER CRES"
+              },
+              {
+                "name": "CASSIDY CRT",
+                "code": "CASSIDY CRT"
+              },
+              {
+                "name": "CASTLEWOOD PL",
+                "code": "CASTLEWOOD PL"
+              },
+              {
+                "name": "CATHAY ST",
+                "code": "CATHAY ST"
+              },
+              {
+                "name": "CEDAR CRES",
+                "code": "CEDAR CRES"
+              },
+              {
+                "name": "CEDAR ST",
+                "code": "CEDAR ST"
+              },
+              {
+                "name": "CEDARBROOK CRT",
+                "code": "CEDARBROOK CRT"
+              },
+              {
+                "name": "CENTRE ST",
+                "code": "CENTRE ST"
+              },
+              {
+                "name": "CHALK CRT",
+                "code": "CHALK CRT"
+              },
+              {
+                "name": "CHALMERS ST N",
+                "code": "CHALMERS ST N"
+              },
+              {
+                "name": "CHALMERS ST S",
+                "code": "CHALMERS ST S"
+              },
+              {
+                "name": "CHAMBERLIN DR",
+                "code": "CHAMBERLIN DR"
+              },
+              {
+                "name": "CHAMPLAIN BLVD",
+                "code": "CHAMPLAIN BLVD"
+              },
+              {
+                "name": "CHAPEL ST",
+                "code": "CHAPEL ST"
+              },
+              {
+                "name": "CHAPMAN CRT",
+                "code": "CHAPMAN CRT"
+              },
+              {
+                "name": "CHARLES ST",
+                "code": "CHARLES ST"
+              },
+              {
+                "name": "CHARLESWOOD CRT",
+                "code": "CHARLESWOOD CRT"
+              },
+              {
+                "name": "CHARLTON PL",
+                "code": "CHARLTON PL"
+              },
+              {
+                "name": "CHASE CRES",
+                "code": "CHASE CRES"
+              },
+              {
+                "name": "CHATEAU CRES",
+                "code": "CHATEAU CRES"
+              },
+              {
+                "name": "CHEESE FACTORY RD",
+                "code": "CHEESE FACTORY RD"
+              },
+              {
+                "name": "CHERRY BLOSSOM RD",
+                "code": "CHERRY BLOSSOM RD"
+              },
+              {
+                "name": "CHERRY HILL",
+                "code": "CHERRY HILL"
+              },
+              {
+                "name": "CHERRY TAYLOR AVE",
+                "code": "CHERRY TAYLOR AVE"
+              },
+              {
+                "name": "CHESTER DR",
+                "code": "CHESTER DR"
+              },
+              {
+                "name": "CHESTNUT ST N",
+                "code": "CHESTNUT ST N"
+              },
+              {
+                "name": "CHESTNUT ST S",
+                "code": "CHESTNUT ST S"
+              },
+              {
+                "name": "CHEVAL ST",
+                "code": "CHEVAL ST"
+              },
+              {
+                "name": "CHIDLEY RD",
+                "code": "CHIDLEY RD"
+              },
+              {
+                "name": "CHILLIGO RD",
+                "code": "CHILLIGO RD"
+              },
+              {
+                "name": "CHIMNEY HILL DR",
+                "code": "CHIMNEY HILL DR"
+              },
+              {
+                "name": "CHINOOK TRAIL",
+                "code": "CHINOOK TRAIL"
+              },
+              {
+                "name": "CHIPCASE CRT",
+                "code": "CHIPCASE CRT"
+              },
+              {
+                "name": "CHIPMAN ST",
+                "code": "CHIPMAN ST"
+              },
+              {
+                "name": "CHISHOLM ST",
+                "code": "CHISHOLM ST"
+              },
+              {
+                "name": "CHOPIN DR",
+                "code": "CHOPIN DR"
+              },
+              {
+                "name": "CHRISTOPHER DR",
+                "code": "CHRISTOPHER DR"
+              },
+              {
+                "name": "CHRYSLER CRES",
+                "code": "CHRYSLER CRES"
+              },
+              {
+                "name": "CHURCH ST N",
+                "code": "CHURCH ST N"
+              },
+              {
+                "name": "CHURCH ST S",
+                "code": "CHURCH ST S"
+              },
+              {
+                "name": "CHURCHILL DR",
+                "code": "CHURCHILL DR"
+              },
+              {
+                "name": "CINDY AVE",
+                "code": "CINDY AVE"
+              },
+              {
+                "name": "CLARE AVE",
+                "code": "CLARE AVE"
+              },
+              {
+                "name": "CLARENCE ST",
+                "code": "CLARENCE ST"
+              },
+              {
+                "name": "CLARK ST",
+                "code": "CLARK ST"
+              },
+              {
+                "name": "CLEARVIEW DR",
+                "code": "CLEARVIEW DR"
+              },
+              {
+                "name": "CLEMENS AVE",
+                "code": "CLEMENS AVE"
+              },
+              {
+                "name": "CLEVELAND COMMON",
+                "code": "CLEVELAND COMMON"
+              },
+              {
+                "name": "CLIFFSIDE CRT",
+                "code": "CLIFFSIDE CRT"
+              },
+              {
+                "name": "CLOSE AVE",
+                "code": "CLOSE AVE"
+              },
+              {
+                "name": "CLOVER AVE",
+                "code": "CLOVER AVE"
+              },
+              {
+                "name": "CLYDE RD",
+                "code": "CLYDE RD"
+              },
+              {
+                "name": "COLBORNE ST",
+                "code": "COLBORNE ST"
+              },
+              {
+                "name": "COLEMAN RD",
+                "code": "COLEMAN RD"
+              },
+              {
+                "name": "COLLIER MACMILLAN DR",
+                "code": "COLLIER MACMILLAN DR"
+              },
+              {
+                "name": "COMMERCE CRT",
+                "code": "COMMERCE CRT"
+              },
+              {
+                "name": "COMMONWEALTH LANE",
+                "code": "COMMONWEALTH LANE"
+              },
+              {
+                "name": "COMPASS TRAIL",
+                "code": "COMPASS TRAIL"
+              },
+              {
+                "name": "CONCESSION RD",
+                "code": "CONCESSION RD"
+              },
+              {
+                "name": "CONCESSION ST",
+                "code": "CONCESSION ST"
+              },
+              {
+                "name": "CONESTOGA BLVD",
+                "code": "CONESTOGA BLVD"
+              },
+              {
+                "name": "COOPER ST",
+                "code": "COOPER ST"
+              },
+              {
+                "name": "COPPERFIELD DR",
+                "code": "COPPERFIELD DR"
+              },
+              {
+                "name": "CORBETT ST",
+                "code": "CORBETT ST"
+              },
+              {
+                "name": "CORNELL ST",
+                "code": "CORNELL ST"
+              },
+              {
+                "name": "CORONATION BLVD",
+                "code": "CORONATION BLVD"
+              },
+              {
+                "name": "CORWIN BLVD",
+                "code": "CORWIN BLVD"
+              },
+              {
+                "name": "CORYDON PL",
+                "code": "CORYDON PL"
+              },
+              {
+                "name": "COTTONTAIL PL",
+                "code": "COTTONTAIL PL"
+              },
+              {
+                "name": "COTTONWOOD CRES",
+                "code": "COTTONWOOD CRES"
+              },
+              {
+                "name": "COULSON ST",
+                "code": "COULSON ST"
+              },
+              {
+                "name": "COULTHARD BLVD",
+                "code": "COULTHARD BLVD"
+              },
+              {
+                "name": "COUNTRY CLUB DR",
+                "code": "COUNTRY CLUB DR"
+              },
+              {
+                "name": "COURTNEY ST",
+                "code": "COURTNEY ST"
+              },
+              {
+                "name": "COWAN BLVD",
+                "code": "COWAN BLVD"
+              },
+              {
+                "name": "COWANSVIEW RD",
+                "code": "COWANSVIEW RD"
+              },
+              {
+                "name": "COX ST",
+                "code": "COX ST"
+              },
+              {
+                "name": "CRANSTON AVE",
+                "code": "CRANSTON AVE"
+              },
+              {
+                "name": "CRAWFORD CRES",
+                "code": "CRAWFORD CRES"
+              },
+              {
+                "name": "CRESCENT PL",
+                "code": "CRESCENT PL"
+              },
+              {
+                "name": "CRESCENT RD",
+                "code": "CRESCENT RD"
+              },
+              {
+                "name": "CREST CRT",
+                "code": "CREST CRT"
+              },
+              {
+                "name": "CRESTWOOD DR",
+                "code": "CRESTWOOD DR"
+              },
+              {
+                "name": "CRITCHER AVE",
+                "code": "CRITCHER AVE"
+              },
+              {
+                "name": "CROMBIE ST",
+                "code": "CROMBIE ST"
+              },
+              {
+                "name": "CROSSMORE CRES",
+                "code": "CROSSMORE CRES"
+              },
+              {
+                "name": "CRYSTAL CRT",
+                "code": "CRYSTAL CRT"
+              },
+              {
+                "name": "CULHAM DR",
+                "code": "CULHAM DR"
+              },
+              {
+                "name": "CUMMING AVE",
+                "code": "CUMMING AVE"
+              },
+              {
+                "name": "CURRIE ST",
+                "code": "CURRIE ST"
+              },
+              {
+                "name": "CYRUS ST",
+                "code": "CYRUS ST"
+              },
+              {
+                "name": "DAKIN CRES",
+                "code": "DAKIN CRES"
+              },
+              {
+                "name": "DALE AVE",
+                "code": "DALE AVE"
+              },
+              {
+                "name": "DALEVIEW CRES",
+                "code": "DALEVIEW CRES"
+              },
+              {
+                "name": "DALGLEISH ST",
+                "code": "DALGLEISH ST"
+              },
+              {
+                "name": "DALKEITH DR",
+                "code": "DALKEITH DR"
+              },
+              {
+                "name": "DALTON DR",
+                "code": "DALTON DR"
+              },
+              {
+                "name": "DANDO AVE",
+                "code": "DANDO AVE"
+              },
+              {
+                "name": "DARREN CRES",
+                "code": "DARREN CRES"
+              },
+              {
+                "name": "DAVID ST",
+                "code": "DAVID ST"
+              },
+              {
+                "name": "DAVIDSON ST",
+                "code": "DAVIDSON ST"
+              },
+              {
+                "name": "DAVIES ST",
+                "code": "DAVIES ST"
+              },
+              {
+                "name": "DAWN CRES",
+                "code": "DAWN CRES"
+              },
+              {
+                "name": "DAY ST",
+                "code": "DAY ST"
+              },
+              {
+                "name": "DAYTON ST",
+                "code": "DAYTON ST"
+              },
+              {
+                "name": "DECARO CRES",
+                "code": "DECARO CRES"
+              },
+              {
+                "name": "DEERPATH CRT",
+                "code": "DEERPATH CRT"
+              },
+              {
+                "name": "DEERPATH RD",
+                "code": "DEERPATH RD"
+              },
+              {
+                "name": "DELAVAN DR",
+                "code": "DELAVAN DR"
+              },
+              {
+                "name": "DELLGROVE CIR",
+                "code": "DELLGROVE CIR"
+              },
+              {
+                "name": "DEVILS CREEK DR",
+                "code": "DEVILS CREEK DR"
+              },
+              {
+                "name": "DIANNE AVE",
+                "code": "DIANNE AVE"
+              },
+              {
+                "name": "DICKIE SETTLEMENT RD",
+                "code": "DICKIE SETTLEMENT RD"
+              },
+              {
+                "name": "DICKSON ST",
+                "code": "DICKSON ST"
+              },
+              {
+                "name": "DOBBIE DR",
+                "code": "DOBBIE DR"
+              },
+              {
+                "name": "DOGWOOD PL",
+                "code": "DOGWOOD PL"
+              },
+              {
+                "name": "DOHERTY PL",
+                "code": "DOHERTY PL"
+              },
+              {
+                "name": "DOLMAN CRT",
+                "code": "DOLMAN CRT"
+              },
+              {
+                "name": "DOLPH ST N",
+                "code": "DOLPH ST N"
+              },
+              {
+                "name": "DOLPH ST S",
+                "code": "DOLPH ST S"
+              },
+              {
+                "name": "DOMM LANE",
+                "code": "DOMM LANE"
+              },
+              {
+                "name": "DONALD ST",
+                "code": "DONALD ST"
+              },
+              {
+                "name": "DONLEA DR",
+                "code": "DONLEA DR"
+              },
+              {
+                "name": "DORSET RD",
+                "code": "DORSET RD"
+              },
+              {
+                "name": "DOUGLAS CRES",
+                "code": "DOUGLAS CRES"
+              },
+              {
+                "name": "DOVER ST N",
+                "code": "DOVER ST N"
+              },
+              {
+                "name": "DOVER ST S",
+                "code": "DOVER ST S"
+              },
+              {
+                "name": "DRAINAGE DITCH",
+                "code": "DRAINAGE DITCH"
+              },
+              {
+                "name": "DRAPER CRT",
+                "code": "DRAPER CRT"
+              },
+              {
+                "name": "DRESSAGE TRAIL",
+                "code": "DRESSAGE TRAIL"
+              },
+              {
+                "name": "DREW AVE",
+                "code": "DREW AVE"
+              },
+              {
+                "name": "DRINKWATER DR",
+                "code": "DRINKWATER DR"
+              },
+              {
+                "name": "DRUMLIN DR",
+                "code": "DRUMLIN DR"
+              },
+              {
+                "name": "DUCHESS DR",
+                "code": "DUCHESS DR"
+              },
+              {
+                "name": "DUCKWORTH RD",
+                "code": "DUCKWORTH RD"
+              },
+              {
+                "name": "DUDHOPE AVE",
+                "code": "DUDHOPE AVE"
+              },
+              {
+                "name": "DUKE ST",
+                "code": "DUKE ST"
+              },
+              {
+                "name": "DUMFRIES ST",
+                "code": "DUMFRIES ST"
+              },
+              {
+                "name": "DUNBAR RD",
+                "code": "DUNBAR RD"
+              },
+              {
+                "name": "DUNDAS LANE",
+                "code": "DUNDAS LANE"
+              },
+              {
+                "name": "DUNDAS ST N",
+                "code": "DUNDAS ST N"
+              },
+              {
+                "name": "DUNDAS ST S",
+                "code": "DUNDAS ST S"
+              },
+              {
+                "name": "DUNDONALD RD",
+                "code": "DUNDONALD RD"
+              },
+              {
+                "name": "DUNEDIN CRT",
+                "code": "DUNEDIN CRT"
+              },
+              {
+                "name": "DURHAM AVE",
+                "code": "DURHAM AVE"
+              },
+              {
+                "name": "DYCK DR",
+                "code": "DYCK DR"
+              },
+              {
+                "name": "DYER CRT",
+                "code": "DYER CRT"
+              },
+              {
+                "name": "DYWIN CRT",
+                "code": "DYWIN CRT"
+              },
+              {
+                "name": "EAGLE HILL",
+                "code": "EAGLE HILL"
+              },
+              {
+                "name": "EAGLE ST N",
+                "code": "EAGLE ST N"
+              },
+              {
+                "name": "EAGLE ST S",
+                "code": "EAGLE ST S"
+              },
+              {
+                "name": "EARLWOOD DR",
+                "code": "EARLWOOD DR"
+              },
+              {
+                "name": "EASEMENT",
+                "code": "EASEMENT"
+              },
+              {
+                "name": "EAST ST",
+                "code": "EAST ST"
+              },
+              {
+                "name": "EASTDOWNS DR",
+                "code": "EASTDOWNS DR"
+              },
+              {
+                "name": "EASTON ST",
+                "code": "EASTON ST"
+              },
+              {
+                "name": "EBY ST",
+                "code": "EBY ST"
+              },
+              {
+                "name": "EDGAR ST",
+                "code": "EDGAR ST"
+              },
+              {
+                "name": "EDGEMERE DR",
+                "code": "EDGEMERE DR"
+              },
+              {
+                "name": "EDWARD ST",
+                "code": "EDWARD ST"
+              },
+              {
+                "name": "ELEANOR AVE",
+                "code": "ELEANOR AVE"
+              },
+              {
+                "name": "ELGIN ST N",
+                "code": "ELGIN ST N"
+              },
+              {
+                "name": "ELGIN ST S",
+                "code": "ELGIN ST S"
+              },
+              {
+                "name": "ELIZABETH ST",
+                "code": "ELIZABETH ST"
+              },
+              {
+                "name": "ELLIOTT ST",
+                "code": "ELLIOTT ST"
+              },
+              {
+                "name": "ELLIS RD",
+                "code": "ELLIS RD"
+              },
+              {
+                "name": "ELM ST",
+                "code": "ELM ST"
+              },
+              {
+                "name": "ELMA PL",
+                "code": "ELMA PL"
+              },
+              {
+                "name": "ELMWOOD AVE",
+                "code": "ELMWOOD AVE"
+              },
+              {
+                "name": "EMERSON AVE",
+                "code": "EMERSON AVE"
+              },
+              {
+                "name": "EMERSON ST",
+                "code": "EMERSON ST"
+              },
+              {
+                "name": "END",
+                "code": "END"
+              },
+              {
+                "name": "ENDEAVOUR DR",
+                "code": "ENDEAVOUR DR"
+              },
+              {
+                "name": "ENFIELD DR",
+                "code": "ENFIELD DR"
+              },
+              {
+                "name": "EQUESTRIAN WAY",
+                "code": "EQUESTRIAN WAY"
+              },
+              {
+                "name": "ERB ST",
+                "code": "ERB ST"
+              },
+              {
+                "name": "ERINDALE CRES",
+                "code": "ERINDALE CRES"
+              },
+              {
+                "name": "ERINGATE WALK",
+                "code": "ERINGATE WALK"
+              },
+              {
+                "name": "ESSEX POINT DR",
+                "code": "ESSEX POINT DR"
+              },
+              {
+                "name": "ESTHER AVE",
+                "code": "ESTHER AVE"
+              },
+              {
+                "name": "ETHEL ST",
+                "code": "ETHEL ST"
+              },
+              {
+                "name": "FABIAN CRT",
+                "code": "FABIAN CRT"
+              },
+              {
+                "name": "FAIAL RD",
+                "code": "FAIAL RD"
+              },
+              {
+                "name": "FAIRGREEN CLOSE",
+                "code": "FAIRGREEN CLOSE"
+              },
+              {
+                "name": "FAIRLAKE DR",
+                "code": "FAIRLAKE DR"
+              },
+              {
+                "name": "FAIRVIEW RD",
+                "code": "FAIRVIEW RD"
+              },
+              {
+                "name": "FAIRWAY RD",
+                "code": "FAIRWAY RD"
+              },
+              {
+                "name": "FAITH ST",
+                "code": "FAITH ST"
+              },
+              {
+                "name": "FALCON CRT",
+                "code": "FALCON CRT"
+              },
+              {
+                "name": "FALLBROOK LANE",
+                "code": "FALLBROOK LANE"
+              },
+              {
+                "name": "FARMSTEAD PL",
+                "code": "FARMSTEAD PL"
+              },
+              {
+                "name": "FARR CRES",
+                "code": "FARR CRES"
+              },
+              {
+                "name": "FATIMA CRES",
+                "code": "FATIMA CRES"
+              },
+              {
+                "name": "FEARNWOOD ST",
+                "code": "FEARNWOOD ST"
+              },
+              {
+                "name": "FERGUSON AVE",
+                "code": "FERGUSON AVE"
+              },
+              {
+                "name": "FERNCLIFFE ST",
+                "code": "FERNCLIFFE ST"
+              },
+              {
+                "name": "FIELD ST",
+                "code": "FIELD ST"
+              },
+              {
+                "name": "FIELDSTONE CRT",
+                "code": "FIELDSTONE CRT"
+              },
+              {
+                "name": "FIFTH AVE",
+                "code": "FIFTH AVE"
+              },
+              {
+                "name": "FIRST AVE",
+                "code": "FIRST AVE"
+              },
+              {
+                "name": "FISHER MILLS RD",
+                "code": "FISHER MILLS RD"
+              },
+              {
+                "name": "FITZGERALD DR",
+                "code": "FITZGERALD DR"
+              },
+              {
+                "name": "FLEMING DR",
+                "code": "FLEMING DR"
+              },
+              {
+                "name": "FLETCHER CIR",
+                "code": "FLETCHER CIR"
+              },
+              {
+                "name": "FLOCKHART RD",
+                "code": "FLOCKHART RD"
+              },
+              {
+                "name": "FLORA ST",
+                "code": "FLORA ST"
+              },
+              {
+                "name": "FLYNN AVE",
+                "code": "FLYNN AVE"
+              },
+              {
+                "name": "FOOT CRES",
+                "code": "FOOT CRES"
+              },
+              {
+                "name": "FORBES ST",
+                "code": "FORBES ST"
+              },
+              {
+                "name": "FOREST RD",
+                "code": "FOREST RD"
+              },
+              {
+                "name": "FORESTVIEW DR",
+                "code": "FORESTVIEW DR"
+              },
+              {
+                "name": "FOSTER CRES",
+                "code": "FOSTER CRES"
+              },
+              {
+                "name": "FOUNTAIN ST N",
+                "code": "FOUNTAIN ST N"
+              },
+              {
+                "name": "FOUNTAIN ST S",
+                "code": "FOUNTAIN ST S"
+              },
+              {
+                "name": "FOURTH AVE",
+                "code": "FOURTH AVE"
+              },
+              {
+                "name": "FOXLEIGH ST",
+                "code": "FOXLEIGH ST"
+              },
+              {
+                "name": "FOXMEADOW RD",
+                "code": "FOXMEADOW RD"
+              },
+              {
+                "name": "FOXRIDGE DR",
+                "code": "FOXRIDGE DR"
+              },
+              {
+                "name": "FRANCIS ST",
+                "code": "FRANCIS ST"
+              },
+              {
+                "name": "FRANKLIN BLVD",
+                "code": "FRANKLIN BLVD"
+              },
+              {
+                "name": "FRANKLIN LANE",
+                "code": "FRANKLIN LANE"
+              },
+              {
+                "name": "FRASER ST",
+                "code": "FRASER ST"
+              },
+              {
+                "name": "FRASERWOOD CRT",
+                "code": "FRASERWOOD CRT"
+              },
+              {
+                "name": "FREDERICK ST",
+                "code": "FREDERICK ST"
+              },
+              {
+                "name": "FREURE DR",
+                "code": "FREURE DR"
+              },
+              {
+                "name": "FROBISHER CRT",
+                "code": "FROBISHER CRT"
+              },
+              {
+                "name": "FRONT ST",
+                "code": "FRONT ST"
+              },
+              {
+                "name": "GAIL ST",
+                "code": "GAIL ST"
+              },
+              {
+                "name": "GALT AVE",
+                "code": "GALT AVE"
+              },
+              {
+                "name": "GANDER LANE",
+                "code": "GANDER LANE"
+              },
+              {
+                "name": "GARDEN ST",
+                "code": "GARDEN ST"
+              },
+              {
+                "name": "GARDINER ST",
+                "code": "GARDINER ST"
+              },
+              {
+                "name": "GARLAND AVE",
+                "code": "GARLAND AVE"
+              },
+              {
+                "name": "GARTH MASSEY DR",
+                "code": "GARTH MASSEY DR"
+              },
+              {
+                "name": "GASKIN AVE",
+                "code": "GASKIN AVE"
+              },
+              {
+                "name": "GATEHOUSE DR",
+                "code": "GATEHOUSE DR"
+              },
+              {
+                "name": "GEES WAY",
+                "code": "GEES WAY"
+              },
+              {
+                "name": "GEORGE ST N",
+                "code": "GEORGE ST N"
+              },
+              {
+                "name": "GEORGE ST S",
+                "code": "GEORGE ST S"
+              },
+              {
+                "name": "GERRARD AVE",
+                "code": "GERRARD AVE"
+              },
+              {
+                "name": "GIBB ST",
+                "code": "GIBB ST"
+              },
+              {
+                "name": "GILHOLM AVE",
+                "code": "GILHOLM AVE"
+              },
+              {
+                "name": "GILHOLM LANE",
+                "code": "GILHOLM LANE"
+              },
+              {
+                "name": "GILL COVE",
+                "code": "GILL COVE"
+              },
+              {
+                "name": "GILLESPIE CRT",
+                "code": "GILLESPIE CRT"
+              },
+              {
+                "name": "GILLIES ST",
+                "code": "GILLIES ST"
+              },
+              {
+                "name": "GLADSTONE AVE",
+                "code": "GLADSTONE AVE"
+              },
+              {
+                "name": "GLAMIS RD",
+                "code": "GLAMIS RD"
+              },
+              {
+                "name": "GLAZEBROOK CRES",
+                "code": "GLAZEBROOK CRES"
+              },
+              {
+                "name": "GLEBE ST",
+                "code": "GLEBE ST"
+              },
+              {
+                "name": "GLEDHILL CRES",
+                "code": "GLEDHILL CRES"
+              },
+              {
+                "name": "GLEN RD",
+                "code": "GLEN RD"
+              },
+              {
+                "name": "GLENBROOK CRES",
+                "code": "GLENBROOK CRES"
+              },
+              {
+                "name": "GLENBROOK PL",
+                "code": "GLENBROOK PL"
+              },
+              {
+                "name": "GLENDALE PL",
+                "code": "GLENDALE PL"
+              },
+              {
+                "name": "GLENDAN CRT",
+                "code": "GLENDAN CRT"
+              },
+              {
+                "name": "GLENFOREST RD",
+                "code": "GLENFOREST RD"
+              },
+              {
+                "name": "GLENMORRIS ST",
+                "code": "GLENMORRIS ST"
+              },
+              {
+                "name": "GLENNIE CRT",
+                "code": "GLENNIE CRT"
+              },
+              {
+                "name": "GLENVALLEY DR",
+                "code": "GLENVALLEY DR"
+              },
+              {
+                "name": "GLENVIEW AVE",
+                "code": "GLENVIEW AVE"
+              },
+              {
+                "name": "GODDARD CRES",
+                "code": "GODDARD CRES"
+              },
+              {
+                "name": "GOEBEL AVE",
+                "code": "GOEBEL AVE"
+              },
+              {
+                "name": "GOLDIE AVE",
+                "code": "GOLDIE AVE"
+              },
+              {
+                "name": "GOLDSBORO RD",
+                "code": "GOLDSBORO RD"
+              },
+              {
+                "name": "GOODARE ST",
+                "code": "GOODARE ST"
+              },
+              {
+                "name": "GOODWOOD CRT",
+                "code": "GOODWOOD CRT"
+              },
+              {
+                "name": "GORDON ST",
+                "code": "GORDON ST"
+              },
+              {
+                "name": "GORE ST",
+                "code": "GORE ST"
+              },
+              {
+                "name": "GOREING ST",
+                "code": "GOREING ST"
+              },
+              {
+                "name": "GOUDA PL",
+                "code": "GOUDA PL"
+              },
+              {
+                "name": "GOWINLOCK CRT",
+                "code": "GOWINLOCK CRT"
+              },
+              {
+                "name": "GRAND AVE N",
+                "code": "GRAND AVE N"
+              },
+              {
+                "name": "GRAND AVE S",
+                "code": "GRAND AVE S"
+              },
+              {
+                "name": "GRAND RIDGE DR",
+                "code": "GRAND RIDGE DR"
+              },
+              {
+                "name": "GRAND VALLEY DR",
+                "code": "GRAND VALLEY DR"
+              },
+              {
+                "name": "GRANDVIEW AVE",
+                "code": "GRANDVIEW AVE"
+              },
+              {
+                "name": "GRANDY LANE",
+                "code": "GRANDY LANE"
+              },
+              {
+                "name": "GRANITE HILL RD",
+                "code": "GRANITE HILL RD"
+              },
+              {
+                "name": "GRANT ST",
+                "code": "GRANT ST"
+              },
+              {
+                "name": "GRANTHAM AVE",
+                "code": "GRANTHAM AVE"
+              },
+              {
+                "name": "GREEN BANK DR",
+                "code": "GREEN BANK DR"
+              },
+              {
+                "name": "GREEN GATE BLVD",
+                "code": "GREEN GATE BLVD"
+              },
+              {
+                "name": "GREEN ST",
+                "code": "GREEN ST"
+              },
+              {
+                "name": "GREEN VISTA DR",
+                "code": "GREEN VISTA DR"
+              },
+              {
+                "name": "GREENBRIER RD",
+                "code": "GREENBRIER RD"
+              },
+              {
+                "name": "GREENWOOD AVE",
+                "code": "GREENWOOD AVE"
+              },
+              {
+                "name": "GRENADIER RD",
+                "code": "GRENADIER RD"
+              },
+              {
+                "name": "GREY ABBEY TRAIL",
+                "code": "GREY ABBEY TRAIL"
+              },
+              {
+                "name": "GRIFFITHS AVE",
+                "code": "GRIFFITHS AVE"
+              },
+              {
+                "name": "GRILLS LANE",
+                "code": "GRILLS LANE"
+              },
+              {
+                "name": "GRIMMS DR",
+                "code": "GRIMMS DR"
+              },
+              {
+                "name": "GROH AVE",
+                "code": "GROH AVE"
+              },
+              {
+                "name": "GROSVENOR LANE",
+                "code": "GROSVENOR LANE"
+              },
+              {
+                "name": "GUELPH AVE",
+                "code": "GUELPH AVE"
+              },
+              {
+                "name": "GUELPH AVE TO REG RD 24 N_BND",
+                "code": "GUELPH AVE TO REG RD 24 N_BND"
+              },
+              {
+                "name": "GUNN AVE",
+                "code": "GUNN AVE"
+              },
+              {
+                "name": "HADDAWAY CRT",
+                "code": "HADDAWAY CRT"
+              },
+              {
+                "name": "HADDINGTON ST",
+                "code": "HADDINGTON ST"
+              },
+              {
+                "name": "HADFIELD CRT",
+                "code": "HADFIELD CRT"
+              },
+              {
+                "name": "HAHN AVE",
+                "code": "HAHN AVE"
+              },
+              {
+                "name": "HAHN VALLEY PL",
+                "code": "HAHN VALLEY PL"
+              },
+              {
+                "name": "HALBERSTADT CIR",
+                "code": "HALBERSTADT CIR"
+              },
+              {
+                "name": "HALE CRT",
+                "code": "HALE CRT"
+              },
+              {
+                "name": "HAMER CRES",
+                "code": "HAMER CRES"
+              },
+              {
+                "name": "HAMILTON ST",
+                "code": "HAMILTON ST"
+              },
+              {
+                "name": "HAMMET ST",
+                "code": "HAMMET ST"
+              },
+              {
+                "name": "HANDORF DR",
+                "code": "HANDORF DR"
+              },
+              {
+                "name": "HARDCASTLE DR",
+                "code": "HARDCASTLE DR"
+              },
+              {
+                "name": "HARDCASTLE PL",
+                "code": "HARDCASTLE PL"
+              },
+              {
+                "name": "HARMONY CRT",
+                "code": "HARMONY CRT"
+              },
+              {
+                "name": "HARRIS ST",
+                "code": "HARRIS ST"
+              },
+              {
+                "name": "HARRISON DR",
+                "code": "HARRISON DR"
+              },
+              {
+                "name": "HARTLEY CRT",
+                "code": "HARTLEY CRT"
+              },
+              {
+                "name": "HARVEY LANE",
+                "code": "HARVEY LANE"
+              },
+              {
+                "name": "HARVEY ST",
+                "code": "HARVEY ST"
+              },
+              {
+                "name": "HARWOOD RD",
+                "code": "HARWOOD RD"
+              },
+              {
+                "name": "HASKELL RD",
+                "code": "HASKELL RD"
+              },
+              {
+                "name": "HAVILL ST",
+                "code": "HAVILL ST"
+              },
+              {
+                "name": "HAWKINS DR",
+                "code": "HAWKINS DR"
+              },
+              {
+                "name": "HAWTHORNE RD",
+                "code": "HAWTHORNE RD"
+              },
+              {
+                "name": "HAY CRES",
+                "code": "HAY CRES"
+              },
+              {
+                "name": "HAZELWOOD CRES",
+                "code": "HAZELWOOD CRES"
+              },
+              {
+                "name": "HEATHER AVE",
+                "code": "HEATHER AVE"
+              },
+              {
+                "name": "HEATHWOOD CRT",
+                "code": "HEATHWOOD CRT"
+              },
+              {
+                "name": "HEDGES CRT",
+                "code": "HEDGES CRT"
+              },
+              {
+                "name": "HEDLEY ST",
+                "code": "HEDLEY ST"
+              },
+              {
+                "name": "HENDERSON ST",
+                "code": "HENDERSON ST"
+              },
+              {
+                "name": "HENRY ST",
+                "code": "HENRY ST"
+              },
+              {
+                "name": "HENRY VILLA DR",
+                "code": "HENRY VILLA DR"
+              },
+              {
+                "name": "HENWOOD DR",
+                "code": "HENWOOD DR"
+              },
+              {
+                "name": "HEROUX DEVTEK DR",
+                "code": "HEROUX DEVTEK DR"
+              },
+              {
+                "name": "HESPELER RD",
+                "code": "HESPELER RD"
+              },
+              {
+                "name": "HEWAT ST",
+                "code": "HEWAT ST"
+              },
+              {
+                "name": "HEXAM ST",
+                "code": "HEXAM ST"
+              },
+              {
+                "name": "HICKORY ST",
+                "code": "HICKORY ST"
+              },
+              {
+                "name": "HIDDEN VALLEY RD",
+                "code": "HIDDEN VALLEY RD"
+              },
+              {
+                "name": "HIGH RIDGE CRT",
+                "code": "HIGH RIDGE CRT"
+              },
+              {
+                "name": "HIGHGROVE CRT",
+                "code": "HIGHGROVE CRT"
+              },
+              {
+                "name": "HIGHLAND CRES",
+                "code": "HIGHLAND CRES"
+              },
+              {
+                "name": "HIGHLAND PK",
+                "code": "HIGHLAND PK"
+              },
+              {
+                "name": "HIGHMAN AVE",
+                "code": "HIGHMAN AVE"
+              },
+              {
+                "name": "HIGHWAY 24",
+                "code": "HIGHWAY 24"
+              },
+              {
+                "name": "HIGHWAY 401",
+                "code": "HIGHWAY 401"
+              },
+              {
+                "name": "HIGHWAY 97",
+                "code": "HIGHWAY 97"
+              },
+              {
+                "name": "HILBORN AVE",
+                "code": "HILBORN AVE"
+              },
+              {
+                "name": "HILLCREST DR",
+                "code": "HILLCREST DR"
+              },
+              {
+                "name": "HILLCREST RD",
+                "code": "HILLCREST RD"
+              },
+              {
+                "name": "HILLDALE DR",
+                "code": "HILLDALE DR"
+              },
+              {
+                "name": "HILLMER RD",
+                "code": "HILLMER RD"
+              },
+              {
+                "name": "HILLSBORO DR",
+                "code": "HILLSBORO DR"
+              },
+              {
+                "name": "HILLTOP DR",
+                "code": "HILLTOP DR"
+              },
+              {
+                "name": "HILLVIEW RD",
+                "code": "HILLVIEW RD"
+              },
+              {
+                "name": "HINRICHS CRES",
+                "code": "HINRICHS CRES"
+              },
+              {
+                "name": "HIPEL AVE",
+                "code": "HIPEL AVE"
+              },
+              {
+                "name": "HOBSON ST",
+                "code": "HOBSON ST"
+              },
+              {
+                "name": "HOLBROOK CRES",
+                "code": "HOLBROOK CRES"
+              },
+              {
+                "name": "HOLIDAY INN DR",
+                "code": "HOLIDAY INN DR"
+              },
+              {
+                "name": "HOLLAND CIR",
+                "code": "HOLLAND CIR"
+              },
+              {
+                "name": "HOLLEY CRES",
+                "code": "HOLLEY CRES"
+              },
+              {
+                "name": "HOLLYWOOD CRT",
+                "code": "HOLLYWOOD CRT"
+              },
+              {
+                "name": "HOLM ST",
+                "code": "HOLM ST"
+              },
+              {
+                "name": "HOMUTH AVE",
+                "code": "HOMUTH AVE"
+              },
+              {
+                "name": "HONEY ST",
+                "code": "HONEY ST"
+              },
+              {
+                "name": "HOOD ST",
+                "code": "HOOD ST"
+              },
+              {
+                "name": "HOPETON ST",
+                "code": "HOPETON ST"
+              },
+              {
+                "name": "HOPEWELL RD",
+                "code": "HOPEWELL RD"
+              },
+              {
+                "name": "HORNBY CRT",
+                "code": "HORNBY CRT"
+              },
+              {
+                "name": "HORTON WALK",
+                "code": "HORTON WALK"
+              },
+              {
+                "name": "HOUGHTON ST",
+                "code": "HOUGHTON ST"
+              },
+              {
+                "name": "HOUSLER LANE",
+                "code": "HOUSLER LANE"
+              },
+              {
+                "name": "HUBERT CRT",
+                "code": "HUBERT CRT"
+              },
+              {
+                "name": "HUBERT ST",
+                "code": "HUBERT ST"
+              },
+              {
+                "name": "HUME DR",
+                "code": "HUME DR"
+              },
+              {
+                "name": "HUNGERFORD RD",
+                "code": "HUNGERFORD RD"
+              },
+              {
+                "name": "HUNT CLUB RD",
+                "code": "HUNT CLUB RD"
+              },
+              {
+                "name": "HURLBUT PL",
+                "code": "HURLBUT PL"
+              },
+              {
+                "name": "HURON ST",
+                "code": "HURON ST"
+              },
+              {
+                "name": "HUSSON PL",
+                "code": "HUSSON PL"
+              },
+              {
+                "name": "HWY 401 E_BND",
+                "code": "HWY 401 E_BND"
+              },
+              {
+                "name": "HYANNIS CRT",
+                "code": "HYANNIS CRT"
+              },
+              {
+                "name": "HYDRO ROW",
+                "code": "HYDRO ROW"
+              },
+              {
+                "name": "IMPERIAL LANE",
+                "code": "IMPERIAL LANE"
+              },
+              {
+                "name": "INDUSTRIAL RD",
+                "code": "INDUSTRIAL RD"
+              },
+              {
+                "name": "INTERMARKET RD",
+                "code": "INTERMARKET RD"
+              },
+              {
+                "name": "INTERNATIONAL VILLAGE DR",
+                "code": "INTERNATIONAL VILLAGE DR"
+              },
+              {
+                "name": "INVERNESS DR",
+                "code": "INVERNESS DR"
+              },
+              {
+                "name": "INVERNESS PL",
+                "code": "INVERNESS PL"
+              },
+              {
+                "name": "IRONSTONE DR",
+                "code": "IRONSTONE DR"
+              },
+              {
+                "name": "ISHERWOOD AVE",
+                "code": "ISHERWOOD AVE"
+              },
+              {
+                "name": "ISLANDVIEW AVE",
+                "code": "ISLANDVIEW AVE"
+              },
+              {
+                "name": "IVANHOE CRT",
+                "code": "IVANHOE CRT"
+              },
+              {
+                "name": "IVY CRT",
+                "code": "IVY CRT"
+              },
+              {
+                "name": "JACOB ST",
+                "code": "JACOB ST"
+              },
+              {
+                "name": "JADE CRT",
+                "code": "JADE CRT"
+              },
+              {
+                "name": "JAFFRAY ST",
+                "code": "JAFFRAY ST"
+              },
+              {
+                "name": "JAMES ST",
+                "code": "JAMES ST"
+              },
+              {
+                "name": "JAMIESON PKY",
+                "code": "JAMIESON PKY"
+              },
+              {
+                "name": "JANE ST",
+                "code": "JANE ST"
+              },
+              {
+                "name": "JARDINE ST",
+                "code": "JARDINE ST"
+              },
+              {
+                "name": "JARVIS ST",
+                "code": "JARVIS ST"
+              },
+              {
+                "name": "JAWBONE ST",
+                "code": "JAWBONE ST"
+              },
+              {
+                "name": "JENNER CRT",
+                "code": "JENNER CRT"
+              },
+              {
+                "name": "JERRY DR",
+                "code": "JERRY DR"
+              },
+              {
+                "name": "JOAN LANE",
+                "code": "JOAN LANE"
+              },
+              {
+                "name": "JOHANNA DR",
+                "code": "JOHANNA DR"
+              },
+              {
+                "name": "JOHN BRICKER RD",
+                "code": "JOHN BRICKER RD"
+              },
+              {
+                "name": "JOHN ST",
+                "code": "JOHN ST"
+              },
+              {
+                "name": "JOHNSTON AVE",
+                "code": "JOHNSTON AVE"
+              },
+              {
+                "name": "JORDAN DR",
+                "code": "JORDAN DR"
+              },
+              {
+                "name": "JULIANA CRES",
+                "code": "JULIANA CRES"
+              },
+              {
+                "name": "JUNIPER ST",
+                "code": "JUNIPER ST"
+              },
+              {
+                "name": "KARALEE CRES",
+                "code": "KARALEE CRES"
+              },
+              {
+                "name": "KARCH ST",
+                "code": "KARCH ST"
+              },
+              {
+                "name": "KARL CRT",
+                "code": "KARL CRT"
+              },
+              {
+                "name": "KATHLENE CRT",
+                "code": "KATHLENE CRT"
+              },
+              {
+                "name": "KAY ST",
+                "code": "KAY ST"
+              },
+              {
+                "name": "KEDWELL ST",
+                "code": "KEDWELL ST"
+              },
+              {
+                "name": "KEEFER CRT",
+                "code": "KEEFER CRT"
+              },
+              {
+                "name": "KEFFER ST",
+                "code": "KEFFER ST"
+              },
+              {
+                "name": "KEITH WAY",
+                "code": "KEITH WAY"
+              },
+              {
+                "name": "KENLEY LANE",
+                "code": "KENLEY LANE"
+              },
+              {
+                "name": "KENMORE AVE",
+                "code": "KENMORE AVE"
+              },
+              {
+                "name": "KENT ST",
+                "code": "KENT ST"
+              },
+              {
+                "name": "KERR ST",
+                "code": "KERR ST"
+              },
+              {
+                "name": "KERWOOD DR",
+                "code": "KERWOOD DR"
+              },
+              {
+                "name": "KIMBERLEY RD",
+                "code": "KIMBERLEY RD"
+              },
+              {
+                "name": "KING ST E",
+                "code": "KING ST E"
+              },
+              {
+                "name": "KING ST W",
+                "code": "KING ST W"
+              },
+              {
+                "name": "KING WILLIAM CRT",
+                "code": "KING WILLIAM CRT"
+              },
+              {
+                "name": "KINGBIRD COMMON",
+                "code": "KINGBIRD COMMON"
+              },
+              {
+                "name": "KINGFISHER CRES",
+                "code": "KINGFISHER CRES"
+              },
+              {
+                "name": "KINGSBORO RD",
+                "code": "KINGSBORO RD"
+              },
+              {
+                "name": "KITCHENER RD",
+                "code": "KITCHENER RD"
+              },
+              {
+                "name": "KNACK LANE",
+                "code": "KNACK LANE"
+              },
+              {
+                "name": "KNOTTY PINE AVE",
+                "code": "KNOTTY PINE AVE"
+              },
+              {
+                "name": "KOLB ST",
+                "code": "KOLB ST"
+              },
+              {
+                "name": "KOSSUTH RD",
+                "code": "KOSSUTH RD"
+              },
+              {
+                "name": "KOVAC RD",
+                "code": "KOVAC RD"
+              },
+              {
+                "name": "KREIG ST",
+                "code": "KREIG ST"
+              },
+              {
+                "name": "KRIBS ST",
+                "code": "KRIBS ST"
+              },
+              {
+                "name": "KROEGER CRES",
+                "code": "KROEGER CRES"
+              },
+              {
+                "name": "KUMMER CRES",
+                "code": "KUMMER CRES"
+              },
+              {
+                "name": "LANDS CRT",
+                "code": "LANDS CRT"
+              },
+              {
+                "name": "LANEWAY 101",
+                "code": "LANEWAY 101"
+              },
+              {
+                "name": "LANEWAY 103",
+                "code": "LANEWAY 103"
+              },
+              {
+                "name": "LANEWAY 104",
+                "code": "LANEWAY 104"
+              },
+              {
+                "name": "LANEWAY 109",
+                "code": "LANEWAY 109"
+              },
+              {
+                "name": "LANEWAY 115",
+                "code": "LANEWAY 115"
+              },
+              {
+                "name": "LANEWAY 116",
+                "code": "LANEWAY 116"
+              },
+              {
+                "name": "LANEWAY 117",
+                "code": "LANEWAY 117"
+              },
+              {
+                "name": "LANEWAY 120",
+                "code": "LANEWAY 120"
+              },
+              {
+                "name": "LANEWAY 122",
+                "code": "LANEWAY 122"
+              },
+              {
+                "name": "LANEWAY 129",
+                "code": "LANEWAY 129"
+              },
+              {
+                "name": "LANEWAY 13",
+                "code": "LANEWAY 13"
+              },
+              {
+                "name": "LANEWAY 131",
+                "code": "LANEWAY 131"
+              },
+              {
+                "name": "LANEWAY 134",
+                "code": "LANEWAY 134"
+              },
+              {
+                "name": "LANEWAY 137",
+                "code": "LANEWAY 137"
+              },
+              {
+                "name": "LANEWAY 139",
+                "code": "LANEWAY 139"
+              },
+              {
+                "name": "LANEWAY 142",
+                "code": "LANEWAY 142"
+              },
+              {
+                "name": "LANEWAY 151",
+                "code": "LANEWAY 151"
+              },
+              {
+                "name": "LANEWAY 155",
+                "code": "LANEWAY 155"
+              },
+              {
+                "name": "LANEWAY 157",
+                "code": "LANEWAY 157"
+              },
+              {
+                "name": "LANEWAY 158",
+                "code": "LANEWAY 158"
+              },
+              {
+                "name": "LANEWAY 162",
+                "code": "LANEWAY 162"
+              },
+              {
+                "name": "LANEWAY 163",
+                "code": "LANEWAY 163"
+              },
+              {
+                "name": "LANEWAY 164",
+                "code": "LANEWAY 164"
+              },
+              {
+                "name": "LANEWAY 166",
+                "code": "LANEWAY 166"
+              },
+              {
+                "name": "LANEWAY 168",
+                "code": "LANEWAY 168"
+              },
+              {
+                "name": "LANEWAY 172",
+                "code": "LANEWAY 172"
+              },
+              {
+                "name": "LANEWAY 173",
+                "code": "LANEWAY 173"
+              },
+              {
+                "name": "LANEWAY 175",
+                "code": "LANEWAY 175"
+              },
+              {
+                "name": "LANEWAY 177",
+                "code": "LANEWAY 177"
+              },
+              {
+                "name": "LANEWAY 178",
+                "code": "LANEWAY 178"
+              },
+              {
+                "name": "LANEWAY 180",
+                "code": "LANEWAY 180"
+              },
+              {
+                "name": "LANEWAY 183",
+                "code": "LANEWAY 183"
+              },
+              {
+                "name": "LANEWAY 185",
+                "code": "LANEWAY 185"
+              },
+              {
+                "name": "LANEWAY 187",
+                "code": "LANEWAY 187"
+              },
+              {
+                "name": "LANEWAY 191",
+                "code": "LANEWAY 191"
+              },
+              {
+                "name": "LANEWAY 193",
+                "code": "LANEWAY 193"
+              },
+              {
+                "name": "LANEWAY 198",
+                "code": "LANEWAY 198"
+              },
+              {
+                "name": "LANEWAY 199",
+                "code": "LANEWAY 199"
+              },
+              {
+                "name": "LANEWAY 200",
+                "code": "LANEWAY 200"
+              },
+              {
+                "name": "LANEWAY 201",
+                "code": "LANEWAY 201"
+              },
+              {
+                "name": "LANEWAY 203",
+                "code": "LANEWAY 203"
+              },
+              {
+                "name": "LANEWAY 205",
+                "code": "LANEWAY 205"
+              },
+              {
+                "name": "LANEWAY 206",
+                "code": "LANEWAY 206"
+              },
+              {
+                "name": "LANEWAY 207",
+                "code": "LANEWAY 207"
+              },
+              {
+                "name": "LANEWAY 209",
+                "code": "LANEWAY 209"
+              },
+              {
+                "name": "LANEWAY 210",
+                "code": "LANEWAY 210"
+              },
+              {
+                "name": "LANEWAY 211",
+                "code": "LANEWAY 211"
+              },
+              {
+                "name": "LANEWAY 301",
+                "code": "LANEWAY 301"
+              },
+              {
+                "name": "LANEWAY 302",
+                "code": "LANEWAY 302"
+              },
+              {
+                "name": "LANGDON DR",
+                "code": "LANGDON DR"
+              },
+              {
+                "name": "LANGLAW DR",
+                "code": "LANGLAW DR"
+              },
+              {
+                "name": "LANGRIDGE WAY",
+                "code": "LANGRIDGE WAY"
+              },
+              {
+                "name": "LANGS CIR",
+                "code": "LANGS CIR"
+              },
+              {
+                "name": "LANGS DR",
+                "code": "LANGS DR"
+              },
+              {
+                "name": "LANSDOWNE RD N",
+                "code": "LANSDOWNE RD N"
+              },
+              {
+                "name": "LANSDOWNE RD S",
+                "code": "LANSDOWNE RD S"
+              },
+              {
+                "name": "LARDNER ST",
+                "code": "LARDNER ST"
+              },
+              {
+                "name": "LAUREL ST",
+                "code": "LAUREL ST"
+              },
+              {
+                "name": "LAURIS AVE",
+                "code": "LAURIS AVE"
+              },
+              {
+                "name": "LAVENDER RD",
+                "code": "LAVENDER RD"
+              },
+              {
+                "name": "LAVIN ST",
+                "code": "LAVIN ST"
+              },
+              {
+                "name": "LAWRENCE ST",
+                "code": "LAWRENCE ST"
+              },
+              {
+                "name": "LEAGROVE CRT",
+                "code": "LEAGROVE CRT"
+              },
+              {
+                "name": "LEE CRT",
+                "code": "LEE CRT"
+              },
+              {
+                "name": "LEGAULT CRES",
+                "code": "LEGAULT CRES"
+              },
+              {
+                "name": "LEMONWOOD PL",
+                "code": "LEMONWOOD PL"
+              },
+              {
+                "name": "LENA CRES",
+                "code": "LENA CRES"
+              },
+              {
+                "name": "LESLIE AVE",
+                "code": "LESLIE AVE"
+              },
+              {
+                "name": "LESTER PL",
+                "code": "LESTER PL"
+              },
+              {
+                "name": "LEWIS ST",
+                "code": "LEWIS ST"
+              },
+              {
+                "name": "LIBERTY DR",
+                "code": "LIBERTY DR"
+              },
+              {
+                "name": "LIDSTONE ST",
+                "code": "LIDSTONE ST"
+              },
+              {
+                "name": "LIGHT DR",
+                "code": "LIGHT DR"
+              },
+              {
+                "name": "LILYWOOD DR",
+                "code": "LILYWOOD DR"
+              },
+              {
+                "name": "LIMERICK LANE",
+                "code": "LIMERICK LANE"
+              },
+              {
+                "name": "LIMERICK RD",
+                "code": "LIMERICK RD"
+              },
+              {
+                "name": "LIMPERT AVE",
+                "code": "LIMPERT AVE"
+              },
+              {
+                "name": "LINCOLN AVE",
+                "code": "LINCOLN AVE"
+              },
+              {
+                "name": "LINDA DR",
+                "code": "LINDA DR"
+              },
+              {
+                "name": "LINDEN DR",
+                "code": "LINDEN DR"
+              },
+              {
+                "name": "LINDSAY RD",
+                "code": "LINDSAY RD"
+              },
+              {
+                "name": "LINGARD RD",
+                "code": "LINGARD RD"
+              },
+              {
+                "name": "LINNDALE RD",
+                "code": "LINNDALE RD"
+              },
+              {
+                "name": "LINNWOOD AVE",
+                "code": "LINNWOOD AVE"
+              },
+              {
+                "name": "LISBON PINES DR",
+                "code": "LISBON PINES DR"
+              },
+              {
+                "name": "LIVINGSTONE CRES",
+                "code": "LIVINGSTONE CRES"
+              },
+              {
+                "name": "LOCKWOOD ST",
+                "code": "LOCKWOOD ST"
+              },
+              {
+                "name": "LONGFIELD CRT",
+                "code": "LONGFIELD CRT"
+              },
+              {
+                "name": "LONGHURST CRES",
+                "code": "LONGHURST CRES"
+              },
+              {
+                "name": "LONGSPUR WAY",
+                "code": "LONGSPUR WAY"
+              },
+              {
+                "name": "LORE CRT",
+                "code": "LORE CRT"
+              },
+              {
+                "name": "LORRAINE DR",
+                "code": "LORRAINE DR"
+              },
+              {
+                "name": "LOWELL ST N",
+                "code": "LOWELL ST N"
+              },
+              {
+                "name": "LOWELL ST S",
+                "code": "LOWELL ST S"
+              },
+              {
+                "name": "LOWREY AVE N",
+                "code": "LOWREY AVE N"
+              },
+              {
+                "name": "LOWREY AVE S",
+                "code": "LOWREY AVE S"
+              },
+              {
+                "name": "LOWTHER ST N",
+                "code": "LOWTHER ST N"
+              },
+              {
+                "name": "LOWTHER ST S",
+                "code": "LOWTHER ST S"
+              },
+              {
+                "name": "LUMB DR",
+                "code": "LUMB DR"
+              },
+              {
+                "name": "LUMSDEN CRES",
+                "code": "LUMSDEN CRES"
+              },
+              {
+                "name": "LUTZ ST",
+                "code": "LUTZ ST"
+              },
+              {
+                "name": "LYDIA ST",
+                "code": "LYDIA ST"
+              },
+              {
+                "name": "MACATEE PL",
+                "code": "MACATEE PL"
+              },
+              {
+                "name": "MACTEITH CRT",
+                "code": "MACTEITH CRT"
+              },
+              {
+                "name": "MADEIRA CRES",
+                "code": "MADEIRA CRES"
+              },
+              {
+                "name": "MAGOR DR",
+                "code": "MAGOR DR"
+              },
+              {
+                "name": "MAIN ST",
+                "code": "MAIN ST"
+              },
+              {
+                "name": "MALCOLM ST",
+                "code": "MALCOLM ST"
+              },
+              {
+                "name": "MANCHESTER ST",
+                "code": "MANCHESTER ST"
+              },
+              {
+                "name": "MANHATTAN CIR",
+                "code": "MANHATTAN CIR"
+              },
+              {
+                "name": "MANSFIELD CIR",
+                "code": "MANSFIELD CIR"
+              },
+              {
+                "name": "MAPLE BUSH DR",
+                "code": "MAPLE BUSH DR"
+              },
+              {
+                "name": "MAPLE GROVE RD",
+                "code": "MAPLE GROVE RD"
+              },
+              {
+                "name": "MAPLE RIDGE RD",
+                "code": "MAPLE RIDGE RD"
+              },
+              {
+                "name": "MAPLE ST",
+                "code": "MAPLE ST"
+              },
+              {
+                "name": "MAPLEWOOD AVE",
+                "code": "MAPLEWOOD AVE"
+              },
+              {
+                "name": "MARCY CRES",
+                "code": "MARCY CRES"
+              },
+              {
+                "name": "MARGARET ST",
+                "code": "MARGARET ST"
+              },
+              {
+                "name": "MARION WAY",
+                "code": "MARION WAY"
+              },
+              {
+                "name": "MARK CRES",
+                "code": "MARK CRES"
+              },
+              {
+                "name": "MARKET ST",
+                "code": "MARKET ST"
+              },
+              {
+                "name": "MARMEL CRT",
+                "code": "MARMEL CRT"
+              },
+              {
+                "name": "MARSTON CRES",
+                "code": "MARSTON CRES"
+              },
+              {
+                "name": "MARTIN AVE",
+                "code": "MARTIN AVE"
+              },
+              {
+                "name": "MARY AVE",
+                "code": "MARY AVE"
+              },
+              {
+                "name": "MARYANN PRICE LANE",
+                "code": "MARYANN PRICE LANE"
+              },
+              {
+                "name": "MASTERSON CRES",
+                "code": "MASTERSON CRES"
+              },
+              {
+                "name": "MAYO AVE",
+                "code": "MAYO AVE"
+              },
+              {
+                "name": "MCAUSLAN ST",
+                "code": "MCAUSLAN ST"
+              },
+              {
+                "name": "MCBEAN CRT",
+                "code": "MCBEAN CRT"
+              },
+              {
+                "name": "MCCORMICK DR",
+                "code": "MCCORMICK DR"
+              },
+              {
+                "name": "MCDONALD AVE",
+                "code": "MCDONALD AVE"
+              },
+              {
+                "name": "MCFARLANE DR",
+                "code": "MCFARLANE DR"
+              },
+              {
+                "name": "MCGILL CRES",
+                "code": "MCGILL CRES"
+              },
+              {
+                "name": "MCGOVERN DR",
+                "code": "MCGOVERN DR"
+              },
+              {
+                "name": "MCINTOSH CRT",
+                "code": "MCINTOSH CRT"
+              },
+              {
+                "name": "MCKAY ST",
+                "code": "MCKAY ST"
+              },
+              {
+                "name": "MCKENZIE ST",
+                "code": "MCKENZIE ST"
+              },
+              {
+                "name": "MCKEWEN ST",
+                "code": "MCKEWEN ST"
+              },
+              {
+                "name": "MCLAREN AVE",
+                "code": "MCLAREN AVE"
+              },
+              {
+                "name": "MCLAUGHLIN ST",
+                "code": "MCLAUGHLIN ST"
+              },
+              {
+                "name": "MCLELLAN CRT",
+                "code": "MCLELLAN CRT"
+              },
+              {
+                "name": "MCMASTER ST",
+                "code": "MCMASTER ST"
+              },
+              {
+                "name": "MCMEEKEN DR",
+                "code": "MCMEEKEN DR"
+              },
+              {
+                "name": "MCNALLY ST",
+                "code": "MCNALLY ST"
+              },
+              {
+                "name": "MCNAUGHTON ST",
+                "code": "MCNAUGHTON ST"
+              },
+              {
+                "name": "MCNICHOL DR",
+                "code": "MCNICHOL DR"
+              },
+              {
+                "name": "MCQUEEN SHAVER BLVD",
+                "code": "MCQUEEN SHAVER BLVD"
+              },
+              {
+                "name": "MCTAGUE DR",
+                "code": "MCTAGUE DR"
+              },
+              {
+                "name": "MCWILLIAMS CRT",
+                "code": "MCWILLIAMS CRT"
+              },
+              {
+                "name": "MEAD CRT",
+                "code": "MEAD CRT"
+              },
+              {
+                "name": "MEADOWCREEK LANE",
+                "code": "MEADOWCREEK LANE"
+              },
+              {
+                "name": "MELRAN DR",
+                "code": "MELRAN DR"
+              },
+              {
+                "name": "MELROSE ST",
+                "code": "MELROSE ST"
+              },
+              {
+                "name": "MELVILLE ST N",
+                "code": "MELVILLE ST N"
+              },
+              {
+                "name": "MELVILLE ST S",
+                "code": "MELVILLE ST S"
+              },
+              {
+                "name": "MEMORY LANE",
+                "code": "MEMORY LANE"
+              },
+              {
+                "name": "MERCER RD",
+                "code": "MERCER RD"
+              },
+              {
+                "name": "MEREDITH PL",
+                "code": "MEREDITH PL"
+              },
+              {
+                "name": "MERLENE CRT",
+                "code": "MERLENE CRT"
+              },
+              {
+                "name": "METCALFE ST",
+                "code": "METCALFE ST"
+              },
+              {
+                "name": "MICHAEL CRES",
+                "code": "MICHAEL CRES"
+              },
+              {
+                "name": "MICHIGAN AVE",
+                "code": "MICHIGAN AVE"
+              },
+              {
+                "name": "MIDDLE BLOCK RD",
+                "code": "MIDDLE BLOCK RD"
+              },
+              {
+                "name": "MIDDLE ST",
+                "code": "MIDDLE ST"
+              },
+              {
+                "name": "MIDDLEMISS CRES",
+                "code": "MIDDLEMISS CRES"
+              },
+              {
+                "name": "MIDDLETON ST",
+                "code": "MIDDLETON ST"
+              },
+              {
+                "name": "MILDRED ST",
+                "code": "MILDRED ST"
+              },
+              {
+                "name": "MILL ST",
+                "code": "MILL ST"
+              },
+              {
+                "name": "MILLCREEK RD",
+                "code": "MILLCREEK RD"
+              },
+              {
+                "name": "MILLER HTS",
+                "code": "MILLER HTS"
+              },
+              {
+                "name": "MILLGATE DR",
+                "code": "MILLGATE DR"
+              },
+              {
+                "name": "MILLING RD",
+                "code": "MILLING RD"
+              },
+              {
+                "name": "MILLVUE ST",
+                "code": "MILLVUE ST"
+              },
+              {
+                "name": "MILTON AVE E",
+                "code": "MILTON AVE E"
+              },
+              {
+                "name": "MILTON AVE W",
+                "code": "MILTON AVE W"
+              },
+              {
+                "name": "MISEFERI CRES",
+                "code": "MISEFERI CRES"
+              },
+              {
+                "name": "MITTEN CRT",
+                "code": "MITTEN CRT"
+              },
+              {
+                "name": "MOFFATT DR",
+                "code": "MOFFATT DR"
+              },
+              {
+                "name": "MOHAWK RD",
+                "code": "MOHAWK RD"
+              },
+              {
+                "name": "MONA-LYN CRT",
+                "code": "MONA-LYN CRT"
+              },
+              {
+                "name": "MONROE ST",
+                "code": "MONROE ST"
+              },
+              {
+                "name": "MONTROSE ST N",
+                "code": "MONTROSE ST N"
+              },
+              {
+                "name": "MONTROSE ST S",
+                "code": "MONTROSE ST S"
+              },
+              {
+                "name": "MOON CRES",
+                "code": "MOON CRES"
+              },
+              {
+                "name": "MOONSTONE COMMON",
+                "code": "MOONSTONE COMMON"
+              },
+              {
+                "name": "MOORE ST",
+                "code": "MOORE ST"
+              },
+              {
+                "name": "MOOREFIELD ST",
+                "code": "MOOREFIELD ST"
+              },
+              {
+                "name": "MOREL DR",
+                "code": "MOREL DR"
+              },
+              {
+                "name": "MORNING CALM DR",
+                "code": "MORNING CALM DR"
+              },
+              {
+                "name": "MORNINGSIDE DR",
+                "code": "MORNINGSIDE DR"
+              },
+              {
+                "name": "MORRISON RD",
+                "code": "MORRISON RD"
+              },
+              {
+                "name": "MORTIMER DR",
+                "code": "MORTIMER DR"
+              },
+              {
+                "name": "MOSCRIP RD",
+                "code": "MOSCRIP RD"
+              },
+              {
+                "name": "MOSS DR",
+                "code": "MOSS DR"
+              },
+              {
+                "name": "MOSSER DR",
+                "code": "MOSSER DR"
+              },
+              {
+                "name": "MT ROYAL PL",
+                "code": "MT ROYAL PL"
+              },
+              {
+                "name": "MULBERRY DR",
+                "code": "MULBERRY DR"
+              },
+              {
+                "name": "MULLHOLLAND AVE",
+                "code": "MULLHOLLAND AVE"
+              },
+              {
+                "name": "MULLIN CRES",
+                "code": "MULLIN CRES"
+              },
+              {
+                "name": "MUNCH AVE",
+                "code": "MUNCH AVE"
+              },
+              {
+                "name": "MUNDY CRES",
+                "code": "MUNDY CRES"
+              },
+              {
+                "name": "MURDOCH ST",
+                "code": "MURDOCH ST"
+              },
+              {
+                "name": "MURRAY RD",
+                "code": "MURRAY RD"
+              },
+              {
+                "name": "MYERS RD",
+                "code": "MYERS RD"
+              },
+              {
+                "name": "MYRTLE AVE",
+                "code": "MYRTLE AVE"
+              },
+              {
+                "name": "NANCROFT CRES",
+                "code": "NANCROFT CRES"
+              },
+              {
+                "name": "NATHAN CRT",
+                "code": "NATHAN CRT"
+              },
+              {
+                "name": "NATURA WAY",
+                "code": "NATURA WAY"
+              },
+              {
+                "name": "NELSON ST",
+                "code": "NELSON ST"
+              },
+              {
+                "name": "NEW HAVEN GATE",
+                "code": "NEW HAVEN GATE"
+              },
+              {
+                "name": "NEWLANDS DR",
+                "code": "NEWLANDS DR"
+              },
+              {
+                "name": "NEWMAN DR",
+                "code": "NEWMAN DR"
+              },
+              {
+                "name": "NEWPORT DR",
+                "code": "NEWPORT DR"
+              },
+              {
+                "name": "NICKOLAS CRES",
+                "code": "NICKOLAS CRES"
+              },
+              {
+                "name": "NIESON ST",
+                "code": "NIESON ST"
+              },
+              {
+                "name": "NO ADDRESS",
+                "code": "NO ADDRESS"
+              },
+              {
+                "name": "NORA CRT",
+                "code": "NORA CRT"
+              },
+              {
+                "name": "NORFOLK AVE",
+                "code": "NORFOLK AVE"
+              },
+              {
+                "name": "NORMAN LANE",
+                "code": "NORMAN LANE"
+              },
+              {
+                "name": "NORTH SQ",
+                "code": "NORTH SQ"
+              },
+              {
+                "name": "NORTH ST",
+                "code": "NORTH ST"
+              },
+              {
+                "name": "NORTHCLIFFE CRES",
+                "code": "NORTHCLIFFE CRES"
+              },
+              {
+                "name": "NORTHVIEW HEIGHTS CRT",
+                "code": "NORTHVIEW HEIGHTS CRT"
+              },
+              {
+                "name": "NORTHVIEW HEIGHTS DR",
+                "code": "NORTHVIEW HEIGHTS DR"
+              },
+              {
+                "name": "NORTHVIEW HEIGHTS PL",
+                "code": "NORTHVIEW HEIGHTS PL"
+              },
+              {
+                "name": "NOTTINGHILL DR",
+                "code": "NOTTINGHILL DR"
+              },
+              {
+                "name": "NUTCRACKER ST",
+                "code": "NUTCRACKER ST"
+              },
+              {
+                "name": "NUTHATCH PL",
+                "code": "NUTHATCH PL"
+              },
+              {
+                "name": "NUTTAL ST",
+                "code": "NUTTAL ST"
+              },
+              {
+                "name": "OAK FOREST COMMON",
+                "code": "OAK FOREST COMMON"
+              },
+              {
+                "name": "OAK HILL DR",
+                "code": "OAK HILL DR"
+              },
+              {
+                "name": "OAK ST",
+                "code": "OAK ST"
+              },
+              {
+                "name": "OAKWOOD AVE",
+                "code": "OAKWOOD AVE"
+              },
+              {
+                "name": "OLD HESPELER RD",
+                "code": "OLD HESPELER RD"
+              },
+              {
+                "name": "OLD MILL RD",
+                "code": "OLD MILL RD"
+              },
+              {
+                "name": "OLD NEWBURY LANE",
+                "code": "OLD NEWBURY LANE"
+              },
+              {
+                "name": "OLIVER AVE",
+                "code": "OLIVER AVE"
+              },
+              {
+                "name": "OLIVEWOOD WAY",
+                "code": "OLIVEWOOD WAY"
+              },
+              {
+                "name": "ONTARIO ST",
+                "code": "ONTARIO ST"
+              },
+              {
+                "name": "ORIOLE AVE",
+                "code": "ORIOLE AVE"
+              },
+              {
+                "name": "ORION PL",
+                "code": "ORION PL"
+              },
+              {
+                "name": "OSBORNE ST",
+                "code": "OSBORNE ST"
+              },
+              {
+                "name": "OSGOODE ST",
+                "code": "OSGOODE ST"
+              },
+              {
+                "name": "OSPREY CRT",
+                "code": "OSPREY CRT"
+              },
+              {
+                "name": "OWL ST",
+                "code": "OWL ST"
+              },
+              {
+                "name": "OXFORD ST",
+                "code": "OXFORD ST"
+              },
+              {
+                "name": "PACIFIC CRT",
+                "code": "PACIFIC CRT"
+              },
+              {
+                "name": "PAISLEY HTS",
+                "code": "PAISLEY HTS"
+              },
+              {
+                "name": "PAMELA LANE",
+                "code": "PAMELA LANE"
+              },
+              {
+                "name": "PANABAKER ST",
+                "code": "PANABAKER ST"
+              },
+              {
+                "name": "PAPERBIRCH DR",
+                "code": "PAPERBIRCH DR"
+              },
+              {
+                "name": "PARK AVE",
+                "code": "PARK AVE"
+              },
+              {
+                "name": "PARK HILL RD E",
+                "code": "PARK HILL RD E"
+              },
+              {
+                "name": "PARK HILL RD W",
+                "code": "PARK HILL RD W"
+              },
+              {
+                "name": "PARKER DR",
+                "code": "PARKER DR"
+              },
+              {
+                "name": "PARKVIEW CRES",
+                "code": "PARKVIEW CRES"
+              },
+              {
+                "name": "PARKWAY DR",
+                "code": "PARKWAY DR"
+              },
+              {
+                "name": "PARKWOOD DR",
+                "code": "PARKWOOD DR"
+              },
+              {
+                "name": "PATRICIA AVE",
+                "code": "PATRICIA AVE"
+              },
+              {
+                "name": "PATRICK PL",
+                "code": "PATRICK PL"
+              },
+              {
+                "name": "PATTERSON PL",
+                "code": "PATTERSON PL"
+              },
+              {
+                "name": "PATTON DR",
+                "code": "PATTON DR"
+              },
+              {
+                "name": "PEACHTREE CRES",
+                "code": "PEACHTREE CRES"
+              },
+              {
+                "name": "PECK ST",
+                "code": "PECK ST"
+              },
+              {
+                "name": "PENTLAND DR",
+                "code": "PENTLAND DR"
+              },
+              {
+                "name": "PEREGRINE CRES",
+                "code": "PEREGRINE CRES"
+              },
+              {
+                "name": "PERKINS ST",
+                "code": "PERKINS ST"
+              },
+              {
+                "name": "PETER CRT",
+                "code": "PETER CRT"
+              },
+              {
+                "name": "PETTY PL",
+                "code": "PETTY PL"
+              },
+              {
+                "name": "PEZZACK ST",
+                "code": "PEZZACK ST"
+              },
+              {
+                "name": "PHEASANT AVE",
+                "code": "PHEASANT AVE"
+              },
+              {
+                "name": "PHILIP CRES",
+                "code": "PHILIP CRES"
+              },
+              {
+                "name": "PHIN AVE",
+                "code": "PHIN AVE"
+              },
+              {
+                "name": "PICKETT PL",
+                "code": "PICKETT PL"
+              },
+              {
+                "name": "PILKINGTON WAY",
+                "code": "PILKINGTON WAY"
+              },
+              {
+                "name": "PIN OAK COMMON",
+                "code": "PIN OAK COMMON"
+              },
+              {
+                "name": "PINE ST",
+                "code": "PINE ST"
+              },
+              {
+                "name": "PINEBUSH RD",
+                "code": "PINEBUSH RD"
+              },
+              {
+                "name": "PINECREST AVE",
+                "code": "PINECREST AVE"
+              },
+              {
+                "name": "PINETREE CRES",
+                "code": "PINETREE CRES"
+              },
+              {
+                "name": "PINEVIEW AVE",
+                "code": "PINEVIEW AVE"
+              },
+              {
+                "name": "PINEVIEW CRT",
+                "code": "PINEVIEW CRT"
+              },
+              {
+                "name": "PINEWOOD AVE",
+                "code": "PINEWOOD AVE"
+              },
+              {
+                "name": "PINO PL",
+                "code": "PINO PL"
+              },
+              {
+                "name": "PINTAIL PL",
+                "code": "PINTAIL PL"
+              },
+              {
+                "name": "PITT ST",
+                "code": "PITT ST"
+              },
+              {
+                "name": "PLOUGHMANS CRES",
+                "code": "PLOUGHMANS CRES"
+              },
+              {
+                "name": "PLUMRIDGE CRES",
+                "code": "PLUMRIDGE CRES"
+              },
+              {
+                "name": "POINTER ST",
+                "code": "POINTER ST"
+              },
+              {
+                "name": "POLLOCK AVE",
+                "code": "POLLOCK AVE"
+              },
+              {
+                "name": "POPLAR DR",
+                "code": "POPLAR DR"
+              },
+              {
+                "name": "PORTER CRES",
+                "code": "PORTER CRES"
+              },
+              {
+                "name": "PORTLAND ST",
+                "code": "PORTLAND ST"
+              },
+              {
+                "name": "PRATT PL",
+                "code": "PRATT PL"
+              },
+              {
+                "name": "PRENTICE CRT",
+                "code": "PRENTICE CRT"
+              },
+              {
+                "name": "PRESTON PKY",
+                "code": "PRESTON PKY"
+              },
+              {
+                "name": "PRETORIA RD",
+                "code": "PRETORIA RD"
+              },
+              {
+                "name": "PRINCESS ST",
+                "code": "PRINCESS ST"
+              },
+              {
+                "name": "PRIVATE ACCESS ROAD",
+                "code": "PRIVATE ACCESS ROAD"
+              },
+              {
+                "name": "PROSPECT PL",
+                "code": "PROSPECT PL"
+              },
+              {
+                "name": "PROVIDENCE DR",
+                "code": "PROVIDENCE DR"
+              },
+              {
+                "name": "QUEEN ST E",
+                "code": "QUEEN ST E"
+              },
+              {
+                "name": "QUEEN ST W",
+                "code": "QUEEN ST W"
+              },
+              {
+                "name": "QUEENS SQ",
+                "code": "QUEENS SQ"
+              },
+              {
+                "name": "QUEENSBROOK CRES",
+                "code": "QUEENSBROOK CRES"
+              },
+              {
+                "name": "QUEENSTON RD",
+                "code": "QUEENSTON RD"
+              },
+              {
+                "name": "RADFORD AVE",
+                "code": "RADFORD AVE"
+              },
+              {
+                "name": "RADIUM COMMON",
+                "code": "RADIUM COMMON"
+              },
+              {
+                "name": "RAGLIN PL",
+                "code": "RAGLIN PL"
+              },
+              {
+                "name": "RAGLIN RD",
+                "code": "RAGLIN RD"
+              },
+              {
+                "name": "RAILWAY R/W WARD",
+                "code": "RAILWAY R/W WARD"
+              },
+              {
+                "name": "RAILWAY ST",
+                "code": "RAILWAY ST"
+              },
+              {
+                "name": "RAMORE ST",
+                "code": "RAMORE ST"
+              },
+              {
+                "name": "RAMSAY AVE",
+                "code": "RAMSAY AVE"
+              },
+              {
+                "name": "RANDALL RD",
+                "code": "RANDALL RD"
+              },
+              {
+                "name": "RATCLIFFE DR",
+                "code": "RATCLIFFE DR"
+              },
+              {
+                "name": "RAVINE DR",
+                "code": "RAVINE DR"
+              },
+              {
+                "name": "REAR LAND",
+                "code": "REAR LAND"
+              },
+              {
+                "name": "REAR ST",
+                "code": "REAR ST"
+              },
+              {
+                "name": "RED OAK COMMON",
+                "code": "RED OAK COMMON"
+              },
+              {
+                "name": "REDSTART DR",
+                "code": "REDSTART DR"
+              },
+              {
+                "name": "REDWOOD AVE",
+                "code": "REDWOOD AVE"
+              },
+              {
+                "name": "REG RD 28",
+                "code": "REG RD 28"
+              },
+              {
+                "name": "REG RD 28 TO HWY 401 E_BND",
+                "code": "REG RD 28 TO HWY 401 E_BND"
+              },
+              {
+                "name": "REG RD 8",
+                "code": "REG RD 8"
+              },
+              {
+                "name": "REGAL CRT",
+                "code": "REGAL CRT"
+              },
+              {
+                "name": "REGENT ST",
+                "code": "REGENT ST"
+              },
+              {
+                "name": "REGIONAL RD 25 E",
+                "code": "REGIONAL RD 25 E"
+              },
+              {
+                "name": "REMPLE CRT",
+                "code": "REMPLE CRT"
+              },
+              {
+                "name": "RENNER DR",
+                "code": "RENNER DR"
+              },
+              {
+                "name": "RENWICK AVE",
+                "code": "RENWICK AVE"
+              },
+              {
+                "name": "REUTER DR",
+                "code": "REUTER DR"
+              },
+              {
+                "name": "RICH AVE",
+                "code": "RICH AVE"
+              },
+              {
+                "name": "RICHARDS AVE",
+                "code": "RICHARDS AVE"
+              },
+              {
+                "name": "RICHARDSON ST",
+                "code": "RICHARDSON ST"
+              },
+              {
+                "name": "RICHMOND ST",
+                "code": "RICHMOND ST"
+              },
+              {
+                "name": "RIDEAU GATE",
+                "code": "RIDEAU GATE"
+              },
+              {
+                "name": "RIDGE RD",
+                "code": "RIDGE RD"
+              },
+              {
+                "name": "RIDGEHILL AVE",
+                "code": "RIDGEHILL AVE"
+              },
+              {
+                "name": "RIDGEWOOD CRES",
+                "code": "RIDGEWOOD CRES"
+              },
+              {
+                "name": "RIDGEWOOD PL",
+                "code": "RIDGEWOOD PL"
+              },
+              {
+                "name": "RIFE AVE",
+                "code": "RIFE AVE"
+              },
+              {
+                "name": "RIPPLEWOOD RD",
+                "code": "RIPPLEWOOD RD"
+              },
+              {
+                "name": "RITCHIE CRT",
+                "code": "RITCHIE CRT"
+              },
+              {
+                "name": "RIVER FORKS LANE",
+                "code": "RIVER FORKS LANE"
+              },
+              {
+                "name": "RIVER RD",
+                "code": "RIVER RD"
+              },
+              {
+                "name": "RIVER ST",
+                "code": "RIVER ST"
+              },
+              {
+                "name": "RIVERBANK CRT",
+                "code": "RIVERBANK CRT"
+              },
+              {
+                "name": "RIVERBANK DR",
+                "code": "RIVERBANK DR"
+              },
+              {
+                "name": "RIVERGREEN CRES",
+                "code": "RIVERGREEN CRES"
+              },
+              {
+                "name": "RIVERSIDE DR",
+                "code": "RIVERSIDE DR"
+              },
+              {
+                "name": "RIVERVIEW DR",
+                "code": "RIVERVIEW DR"
+              },
+              {
+                "name": "ROBINSON RD",
+                "code": "ROBINSON RD"
+              },
+              {
+                "name": "ROBSON AVE",
+                "code": "ROBSON AVE"
+              },
+              {
+                "name": "ROGERS DR",
+                "code": "ROGERS DR"
+              },
+              {
+                "name": "RONALD RD",
+                "code": "RONALD RD"
+              },
+              {
+                "name": "ROOSHILL AVE",
+                "code": "ROOSHILL AVE"
+              },
+              {
+                "name": "ROSE BRIDGE CRES",
+                "code": "ROSE BRIDGE CRES"
+              },
+              {
+                "name": "ROSE ST",
+                "code": "ROSE ST"
+              },
+              {
+                "name": "ROSEBRUGH AVE",
+                "code": "ROSEBRUGH AVE"
+              },
+              {
+                "name": "ROSECLIFF CRT",
+                "code": "ROSECLIFF CRT"
+              },
+              {
+                "name": "ROSECLIFF PL",
+                "code": "ROSECLIFF PL"
+              },
+              {
+                "name": "ROSEDALE AVE",
+                "code": "ROSEDALE AVE"
+              },
+              {
+                "name": "ROSEHILL CRT",
+                "code": "ROSEHILL CRT"
+              },
+              {
+                "name": "ROSEVIEW AVE",
+                "code": "ROSEVIEW AVE"
+              },
+              {
+                "name": "ROSEWOOD CRT",
+                "code": "ROSEWOOD CRT"
+              },
+              {
+                "name": "ROSS CRT",
+                "code": "ROSS CRT"
+              },
+              {
+                "name": "ROSSLINN RD",
+                "code": "ROSSLINN RD"
+              },
+              {
+                "name": "ROUSE AVE",
+                "code": "ROUSE AVE"
+              },
+              {
+                "name": "ROXBORO RD",
+                "code": "ROXBORO RD"
+              },
+              {
+                "name": "ROYAL OAK RD",
+                "code": "ROYAL OAK RD"
+              },
+              {
+                "name": "RUDI CRT",
+                "code": "RUDI CRT"
+              },
+              {
+                "name": "RUSS ST",
+                "code": "RUSS ST"
+              },
+              {
+                "name": "SACHA RD",
+                "code": "SACHA RD"
+              },
+              {
+                "name": "SAGE DR",
+                "code": "SAGE DR"
+              },
+              {
+                "name": "SAGINAW PKY",
+                "code": "SAGINAW PKY"
+              },
+              {
+                "name": "SALEM PL",
+                "code": "SALEM PL"
+              },
+              {
+                "name": "SALISBURY AVE",
+                "code": "SALISBURY AVE"
+              },
+              {
+                "name": "SALTSMAN DR",
+                "code": "SALTSMAN DR"
+              },
+              {
+                "name": "SAMUELSON ST",
+                "code": "SAMUELSON ST"
+              },
+              {
+                "name": "SAMUELSON ST TO BEVERLY ST",
+                "code": "SAMUELSON ST TO BEVERLY ST"
+              },
+              {
+                "name": "SANDALWOOD DR",
+                "code": "SANDALWOOD DR"
+              },
+              {
+                "name": "SANDSTONE ST",
+                "code": "SANDSTONE ST"
+              },
+              {
+                "name": "SANTA MARIA DR",
+                "code": "SANTA MARIA DR"
+              },
+              {
+                "name": "SANTO CRISTO PL",
+                "code": "SANTO CRISTO PL"
+              },
+              {
+                "name": "SAVAGE DR",
+                "code": "SAVAGE DR"
+              },
+              {
+                "name": "SAXONY CIR",
+                "code": "SAXONY CIR"
+              },
+              {
+                "name": "SCHIEDEL CRT",
+                "code": "SCHIEDEL CRT"
+              },
+              {
+                "name": "SCHLUETER ST",
+                "code": "SCHLUETER ST"
+              },
+              {
+                "name": "SCHOFIELD ST",
+                "code": "SCHOFIELD ST"
+              },
+              {
+                "name": "SCHROEDER DR",
+                "code": "SCHROEDER DR"
+              },
+              {
+                "name": "SCOTT RD",
+                "code": "SCOTT RD"
+              },
+              {
+                "name": "SCOTTDALE DR",
+                "code": "SCOTTDALE DR"
+              },
+              {
+                "name": "SCOTTFARM WALK",
+                "code": "SCOTTFARM WALK"
+              },
+              {
+                "name": "SCRIMGER AVE",
+                "code": "SCRIMGER AVE"
+              },
+              {
+                "name": "SEAHORSE COMMON",
+                "code": "SEAHORSE COMMON"
+              },
+              {
+                "name": "SEBAS CRT",
+                "code": "SEBAS CRT"
+              },
+              {
+                "name": "SEBASTIAN CRES",
+                "code": "SEBASTIAN CRES"
+              },
+              {
+                "name": "SECOND AVE",
+                "code": "SECOND AVE"
+              },
+              {
+                "name": "SEKURA CRES",
+                "code": "SEKURA CRES"
+              },
+              {
+                "name": "SEKURA PL",
+                "code": "SEKURA PL"
+              },
+              {
+                "name": "SEKURA ST",
+                "code": "SEKURA ST"
+              },
+              {
+                "name": "SELKIRK ST",
+                "code": "SELKIRK ST"
+              },
+              {
+                "name": "SENIOR CRES",
+                "code": "SENIOR CRES"
+              },
+              {
+                "name": "SERVICE RD",
+                "code": "SERVICE RD"
+              },
+              {
+                "name": "SERVISS ST",
+                "code": "SERVISS ST"
+              },
+              {
+                "name": "SEVERN AVE",
+                "code": "SEVERN AVE"
+              },
+              {
+                "name": "SHADE ST",
+                "code": "SHADE ST"
+              },
+              {
+                "name": "SHADELAND CRT",
+                "code": "SHADELAND CRT"
+              },
+              {
+                "name": "SHADYWOOD LANE",
+                "code": "SHADYWOOD LANE"
+              },
+              {
+                "name": "SHAMROCK ST",
+                "code": "SHAMROCK ST"
+              },
+              {
+                "name": "SHANNON DR",
+                "code": "SHANNON DR"
+              },
+              {
+                "name": "SHANTZ HILL RD",
+                "code": "SHANTZ HILL RD"
+              },
+              {
+                "name": "SHARPE AVE",
+                "code": "SHARPE AVE"
+              },
+              {
+                "name": "SHAW AVE E",
+                "code": "SHAW AVE E"
+              },
+              {
+                "name": "SHAW AVE W",
+                "code": "SHAW AVE W"
+              },
+              {
+                "name": "SHEARSON CRES",
+                "code": "SHEARSON CRES"
+              },
+              {
+                "name": "SHEFFIELD ST",
+                "code": "SHEFFIELD ST"
+              },
+              {
+                "name": "SHELDON DR",
+                "code": "SHELDON DR"
+              },
+              {
+                "name": "SHEPHERD AVE",
+                "code": "SHEPHERD AVE"
+              },
+              {
+                "name": "SHERRING ST",
+                "code": "SHERRING ST"
+              },
+              {
+                "name": "SHERWOOD DR",
+                "code": "SHERWOOD DR"
+              },
+              {
+                "name": "SHETTLESTON DR",
+                "code": "SHETTLESTON DR"
+              },
+              {
+                "name": "SHINGLE BRIDGE PL",
+                "code": "SHINGLE BRIDGE PL"
+              },
+              {
+                "name": "SHIPP ST",
+                "code": "SHIPP ST"
+              },
+              {
+                "name": "SHORT ST",
+                "code": "SHORT ST"
+              },
+              {
+                "name": "SHRUBSALL ST",
+                "code": "SHRUBSALL ST"
+              },
+              {
+                "name": "SILVERTHORNE DR",
+                "code": "SILVERTHORNE DR"
+              },
+              {
+                "name": "SIM CRT",
+                "code": "SIM CRT"
+              },
+              {
+                "name": "SIMCOE ST",
+                "code": "SIMCOE ST"
+              },
+              {
+                "name": "SINCLAIR CRT",
+                "code": "SINCLAIR CRT"
+              },
+              {
+                "name": "SIPES ST",
+                "code": "SIPES ST"
+              },
+              {
+                "name": "SKIPTON CRES",
+                "code": "SKIPTON CRES"
+              },
+              {
+                "name": "SLATER ST",
+                "code": "SLATER ST"
+              },
+              {
+                "name": "SMALL CRT",
+                "code": "SMALL CRT"
+              },
+              {
+                "name": "SMALL ITEM DUMMY PROPERTY",
+                "code": "SMALL ITEM DUMMY PROPERTY"
+              },
+              {
+                "name": "SOFRON DR",
+                "code": "SOFRON DR"
+              },
+              {
+                "name": "SOUTH SQ",
+                "code": "SOUTH SQ"
+              },
+              {
+                "name": "SOUTH ST",
+                "code": "SOUTH ST"
+              },
+              {
+                "name": "SOUTHGATE RD",
+                "code": "SOUTHGATE RD"
+              },
+              {
+                "name": "SOUTHVIEW CRES",
+                "code": "SOUTHVIEW CRES"
+              },
+              {
+                "name": "SOUTHWOOD DR",
+                "code": "SOUTHWOOD DR"
+              },
+              {
+                "name": "SPARROW AVE",
+                "code": "SPARROW AVE"
+              },
+              {
+                "name": "SPEED ISLAND TRAIL",
+                "code": "SPEED ISLAND TRAIL"
+              },
+              {
+                "name": "SPEEDSVILLE RD",
+                "code": "SPEEDSVILLE RD"
+              },
+              {
+                "name": "SPIERS CRES",
+                "code": "SPIERS CRES"
+              },
+              {
+                "name": "SPOONER CRES",
+                "code": "SPOONER CRES"
+              },
+              {
+                "name": "SPRING ST",
+                "code": "SPRING ST"
+              },
+              {
+                "name": "SPRUCE ST",
+                "code": "SPRUCE ST"
+              },
+              {
+                "name": "ST ANDREWS ST",
+                "code": "ST ANDREWS ST"
+              },
+              {
+                "name": "ST GEORGE ST",
+                "code": "ST GEORGE ST"
+              },
+              {
+                "name": "ST GREGORYS DR",
+                "code": "ST GREGORYS DR"
+              },
+              {
+                "name": "STAFFORD CRT",
+                "code": "STAFFORD CRT"
+              },
+              {
+                "name": "STAGER PL",
+                "code": "STAGER PL"
+              },
+              {
+                "name": "STANLEY ST",
+                "code": "STANLEY ST"
+              },
+              {
+                "name": "STARR CRES",
+                "code": "STARR CRES"
+              },
+              {
+                "name": "STATE ST",
+                "code": "STATE ST"
+              },
+              {
+                "name": "STEADMAN ST",
+                "code": "STEADMAN ST"
+              },
+              {
+                "name": "STEED CRT",
+                "code": "STEED CRT"
+              },
+              {
+                "name": "STEELES CRES",
+                "code": "STEELES CRES"
+              },
+              {
+                "name": "STEPHEN ST",
+                "code": "STEPHEN ST"
+              },
+              {
+                "name": "STEWART AVE",
+                "code": "STEWART AVE"
+              },
+              {
+                "name": "STIRLING MACGREGOR DR",
+                "code": "STIRLING MACGREGOR DR"
+              },
+              {
+                "name": "STOCK CRT",
+                "code": "STOCK CRT"
+              },
+              {
+                "name": "STONEBROOK RD",
+                "code": "STONEBROOK RD"
+              },
+              {
+                "name": "STONECAIRN DR",
+                "code": "STONECAIRN DR"
+              },
+              {
+                "name": "STONEHAVEN PL",
+                "code": "STONEHAVEN PL"
+              },
+              {
+                "name": "STONEMAN CRT",
+                "code": "STONEMAN CRT"
+              },
+              {
+                "name": "STONERIDGE PL",
+                "code": "STONERIDGE PL"
+              },
+              {
+                "name": "STONYBURN CRES",
+                "code": "STONYBURN CRES"
+              },
+              {
+                "name": "STRATHCONA ST",
+                "code": "STRATHCONA ST"
+              },
+              {
+                "name": "STROME AVE",
+                "code": "STROME AVE"
+              },
+              {
+                "name": "STRUCK CRT",
+                "code": "STRUCK CRT"
+              },
+              {
+                "name": "SULLIVAN CRT",
+                "code": "SULLIVAN CRT"
+              },
+              {
+                "name": "SUMMER PL",
+                "code": "SUMMER PL"
+              },
+              {
+                "name": "SUMMERSIDE CRES",
+                "code": "SUMMERSIDE CRES"
+              },
+              {
+                "name": "SUMMIT AVE",
+                "code": "SUMMIT AVE"
+              },
+              {
+                "name": "SUNCREST CRT",
+                "code": "SUNCREST CRT"
+              },
+              {
+                "name": "SUNNYHILL RD",
+                "code": "SUNNYHILL RD"
+              },
+              {
+                "name": "SUNSET BLVD",
+                "code": "SUNSET BLVD"
+              },
+              {
+                "name": "SUNSET CRT",
+                "code": "SUNSET CRT"
+              },
+              {
+                "name": "SWEENEY CRES",
+                "code": "SWEENEY CRES"
+              },
+              {
+                "name": "SWIFT CRES",
+                "code": "SWIFT CRES"
+              },
+              {
+                "name": "TAIT ST",
+                "code": "TAIT ST"
+              },
+              {
+                "name": "TALLOWTREE PL",
+                "code": "TALLOWTREE PL"
+              },
+              {
+                "name": "TAMARACK CRT",
+                "code": "TAMARACK CRT"
+              },
+              {
+                "name": "TANNERY ST E",
+                "code": "TANNERY ST E"
+              },
+              {
+                "name": "TANNERY ST W",
+                "code": "TANNERY ST W"
+              },
+              {
+                "name": "TASSIE LANE",
+                "code": "TASSIE LANE"
+              },
+              {
+                "name": "TAYLOR AVE",
+                "code": "TAYLOR AVE"
+              },
+              {
+                "name": "TAYLOR CRES",
+                "code": "TAYLOR CRES"
+              },
+              {
+                "name": "TELFER CRT",
+                "code": "TELFER CRT"
+              },
+              {
+                "name": "TEMPLAR CRT",
+                "code": "TEMPLAR CRT"
+              },
+              {
+                "name": "TEMPLAR LANE",
+                "code": "TEMPLAR LANE"
+              },
+              {
+                "name": "THATCHER ST",
+                "code": "THATCHER ST"
+              },
+              {
+                "name": "THE GREENWAY",
+                "code": "THE GREENWAY"
+              },
+              {
+                "name": "THIRD AVE",
+                "code": "THIRD AVE"
+              },
+              {
+                "name": "THOMAS ST",
+                "code": "THOMAS ST"
+              },
+              {
+                "name": "THOMPSON DR",
+                "code": "THOMPSON DR"
+              },
+              {
+                "name": "THORMAN DR",
+                "code": "THORMAN DR"
+              },
+              {
+                "name": "THORMAN PL",
+                "code": "THORMAN PL"
+              },
+              {
+                "name": "THORNE ST",
+                "code": "THORNE ST"
+              },
+              {
+                "name": "THUNDERBIRD DR",
+                "code": "THUNDERBIRD DR"
+              },
+              {
+                "name": "TIFFANY ST",
+                "code": "TIFFANY ST"
+              },
+              {
+                "name": "TIMBER CREEK CRES",
+                "code": "TIMBER CREEK CRES"
+              },
+              {
+                "name": "TODD ST",
+                "code": "TODD ST"
+              },
+              {
+                "name": "TOWER DR",
+                "code": "TOWER DR"
+              },
+              {
+                "name": "TOWNLINE RD",
+                "code": "TOWNLINE RD"
+              },
+              {
+                "name": "TOWNSHIP RD 7",
+                "code": "TOWNSHIP RD 7"
+              },
+              {
+                "name": "TRACEY CRT",
+                "code": "TRACEY CRT"
+              },
+              {
+                "name": "TREE RIDGE CRT",
+                "code": "TREE RIDGE CRT"
+              },
+              {
+                "name": "TRICO DR",
+                "code": "TRICO DR"
+              },
+              {
+                "name": "TRILLER AVE",
+                "code": "TRILLER AVE"
+              },
+              {
+                "name": "TRILLIUM AVE",
+                "code": "TRILLIUM AVE"
+              },
+              {
+                "name": "TRINDER CRT",
+                "code": "TRINDER CRT"
+              },
+              {
+                "name": "TURNBULL CRT",
+                "code": "TURNBULL CRT"
+              },
+              {
+                "name": "TURNER AVE",
+                "code": "TURNER AVE"
+              },
+              {
+                "name": "TUSCANY CRT",
+                "code": "TUSCANY CRT"
+              },
+              {
+                "name": "TUTTON PL",
+                "code": "TUTTON PL"
+              },
+              {
+                "name": "TYLER ST",
+                "code": "TYLER ST"
+              },
+              {
+                "name": "TYNDALE DR",
+                "code": "TYNDALE DR"
+              },
+              {
+                "name": "UNDERWOOD CRT",
+                "code": "UNDERWOOD CRT"
+              },
+              {
+                "name": "UNGER AVE",
+                "code": "UNGER AVE"
+              },
+              {
+                "name": "UNION ST N",
+                "code": "UNION ST N"
+              },
+              {
+                "name": "UNION ST S",
+                "code": "UNION ST S"
+              },
+              {
+                "name": "VAIR PL",
+                "code": "VAIR PL"
+              },
+              {
+                "name": "VALENTINE DR",
+                "code": "VALENTINE DR"
+              },
+              {
+                "name": "VALERIE CRT",
+                "code": "VALERIE CRT"
+              },
+              {
+                "name": "VALLEY DR",
+                "code": "VALLEY DR"
+              },
+              {
+                "name": "VALOUR PL",
+                "code": "VALOUR PL"
+              },
+              {
+                "name": "VANESSA PL",
+                "code": "VANESSA PL"
+              },
+              {
+                "name": "VANIER DR",
+                "code": "VANIER DR"
+              },
+              {
+                "name": "VARDON AVE",
+                "code": "VARDON AVE"
+              },
+              {
+                "name": "VETERANS WAY",
+                "code": "VETERANS WAY"
+              },
+              {
+                "name": "VICTORIA AVE",
+                "code": "VICTORIA AVE"
+              },
+              {
+                "name": "VIMY ST",
+                "code": "VIMY ST"
+              },
+              {
+                "name": "VINCENT DR",
+                "code": "VINCENT DR"
+              },
+              {
+                "name": "VINE ST",
+                "code": "VINE ST"
+              },
+              {
+                "name": "VIVIAN BAULK ST",
+                "code": "VIVIAN BAULK ST"
+              },
+              {
+                "name": "VONDRAU DR",
+                "code": "VONDRAU DR"
+              },
+              {
+                "name": "WADE GREEN",
+                "code": "WADE GREEN"
+              },
+              {
+                "name": "WADSWORTH CRES",
+                "code": "WADSWORTH CRES"
+              },
+              {
+                "name": "WAFFLER CRES",
+                "code": "WAFFLER CRES"
+              },
+              {
+                "name": "WALKER ST",
+                "code": "WALKER ST"
+              },
+              {
+                "name": "WALLACE DR",
+                "code": "WALLACE DR"
+              },
+              {
+                "name": "WALNUT LANE",
+                "code": "WALNUT LANE"
+              },
+              {
+                "name": "WALNUT ST",
+                "code": "WALNUT ST"
+              },
+              {
+                "name": "WALTER ST",
+                "code": "WALTER ST"
+              },
+              {
+                "name": "WANNAMAKER CRES",
+                "code": "WANNAMAKER CRES"
+              },
+              {
+                "name": "WARNOCK ST",
+                "code": "WARNOCK ST"
+              },
+              {
+                "name": "WARREN RD",
+                "code": "WARREN RD"
+              },
+              {
+                "name": "WATCH HILL LANE",
+                "code": "WATCH HILL LANE"
+              },
+              {
+                "name": "WATER ST N",
+                "code": "WATER ST N"
+              },
+              {
+                "name": "WATER ST S",
+                "code": "WATER ST S"
+              },
+              {
+                "name": "WATERLOO ST N",
+                "code": "WATERLOO ST N"
+              },
+              {
+                "name": "WATERLOO ST S",
+                "code": "WATERLOO ST S"
+              },
+              {
+                "name": "WATERSIDE AVE",
+                "code": "WATERSIDE AVE"
+              },
+              {
+                "name": "WATSON ST",
+                "code": "WATSON ST"
+              },
+              {
+                "name": "WATT ST",
+                "code": "WATT ST"
+              },
+              {
+                "name": "WAUCHOPE AVE",
+                "code": "WAUCHOPE AVE"
+              },
+              {
+                "name": "WAYNE AVE",
+                "code": "WAYNE AVE"
+              },
+              {
+                "name": "WEATHERALL AVE",
+                "code": "WEATHERALL AVE"
+              },
+              {
+                "name": "WEAVER ST",
+                "code": "WEAVER ST"
+              },
+              {
+                "name": "WEDGEWOOD DR",
+                "code": "WEDGEWOOD DR"
+              },
+              {
+                "name": "WEIR ST",
+                "code": "WEIR ST"
+              },
+              {
+                "name": "WELLINGTON SOUTH",
+                "code": "WELLINGTON SOUTH"
+              },
+              {
+                "name": "WELLINGTON ST",
+                "code": "WELLINGTON ST"
+              },
+              {
+                "name": "WENDY CRT",
+                "code": "WENDY CRT"
+              },
+              {
+                "name": "WENTWORTH AVE",
+                "code": "WENTWORTH AVE"
+              },
+              {
+                "name": "WERLICH DR",
+                "code": "WERLICH DR"
+              },
+              {
+                "name": "WERSTINE TERR",
+                "code": "WERSTINE TERR"
+              },
+              {
+                "name": "WESLEY BLVD",
+                "code": "WESLEY BLVD"
+              },
+              {
+                "name": "WEST COVE",
+                "code": "WEST COVE"
+              },
+              {
+                "name": "WEST POINT RD",
+                "code": "WEST POINT RD"
+              },
+              {
+                "name": "WEST RIVER RD",
+                "code": "WEST RIVER RD"
+              },
+              {
+                "name": "WESTBROOK PL",
+                "code": "WESTBROOK PL"
+              },
+              {
+                "name": "WESTBURY CRES",
+                "code": "WESTBURY CRES"
+              },
+              {
+                "name": "WESTCLIFF WAY",
+                "code": "WESTCLIFF WAY"
+              },
+              {
+                "name": "WESTGATE CRT",
+                "code": "WESTGATE CRT"
+              },
+              {
+                "name": "WESTMINSTER DR N",
+                "code": "WESTMINSTER DR N"
+              },
+              {
+                "name": "WESTMINSTER DR S",
+                "code": "WESTMINSTER DR S"
+              },
+              {
+                "name": "WESTMOUNT MEWS",
+                "code": "WESTMOUNT MEWS"
+              },
+              {
+                "name": "WESTWOOD CRES",
+                "code": "WESTWOOD CRES"
+              },
+              {
+                "name": "WHEATLAND DR",
+                "code": "WHEATLAND DR"
+              },
+              {
+                "name": "WHEELER DR",
+                "code": "WHEELER DR"
+              },
+              {
+                "name": "WHITE OAK DR",
+                "code": "WHITE OAK DR"
+              },
+              {
+                "name": "WHITEHALL LANE",
+                "code": "WHITEHALL LANE"
+              },
+              {
+                "name": "WHITLEY ST",
+                "code": "WHITLEY ST"
+              },
+              {
+                "name": "WHITTAKER CRES",
+                "code": "WHITTAKER CRES"
+              },
+              {
+                "name": "WILBAR CRT",
+                "code": "WILBAR CRT"
+              },
+              {
+                "name": "WILDREN PL",
+                "code": "WILDREN PL"
+              },
+              {
+                "name": "WILKINSON AVE",
+                "code": "WILKINSON AVE"
+              },
+              {
+                "name": "WILLARD AVE",
+                "code": "WILLARD AVE"
+              },
+              {
+                "name": "WILLIAM ST",
+                "code": "WILLIAM ST"
+              },
+              {
+                "name": "WILLOW AVE",
+                "code": "WILLOW AVE"
+              },
+              {
+                "name": "WILMOT AVE",
+                "code": "WILMOT AVE"
+              },
+              {
+                "name": "WINSTON BLVD",
+                "code": "WINSTON BLVD"
+              },
+              {
+                "name": "WINTER AVE",
+                "code": "WINTER AVE"
+              },
+              {
+                "name": "WINTER CRT",
+                "code": "WINTER CRT"
+              },
+              {
+                "name": "WINTERHALT AVE",
+                "code": "WINTERHALT AVE"
+              },
+              {
+                "name": "WISMER ST",
+                "code": "WISMER ST"
+              },
+              {
+                "name": "WITMER ST",
+                "code": "WITMER ST"
+              },
+              {
+                "name": "WOLSELEY CRT",
+                "code": "WOLSELEY CRT"
+              },
+              {
+                "name": "WOOD CRES",
+                "code": "WOOD CRES"
+              },
+              {
+                "name": "WOOD GROVE CRES",
+                "code": "WOOD GROVE CRES"
+              },
+              {
+                "name": "WOODBOROUGH PL",
+                "code": "WOODBOROUGH PL"
+              },
+              {
+                "name": "WOODCROFT PL",
+                "code": "WOODCROFT PL"
+              },
+              {
+                "name": "WOODFORD DR",
+                "code": "WOODFORD DR"
+              },
+              {
+                "name": "WOODGATE CIR",
+                "code": "WOODGATE CIR"
+              },
+              {
+                "name": "WOODLAND DR",
+                "code": "WOODLAND DR"
+              },
+              {
+                "name": "WOODPECKER CRT",
+                "code": "WOODPECKER CRT"
+              },
+              {
+                "name": "WOODS LANE",
+                "code": "WOODS LANE"
+              },
+              {
+                "name": "WOODSDALE BLVD",
+                "code": "WOODSDALE BLVD"
+              },
+              {
+                "name": "WOODSIDE AVE",
+                "code": "WOODSIDE AVE"
+              },
+              {
+                "name": "WOODVALE CRT",
+                "code": "WOODVALE CRT"
+              },
+              {
+                "name": "WOOLLEY ST",
+                "code": "WOOLLEY ST"
+              },
+              {
+                "name": "WRIGHT AVE",
+                "code": "WRIGHT AVE"
+              },
+              {
+                "name": "YATES AVE",
+                "code": "YATES AVE"
+              },
+              {
+                "name": "YEAMAN DR",
+                "code": "YEAMAN DR"
+              },
+              {
+                "name": "YORK PL",
+                "code": "YORK PL"
+              },
+              {
+                "name": "ZIEMAN CRES",
+                "code": "ZIEMAN CRES"
+              }
+            ],
+            "mergePolicy": "esriMPTDefaultValue",
+            "splitPolicy": "esriSPTDefaultValue"
+          }
+        },
+        {
+          "name": "ADDRESS_POINT_NAME",
+          "type": "esriFieldTypeString",
+          "alias": "ADDRESS_POINT_NAME",
+          "length": 250,
+          "domain": null
+        },
+        {
+          "name": "SHAPE",
+          "type": "esriFieldTypeGeometry",
+          "alias": "SHAPE",
+          "domain": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.38875450935862,
+              43.41702266623357
+            ]
+          },
+          "properties": {
+            "OBJECTID": 1,
+            "HOUSE_NUMBER": 120,
+            "STREET_NAME": "MAPLE GROVE RD",
+            "ADDRESS_POINT_NAME": "AMBULANCE STATION"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.30579406357477,
+              43.398628159153084
+            ]
+          },
+          "properties": {
+            "OBJECTID": 2,
+            "HOUSE_NUMBER": 1625,
+            "STREET_NAME": "BISHOP ST N",
+            "ADDRESS_POINT_NAME": "FIRE STATION 1"
+          }
+        }
+      ]
+    }
+  ]
+}

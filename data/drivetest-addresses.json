@@ -1,0 +1,830 @@
+[
+  {
+    "name": "Brampton",
+    "city": "Brampton",
+    "area": "GTA",
+    "address": "Shoppers World Mall, 499 Main St. S., Unit 064 (Enter near Mall Entrance 3) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/brampton",
+    "streetGuess": "499 Main St"
+  },
+  {
+    "name": "Burlington",
+    "city": "Burlington",
+    "area": "GTA",
+    "address": "Burlington Power Centre, 1250 Brant St, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/burlington",
+    "streetGuess": "1250 Brant St"
+  },
+  {
+    "name": "Mississauga",
+    "city": "Mississauga",
+    "area": "GTA",
+    "address": "255 Longside Drive (Boulevard) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/mississauga",
+    "streetGuess": "255 Longside Drive"
+  },
+  {
+    "name": "Newmarket",
+    "city": "Newmarket",
+    "area": "GTA",
+    "address": "320 Harry Walker Parkway S ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/newmarket",
+    "streetGuess": "320 Harry Walker Parkway"
+  },
+  {
+    "name": "Oakville",
+    "city": "Oakville",
+    "area": "GTA",
+    "address": "2370 Wyecroft Rd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/oakville",
+    "streetGuess": "2370 Wyecroft Rd"
+  },
+  {
+    "name": "Oshawa",
+    "city": "Oshawa",
+    "area": "GTA",
+    "address": "Midtown Mall, 200 John St W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/oshawa",
+    "streetGuess": "200 John St"
+  },
+  {
+    "name": "Toronto Downsview",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "Downsview Park, 37 Carl Hall Rd (Use back entrance) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-downsview",
+    "streetGuess": "37 Carl Hall Rd"
+  },
+  {
+    "name": "Toronto Etobicoke",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "Centennial Park Plaza, 5555 Eglinton Ave W, Unit E120-124 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-etobicoke",
+    "streetGuess": "5555 Eglinton Ave"
+  },
+  {
+    "name": "Toronto Metro East",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "Victoria Terrace Plaza, 1448 Lawrence Ave E, Unit 15 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-metro-east",
+    "streetGuess": "1448 Lawrence Ave"
+  },
+  {
+    "name": "Toronto Port Union",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "The Village of Abbey Lane Shopping Centre, 91 Rylander Blvd, Unit 109A ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-port-union",
+    "streetGuess": "91 Rylander Blvd"
+  },
+  {
+    "name": "Brantford",
+    "city": "Brantford",
+    "area": "Southwest",
+    "address": "41 Morton Ave E, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/brantford",
+    "streetGuess": "41 Morton Ave"
+  },
+  {
+    "name": "Chatham",
+    "city": "Chatham",
+    "area": "Southwest",
+    "address": "171 Keil Dr S, Unit 4-5 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/chatham",
+    "streetGuess": "171 Keil Dr"
+  },
+  {
+    "name": "Hamilton",
+    "city": "Hamilton",
+    "area": "Southwest",
+    "address": "370 Kenora Ave N ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/hamilton",
+    "streetGuess": "370 Kenora Ave"
+  },
+  {
+    "name": "Leamington",
+    "city": "Leamington",
+    "area": "Southwest",
+    "address": "Leamington & District Half Century Centre, 160 Talbot St E ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/leamington",
+    "streetGuess": "160 Talbot St"
+  },
+  {
+    "name": "London",
+    "city": "London",
+    "area": "Southwest",
+    "address": "4380 Wellington Rd S ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/london",
+    "streetGuess": "4380 Wellington Rd"
+  },
+  {
+    "name": "Sarnia",
+    "city": "Sarnia",
+    "area": "Southwest",
+    "address": "1362 Lambton Mall Rd, Suite 5 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/sarnia",
+    "streetGuess": "1362 Lambton Mall Rd"
+  },
+  {
+    "name": "Simcoe",
+    "city": "Simcoe",
+    "area": "Southwest",
+    "address": "140 Queensway Dr E ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/simcoe",
+    "streetGuess": "140 Queensway Dr"
+  },
+  {
+    "name": "St. Catharines",
+    "city": "St. Catharines",
+    "area": "Southwest",
+    "address": "Bunting Square, 285 Bunting Rd, Unit 1 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/st-catharines",
+    "streetGuess": "285 Bunting Rd"
+  },
+  {
+    "name": "Tillsonburg",
+    "city": "Tillsonburg",
+    "area": "Southwest",
+    "address": "Tillson Ave Mall, 107 Concession St E ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/tillsonburg",
+    "streetGuess": "107 Concession St"
+  },
+  {
+    "name": "Windsor",
+    "city": "Windsor",
+    "area": "Southwest",
+    "address": "2470 Dougall Ave ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/windsor",
+    "streetGuess": "2470 Dougall Ave"
+  },
+  {
+    "name": "Barrie",
+    "city": "Barrie",
+    "area": "Central",
+    "address": "520 Bryne Dr, Unit 7 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/barrie",
+    "streetGuess": "520 Bryne Dr"
+  },
+  {
+    "name": "Clinton",
+    "city": "Clinton",
+    "area": "Central",
+    "address": "154 Beech St ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/clinton",
+    "streetGuess": "154 Beech St"
+  },
+  {
+    "name": "Collingwood",
+    "city": "Collingwood",
+    "area": "Central",
+    "address": "ServiceOntario, 191 Hurontario St, Unit 6 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/collingwood",
+    "streetGuess": "191 Hurontario St"
+  },
+  {
+    "name": "Guelph",
+    "city": "Guelph",
+    "area": "Central",
+    "address": "255 Woodlawn Rd W., Unit 106 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/guelph",
+    "streetGuess": "255 Woodlawn Rd"
+  },
+  {
+    "name": "Kitchener",
+    "city": "Kitchener",
+    "area": "Central",
+    "address": "1405 Ottawa St N, Unit 112 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kitchener",
+    "streetGuess": "1405 Ottawa St"
+  },
+  {
+    "name": "Orangeville",
+    "city": "Orangeville",
+    "area": "Central",
+    "address": "50 Fourth Ave ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/orangeville",
+    "streetGuess": "50 Fourth Ave"
+  },
+  {
+    "name": "Orillia",
+    "city": "Orillia",
+    "area": "Central",
+    "address": "404 Laclie St, Unit 3 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/orillia",
+    "streetGuess": "404 Laclie St"
+  },
+  {
+    "name": "Owen Sound",
+    "city": "Owen Sound",
+    "area": "Central",
+    "address": "Spring Mount Business Park, 107 Jason St, RR#5, Unit 1 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/owen-sound",
+    "streetGuess": "107 Jason St"
+  },
+  {
+    "name": "Stratford",
+    "city": "Stratford",
+    "area": "Central",
+    "address": "59 Lorne Ave E, Unit 3 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/stratford",
+    "streetGuess": "59 Lorne Ave"
+  },
+  {
+    "name": "Walkerton",
+    "city": "Walkerton",
+    "area": "Central",
+    "address": "Saugeen Business Park, 200 McNab St ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/walkerton",
+    "streetGuess": "200 McNab St"
+  },
+  {
+    "name": "Woodstock",
+    "city": "Woodstock",
+    "area": "Central",
+    "address": "476 Peel St ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/woodstock",
+    "streetGuess": "476 Peel St"
+  },
+  {
+    "name": "Arnprior",
+    "city": "Arnprior",
+    "area": "East",
+    "address": "Royal Canadian Legion, 49 Daniel St N ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/arnprior",
+    "streetGuess": "49 Daniel St"
+  },
+  {
+    "name": "Bancroft",
+    "city": "Bancroft",
+    "area": "East",
+    "address": "141 Hastings St N, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/bancroft",
+    "streetGuess": "141 Hastings St"
+  },
+  {
+    "name": "Barry's Bay",
+    "city": "Barry's Bay",
+    "area": "East",
+    "address": "Paul J. Yakabuski Community Centre, 65 Arena Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/barrys-bay",
+    "streetGuess": "65 Arena Rd"
+  },
+  {
+    "name": "Belleville",
+    "city": "Belleville",
+    "area": "East",
+    "address": "345 College St E, Unit 12, RR#6 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/belleville",
+    "streetGuess": "345 College St"
+  },
+  {
+    "name": "Brockville",
+    "city": "Brockville",
+    "area": "East",
+    "address": "2211 Parkedale Ave (Office faces Ormond St.) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/brockville",
+    "streetGuess": "2211 Parkedale Ave"
+  },
+  {
+    "name": "Carleton Place",
+    "city": "Carleton Place",
+    "area": "East",
+    "address": "Carleton Place Community Centre, 75 Neelin St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/carleton-place",
+    "streetGuess": "75 Neelin St"
+  },
+  {
+    "name": "Casselman",
+    "city": "Casselman",
+    "area": "East",
+    "address": "756 Brébeuf St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/casselman",
+    "streetGuess": "756 Brébeuf St"
+  },
+  {
+    "name": "Cornwall",
+    "city": "Cornwall",
+    "area": "East",
+    "address": "120 Tollgate Rd W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/cornwall",
+    "streetGuess": "120 Tollgate Rd"
+  },
+  {
+    "name": "Hawkesbury",
+    "city": "Hawkesbury",
+    "area": "East",
+    "address": "Hawkesbury Mall, 400 Spence Ave, Unit 19 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/hawkesbury",
+    "streetGuess": "400 Spence Ave"
+  },
+  {
+    "name": "Kingston",
+    "city": "Kingston",
+    "area": "East",
+    "address": "381 Select Dr, Units 1-5 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kingston",
+    "streetGuess": "381 Select Dr"
+  },
+  {
+    "name": "Lindsay",
+    "city": "Lindsay",
+    "area": "East",
+    "address": "Lindsay Square Mall, 401 Kent St W, Unit 20 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/lindsay",
+    "streetGuess": "401 Kent St"
+  },
+  {
+    "name": "Madoc",
+    "city": "Madoc",
+    "area": "East",
+    "address": "O'Neill Parish Hall, 15 Prince Albert St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/madoc",
+    "streetGuess": "15 Prince Albert St"
+  },
+  {
+    "name": "Ottawa Canotek",
+    "city": "Ottawa",
+    "area": "East",
+    "address": "5303 Canotek Rd., Unit 14 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/ottawa-canotek",
+    "streetGuess": "5303 Canotek Rd"
+  },
+  {
+    "name": "Ottawa Walkley",
+    "city": "Ottawa",
+    "area": "East",
+    "address": "1570 Walkley Rd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/ottawa-walkley",
+    "streetGuess": "1570 Walkley Rd"
+  },
+  {
+    "name": "Pembroke",
+    "city": "Pembroke",
+    "area": "East",
+    "address": "513 Eganville Rd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/pembroke",
+    "streetGuess": "513 Eganville Rd"
+  },
+  {
+    "name": "Peterborough",
+    "city": "Peterborough",
+    "area": "East",
+    "address": "724 Lansdowne St W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/peterborough",
+    "streetGuess": "724 Lansdowne St"
+  },
+  {
+    "name": "Port Hope",
+    "city": "Port Hope",
+    "area": "East",
+    "address": "Port Hope Knights of Columbus Hall, 1 Elias St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/port-hope",
+    "streetGuess": "1 Elias St"
+  },
+  {
+    "name": "Renfrew",
+    "city": "Renfrew",
+    "area": "East",
+    "address": "115 Plaunt St S ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/renfrew",
+    "streetGuess": "115 Plaunt St"
+  },
+  {
+    "name": "Rockland",
+    "city": "Rockland",
+    "area": "East",
+    "address": "Club Powers, 954 Giroux St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/rockland",
+    "streetGuess": "954 Giroux St"
+  },
+  {
+    "name": "Smiths Falls",
+    "city": "Smiths Falls",
+    "area": "East",
+    "address": "Settlers Ridge Mall, 283 Brockville St, Unit 3 (Office faces Percy St) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/smiths-falls",
+    "streetGuess": "283 Brockville St"
+  },
+  {
+    "name": "Winchester",
+    "city": "Winchester",
+    "area": "East",
+    "address": "12028 Dawley Dr, Unit 1 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/winchester",
+    "streetGuess": "12028 Dawley Dr"
+  },
+  {
+    "name": "Atikokan",
+    "city": "Atikokan",
+    "area": "North",
+    "address": "Royal Canadian Legion, 115 O Brien St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/atikokan",
+    "streetGuess": "115 O Brien St"
+  },
+  {
+    "name": "Blind River",
+    "city": "Blind River",
+    "area": "North",
+    "address": "110 Indiana Avenue ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/blind-river",
+    "streetGuess": "110 Indiana Avenue"
+  },
+  {
+    "name": "Chapleau",
+    "city": "Chapleau",
+    "area": "North",
+    "address": "Aux Trois Moulins Motel, 154 Martel Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/chapleau",
+    "streetGuess": "154 Martel Rd"
+  },
+  {
+    "name": "Cochrane",
+    "city": "Cochrane",
+    "area": "North",
+    "address": "Board of Trade, 4 Third Ave ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/cochrane",
+    "streetGuess": "4 Third Ave"
+  },
+  {
+    "name": "Dryden",
+    "city": "Dryden",
+    "area": "North",
+    "address": "Golden Mile Plaza, 539 Government St, Unit 8 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/dryden",
+    "streetGuess": "539 Government St"
+  },
+  {
+    "name": "Dubreuilville",
+    "city": "Dubreuilville",
+    "area": "North",
+    "address": "23 Pins St, PO Box 367 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/dubreuilville",
+    "streetGuess": "23 Pins St"
+  },
+  {
+    "name": "Ear Falls",
+    "city": "Ear Falls",
+    "area": "North",
+    "address": "Ear Falls Town Office, 2 Willow Cres, PO Box 309 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/ear-falls",
+    "streetGuess": "2 Willow Cres"
+  },
+  {
+    "name": "Elliot Lake",
+    "city": "Elliot Lake",
+    "area": "North",
+    "address": "25 Dunn Road ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/elliot-lake",
+    "streetGuess": "25 Dunn Road"
+  },
+  {
+    "name": "Espanola",
+    "city": "Espanola",
+    "area": "North",
+    "address": "Espanola Mall, 800 Centre St, Unit 101D ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/espanola",
+    "streetGuess": "800 Centre St"
+  },
+  {
+    "name": "Fort Frances",
+    "city": "Fort Frances",
+    "area": "North",
+    "address": "533 Mowat Ave ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/fort-frances",
+    "streetGuess": "533 Mowat Ave"
+  },
+  {
+    "name": "Geraldton",
+    "city": "Geraldton",
+    "area": "North",
+    "address": "Royal Canadian Legion, located at 522 Main St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/geraldton",
+    "streetGuess": "522 Main St"
+  },
+  {
+    "name": "Haliburton",
+    "city": "Haliburton",
+    "area": "North",
+    "address": "Royal Canadian Legion, 719 Mountain St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/haliburton",
+    "streetGuess": "719 Mountain St"
+  },
+  {
+    "name": "Hearst",
+    "city": "Hearst",
+    "area": "North",
+    "address": "Two Ice Tournament Community Hall, Claude Larose Recreation Centre, 34 Tenth St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/hearst",
+    "streetGuess": "34 Tenth St"
+  },
+  {
+    "name": "Hornepayne",
+    "city": "Hornepayne",
+    "area": "North",
+    "address": "Royal Canadian Legion, 48 Sixth Ave, PO Box 339 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/hornepayne",
+    "streetGuess": "48 Sixth Ave"
+  },
+  {
+    "name": "Huntsville",
+    "city": "Huntsville",
+    "area": "North",
+    "address": "215 Main St W, 1st Floor ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/huntsville",
+    "streetGuess": "215 Main St"
+  },
+  {
+    "name": "Ignace",
+    "city": "Ignace",
+    "area": "North",
+    "address": "North Woods Motor Inn, Highway 17 (1000 Main St) ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/ignace",
+    "streetGuess": "1000 Main St"
+  },
+  {
+    "name": "Kapuskasing",
+    "city": "Kapuskasing",
+    "area": "North",
+    "address": "Model City Hall, 25 Brunetville Rd, Unit 56 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kapuskasing",
+    "streetGuess": "25 Brunetville Rd"
+  },
+  {
+    "name": "Kenora",
+    "city": "Kenora",
+    "area": "North",
+    "address": "Kenora Shoppers Mall, 534 Park St, Unit 2B ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kenora",
+    "streetGuess": "534 Park St"
+  },
+  {
+    "name": "Kirkland Lake",
+    "city": "Kirkland Lake",
+    "area": "North",
+    "address": "Kirkland Lake Shopping Centre, 150 Government Rd W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kirkland-lake",
+    "streetGuess": "150 Government Rd"
+  },
+  {
+    "name": "Little Current",
+    "city": "Little Current",
+    "area": "North",
+    "address": "Howland Recreational Arena, 9001 Highway 6 S ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/little-current",
+    "streetGuess": null
+  },
+  {
+    "name": "Manitouwadge",
+    "city": "Manitouwadge",
+    "area": "North",
+    "address": "Manitouwadge Recreational Centre, 2 Manitou Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/manitouwadge",
+    "streetGuess": "2 Manitou Rd"
+  },
+  {
+    "name": "Marathon",
+    "city": "Marathon",
+    "area": "North",
+    "address": "Zero-100 Motel, 37 Peninsula Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/marathon",
+    "streetGuess": "37 Peninsula Rd"
+  },
+  {
+    "name": "Mattawa",
+    "city": "Mattawa",
+    "area": "North",
+    "address": "Town Hall, 160 Water St. ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/mattawa",
+    "streetGuess": "160 Water St"
+  },
+  {
+    "name": "Moosonee",
+    "city": "Moosonee",
+    "area": "North",
+    "address": "Moosonee Curling Club, 1 Arena Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/moosonee",
+    "streetGuess": "1 Arena Rd"
+  },
+  {
+    "name": "New Liskeard",
+    "city": "New Liskeard",
+    "area": "North",
+    "address": "Timiskaming Square, 883303 ON-65, Unit 4A ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/new-liskeard",
+    "streetGuess": null
+  },
+  {
+    "name": "Nipigon",
+    "city": "Nipigon",
+    "area": "North",
+    "address": "Nipigon Arena, 138 Wadsworth Dr ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/nipigon",
+    "streetGuess": "138 Wadsworth Dr"
+  },
+  {
+    "name": "North Bay",
+    "city": "North Bay",
+    "area": "North",
+    "address": "New North Bay Mall, 300 Lakeshore Dr, Unit 502 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/north-bay",
+    "streetGuess": "300 Lakeshore Dr"
+  },
+  {
+    "name": "Parry Sound",
+    "city": "Parry Sound",
+    "area": "North",
+    "address": "The Kinsmen Club, 110 Parry Sound Dr ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/parry-sound",
+    "streetGuess": "110 Parry Sound Dr"
+  },
+  {
+    "name": "Pickle Lake",
+    "city": "Pickle Lake",
+    "area": "North",
+    "address": "Pickle Lake Community Centre, 2 Anne St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/pickle-lake",
+    "streetGuess": "2 Anne St"
+  },
+  {
+    "name": "Rainy River",
+    "city": "Rainy River",
+    "area": "North",
+    "address": "Royal Canadian Legion, 319 Fourth St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/rainy-river",
+    "streetGuess": "319 Fourth St"
+  },
+  {
+    "name": "Red Lake",
+    "city": "Red Lake",
+    "area": "North",
+    "address": "Royal Canadian Legion, Hwy 105 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/red-lake",
+    "streetGuess": null
+  },
+  {
+    "name": "Sault Ste Marie",
+    "city": "Sault Ste. Marie",
+    "area": "North",
+    "address": "Churchill Plaza, 150 Churchill Blvd, C15-16 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/sault-ste-marie",
+    "streetGuess": "150 Churchill Blvd"
+  },
+  {
+    "name": "Schreiber",
+    "city": "Schreiber",
+    "area": "North",
+    "address": "Schreiber Municipal Complex, 204 Alberta St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/schreiber",
+    "streetGuess": "204 Alberta St"
+  },
+  {
+    "name": "Sioux Lookout",
+    "city": "Sioux Lookout",
+    "area": "North",
+    "address": "Sioux Lookout Public Library, 21 Fifth Ave, PO Box 1028 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/sioux-lookout",
+    "streetGuess": "21 Fifth Ave"
+  },
+  {
+    "name": "Sudbury",
+    "city": "Greater Sudbury",
+    "area": "North",
+    "address": "Montrose Mall, 782 LaSalle Blvd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/sudbury",
+    "streetGuess": "782 LaSalle Blvd"
+  },
+  {
+    "name": "Thessalon",
+    "city": "Thessalon",
+    "area": "North",
+    "address": "Dave Seabrook Motors, 214 Main St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/thessalon",
+    "streetGuess": "214 Main St"
+  },
+  {
+    "name": "Thunder Bay",
+    "city": "Thunder Bay",
+    "area": "North",
+    "address": "McIntyre Centre, 1186 Memorial Ave, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/thunder-bay",
+    "streetGuess": "1186 Memorial Ave"
+  },
+  {
+    "name": "Timmins",
+    "city": "Timmins",
+    "area": "North",
+    "address": "The Porcupine Mall, 4900 Highway 101 East, Unit 160 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/timmins",
+    "streetGuess": null
+  },
+  {
+    "name": "Wawa",
+    "city": "Wawa",
+    "area": "North",
+    "address": "Michipicoten Memorial Community Centre, 85-90 Chris Simon Dr, PO Box 500 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/wawa",
+    "streetGuess": "90 Chris Simon Dr"
+  },
+  {
+    "name": "White River",
+    "city": "White River",
+    "area": "North",
+    "address": "Municipal Building, 102 Durham St, PO Box 307 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/white-river",
+    "streetGuess": "102 Durham St"
+  }
+]

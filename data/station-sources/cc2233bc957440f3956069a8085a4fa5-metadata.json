@@ -1,0 +1,417 @@
+{
+  "id": "cc2233bc957440f3956069a8085a4fa5",
+  "title": "Fire Services",
+  "owner": "LA_County_RB",
+  "url": "https://services.arcgis.com/YmmKxwNVvLQW5zcm/arcgis/rest/services/FireServices/FeatureServer",
+  "description": null,
+  "licenseInfo": null,
+  "accessInformation": "County of Lennox and Addington",
+  "modified": 1732757459000,
+  "layers": [
+    {
+      "layerUrl": "https://services.arcgis.com/YmmKxwNVvLQW5zcm/arcgis/rest/services/FireServices/FeatureServer/0",
+      "name": "Fire Station",
+      "file": "cc2233bc957440f3956069a8085a4fa5-0.geojson",
+      "count": 19,
+      "fields": [
+        {
+          "name": "OBJECTID_1",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID_1",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "FACILITYID",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "NAME",
+          "type": "esriFieldTypeString",
+          "alias": "Station",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "FCODE",
+          "type": "esriFieldTypeString",
+          "alias": "Facility",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DESCRIPT",
+          "type": "esriFieldTypeString",
+          "alias": "Station Name",
+          "sqlType": "sqlTypeOther",
+          "length": 254,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "X",
+          "type": "esriFieldTypeInteger",
+          "alias": "X",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Y",
+          "type": "esriFieldTypeInteger",
+          "alias": "Y",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "PHONE",
+          "type": "esriFieldTypeString",
+          "alias": "Non Emergency Phone",
+          "sqlType": "sqlTypeOther",
+          "length": 256,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -76.9549078772234,
+              44.256061540894
+            ]
+          },
+          "properties": {
+            "OBJECTID_1": 1,
+            "FACILITYID": "66 Advance Avenue, Napanee",
+            "NAME": "Greater Napanee Fire Services",
+            "FCODE": "Fire Station",
+            "DESCRIPT": "Station 1 - Napanee Headquarters",
+            "X": 343942,
+            "Y": 4902171,
+            "GlobalID": "a3cb97c2-ed91-454c-830a-640b1ca6393c",
+            "PHONE": "(613) 354-3415"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -77.022221765595,
+              44.3792909196038
+            ]
+          },
+          "properties": {
+            "OBJECTID_1": 2,
+            "FACILITYID": "3266 County Road 41, Roblin",
+            "NAME": "Greater Napanee Fire Services",
+            "FCODE": "Fire Station",
+            "DESCRIPT": "Station 2 - Roblin",
+            "X": 338906,
+            "Y": 4915989,
+            "GlobalID": "c9ac974d-305e-4679-b537-ae33f4c08422",
+            "PHONE": null
+          }
+        }
+      ]
+    },
+    {
+      "layerUrl": "https://services.arcgis.com/YmmKxwNVvLQW5zcm/arcgis/rest/services/FireServices/FeatureServer/1",
+      "name": "Rural Fire Fighting Water Source/Drafting Location",
+      "file": "cc2233bc957440f3956069a8085a4fa5-1.geojson",
+      "count": 33,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "sqlType": "sqlTypeOther",
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "FIRE_DEPT",
+          "type": "esriFieldTypeString",
+          "alias": "Fire Department",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "ADDRESS",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "sqlType": "sqlTypeOther",
+          "length": 100,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "INTERSECTI",
+          "type": "esriFieldTypeString",
+          "alias": "Nearest Intersection",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "NOTE",
+          "type": "esriFieldTypeString",
+          "alias": "Note",
+          "sqlType": "sqlTypeOther",
+          "length": 254,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "DRAFT_TYPE",
+          "type": "esriFieldTypeString",
+          "alias": "Drafting Type",
+          "sqlType": "sqlTypeOther",
+          "length": 50,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "WATERSOURC",
+          "type": "esriFieldTypeString",
+          "alias": "Water Source",
+          "sqlType": "sqlTypeOther",
+          "length": 125,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Instructio",
+          "type": "esriFieldTypeString",
+          "alias": "Instruction",
+          "sqlType": "sqlTypeOther",
+          "length": 150,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "LAT",
+          "type": "esriFieldTypeString",
+          "alias": "Latitude",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "LONG",
+          "type": "esriFieldTypeString",
+          "alias": "Longitude",
+          "sqlType": "sqlTypeOther",
+          "length": 20,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Drafting_Site_Plan",
+          "type": "esriFieldTypeString",
+          "alias": "Drafting Site Plan",
+          "sqlType": "sqlTypeOther",
+          "length": 25,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Source_Class",
+          "type": "esriFieldTypeString",
+          "alias": "Source Classification",
+          "sqlType": "sqlTypeOther",
+          "length": 35,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "UTM_X",
+          "type": "esriFieldTypeDouble",
+          "alias": "UTM X",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "UTM_Y",
+          "type": "esriFieldTypeDouble",
+          "alias": "UTM Y",
+          "sqlType": "sqlTypeOther",
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "Site_Rating",
+          "type": "esriFieldTypeString",
+          "alias": "Site Rating",
+          "sqlType": "sqlTypeOther",
+          "length": 30,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null
+        },
+        {
+          "name": "EXPORTED",
+          "type": "esriFieldTypeDate",
+          "alias": "Exported from GIS",
+          "sqlType": "sqlTypeOther",
+          "length": 8,
+          "nullable": true,
+          "editable": true,
+          "domain": null,
+          "defaultValue": null,
+          "precision": 1
+        },
+        {
+          "name": "GlobalID",
+          "type": "esriFieldTypeGlobalID",
+          "alias": "GlobalID",
+          "sqlType": "sqlTypeOther",
+          "length": 38,
+          "nullable": false,
+          "editable": false,
+          "domain": null,
+          "defaultValue": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 6,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -77.0977324884778,
+              44.3121950553721
+            ]
+          },
+          "properties": {
+            "OBJECTID": 6,
+            "FIRE_DEPT": "Tyendinaga Fire Department",
+            "ADDRESS": "2645 Deseronto Road",
+            "INTERSECTI": "North of Deseronto Rd & Buttermilk Falls Rd.",
+            "NOTE": "SWAMP DITCH ALONG ROAD",
+            "DRAFT_TYPE": "Surface Intake",
+            "WATERSOURC": "#13",
+            "Instructio": " ",
+            "LAT": "W77° 5' 51.827\"",
+            "LONG": "N44° 18' 43.871\"",
+            "Drafting_Site_Plan": null,
+            "Source_Class": "Swamp",
+            "UTM_X": 332699.7931000013,
+            "UTM_Y": 4908687.566100003,
+            "Site_Rating": "Secondary",
+            "EXPORTED": 1436227200000,
+            "GlobalID": "62fe7224-0006-417c-9561-92a472d7a2f0"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 7,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -77.1534569356422,
+              44.3902146752376
+            ]
+          },
+          "properties": {
+            "OBJECTID": 7,
+            "FIRE_DEPT": "Tyendinaga Fire Department",
+            "ADDRESS": "1969 Daley Road",
+            "INTERSECTI": "Wicklam & Daley",
+            "NOTE": "Creek with culvert",
+            "DRAFT_TYPE": "Surface Intake",
+            "WATERSOURC": "#7",
+            "Instructio": " ",
+            "LAT": "W77° 9' 12.435\"",
+            "LONG": "N44° 23' 24.741\"",
+            "Drafting_Site_Plan": null,
+            "Source_Class": "Creek (Parks Creek)",
+            "UTM_X": 328483.35289999936,
+            "UTM_Y": 4917468.9438000005,
+            "Site_Rating": "Primary",
+            "EXPORTED": 1436227200000,
+            "GlobalID": "f9f28ab2-5aa3-4a67-ad94-316c597f6c4f"
+          }
+        }
+      ]
+    }
+  ]
+}

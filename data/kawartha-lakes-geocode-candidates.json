@@ -1,0 +1,5903 @@
+[
+  {
+    "number": "1",
+    "address": "9 Cambridge Street North",
+    "locality": "Lindsay",
+    "query": "9 Cambridge Street North, Lindsay, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "9 Rue Lindsay, Shefford, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.35173617363406,
+        "lng": -72.64515315270613,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Road, City Of Cambridge, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.39621940000001,
+        "lng": -80.3052166,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cambridge, Waterloo, Ontario (City)",
+        "province": "Ontario",
+        "category": "City",
+        "lat": 43.3895589,
+        "lng": -80.34227045,
+        "bbox": [
+          -80.4395074,
+          43.2938103,
+          -80.2450335,
+          43.4853075
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Frontenac, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.537042850000006,
+        "lng": -76.38935359999999,
+        "bbox": [
+          -76.4017086,
+          44.5252325,
+          -76.3769986,
+          44.5488532
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 56.06863764999999,
+        "lng": -103.9104277,
+        "bbox": [
+          -103.9348659,
+          56.0502767,
+          -103.8859895,
+          56.0869986
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Rainy River, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.50424130229795,
+        "lng": -91.03816911816553,
+        "bbox": [
+          -91.0539478,
+          48.4908746,
+          -91.0223904,
+          48.517608
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cowansview Road & Lindsay Road, City Of Cambridge, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.39591150000001,
+        "lng": -80.3066326,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cambridge Drive & Lindsay Lane, Burton, New Brunswick",
+        "province": "New Brunswick",
+        "category": "Intersection",
+        "lat": 45.86454859999998,
+        "lng": -66.3656633,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Max Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.06201377831924,
+        "lng": -96.69908201658302,
+        "bbox": [
+          -96.7209019,
+          54.0489079,
+          -96.6772621,
+          54.0751197
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Halifax, Nova Scotia (Unincorporated area)",
+        "province": "Nova Scotia",
+        "category": "Unincorporated area",
+        "lat": 45.04469400000001,
+        "lng": -63.015887000000006,
+        "bbox": [
+          -63.035887,
+          45.024694,
+          -62.995887,
+          45.064694
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Street, City Of North Bay, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 46.32519869999999,
+        "lng": -79.42677029999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Easson Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.50058488423873,
+        "lng": -101.58546973121452,
+        "bbox": [
+          -101.6073452,
+          54.4822608,
+          -101.5635942,
+          54.518909
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Cairns Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.64167437711272,
+        "lng": -95.08583320613687,
+        "bbox": [
+          -95.1105977,
+          59.6237829,
+          -95.0610687,
+          59.6595659
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "William Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 56.59511199999999,
+        "lng": -96.68010000000001,
+        "bbox": [
+          -96.6961692,
+          56.5835926,
+          -96.6640308,
+          56.6066314
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Road, Municipality Of North Grenville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.94335539999997,
+        "lng": -75.66373329999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Harold Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 56.14479514999999,
+        "lng": -101.90077685,
+        "bbox": [
+          -101.9191894,
+          56.1265904,
+          -101.8823643,
+          56.1629999
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Albert Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 57.02810315,
+        "lng": -95.17000305,
+        "bbox": [
+          -95.1933558,
+          57.0123541,
+          -95.1466503,
+          57.0438522
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lord Lindsay Lake, Nunavut (Lake)",
+        "province": "Nunavut",
+        "category": "Lake",
+        "lat": 70.10493899245387,
+        "lng": -92.8697458121509,
+        "bbox": [
+          -93.1686412,
+          70.0498584,
+          -92.5708507,
+          70.1600196
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Franklin Boulevard & Lindsay Road & Route 36, City Of Cambridge, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.396506999999986,
+        "lng": -80.30379570000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Lindsay, Drummondville, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.88125500000001,
+        "lng": -72.48492959999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Lindsay, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.5090381,
+        "lng": -73.68448649999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Halifax, Nova Scotia (Lake)",
+        "province": "Nova Scotia",
+        "category": "Lake",
+        "lat": 45.03136611629378,
+        "lng": -63.00773274549388,
+        "bbox": [
+          -63.0191824,
+          45.0202591,
+          -62.9962831,
+          45.0424731
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "9 Rue Lindsay, Québec, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 46.89316291731696,
+        "lng": -71.20586361044973,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "William Grant Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.5303491233247,
+        "lng": -98.60332393165149,
+        "bbox": [
+          -98.6333044,
+          59.4979961,
+          -98.5733435,
+          59.5627021
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "9, Cambridge Street North, Downtown Lindsay",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.3546028,
+        "lng": -78.7394964,
+        "bbox": [
+          -78.7395464,
+          44.3545528,
+          -78.7394464,
+          44.3546528
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "2",
+    "address": "14 Mary Street",
+    "locality": "Omemee",
+    "query": "14 Mary Street, Omemee, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Omemee, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.3005555,
+        "lng": -78.5611111,
+        "bbox": [
+          -78.5811111,
+          44.2805555,
+          -78.5411111,
+          44.3205555
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Omemee Street, Township Of Malahide, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 42.82851979999998,
+        "lng": -80.93971959999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Omemee Street, City Of St. Thomas, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 42.783349199999975,
+        "lng": -81.1944183,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Kenora, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 49.675854300000005,
+        "lng": -92.75039165,
+        "bbox": [
+          -92.7684109,
+          49.6614278,
+          -92.7323724,
+          49.6902808
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Cochrane, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.31140140000001,
+        "lng": -79.73550215000002,
+        "bbox": [
+          -79.7474717,
+          48.3027248,
+          -79.7235326,
+          48.320078
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.24697459999999,
+        "lng": -79.25701425000001,
+        "bbox": [
+          -79.2954229,
+          45.2030156,
+          -79.2186056,
+          45.2909336
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.19244354999999,
+        "lng": -84.6018785,
+        "bbox": [
+          -84.6119082,
+          48.1833726,
+          -84.5918488,
+          48.2015145
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Grey, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.73571674774203,
+        "lng": -81.0022092678113,
+        "bbox": [
+          -81.0133261,
+          44.7256968,
+          -80.9910924,
+          44.7457367
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, York, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 43.9517933,
+        "lng": -79.5469132,
+        "bbox": [
+          -79.5545721,
+          43.9433126,
+          -79.5392543,
+          43.960274
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Ann Lake, Timiskaming, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 47.33117966898407,
+        "lng": -79.64021910914228,
+        "bbox": [
+          -79.6497101,
+          47.3229221,
+          -79.6307281,
+          47.3394372
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Ann Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 46.490811923840816,
+        "lng": -84.4933588093463,
+        "bbox": [
+          -84.5004991,
+          46.4843978,
+          -84.4862185,
+          46.497226
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Jane Lake, Muskoka, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.185368149999995,
+        "lng": -79.6676358,
+        "bbox": [
+          -79.6779621,
+          45.1774973,
+          -79.6573095,
+          45.193239
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Rainy River, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.84448310819148,
+        "lng": -91.62997172179706,
+        "bbox": [
+          -91.6384832,
+          48.8356361,
+          -91.6214602,
+          48.8533301
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.71807035,
+        "lng": -89.33006310000002,
+        "bbox": [
+          -89.3565795,
+          48.704403,
+          -89.3035467,
+          48.7317377
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Broadway Street & Omemee Street, Township Of Malahide, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 42.8281078,
+        "lng": -80.93963500000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "St. Mary Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 49.7739728,
+        "lng": -90.64051010000001,
+        "bbox": [
+          -90.6583073,
+          49.7591909,
+          -90.6227129,
+          49.7887547
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Yukon (Lake)",
+        "province": "Yukon",
+        "category": "Lake",
+        "lat": 60.65943471516198,
+        "lng": -133.9883081691307,
+        "bbox": [
+          -134.0120155,
+          60.6252057,
+          -133.9646008,
+          60.6936637
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Jane Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 49.58013373099304,
+        "lng": -88.06039264427719,
+        "bbox": [
+          -88.0748869,
+          49.5655917,
+          -88.0458984,
+          49.5946758
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 58.390235649999994,
+        "lng": -93.39211599999999,
+        "bbox": [
+          -93.4186734,
+          58.36552,
+          -93.3655586,
+          58.4149513
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Lake, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 59.47943771432313,
+        "lng": -105.64989771109713,
+        "bbox": [
+          -105.69606,
+          59.4386915,
+          -105.6037354,
+          59.5201839
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mary Jane Lake, Parry Sound, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.51041485,
+        "lng": -79.849258,
+        "bbox": [
+          -79.8670479,
+          45.4933128,
+          -79.8314681,
+          45.5275169
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Omemee Island, Parry Sound, Ontario (Island)",
+        "province": "Ontario",
+        "category": "Island",
+        "lat": 45.19012427594819,
+        "lng": -80.13678265803105,
+        "bbox": [
+          -80.143417,
+          45.1833086,
+          -80.1301483,
+          45.19694
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Mary Street West, Omemee, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.2977353,
+        "lng": -78.561867,
+        "bbox": [
+          -78.5640264,
+          44.2972007,
+          -78.5597076,
+          44.2982699
+        ],
+        "tag": [
+          "highway"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Mary Street East, Omemee, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.2989695,
+        "lng": -78.5571096,
+        "bbox": [
+          -78.5580989,
+          44.2987178,
+          -78.5561845,
+          44.2993751
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "3",
+    "address": "1 Duke Street",
+    "locality": "Bobcaygeon",
+    "query": "1 Duke Street, Bobcaygeon, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "1 Bobcaygeon Road, Township Of Minden Hills, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.91684570000001,
+        "lng": -78.72199949999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Lake, Sudbury, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 47.3680521,
+        "lng": -81.8516785,
+        "bbox": [
+          -81.8634098,
+          47.3375217,
+          -81.8399472,
+          47.3985825
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Lake, Renfrew, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.95614805,
+        "lng": -77.35022645,
+        "bbox": [
+          -77.3592665,
+          45.9472622,
+          -77.3411864,
+          45.9650339
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 47.74976588234686,
+        "lng": -84.44958813644047,
+        "bbox": [
+          -84.4676544,
+          47.7360644,
+          -84.4315219,
+          47.7634674
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bobcaygeon, Victoria; Peterborough, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.54681,
+        "lng": -78.55771,
+        "bbox": [
+          -78.57771,
+          44.52681,
+          -78.53771,
+          44.56681
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 55.17682382176934,
+        "lng": -101.09393004461293,
+        "bbox": [
+          -101.10228,
+          55.1663984,
+          -101.0855801,
+          55.1872492
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Harrison Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.2937218,
+        "lng": -101.66845440000002,
+        "bbox": [
+          -101.6897867,
+          59.2700284,
+          -101.6471221,
+          59.3174152
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Bobcaygeon Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.77702069999998,
+        "lng": -78.64877209999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Duke, Alma, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 48.588951399999985,
+        "lng": -71.62989440000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Duke, Longueuil, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.499582499999974,
+        "lng": -73.47720120000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Duke, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.496963900000026,
+        "lng": -73.55753570000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Lake, Halifax, Nova Scotia (Lake)",
+        "province": "Nova Scotia",
+        "category": "Lake",
+        "lat": 45.1585416,
+        "lng": -62.87255525,
+        "bbox": [
+          -62.8816918,
+          45.1499146,
+          -62.8634187,
+          45.1671686
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Street & Highway 1 & Route 1, Clementsport, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Intersection",
+        "lat": 44.666638999999975,
+        "lng": -65.6107432,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 Avenue North & Duke Street, Saskatoon, Saskatchewan",
+        "province": "Saskatchewan",
+        "category": "Intersection",
+        "lat": 52.14125569999999,
+        "lng": -106.65957680000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Duke, Fort-Coulonge, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.83874800000001,
+        "lng": -76.74000000000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Duke & Rue Wellington, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.496278200000006,
+        "lng": -73.55565639999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Duke, La Tuque; Mauricie, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 48.066242656852616,
+        "lng": -75.50358212742331,
+        "bbox": [
+          -75.5117303,
+          48.0589266,
+          -75.495434,
+          48.0735587
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Duke & Rue William, Longueuil, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.50066629999998,
+        "lng": -73.47543519999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Duke Lane & Duke Street, Town Of Ingersoll, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.03783809999999,
+        "lng": -80.88499109999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Brennan & Rue Duke, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.495490399999994,
+        "lng": -73.55355429999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Duke & Rue Ottawa, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.496849999999995,
+        "lng": -73.5572472,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bobcaygeon River, Peterborough; Victoria, Ontario (River)",
+        "province": "Ontario",
+        "category": "River",
+        "lat": 44.53457287674699,
+        "lng": -78.54319394138999,
+        "bbox": [
+          -78.5664449,
+          44.5186806,
+          -78.519943,
+          44.5504651
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bobcaygeon Road & Invergordon Avenue, Township Of Minden Hills, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.9258069,
+        "lng": -78.72559860000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bobcaygeon Road & Newcastle Street, Township Of Minden Hills, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.92476340000002,
+        "lng": -78.72382779999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bobcaygeon Road & Iga Road, Township Of Minden Hills, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.91785629999998,
+        "lng": -78.7227957,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Duke Street, Bobcaygeon, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.5440634,
+        "lng": -78.5463508,
+        "bbox": [
+          -78.5489075,
+          44.543435,
+          -78.5437939,
+          44.5446907
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "4",
+    "address": "2571 Highway 7",
+    "locality": "Lindsay",
+    "query": "2571 Highway 7, Lindsay, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Frontenac, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.537042850000006,
+        "lng": -76.38935359999999,
+        "bbox": [
+          -76.4017086,
+          44.5252325,
+          -76.3769986,
+          44.5488532
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 56.06863764999999,
+        "lng": -103.9104277,
+        "bbox": [
+          -103.9348659,
+          56.0502767,
+          -103.8859895,
+          56.0869986
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Rainy River, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.50424130229795,
+        "lng": -91.03816911816553,
+        "bbox": [
+          -91.0539478,
+          48.4908746,
+          -91.0223904,
+          48.517608
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "7 Avenue & Lindsay Street, Regina, Saskatchewan",
+        "province": "Saskatchewan",
+        "category": "Intersection",
+        "lat": 50.45829229999998,
+        "lng": -104.58508599999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Max Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.06201377831924,
+        "lng": -96.69908201658302,
+        "bbox": [
+          -96.7209019,
+          54.0489079,
+          -96.6772621,
+          54.0751197
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Halifax, Nova Scotia (Unincorporated area)",
+        "province": "Nova Scotia",
+        "category": "Unincorporated area",
+        "lat": 45.04469400000001,
+        "lng": -63.015887000000006,
+        "bbox": [
+          -63.035887,
+          45.024694,
+          -62.995887,
+          45.064694
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 7 & Lindsay Road, Township Of Selwyn, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.3276788,
+        "lng": -78.44010509999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Easson Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.50058488423873,
+        "lng": -101.58546973121452,
+        "bbox": [
+          -101.6073452,
+          54.4822608,
+          -101.5635942,
+          54.518909
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Cairns Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.64167437711272,
+        "lng": -95.08583320613687,
+        "bbox": [
+          -95.1105977,
+          59.6237829,
+          -95.0610687,
+          59.6595659
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "William Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 56.59511199999999,
+        "lng": -96.68010000000001,
+        "bbox": [
+          -96.6961692,
+          56.5835926,
+          -96.6640308,
+          56.6066314
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Harold Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 56.14479514999999,
+        "lng": -101.90077685,
+        "bbox": [
+          -101.9191894,
+          56.1265904,
+          -101.8823643,
+          56.1629999
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Albert Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 57.02810315,
+        "lng": -95.17000305,
+        "bbox": [
+          -95.1933558,
+          57.0123541,
+          -95.1466503,
+          57.0438522
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lord Lindsay Lake, Nunavut (Lake)",
+        "province": "Nunavut",
+        "category": "Lake",
+        "lat": 70.10493899245387,
+        "lng": -92.8697458121509,
+        "bbox": [
+          -93.1686412,
+          70.0498584,
+          -92.5708507,
+          70.1600196
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, Halifax, Nova Scotia (Lake)",
+        "province": "Nova Scotia",
+        "category": "Lake",
+        "lat": 45.03136611629378,
+        "lng": -63.00773274549388,
+        "bbox": [
+          -63.0191824,
+          45.0202591,
+          -62.9962831,
+          45.0424731
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "William Grant Lindsay Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.5303491233247,
+        "lng": -98.60332393165149,
+        "bbox": [
+          -98.6333044,
+          59.4979961,
+          -98.5733435,
+          59.5627021
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Pond, Guysborough, Nova Scotia (Lake)",
+        "province": "Nova Scotia",
+        "category": "Lake",
+        "lat": 45.11765472805248,
+        "lng": -62.336118663871225,
+        "bbox": [
+          -62.3435509,
+          45.1100445,
+          -62.3286864,
+          45.1252649
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "John Lindsay Reid Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 55.40975182133719,
+        "lng": -93.41243916187558,
+        "bbox": [
+          -93.4377887,
+          55.3903935,
+          -93.3870896,
+          55.4291101
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 7 & Lindsay Street South, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.33044180000002,
+        "lng": -78.72358789999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake, 65-14-W, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.62991089999999,
+        "lng": -99.5027481,
+        "bbox": [
+          -99.5291844,
+          54.6132664,
+          -99.4763118,
+          54.6465554
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Lindsay, La Tuque; Mauricie, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 48.701299750000004,
+        "lng": -74.35230485,
+        "bbox": [
+          -74.3742878,
+          48.684337,
+          -74.3303219,
+          48.7182625
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Lindsay, Saint-Malo; Coaticook, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 45.18340854999999,
+        "lng": -71.54582239999999,
+        "bbox": [
+          -71.5614562,
+          45.1687734,
+          -71.5301886,
+          45.1980437
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Lindsay, Lac-Lapeyrère; Portneuf, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 47.16776302107197,
+        "lng": -72.31150449091503,
+        "bbox": [
+          -72.3206634,
+          47.1595845,
+          -72.3023456,
+          47.1759415
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.355277799999996,
+        "lng": -78.7438889,
+        "bbox": [
+          -78.7638889,
+          44.3352778,
+          -78.7238889,
+          44.3752778
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lindsay Lake Road, Lindsay Lake, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.0397906,
+        "lng": -63.015337699999975,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "2571, Highway 7, Reaboro",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.3354934,
+        "lng": -78.6966962,
+        "bbox": [
+          -78.6967462,
+          44.3354434,
+          -78.6966462,
+          44.3355434
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "5",
+    "address": "48 Community Centre Road",
+    "locality": "Dunsford",
+    "query": "48 Community Centre Road, Dunsford, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "48 Community Centre Road, Neyaashiinigmiing, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.92209494133518,
+        "lng": -81.01984637904647,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dunsford Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.48143295321744,
+        "lng": -96.89668108044528,
+        "bbox": [
+          -96.9137256,
+          54.4684077,
+          -96.8796366,
+          54.4944582
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Lane, Town Of Aurora, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.00450660000001,
+        "lng": -79.47079359999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Drive, Township Of Severn, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.7059026,
+        "lng": -79.6415538,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road, City Of Kenora, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 49.7916161,
+        "lng": -94.4571388,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "48 Community Centre Road, Township Of Hamilton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.022703238466825,
+        "lng": -78.1420320001004,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Street, Town Of Lakeshore, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 42.2321857,
+        "lng": -82.55225189999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road & Lakeshore Boulevard, Neyaashiinigmiing, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.92055829999998,
+        "lng": -81.01724999999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road, O'chiese #203, Alberta",
+        "province": "Alberta",
+        "category": "Street",
+        "lat": 52.72782380000001,
+        "lng": -115.30434580000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road & Dockside Road, Neyaashiinigmiing, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.92001260000001,
+        "lng": -81.01638409999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Flesherton Community Pond, Grey, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.259074066416645,
+        "lng": -80.55549533298154,
+        "bbox": [
+          -80.5629249,
+          44.2525133,
+          -80.5480657,
+          44.2656348
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road, Township Of Alnwick/haldimand, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.04315079999998,
+        "lng": -78.0949445,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Drive, Township Of Perth East, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.59220479999999,
+        "lng": -80.8772851,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road, Municipality Of Highlands East, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.905560700000024,
+        "lng": -78.37853910000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road, Township Of Georgian Bay, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.80145110000001,
+        "lng": -79.7538687,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "48 Community Centre Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.455405850317526,
+        "lng": -78.63878178184945,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road, Municipality Of Central Huron, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.64390259999999,
+        "lng": -81.6035339,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "48 Yearley Community Centre Road, Town Of Huntsville, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.37481773362864,
+        "lng": -79.45007512845972,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dunsford, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.4519444,
+        "lng": -78.64277779999999,
+        "bbox": [
+          -78.6627778,
+          44.4319444,
+          -78.6227778,
+          44.4719444
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road, Grand Forks, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.017405999999994,
+        "lng": -118.48817330000003,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Drive, Town Of South Bruce Peninsula, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.62899220000003,
+        "lng": -81.25805309999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Atanasoff Road & Community Centre Road, Township Of Hamilton, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.02729049999999,
+        "lng": -78.12826059999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Drive & Sunset Crescent, Township Of Severn, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.70550609999998,
+        "lng": -79.64130870000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road & Pit Road & Prairie Road, Neyaashiinigmiing, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.92288669999999,
+        "lng": -81.02120509999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Community Centre Road & Payn Road, Township Of Hamilton, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.0286509,
+        "lng": -78.12221779999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "48, Community Centre Road, Dunsford",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.4551863,
+        "lng": -78.6387899,
+        "bbox": [
+          -78.6388399,
+          44.4551363,
+          -78.6387399,
+          44.4552363
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "6",
+    "address": "599 Centre Line Road",
+    "locality": "Emily",
+    "query": "599 Centre Line Road, Emily, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Emily Lake, Victoria, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.446484103410306,
+        "lng": -78.57491281641107,
+        "bbox": [
+          -78.5928086,
+          44.4282796,
+          -78.557017,
+          44.4646886
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Emily Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.244564024054554,
+        "lng": -84.53150025645752,
+        "bbox": [
+          -84.5381322,
+          48.2362926,
+          -84.5248683,
+          48.2528354
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Emily Street, Township Of Centre Wellington, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.68916280000002,
+        "lng": -80.43631870000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Emily Lake, Thunder Bay, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 50.256574949999994,
+        "lng": -87.583609,
+        "bbox": [
+          -87.5969646,
+          50.2434721,
+          -87.5702534,
+          50.2696778
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 599 & Route 599, Township Of Ignace, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 49.44789539999999,
+        "lng": -91.61132650000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Emily Street & Erb Street, Township Of Centre Wellington, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.689376100000004,
+        "lng": -80.4360059,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Emily Street & Geddes Street & Route 18, Township Of Centre Wellington, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.688661000000025,
+        "lng": -80.43705490000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 599 & Route 599, District Of Thunder Bay, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 51.1025032,
+        "lng": -90.2098446,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Emily Street & Moore Line, Township Of St. Clair, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 42.83983360000002,
+        "lng": -82.46389599999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 599 & Route 599, Township Of Pickle Lake, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 51.41116699999998,
+        "lng": -90.205424,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "City Centre, Manitoba (Unincorporated area)",
+        "province": "Manitoba",
+        "category": "Unincorporated area",
+        "lat": 49.8975,
+        "lng": -97.163056,
+        "bbox": [
+          -97.183056,
+          49.8775,
+          -97.143056,
+          49.9175
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 599 & Humphrey Road & Route 599, Township Of Ignace, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 49.40766339999999,
+        "lng": -91.63131600000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "11th Line & Centre Line, Township Of Selwyn, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.44318700000002,
+        "lng": -78.35559310000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "6th Line & Centre Line, Township Of Selwyn, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.38188680000002,
+        "lng": -78.32655829999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "8th Line & Centre Line, Township Of Selwyn, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.406279100000006,
+        "lng": -78.33790479999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "5th Line & Centre Line, Township Of Selwyn, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.369626700000026,
+        "lng": -78.32086620000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Emily-Carr, Wentworth; Argenteuil, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 45.792500000000004,
+        "lng": -74.38805599999999,
+        "bbox": [
+          -74.408056,
+          45.7725,
+          -74.368056,
+          45.8125
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "7th Line & Centre Line, Township Of Selwyn, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.39391039999998,
+        "lng": -78.33216299999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 599, Castor, Alberta",
+        "province": "Alberta",
+        "category": "Street",
+        "lat": 52.215983600000015,
+        "lng": -111.89944400000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "1 & 599 & Road 599, District Of Algoma, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 48.64224610000002,
+        "lng": -84.37835940000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "7",
+    "address": "88 Ski Hill Road",
+    "locality": "Bethany",
+    "query": "88 Ski Hill Road, Bethany, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "88 Ski Hill Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.18888209325252,
+        "lng": -78.57191837192364,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bethany Hills Road & Ski Hill Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.21988470000002,
+        "lng": -78.58319770000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Lake, Rainy River, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.82676077333983,
+        "lng": -91.5403410402275,
+        "bbox": [
+          -91.5485361,
+          48.8196658,
+          -91.532146,
+          48.8338557
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Hill Road, District Of Kenora, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 49.880834900000025,
+        "lng": -92.80346359999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Hill Road, Town Of Caledon, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.80249450000002,
+        "lng": -80.00520189999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Hill Road, Township Of Nipissing, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 46.061735399999975,
+        "lng": -79.4428418,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pass Powderkeg Ski Hill, Blairmore, Alberta",
+        "province": "Alberta",
+        "category": "Street",
+        "lat": 49.602162899999996,
+        "lng": -114.44359229999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Hill Road, Wells, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 53.10031570000001,
+        "lng": -121.5679192,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Hill Road, City Of Elliot Lake, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 46.38390270000002,
+        "lng": -82.63711749999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Hill Road, Township Of Cavan Monaghan, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.24846550000001,
+        "lng": -78.5779784,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Purden Ski Hill Road, Purden, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 53.90115450000002,
+        "lng": -121.90252529999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Phoenix Ski Hill Road, Greenwood, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.111071700000025,
+        "lng": -118.57732249999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Blewett Ski Hill Road, Blewett, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.48981070000002,
+        "lng": -117.36142569999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clearwater Ski Hill Road, Clearwater, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 51.63668280000002,
+        "lng": -120.02709850000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Whitewater Ski Hill Road, Nelson, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.43455419999998,
+        "lng": -117.18526809999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Salmo Ski Hill Road, Salmo, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.18185039999997,
+        "lng": -117.29156569999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Pond, Newfoundland and Labrador (Lake)",
+        "province": "Newfoundland and Labrador",
+        "category": "Lake",
+        "lat": 49.41083199387306,
+        "lng": -55.94641998501951,
+        "bbox": [
+          -55.9588783,
+          49.3981686,
+          -55.9339617,
+          49.4234954
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Azu Ski Village, Cariboo Land District, British Columbia (Unincorporated area)",
+        "province": "British Columbia",
+        "category": "Unincorporated area",
+        "lat": 55.38305560000001,
+        "lng": -122.6347222,
+        "bbox": [
+          -122.6547222,
+          55.3630556,
+          -122.6147222,
+          55.4030556
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "North Road & Ski Hill Road, District Of Kenora, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 49.89685530000003,
+        "lng": -92.77956080000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Bethany & Chemin Bethany & Route 329, Lachute, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.634351700000025,
+        "lng": -74.32607680000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fernie Ski Hill Road, West Fernie, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.465992099999994,
+        "lng": -115.0772677,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Hill Road, Rm Of Mountain View, Saskatchewan",
+        "province": "Saskatchewan",
+        "category": "Street",
+        "lat": 51.751096099999984,
+        "lng": -108.48475680000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Ski Lodge Lake, Victoria, Nova Scotia (Lake)",
+        "province": "Nova Scotia",
+        "category": "Lake",
+        "lat": 46.60848953334092,
+        "lng": -60.43301974995428,
+        "bbox": [
+          -60.4420326,
+          46.5993534,
+          -60.4240069,
+          46.6176257
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Silver King Ski Hill Road, Nelson, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.45887950000002,
+        "lng": -117.2825972,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Garage Road & Ski Hill Road, Town Of Caledon, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.80481470000001,
+        "lng": -80.00528450000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "88, Ski Hill Road, Bethany",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.1875896,
+        "lng": -78.5710713,
+        "bbox": [
+          -78.5711213,
+          44.1875396,
+          -78.5710213,
+          44.1876396
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "8",
+    "address": "287 John Street",
+    "locality": "Pontypool",
+    "query": "287 John Street, Pontypool, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "287 Pontypool Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.106626331999095,
+        "lng": -78.60109680963664,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "John Street & Pontypool Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.10027100000002,
+        "lng": -78.62771240000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pontypool, Durham, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.102777700000004,
+        "lng": -78.6291667,
+        "bbox": [
+          -78.6491667,
+          44.0827777,
+          -78.6091667,
+          44.1227777
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Saint John, Saint John, New Brunswick (City)",
+        "province": "New Brunswick",
+        "category": "City",
+        "lat": 45.26718544999999,
+        "lng": -66.04781399999999,
+        "bbox": [
+          -66.2864704,
+          45.1210995,
+          -65.8091576,
+          45.4132714
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fee Road & Pontypool Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.107200999999975,
+        "lng": -78.59850360000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "287 Highway & Route 287, Division No. 21, Unorganized, Manitoba",
+        "province": "Manitoba",
+        "category": "Intersection",
+        "lat": 53.98053390000001,
+        "lng": -101.0879243,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Autoroute 115 & Highway 115 & John M Turner Memorial Highway & Pontypool Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.131026299999974,
+        "lng": -78.5339894,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Amelia Street & Pontypool Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.099605800000006,
+        "lng": -78.62879529999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pond Street & Pontypool Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.103001199999994,
+        "lng": -78.61980820000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "287 Highway & Jackfish Drive & Route 287, Division No. 21, Unorganized, Manitoba",
+        "province": "Manitoba",
+        "category": "Intersection",
+        "lat": 53.969923300000005,
+        "lng": -101.17023540000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 287, The Pas, Manitoba",
+        "province": "Manitoba",
+        "category": "Street",
+        "lat": 53.97321290000002,
+        "lng": -101.07006669999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 287, Mont-Carmel, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 47.329497,
+        "lng": -69.67535529999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "287 Highway & Northstar Road & Route 287, Division No. 21, Unorganized, Manitoba",
+        "province": "Manitoba",
+        "category": "Intersection",
+        "lat": 53.97606050000002,
+        "lng": -101.1215861,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "287 Highway & Route 287 & Sailboat Drive, Division No. 21, Unorganized, Manitoba",
+        "province": "Manitoba",
+        "category": "Intersection",
+        "lat": 53.974092299999995,
+        "lng": -101.1332281,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 287 & Rue Des Épinettes, Mont-Carmel, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 47.24315539999998,
+        "lng": -69.5819444,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Pontypool Road & Thomas Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.098972100000026,
+        "lng": -78.6297257,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "John Street, Pontypool, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.106961,
+        "lng": -78.6338803,
+        "bbox": [
+          -78.6366411,
+          44.1044504,
+          -78.6313463,
+          44.1092237
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "9",
+    "address": "669 Janetville Road",
+    "locality": "Janetville",
+    "query": "669 Janetville Road, Janetville, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "669 Janetville Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.21296890004113,
+        "lng": -78.72463692751751,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville, Durham, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.216809999999995,
+        "lng": -78.72564,
+        "bbox": [
+          -78.74564,
+          44.19681,
+          -78.70564,
+          44.23681
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville Street, City Of Brampton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.77616119999999,
+        "lng": -79.70638760000003,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville Creek, Durham, Ontario (River)",
+        "province": "Ontario",
+        "category": "River",
+        "lat": 44.18331754999999,
+        "lng": -78.73572284999999,
+        "bbox": [
+          -78.7515095,
+          44.1400371,
+          -78.7199362,
+          44.226598
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville Road & Manvers Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.21873479999999,
+        "lng": -78.72729550000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fleetwood Road & Janetville Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.200790900000015,
+        "lng": -78.71884590000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janet Drive & Janetville Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.217360799999994,
+        "lng": -78.72667719999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville Road & Spring Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.21596629999999,
+        "lng": -78.72606539999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville Road & Sugar Bush Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.17626849999999,
+        "lng": -78.7075681,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Freshmeadow Street & Janetville Street & Timberwolf Road, City Of Brampton, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.776937799999985,
+        "lng": -79.70435300000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville Road & St Alban Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.188574200000005,
+        "lng": -78.71346169999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Golf Course Road & Janetville Road & River Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.22577389999998,
+        "lng": -78.73046879999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 7a & Janetville Road & Route 7a, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.163736400000005,
+        "lng": -78.7019823,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Janetville Road & Pigeon Creek Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.213235999999995,
+        "lng": -78.72481479999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Clarke Haven Road & Freshmeadow Street & Janetville Street, City Of Brampton, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.77549370000003,
+        "lng": -79.7060275,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 669, Humboldt, Saskatchewan",
+        "province": "Saskatchewan",
+        "category": "Street",
+        "lat": 52.27468110000001,
+        "lng": -105.2657428,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 669, Town Of Lincoln, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.11571459999999,
+        "lng": -79.35488620000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "669, Janetville Road, Janetville",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.2128383,
+        "lng": -78.724718,
+        "bbox": [
+          -78.724768,
+          44.2127883,
+          -78.724668,
+          44.2128883
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "12",
+    "address": "16 Cameron Road",
+    "locality": "Cameron",
+    "query": "16 Cameron Road, Cameron, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Cameron Land District, British Columbia (Unincorporated area)",
+        "province": "British Columbia",
+        "category": "Unincorporated area",
+        "lat": 49.283333000000006,
+        "lng": -124.58332999999999,
+        "bbox": [
+          -124.60333,
+          49.263333,
+          -124.56333,
+          49.303333
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Cameron Land District, British Columbia (Lake)",
+        "province": "British Columbia",
+        "category": "Lake",
+        "lat": 49.292521451451826,
+        "lng": -124.62400537071031,
+        "bbox": [
+          -124.6687457,
+          49.2773032,
+          -124.579265,
+          49.3077397
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Sudbury, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 46.4826151,
+        "lng": -81.47262735,
+        "bbox": [
+          -81.4903009,
+          46.4688114,
+          -81.4549538,
+          46.4964188
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Nipissing, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 46.48496817224932,
+        "lng": -79.88592123536131,
+        "bbox": [
+          -79.8987421,
+          46.4766851,
+          -79.8731004,
+          46.4932512
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Algoma, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 49.01111433385808,
+        "lng": -84.27795234812977,
+        "bbox": [
+          -84.3320575,
+          48.9552494,
+          -84.2238472,
+          49.0669793
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Victoria, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.55312497648444,
+        "lng": -78.76382049271511,
+        "bbox": [
+          -78.7962264,
+          44.5174056,
+          -78.7314146,
+          44.5888444
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Kenora, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 49.27435291242415,
+        "lng": -93.70782150381798,
+        "bbox": [
+          -93.7673984,
+          49.223072,
+          -93.6482446,
+          49.3256338
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Renfrew, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.30923008211107,
+        "lng": -77.02114244596596,
+        "bbox": [
+          -77.0323536,
+          45.2978959,
+          -77.0099313,
+          45.3205643
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Cameron, Nipissing, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 46.48496817224932,
+        "lng": -79.88592123536131,
+        "bbox": [
+          -79.8987421,
+          46.4766851,
+          -79.8731004,
+          46.4932512
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Bruce, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.21833181533123,
+        "lng": -81.55690310672583,
+        "bbox": [
+          -81.577994,
+          45.1981891,
+          -81.5358122,
+          45.2384745
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 59.91781339089494,
+        "lng": -108.79756871496224,
+        "bbox": [
+          -108.8147428,
+          59.898973,
+          -108.7803946,
+          59.9366538
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 55.210413229922494,
+        "lng": -100.86105428989424,
+        "bbox": [
+          -100.8793487,
+          55.1950582,
+          -100.8427599,
+          55.2257683
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Nunavut (Lake)",
+        "province": "Nunavut",
+        "category": "Lake",
+        "lat": 68.07403823420252,
+        "lng": -89.52080718964373,
+        "bbox": [
+          -89.7140073,
+          67.9688482,
+          -89.3276071,
+          68.1792283
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cameron Lake, Hants, Nova Scotia (Unincorporated area)",
+        "province": "Nova Scotia",
+        "category": "Unincorporated area",
+        "lat": 44.937807,
+        "lng": -63.916318000000004,
+        "bbox": [
+          -63.936318,
+          44.917807,
+          -63.896318,
+          44.957807
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Cameron Lake, Timiskaming, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.22722842774799,
+        "lng": -80.06556154077224,
+        "bbox": [
+          -80.0743111,
+          48.2193692,
+          -80.056812,
+          48.2350877
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "West Cameron Lake, Sudbury, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 46.49599825000001,
+        "lng": -81.56541485,
+        "bbox": [
+          -81.5810438,
+          46.4795564,
+          -81.5497859,
+          46.5124401
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "16, Cameron Road, Cameron",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.4404198,
+        "lng": -78.7753576,
+        "bbox": [
+          -78.7754076,
+          44.4403698,
+          -78.7753076,
+          44.4404698
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "14",
+    "address": "114 Argyle Street",
+    "locality": "Woodville",
+    "query": "114 Argyle Street, Woodville, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "114 Rue Argyle, Kirkland, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.463331903521656,
+        "lng": -73.85943367471525,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville Road, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.11294400000003,
+        "lng": -64.6511097,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Argyle Lake, Timiskaming, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 48.03744076650785,
+        "lng": -80.86100564951488,
+        "bbox": [
+          -80.8813501,
+          48.0160427,
+          -80.8406612,
+          48.0588388
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.39861109999999,
+        "lng": -78.9891667,
+        "bbox": [
+          -79.0091667,
+          44.3786111,
+          -78.9691667,
+          44.4186111
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bligh Road & Woodville Road, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Intersection",
+        "lat": 45.10864140000001,
+        "lng": -64.66041969999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Burgess Mountain Road & Woodville Road, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Intersection",
+        "lat": 45.114085699999976,
+        "lng": -64.64797529999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville, Prince Edward, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.08315,
+        "lng": -77.0921,
+        "bbox": [
+          -77.1121,
+          44.06315,
+          -77.0721,
+          44.10315
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville Crescent & Woodville Road, Harbour Grace, Newfoundland and Labrador",
+        "province": "Newfoundland and Labrador",
+        "category": "Intersection",
+        "lat": 47.6997174,
+        "lng": -53.21017819999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville Avenue, City Of Toronto, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.69247849999999,
+        "lng": -79.349131,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville Drive, City Of Vaughan, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.865855599999975,
+        "lng": -79.4872188,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Argyle, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.453166099999976,
+        "lng": -73.57460370000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Argyle, Ormstown, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.12769300000002,
+        "lng": -73.98869819999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Argyle, Shawville, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.6018469,
+        "lng": -76.4879118,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Rue Argyle, Scotstown, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.522777399999995,
+        "lng": -71.27705900000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville Place, City Of Waterloo, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.49080140000001,
+        "lng": -80.5471708,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville, Hants, Nova Scotia (Unincorporated area)",
+        "province": "Nova Scotia",
+        "category": "Unincorporated area",
+        "lat": 45.032757000000004,
+        "lng": -63.934596,
+        "bbox": [
+          -63.954596,
+          45.012757,
+          -63.914596,
+          45.052757
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville, Madawaska, New Brunswick (Unincorporated area)",
+        "province": "New Brunswick",
+        "category": "Unincorporated area",
+        "lat": 47.101454000000004,
+        "lng": -67.710601,
+        "bbox": [
+          -67.730601,
+          47.081454,
+          -67.690601,
+          47.121454
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Woodville, Kings, Nova Scotia (Unincorporated area)",
+        "province": "Nova Scotia",
+        "category": "Unincorporated area",
+        "lat": 45.09948099999999,
+        "lng": -64.65702300000001,
+        "bbox": [
+          -64.677023,
+          45.079481,
+          -64.637023,
+          45.119481
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lane Lake, 114-2E1, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 58.93627579575902,
+        "lng": -97.17091367206645,
+        "bbox": [
+          -97.1930764,
+          58.9216489,
+          -97.1487509,
+          58.9509027
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "114 Woodville Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.39234623801654,
+        "lng": -79.01371651652893,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "114 Bligh Road, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.08809753749883,
+        "lng": -64.65150121963984,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Highway 221, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.100811799999974,
+        "lng": -64.65510360000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 221, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.1005184,
+        "lng": -64.66583739999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 101, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.074709600000006,
+        "lng": -64.62963150000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cambridge Road, Woodville, Nova Scotia",
+        "province": "Nova Scotia",
+        "category": "Street",
+        "lat": 45.07933750000001,
+        "lng": -64.63762659999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Argyle Street, Woodville, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.3991669,
+        "lng": -78.9906576,
+        "bbox": [
+          -78.9919615,
+          44.3988613,
+          -78.9893537,
+          44.3994726
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "15",
+    "address": "16 Monroe Street",
+    "locality": "Kirkfield",
+    "query": "16 Monroe Street, Kirkfield, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "16 Monroe Avenue, City Of Cornwall, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.022400376315815,
+        "lng": -74.72954768684211,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kirkfield Lake, Victoria, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.58566204999999,
+        "lng": -78.9689219,
+        "bbox": [
+          -78.9799646,
+          44.5745867,
+          -78.9578792,
+          44.5967374
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Monroe Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 59.80124694999999,
+        "lng": -95.86262665,
+        "bbox": [
+          -95.8835943,
+          59.7853242,
+          -95.841659,
+          59.8171697
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kirkfield, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.5636111,
+        "lng": -78.97972219999998,
+        "bbox": [
+          -78.9997222,
+          44.5436111,
+          -78.9597222,
+          44.5836111
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Monroe, Passes-Dangereuses; Maria-Chapdelaine, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 50.801861,
+        "lng": -71.679382,
+        "bbox": [
+          -71.699382,
+          50.781861,
+          -71.659382,
+          50.821861
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Kirkfield & Rue Mount, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.50911980000001,
+        "lng": -73.63741599999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Monroe, La Conception; Les Laurentides, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 46.13837134718393,
+        "lng": -74.82649206799456,
+        "bbox": [
+          -74.8372695,
+          46.1284604,
+          -74.8157146,
+          46.1482823
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Monroe Lake, Kootenay Land District, British Columbia (Lake)",
+        "province": "British Columbia",
+        "category": "Lake",
+        "lat": 49.36444022496195,
+        "lng": -115.8654061948249,
+        "bbox": [
+          -115.8755444,
+          49.3481481,
+          -115.855268,
+          49.3807323
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Kirkfield & Rue Maynard, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.51044300000001,
+        "lng": -73.63623439999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lac Monroe, Lac-Supérieur; Les Laurentides, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 46.34256311318322,
+        "lng": -74.51160154142262,
+        "bbox": [
+          -74.5342169,
+          46.320104,
+          -74.4889862,
+          46.3650222
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Kirkfield & Rue Bayard, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.509737900000005,
+        "lng": -73.6368673,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kirkfield Road, Township Of Ramara, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.67148800000001,
+        "lng": -79.15093150000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Petit lac Monroe, Lac-Supérieur; Les Laurentides, Quebec (Lake)",
+        "province": "Quebec",
+        "category": "Lake",
+        "lat": 46.3241944162294,
+        "lng": -74.50557555604577,
+        "bbox": [
+          -74.5193293,
+          46.311193,
+          -74.4918218,
+          46.3371958
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Kirkfield & Rue De Tilly, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.51243579999999,
+        "lng": -73.63445469999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kirkfield Road, City Of Hamilton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.198102300000016,
+        "lng": -79.8879614,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Kirkfield & Rue De Chambois, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.51308749999998,
+        "lng": -73.63387799999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kirkfield Park, Manitoba (Unincorporated area)",
+        "province": "Manitoba",
+        "category": "Unincorporated area",
+        "lat": 49.8725,
+        "lng": -97.283889,
+        "bbox": [
+          -97.303889,
+          49.8525,
+          -97.263889,
+          49.8925
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kirkfield Drive, Siglunes, Manitoba",
+        "province": "Manitoba",
+        "category": "Street",
+        "lat": 51.18366809999998,
+        "lng": -98.33970699999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Monroe Avenue, City Of Ottawa, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.34808800000002,
+        "lng": -75.781047,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kirkfield Street, Winnipeg, Manitoba",
+        "province": "Manitoba",
+        "category": "Street",
+        "lat": 49.878067199999975,
+        "lng": -97.29028410000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Kirkfield, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Street",
+        "lat": 45.51097600000003,
+        "lng": -73.63575589999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Kirkfield & Rue De Roquancourt, Montréal, Quebec",
+        "province": "Quebec",
+        "category": "Intersection",
+        "lat": 45.511790399999995,
+        "lng": -73.63503730000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "16 Monroe Street, City Of Cambridge, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.35881853333333,
+        "lng": -80.29522853333334,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Mill Street North & Monroe Street East & Monroe Street West, Municipality Of Clarington, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.92189400000001,
+        "lng": -78.5908943,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Monroe Avenue, Burnaby, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.235385399999984,
+        "lng": -122.906495,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "16",
+    "address": "12 Lake Dalrymple Road",
+    "locality": "Sebright",
+    "query": "12 Lake Dalrymple Road, Sebright, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "12 Lake Dalrymple Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.64042011463808,
+        "lng": -79.10486891455139,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Lake Dalrymple, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.663650000000004,
+        "lng": -79.0974,
+        "bbox": [
+          -79.1174,
+          44.64365,
+          -79.0774,
+          44.68365
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dalrymple Lake, Victoria; Ontario, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.63849486193935,
+        "lng": -79.12352813218018,
+        "bbox": [
+          -79.1590602,
+          44.5796915,
+          -79.0879961,
+          44.6972983
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dalrymple Lake, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 54.38830959847126,
+        "lng": -96.13352111721919,
+        "bbox": [
+          -96.1544595,
+          54.3685295,
+          -96.1125827,
+          54.4080897
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Crystal City Reservoir, 24-2-12-W, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 49.137393471288746,
+        "lng": -98.9545513042748,
+        "bbox": [
+          -98.9636064,
+          49.1248254,
+          -98.9454962,
+          49.1499615
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sebright, Ontario, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.6969445,
+        "lng": -79.16194440000001,
+        "bbox": [
+          -79.1819444,
+          44.6769445,
+          -79.1419444,
+          44.7169445
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Marean Lake, 12-41-12-W2, Saskatchewan (Unincorporated area)",
+        "province": "Saskatchewan",
+        "category": "Unincorporated area",
+        "lat": 52.5166661,
+        "lng": -103.60048450000001,
+        "bbox": [
+          -103.6204845,
+          52.4966661,
+          -103.5804845,
+          52.5366661
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Eta Lake, 12-51-12-W5, Alberta (Lake)",
+        "province": "Alberta",
+        "category": "Lake",
+        "lat": 53.38827439999999,
+        "lng": -115.6423562,
+        "bbox": [
+          -115.6572704,
+          53.3733624,
+          -115.627442,
+          53.4031864
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Tower Lake, 12-90-12-W4, Alberta (Lake)",
+        "province": "Alberta",
+        "category": "Lake",
+        "lat": 56.79333340000001,
+        "lng": -111.78333330000001,
+        "bbox": [
+          -111.8033333,
+          56.7733334,
+          -111.7633333,
+          56.8133334
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dalrymple, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.640833300000004,
+        "lng": -79.10388890000002,
+        "bbox": [
+          -79.1238889,
+          44.6208333,
+          -79.0838889,
+          44.6608333
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dalrymple Green Northwest & Dalrymple Hill Northwest, Calgary, Alberta",
+        "province": "Alberta",
+        "category": "Intersection",
+        "lat": 51.111193300000025,
+        "lng": -114.16566970000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Star City, 12-45-17-W2, Saskatchewan (Town)",
+        "province": "Saskatchewan",
+        "category": "Town",
+        "lat": 52.8618138,
+        "lng": -104.33170945000002,
+        "bbox": [
+          -104.3427154,
+          52.8512639,
+          -104.3207035,
+          52.8723637
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Crystal City, 24-2-12-W, Manitoba (Village)",
+        "province": "Manitoba",
+        "category": "Village",
+        "lat": 49.147717099999994,
+        "lng": -98.95377199999999,
+        "bbox": [
+          -98.9700574,
+          49.1353,
+          -98.9374866,
+          49.1601342
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sebright Bay, Peterborough, Ontario (Bay)",
+        "province": "Ontario",
+        "category": "Bay",
+        "lat": 44.504166600000005,
+        "lng": -77.8552778,
+        "bbox": [
+          -77.8752778,
+          44.4841666,
+          -77.8352778,
+          44.5241666
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Drummey Lake, 5,6-12-17-E;32-12-17-E, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 49.97489495000001,
+        "lng": -95.24874830000002,
+        "bbox": [
+          -95.2636603,
+          49.9611682,
+          -95.2338363,
+          49.9886217
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dalrymple Hill Northwest & Dalrymple Way Northwest, Calgary, Alberta",
+        "province": "Alberta",
+        "category": "Intersection",
+        "lat": 51.11017420000002,
+        "lng": -114.16481759999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "White Lake, 12-15-E, Manitoba (Unincorporated area)",
+        "province": "Manitoba",
+        "category": "Unincorporated area",
+        "lat": 50.029444,
+        "lng": -95.513611,
+        "bbox": [
+          -95.533611,
+          50.009444,
+          -95.493611,
+          50.049444
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Finns Lake, 12-13-5W, Alberta (Lake)",
+        "province": "Alberta",
+        "category": "Lake",
+        "lat": 50.067403403333294,
+        "lng": -110.55432616504083,
+        "bbox": [
+          -110.57008,
+          50.0530109,
+          -110.5385723,
+          50.0817959
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Crane Lake, 117,118-12-W4, Alberta (Lake)",
+        "province": "Alberta",
+        "category": "Lake",
+        "lat": 59.2233333,
+        "lng": -112.00416670000001,
+        "bbox": [
+          -112.0241667,
+          59.2033333,
+          -111.9841667,
+          59.2433333
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Chota Lake, 61-12-W4, Alberta (Lake)",
+        "province": "Alberta",
+        "category": "Lake",
+        "lat": 54.31285573086116,
+        "lng": -111.7018056554708,
+        "bbox": [
+          -111.7175402,
+          54.2967445,
+          -111.6860711,
+          54.328967
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Sylvander Lake, 51,52-12-W3, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 53.45997320000001,
+        "lng": -107.67092055,
+        "bbox": [
+          -107.7026256,
+          53.4326427,
+          -107.6392155,
+          53.4873037
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Westin Lake, 56-12-W3, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 53.8182529,
+        "lng": -107.7533011,
+        "bbox": [
+          -107.7676799,
+          53.8029814,
+          -107.7389223,
+          53.8335244
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Shuwapss Lake, 50-12-W3, Saskatchewan (Lake)",
+        "province": "Saskatchewan",
+        "category": "Lake",
+        "lat": 53.35227519215746,
+        "lng": -107.75388352007906,
+        "bbox": [
+          -107.7667728,
+          53.3369276,
+          -107.7409942,
+          53.3676228
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "17",
+    "address": "7481 Highway 35",
+    "locality": "Norland",
+    "query": "7481 Highway 35, Norland, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "Norland, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.727619999999995,
+        "lng": -78.81352,
+        "bbox": [
+          -78.83352,
+          44.70762,
+          -78.79352,
+          44.74762
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Autoroute 35, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.0607076,
+        "lng": -78.62197370000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Circle, City Of Oshawa, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.949562300000025,
+        "lng": -78.89199589999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Close, Sherwood Park, Alberta",
+        "province": "Alberta",
+        "category": "Street",
+        "lat": 53.515626399999974,
+        "lng": -113.2800914,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Drive, City Of Burlington, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.4078657,
+        "lng": -79.79808450000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Road, Municipality Of West Nipissing, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 46.47940990000001,
+        "lng": -80.20082989999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Close, Strathcona County, Alberta",
+        "province": "Alberta",
+        "category": "Street",
+        "lat": 53.515514499999995,
+        "lng": -113.28100160000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Avenue, Burnaby, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.255707700000016,
+        "lng": -122.97602849999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Street, Chilliwack, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.18001090000001,
+        "lng": -121.96131029999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Norland Drive, Kamloops, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 50.64913050000001,
+        "lng": -120.17229200000003,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Autoroute 35, Municipality Of Clarington, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.94361079999999,
+        "lng": -78.60353099999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "7481, Highway 35, Norland",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.7272564,
+        "lng": -78.8110492,
+        "bbox": [
+          -78.8110992,
+          44.7272064,
+          -78.8109992,
+          44.7273064
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "18",
+    "address": "24 Majestic Street",
+    "locality": "Kinmount",
+    "query": "24 Majestic Street, Kinmount, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "24 Kinmount Private, City Of Ottawa, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.31550949666432,
+        "lng": -75.92274325658094,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kinmount Lake, Peterborough, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 44.78238884042294,
+        "lng": -78.62602127308146,
+        "bbox": [
+          -78.6337298,
+          44.7736244,
+          -78.6183127,
+          44.7911533
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kinmount, Victoria; Peterborough, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.78093,
+        "lng": -78.651,
+        "bbox": [
+          -78.671,
+          44.76093,
+          -78.631,
+          44.80093
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Cold Lake, 24-63-2-W4, Alberta (City)",
+        "province": "Alberta",
+        "category": "City",
+        "lat": 54.45000000000001,
+        "lng": -110.16666670000001,
+        "bbox": [
+          -110.1866667,
+          54.43,
+          -110.1466667,
+          54.47
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Crystal City, 24-2-12-W, Manitoba (Village)",
+        "province": "Manitoba",
+        "category": "Village",
+        "lat": 49.147717099999994,
+        "lng": -98.95377199999999,
+        "bbox": [
+          -98.9700574,
+          49.1353,
+          -98.9374866,
+          49.1601342
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kinmount Crescent, City Of Oshawa, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.86388649999998,
+        "lng": -78.8501981,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Crystal City Reservoir, 24-2-12-W, Manitoba (Lake)",
+        "province": "Manitoba",
+        "category": "Lake",
+        "lat": 49.137393471288746,
+        "lng": -98.9545513042748,
+        "bbox": [
+          -98.9636064,
+          49.1248254,
+          -98.9454962,
+          49.1499615
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kinmount Crescent & Oxford Street, City Of Oshawa, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.86437369999999,
+        "lng": -78.85260590000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Goldridge Drive & Kinmount Private, City Of Ottawa, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 45.3143604,
+        "lng": -75.92309770000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Majestic Gate & Majestic Point, Rocky View County, Alberta",
+        "province": "Alberta",
+        "category": "Intersection",
+        "lat": 51.01612369999998,
+        "lng": -114.2785207,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "24 Majestic Drive, City Of Ottawa, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.33077279890561,
+        "lng": -75.7537898959154,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Majestic Point & Majestic View, Rocky View County, Alberta",
+        "province": "Alberta",
+        "category": "Intersection",
+        "lat": 51.015460399999995,
+        "lng": -114.27746159999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Dwight Avenue & Kinmount Crescent, City Of Oshawa, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.86253590000001,
+        "lng": -78.85213060000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "24 Majestic Street, Town Of Whitby, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.85120503214453,
+        "lng": -78.94686453927396,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "24 Majestic Drive, City Of Markham, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.895310347052614,
+        "lng": -79.31797953903835,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "24 Majestic Crescent, Winkler, Manitoba",
+        "province": "Manitoba",
+        "category": "Street",
+        "lat": 49.19160928891817,
+        "lng": -97.9499477192138,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Calgary, 24-1-W5, Alberta (City)",
+        "province": "Alberta",
+        "category": "City",
+        "lat": 51.0458333,
+        "lng": -114.05749990000001,
+        "bbox": [
+          -114.0774999,
+          51.0258333,
+          -114.0374999,
+          51.0658333
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandview, 24-25-24-W, Manitoba (Town)",
+        "province": "Manitoba",
+        "category": "Town",
+        "lat": 51.17381005000001,
+        "lng": -100.70121735000001,
+        "bbox": [
+          -100.7179495,
+          51.1608897,
+          -100.6844852,
+          51.1867304
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bethune, 24-20-24-W2, Saskatchewan (Village)",
+        "province": "Saskatchewan",
+        "category": "Village",
+        "lat": 50.711464250000006,
+        "lng": -105.20737749999999,
+        "bbox": [
+          -105.2220894,
+          50.6992151,
+          -105.1926656,
+          50.7237134
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Majestic Drive, City Of Burlington, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.36159070000002,
+        "lng": -79.81422120000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "24 Majestic Drive, City Of Timmins, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 48.46992112278024,
+        "lng": -81.38880028511696,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Majestic Street, Town Of Iroquois Falls, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 48.75205140000003,
+        "lng": -80.69346560000002,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Majestic Hills Drive, Township Of Hamilton, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.026010799999995,
+        "lng": -78.20841200000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Majestic Road, Kingsgate, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.02668799999998,
+        "lng": -116.196193,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Majestic Drive, Saanich, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 48.48812459999999,
+        "lng": -123.33115029999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Majestic Street, Kinmount, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.777575,
+        "lng": -78.6503796,
+        "bbox": [
+          -78.6505704,
+          44.776555,
+          -78.649202,
+          44.7778127
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "19",
+    "address": "47 Grandy Road",
+    "locality": "Coboconk",
+    "query": "47 Grandy Road, Coboconk, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "47 Grandy Lane, City Of Cambridge, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.38350883191944,
+        "lng": -80.27096599279758,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Coboconk, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.658199999999994,
+        "lng": -78.79856000000001,
+        "bbox": [
+          -78.81856,
+          44.6382,
+          -78.77856,
+          44.6782
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Route 47, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.03266669999999,
+        "lng": -79.11150049999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandy Road, Richmond, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 49.15948559999998,
+        "lng": -123.15248450000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "47 Grandy Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.65748228403983,
+        "lng": -78.80401269669423,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Avenue Road & Grandy Lane, City Of Cambridge, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.384781499999974,
+        "lng": -80.2716704,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandy Road, City Of Sault Ste. Marie, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 46.52460189999999,
+        "lng": -84.33057589999999,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "47 Grandy Avenue, Gander, Newfoundland and Labrador",
+        "province": "Newfoundland and Labrador",
+        "category": "Street",
+        "lat": 48.95853767267721,
+        "lng": -54.62916123374172,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandy Crescent, Mount Pearl, Newfoundland and Labrador",
+        "province": "Newfoundland and Labrador",
+        "category": "Street",
+        "lat": 47.524969,
+        "lng": -52.81482620000003,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandy Road & Shedden Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.6571457,
+        "lng": -78.80444929999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandy Road & Udy Road, Richmond, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 49.160199999999975,
+        "lng": -123.15248200000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Donald Road & Grandy Road, Richmond, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 49.157895199999984,
+        "lng": -123.15242990000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Chatterton Road & Grandy Road, Richmond, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 49.15885689999999,
+        "lng": -123.1524875,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Comstock Road & Grandy Road, Richmond, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 49.161098400000014,
+        "lng": -123.15245720000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandy Road & Mang Road, Richmond, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 49.15997470000002,
+        "lng": -123.15248209999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bassett Road & Grandy Road, Richmond, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 49.159292900000025,
+        "lng": -123.15248550000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Old Highway 47 & Regional Highway 47 & Route 47, Township Of Uxbridge, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.05268380000001,
+        "lng": -79.1662748,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Regional Highway 47 & Route 47, Township Of Uxbridge, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.113979400000005,
+        "lng": -79.100572,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Grandy Reef, Rainy River, Ontario (Shoal)",
+        "province": "Ontario",
+        "category": "Shoal",
+        "lat": 49.316944,
+        "lng": -94.648889,
+        "bbox": [
+          -94.668889,
+          49.296944,
+          -94.628889,
+          49.336944
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "47, Grandy Road, Coboconk",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.6573429,
+        "lng": -78.8040203,
+        "bbox": [
+          -78.8040703,
+          44.6572929,
+          -78.8039703,
+          44.6573929
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "20",
+    "address": "186 Burnt River Road",
+    "locality": "Burnt River",
+    "query": "186 Burnt River Road, Burnt River, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "186, Burnt River Road, Burnt River",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.6724214,
+        "lng": -78.6969016,
+        "bbox": [
+          -78.6969516,
+          44.6723714,
+          -78.6968516,
+          44.6724714
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "21",
+    "address": "552 Eldon Road",
+    "locality": "Little Britain",
+    "query": "552 Eldon Road, Little Britain, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "552 Little Britain Road, St. Andrews, Manitoba",
+        "province": "Manitoba",
+        "category": "Street",
+        "lat": 50.11540070000001,
+        "lng": -96.97453589999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Eldon Road & Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.2854739,
+        "lng": -78.85981020000003,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.285669999999996,
+        "lng": -78.86031,
+        "bbox": [
+          -78.88031,
+          44.26567,
+          -78.84031,
+          44.30567
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain, Sudbury, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 46.4983333,
+        "lng": -81.0116667,
+        "bbox": [
+          -81.0316667,
+          46.4783333,
+          -80.9916667,
+          46.5183333
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain, Manitoba (Unincorporated area)",
+        "province": "Manitoba",
+        "category": "Unincorporated area",
+        "lat": 50.10083299999999,
+        "lng": -96.94416700000001,
+        "bbox": [
+          -96.964167,
+          50.080833,
+          -96.924167,
+          50.120833
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Britain Lake, Bruce, Ontario (Lake)",
+        "province": "Ontario",
+        "category": "Lake",
+        "lat": 45.13282448354874,
+        "lng": -81.35223524949245,
+        "bbox": [
+          -81.3699848,
+          45.1135513,
+          -81.3344857,
+          45.1520977
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "552 Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.26327735588338,
+        "lng": -78.89877902205943,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Eldon Place & Little Eldon Place, Saanich, British Columbia",
+        "province": "British Columbia",
+        "category": "Intersection",
+        "lat": 48.44924709999998,
+        "lng": -123.38097140000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Britain Lake, Queens, New Brunswick (Lake)",
+        "province": "New Brunswick",
+        "category": "Lake",
+        "lat": 45.521951110499714,
+        "lng": -66.22918887298515,
+        "bbox": [
+          -66.2388826,
+          45.5096134,
+          -66.2194952,
+          45.5342888
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Arena Road & Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.28574859999998,
+        "lng": -78.8586345,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Opmar Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.31084959999998,
+        "lng": -78.80556250000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Eldon Place, Saanich, British Columbia",
+        "province": "British Columbia",
+        "category": "Street",
+        "lat": 48.449611800000014,
+        "lng": -123.38177130000003,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Suttorp Lane, St. Andrews, Manitoba",
+        "province": "Manitoba",
+        "category": "Intersection",
+        "lat": 50.12383369999998,
+        "lng": -96.99397699999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Ostermann Road, St. Andrews, Manitoba",
+        "province": "Manitoba",
+        "category": "Intersection",
+        "lat": 50.127235600000006,
+        "lng": -97.00190809999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Mcphillips Road & Route 230, St. Andrews, Manitoba",
+        "province": "Manitoba",
+        "category": "Intersection",
+        "lat": 50.11540070000001,
+        "lng": -96.97453589999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Matilda Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.28516719999999,
+        "lng": -78.8611022,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fingerboard Road & Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.256616099999974,
+        "lng": -78.92750860000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Davidson Road & Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.29143629999999,
+        "lng": -78.8343807,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Margaret Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.28484689999999,
+        "lng": -78.86245489999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Beacroft Road & Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.265977899999996,
+        "lng": -78.8920033,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Ridgewood Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.32459540000002,
+        "lng": -78.73952969999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Elm Tree Road & Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.31410249999999,
+        "lng": -78.78891490000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Bridle Road & Little Britain Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.321772399999986,
+        "lng": -78.75607589999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Little Britain Road & Valentia Road, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.294280800000024,
+        "lng": -78.8249467,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "552, Eldon Road, Little Britain",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.2969263,
+        "lng": -78.8643916,
+        "bbox": [
+          -78.8644416,
+          44.2968763,
+          -78.8643416,
+          44.2969763
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "22",
+    "address": "9 John Street",
+    "locality": "Fenelon Falls",
+    "query": "9 John Street, Fenelon Falls, Ontario",
+    "candidates": [
+      {
+        "key": "locate",
+        "name": "9 Fenelon Drive, City Of Toronto, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.75888250000003,
+        "lng": -79.34058390000001,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Falls, Victoria, Ontario (Unincorporated area)",
+        "province": "Ontario",
+        "category": "Unincorporated area",
+        "lat": 44.53707,
+        "lng": -78.73734,
+        "bbox": [
+          -78.75734,
+          44.51707,
+          -78.71734,
+          44.55707
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Falls, Victoria, Ontario (Falls)",
+        "province": "Ontario",
+        "category": "Falls",
+        "lat": 44.5351437,
+        "lng": -78.73712755,
+        "bbox": [
+          -78.7428057,
+          44.5294217,
+          -78.7314494,
+          44.5408657
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "031D10 FENELON FALLS",
+        "province": null,
+        "category": "NTS",
+        "lat": 44.625,
+        "lng": -78.75,
+        "bbox": [
+          -79,
+          44.5,
+          -78.5,
+          44.75
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "John Bull Slough, 112-9-W4, Alberta (Lake)",
+        "province": "Alberta",
+        "category": "Lake",
+        "lat": 58.739444500000005,
+        "lng": -111.43055559999999,
+        "bbox": [
+          -111.4505556,
+          58.7194445,
+          -111.4105556,
+          58.7594445
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Niagara Falls, Niagara, Ontario (City)",
+        "province": "Ontario",
+        "category": "City",
+        "lat": 43.05509225,
+        "lng": -79.0872119,
+        "bbox": [
+          -79.1826137,
+          42.952777,
+          -78.9918101,
+          43.1574075
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Saint John, Saint John, New Brunswick (City)",
+        "province": "New Brunswick",
+        "category": "City",
+        "lat": 45.26718544999999,
+        "lng": -66.04781399999999,
+        "bbox": [
+          -66.2864704,
+          45.1210995,
+          -65.8091576,
+          45.4132714
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Crescent, City Of Oshawa, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.86294609999999,
+        "lng": -78.85434729999997,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Kingsey Falls, Kingsey Falls; Arthabaska, Quebec (City)",
+        "province": "Quebec",
+        "category": "City",
+        "lat": 45.86661395,
+        "lng": -72.08874045,
+        "bbox": [
+          -72.1832584,
+          45.7750239,
+          -71.9942225,
+          45.958204
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.446708,
+        "lng": -78.73955339999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon, Victoria, Ontario (Geographical area)",
+        "province": "Ontario",
+        "category": "Geographical area",
+        "lat": 44.50375999999999,
+        "lng": -78.79391000000001,
+        "bbox": [
+          -78.81391,
+          44.48376,
+          -78.77391,
+          44.52376
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "9 Fenelon Way, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.39495540555554,
+        "lng": -78.79213805555555,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Drive & Karen Road, City Of Toronto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.76289550000001,
+        "lng": -79.33875790000002,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Indian Lake Falls, Kenora, Ontario (Falls)",
+        "province": "Ontario",
+        "category": "Falls",
+        "lat": 49.616111100000005,
+        "lng": -91.67166669999999,
+        "bbox": [
+          -91.6916667,
+          49.5961111,
+          -91.6516667,
+          49.6361111
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Camwood Crescent & Fenelon Drive, City Of Toronto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.760168299999975,
+        "lng": -79.33780309999997,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "9 John Street, Village Of Burk's Falls, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 45.617374923335866,
+        "lng": -79.40288197708107,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "John Street, Town Of Smiths Falls, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 44.8891064,
+        "lng": -76.0161531,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "John Street, City Of Niagara Falls, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 43.09453769999999,
+        "lng": -79.06852759999998,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_CENTROID"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "9 John Street, Township Of Ear Falls, Ontario",
+        "province": "Ontario",
+        "category": "Street",
+        "lat": 50.64346656531521,
+        "lng": -93.236577287764,
+        "bbox": null,
+        "tag": [
+          "INTERPOLATED_POSITION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon River, Victoria, Ontario (River)",
+        "province": "Ontario",
+        "category": "River",
+        "lat": 44.53193985,
+        "lng": -78.73190420000002,
+        "bbox": [
+          -78.7494819,
+          44.5173641,
+          -78.7143265,
+          44.5465156
+        ],
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Drive & Underpass Gate, City Of Toronto, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 43.76199359999998,
+        "lng": -79.33781809999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Way & Macal Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.39528949999999,
+        "lng": -78.79076800000001,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Way & Hill Street, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.394430399999976,
+        "lng": -78.79429099999999,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "locate",
+        "name": "Fenelon Drive & Southview Drive, City Of Kawartha Lakes, Ontario",
+        "province": "Ontario",
+        "category": "Intersection",
+        "lat": 44.44859969999999,
+        "lng": -78.74065009999998,
+        "bbox": null,
+        "tag": [
+          "LOCATION"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Kawartha Lakes Fire Station 22 (Fenelon Falls), 9, John Street",
+        "province": "Ontario",
+        "category": "Amenity",
+        "lat": 44.5387763,
+        "lng": -78.7391747,
+        "bbox": [
+          -78.7392247,
+          44.5387263,
+          -78.7391247,
+          44.5388263
+        ],
+        "tag": [
+          "amenity"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "city": "Adjala-Tosorontio",
+    "area": "Simcoe",
+    "stations": 2,
+    "source": "https://adjtos.ca/firefighter-recruitment-now-open-in-adjala-tosorontio/"
+  },
+  {
+    "city": "Bradford West Gwillimbury",
+    "area": "Simcoe",
+    "stations": 1,
+    "source": "https://www.townofbwg.com/living-in-bwg/fire-and-emergency-services/emergency-management-and-preparedness/emergency-preparedness-week/"
+  },
+  {
+    "city": "Clearview",
+    "area": "Simcoe",
+    "stations": 5,
+    "source": "https://www.clearview.ca/municipal-services/emergency-services/fire-stations-equipment"
+  },
+  {
+    "city": "Collingwood",
+    "area": "Simcoe",
+    "stations": 1,
+    "source": "https://www.collingwood.ca/fire"
+  },
+  {
+    "city": "Essa",
+    "area": "Simcoe",
+    "stations": 2,
+    "source": "https://essatownship.on.ca/living-in-essa/fire-department/",
+    "reviewNote": "Replacement Angus Station 2 at 14 Huron Street was under construction in the April 2026 municipal announcement; no confirmed opening was found. Retain the existing King Street hall pending confirmation."
+  },
+  {
+    "city": "Innisfil",
+    "area": "Simcoe",
+    "stations": 5,
+    "source": "https://www.innisfil.ca/resident-services/fire-emergency-services"
+  },
+  {
+    "city": "Midland",
+    "area": "Simcoe",
+    "stations": 1,
+    "source": "https://www.midland.ca/your-government/town-administration/departments/"
+  },
+  {
+    "city": "New Tecumseth",
+    "area": "Simcoe",
+    "stations": 3,
+    "source": "https://www.newtecumseth.ca/live-here/services/fire-emergency-services/",
+    "reviewNote": "Station 4 at 6365 14th Line appears in the tours/apparatus section, but the current municipal project page still says three operating halls and describes operational handover. Opening status is unresolved; do not publish Station 4 yet."
+  },
+  {
+    "city": "Orillia",
+    "area": "Simcoe",
+    "stations": 2,
+    "source": "https://www.orillia.ca/living-here/fire-and-emergency-services/orillia-fire-department/"
+  },
+  {
+    "city": "Oro-Medonte",
+    "area": "Simcoe",
+    "stations": 5,
+    "source": "https://www.oro-medonte.ca/living-here/fire-emergency-services/"
+  },
+  {
+    "city": "Penetanguishene",
+    "area": "Simcoe",
+    "stations": 1,
+    "source": "https://www.penetanguishene.ca/news/penetanguishene-fire-department-invites-community-to-a-fire-prevention-open-house/"
+  },
+  {
+    "city": "Ramara",
+    "area": "Simcoe",
+    "stations": 3,
+    "source": "https://www.ramara.ca/vff"
+  },
+  {
+    "city": "Severn",
+    "area": "Simcoe",
+    "stations": 4,
+    "source": "https://www.severn.ca/our-community/fire-and-emergency-services/"
+  },
+  {
+    "city": "Springwater",
+    "area": "Simcoe",
+    "stations": 4,
+    "source": "https://www.springwater.ca/living-here/fire-and-emergency-services/"
+  },
+  {
+    "city": "Tay",
+    "area": "Simcoe",
+    "stations": 4,
+    "source": "https://tay.civicweb.net/document/44263/PDS-2026-003%20Schedule%202.pdf?handle=118A1FC5E3F3410D8D8D011C36A3DA3B"
+  },
+  {
+    "city": "Tiny",
+    "area": "Simcoe",
+    "stations": 5,
+    "source": "https://www.tiny.ca/services/fire-emergency-services/fire-stations"
+  },
+  {
+    "city": "Wasaga Beach",
+    "area": "Simcoe",
+    "stations": 2,
+    "source": "https://www.wasagabeach.com/programs-services/fire-emergency-services/"
+  },
+  {
+    "city": "Peterborough",
+    "area": "Peterborough",
+    "stations": 3,
+    "source": "https://www.peterborough.ca/fire"
+  },
+  {
+    "city": "Grey Highlands",
+    "area": "Grey",
+    "stations": 2,
+    "source": "https://www.greyhighlands.ca/my-home/fire-services/fire-halls/"
+  },
+  {
+    "city": "The Blue Mountains",
+    "area": "Grey",
+    "stations": 2,
+    "source": "https://www.thebluemountains.ca/resident-services/fire-services-law-enforcement/fire-services-safety/fire-station-locations",
+    "reviewNote": "The replacement Craigleith Station 2 is still labelled under construction by the municipal station page; only the currently listed existing station is included."
+  },
+  {
+    "city": "Chatsworth",
+    "area": "Grey",
+    "stations": 1,
+    "source": "https://chatsworth.ca/wp-content/uploads/2025/07/2016-07-Burn-Bylaw-Regulate-Setting-of-Fires.pdf"
+  },
+  {
+    "city": "Hanover",
+    "area": "Grey",
+    "stations": 1,
+    "source": "https://www.hanover.ca/news/media-release-hanover-fire-department-hosting-recruitment-open-house-september-16th"
+  },
+  {
+    "city": "Meaford",
+    "area": "Grey",
+    "stations": 1,
+    "source": "https://www.meaford.ca/fire-department/"
+  },
+  {
+    "city": "Owen Sound",
+    "area": "Grey",
+    "stations": 2,
+    "source": "https://www.owensound.ca/living-here/emergency-services-and-safety/owen-sound-fire-and-emergency-services/fire-department/",
+    "reviewNote": "Inter-Township Fire Department is physically in Owen Sound but serves Georgian Bluffs and the Sydenham area of Meaford. It is published once with its separate operator; Georgian Bluffs is not marked as having no station or complete coverage."
+  },
+  {
+    "city": "Southgate",
+    "area": "Grey",
+    "stations": 1,
+    "source": "https://www.southgate.ca/media/1aqpjntn/c17-24-southgate-fire-department-comments-july-25-2024.pdf"
+  },
+  {
+    "city": "West Grey",
+    "area": "Grey",
+    "stations": 3,
+    "source": "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
+    "reviewNote": "West Grey also participates in joint Elmwood Fire Department coverage. Reconcile that hall with Brockton using its physical location; do not duplicate it as a second West Grey point."
+  },
+  {
+    "city": "North Stormont",
+    "area": "Stormont, Dundas and Glengarry",
+    "stations": 4,
+    "source": "https://www.northstormont.ca/municipal-services/north-stormont-fire-department"
+  },
+  {
+    "city": "South Stormont",
+    "area": "Stormont, Dundas and Glengarry",
+    "stations": 4,
+    "source": "https://www.southstormont.ca/fire-emergency-services/",
+    "reviewNote": "The older municipal department page still shows 1 Maple Avenue for Ingleside. The new hall at 10 45th Parallel Drive is confirmed by the municipal road-closure address, municipal grand-opening posts and July/August 2026 opening coverage. Exclude the Maple Avenue hall."
+  },
+  {
+    "city": "North Dundas",
+    "area": "Stormont, Dundas and Glengarry",
+    "stations": 5,
+    "source": "https://www.northdundas.com/local-government-bylaws/staff-listing"
+  },
+  {
+    "city": "South Dundas",
+    "area": "Stormont, Dundas and Glengarry",
+    "stations": 3,
+    "source": "https://www.southdundas.com/residential-services/fire-emergency-services"
+  },
+  {
+    "city": "North Glengarry",
+    "area": "Stormont, Dundas and Glengarry",
+    "stations": 3,
+    "source": "https://www.northglengarry.ca/residents/emergency-protective-services/fire-department/"
+  },
+  {
+    "city": "South Glengarry",
+    "area": "Stormont, Dundas and Glengarry",
+    "stations": 5,
+    "source": "https://www.southglengarry.com/municipal-services/emergency-and-protective-services/"
+  },
+  {
+    "city": "Cornwall",
+    "area": "Stormont, Dundas and Glengarry",
+    "stations": 3,
+    "source": "https://www.cornwall.ca/en/public-safety-transportation/fire-services/stations-and-tours/"
+  },
+  {
+    "city": "Centre Wellington",
+    "area": "Wellington",
+    "stations": 2,
+    "source": "https://www.centrewellington.ca/living-here/centre-wellington-fire-rescue/about-centre-wellington-fire-rescue/"
+  },
+  {
+    "city": "Erin",
+    "area": "Wellington",
+    "stations": 2,
+    "source": "https://www.erin.ca/living-here/emergency-services/fire-and-emergency-services"
+  },
+  {
+    "city": "Guelph/Eramosa",
+    "area": "Wellington",
+    "stations": 1,
+    "source": "https://www.get.on.ca/living-here/fire-department"
+  },
+  {
+    "city": "Puslinch",
+    "area": "Wellington",
+    "stations": 1,
+    "source": "https://puslinch.ca/directory/puslinch-fire-and-rescue-services/"
+  },
+  {
+    "city": "Wellington North",
+    "area": "Wellington",
+    "stations": 2,
+    "source": "https://www.wellington-north.com/contact-us"
+  },
+  {
+    "city": "Shelburne",
+    "area": "Dufferin",
+    "stations": 1,
+    "source": "https://www.shelburne.ca/living-here/emergency-services/"
+  },
+  {
+    "city": "Mulmur",
+    "area": "Dufferin",
+    "stations": 1,
+    "source": "https://mulmur.ca/live/fire"
+  },
+  {
+    "city": "Mono",
+    "area": "Dufferin",
+    "stations": 1,
+    "source": "https://mulmur.ca/live/fire",
+    "reviewNote": "Rosemont is physically in Mono. Other departments serving Mono have halls elsewhere and are not duplicated in this physical station list."
+  },
+  {
+    "city": "Arnprior",
+    "area": "Renfrew",
+    "stations": 1,
+    "source": "https://www.arnprior.ca/contacts-directory/"
+  },
+  {
+    "city": "Pembroke",
+    "area": "Renfrew",
+    "stations": 1,
+    "source": "https://www.pembroke.ca/living-here/emergencies/fire-services/"
+  },
+  {
+    "city": "Deep River",
+    "area": "Renfrew",
+    "stations": 1,
+    "source": "https://www.deepriver.ca/departments/fire-departmen"
+  },
+  {
+    "city": "Renfrew",
+    "area": "Renfrew",
+    "stations": 1,
+    "source": "https://www.renfrew.ca/en/resident-services/fire-services-by-law-enforcement/fire-departement-safety"
+  },
+  {
+    "city": "Petawawa",
+    "area": "Renfrew",
+    "stations": 2,
+    "source": "https://petawawa.ca/living-here/fire-emergency-services/"
+  },
+  {
+    "city": "McNab/Braeside",
+    "area": "Renfrew",
+    "stations": 3,
+    "source": "https://mcnabbraeside.publicweb.ca/municipal-services/fire-services/"
+  },
+  {
+    "city": "Greater Madawaska",
+    "area": "Renfrew",
+    "stations": 2,
+    "source": "https://greatermadawaska.civicweb.net/document/86411/Regular%20Council%20-%2020%20Jun%202024.pdf?handle=E256D14698164C618F37D7E109DBF7BC"
+  },
+  {
+    "city": "Horton",
+    "area": "Renfrew",
+    "stations": 1,
+    "source": "https://www.hortontownship.ca/userfiles/file/cs/1684249986_415321810.pdf"
+  },
+  {
+    "city": "Laurentian Hills",
+    "area": "Renfrew",
+    "stations": 2,
+    "source": "https://www.laurentianhills.ca/town-services/emergency-services/"
+  },
+  {
+    "city": "Whitewater Region",
+    "area": "Renfrew",
+    "stations": 5,
+    "source": "https://www.whitewaterregion.ca/download.php?dl=YToyOntzOjI6ImlkIjtzOjM6IjE0MCI7czozOiJrZXkiO2k6NDt9"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  { "key": "kitchener", "file": "a091375d375c44b4b30a1deae3bc17c6-0.geojson", "url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/arcgis/rest/services/Emergency_Services/FeatureServer/0", "expectedFeatures": 41 },
+  { "key": "cambridge", "file": "c2f33f29bd3d4ec2a0f3e3be68a0dfa4-layer.geojson", "url": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData2/MapServer/10", "expectedFeatures": 12 },
+  { "key": "london", "file": "174ed0d5be31424dab612268db1fc460-layer.geojson", "url": "https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/1", "expectedFeatures": 27 },
+  { "key": "kingston", "file": "37690ba61a654b73a010c60df53cfa49-65.geojson", "url": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer/65", "expectedFeatures": 42 },
+  { "key": "quinte-west", "file": "49d00a2f583946f8b625310404e8aaf0-0.geojson", "url": "https://services3.arcgis.com/cpi3xYswHz1VWunb/arcgis/rest/services/fire_stations/FeatureServer/0", "expectedFeatures": 7 },
+  { "key": "norfolk", "file": "fc0850d639fa44e7bc1fff2e416aa143-0.geojson", "url": "https://services1.arcgis.com/mSGV2hCLXHNsfQqK/arcgis/rest/services/Fire_Halls/FeatureServer/0", "expectedFeatures": 11 },
+  { "key": "welland", "file": "c2bb10014ba94d98b3a2c91cc603cfd3-1.geojson", "url": "https://arcgisweb.welland.ca/serverprodpub/rest/services/OpenData/OPENDATA_Emergency_Services/MapServer/1", "expectedFeatures": 3 },
+  { "key": "thunder-bay", "file": "0d4b1b8a09ea492bba9815d958d11438-2.geojson", "url": "https://services5.arcgis.com/h9xShea49ZANgOtx/arcgis/rest/services/ES_Fire_Stations_view/FeatureServer/2", "expectedFeatures": 9 }
+]

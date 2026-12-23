@@ -1,0 +1,13 @@
+{
+  "fetchedOn": "2026-12-22",
+  "catalogue": "https://data.ontario.ca/en/dataset/energy-use-and-greenhouse-gas-emissions-for-the-broader-public-sector",
+  "licence": "Open Government Licence – Ontario",
+  "licenceUrl": "https://www.ontario.ca/page/open-government-licence-ontario",
+  "reports": [
+    {"year":"2024","file":"ontario-bps-2024-source.xlsx","url":"https://data.ontario.ca/dataset/5e976319-9769-4f77-aab9-d170e0131efe/resource/b6b569cf-5d3a-4b96-9972-ea428c316278/download/2024_final_data_set.xlsx"},
+    {"year":"2025","file":"ontario-bps-2025-source.xlsx","url":"https://data.ontario.ca/dataset/5e976319-9769-4f77-aab9-d170e0131efe/resource/ed6cf29c-4bd2-4ed1-b5ac-83c44eae1123/download/2025_final_data_set.xlsx"}
+  ],
+  "filter": "Sector is Municipal and Primary Property Type - Self Selected is Fire Station.",
+  "deduplication": "Retain the latest report per Portfolio Manager Property ID, preserving worksheet and row references for both years. Different property IDs at the same address remain separate candidates until reviewed.",
+  "limitations": "Historical facility reporting is not a current or exhaustive inventory of operational fire stations. Do not publish candidates without checking municipal station lists, duplicates, closed/training sites, physical municipality, and map positions. Upper-tier reporting organizations require individual ownership review."
+}

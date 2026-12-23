@@ -1,0 +1,899 @@
+{
+  "currentVersion": 11.5,
+  "cimVersion": "3.5.0",
+  "id": 0,
+  "name": "OXFORD_CivicAddress",
+  "type": "Feature Layer",
+  "description": "Civic address points created from municipal sources. Created primarily from Oxford County's 9-1-1 six digit address locates and assessment records  Exported daily to Oxford_OpenData. Licence: https://webresources.oxfordcounty.ca/documents/mapping/OpenGovernmentLicence-OxfordCounty.pdf",
+  "geometryType": "esriGeometryPoint",
+  "sourceSpatialReference": {
+    "wkid": 26917,
+    "latestWkid": 26917,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -5120900,
+    "falseY": -9998100,
+    "xyUnits": 10000,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 148923141.92838538,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "copyrightText": "",
+  "parentLayer": null,
+  "subLayers": [],
+  "minScale": 0,
+  "maxScale": 0,
+  "referenceScale": 0,
+  "drawingInfo": {
+    "renderer": {
+      "type": "simple",
+      "symbol": {
+        "type": "esriSMS",
+        "style": "esriSMSCircle",
+        "color": [
+          150,
+          0,
+          125,
+          255
+        ],
+        "size": 4,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "outline": {
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "width": 1
+        }
+      }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": null
+  },
+  "defaultVisibility": false,
+  "extent": {
+    "xmin": -9031225.249606384,
+    "ymin": 5286031.206225732,
+    "xmax": -8954113.426465688,
+    "ymax": 5365744.71559633,
+    "zmin": 0,
+    "zmax": 0,
+    "mmin": -9.999e+35,
+    "mmax": -9.999e+35,
+    "spatialReference": {
+      "wkid": 102100,
+      "latestWkid": 3857,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -20037700,
+      "falseY": -30241100,
+      "xyUnits": 148923141.92838538,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    }
+  },
+  "hasAttachments": false,
+  "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+  "displayField": "COMMUNITY_ADDRESS",
+  "typeIdField": null,
+  "subtypeFieldName": null,
+  "subtypeField": null,
+  "defaultSubtypeCode": null,
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "domain": null
+    },
+    {
+      "name": "ADDRESSID",
+      "type": "esriFieldTypeInteger",
+      "alias": "ADDRESSID",
+      "domain": null
+    },
+    {
+      "name": "ADDRESS_NUMBER",
+      "type": "esriFieldTypeInteger",
+      "alias": "ADDRESS_NUMBER",
+      "domain": null
+    },
+    {
+      "name": "ADDRESS_NUMBER_HIGH",
+      "type": "esriFieldTypeInteger",
+      "alias": "ADDRESS_NUMBER_HIGH",
+      "domain": null
+    },
+    {
+      "name": "ADDRESS_QUALIFIER",
+      "type": "esriFieldTypeString",
+      "alias": "ADDRESS_QUALIFIER",
+      "length": 8,
+      "domain": null
+    },
+    {
+      "name": "UNIT_TYPE",
+      "type": "esriFieldTypeString",
+      "alias": "UNIT_TYPE",
+      "length": 8,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_UnitType",
+        "description": "Unit types to use for address point units.",
+        "codedValues": [
+          {
+            "name": "UNIT",
+            "code": "UNIT"
+          },
+          {
+            "name": "Lower",
+            "code": "Lower"
+          },
+          {
+            "name": "LOT",
+            "code": "LOT"
+          },
+          {
+            "name": "Upper",
+            "code": "Upper"
+          },
+          {
+            "name": "SUITE",
+            "code": "SUITE"
+          },
+          {
+            "name": "APT",
+            "code": "APT"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "UNIT",
+      "type": "esriFieldTypeString",
+      "alias": "UNIT",
+      "length": 12,
+      "domain": null
+    },
+    {
+      "name": "ROADNAMEID",
+      "type": "esriFieldTypeInteger",
+      "alias": "ROADNAMEID",
+      "domain": null
+    },
+    {
+      "name": "ROADNAME",
+      "type": "esriFieldTypeString",
+      "alias": "ROADNAME",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "ROAD_NUM",
+      "type": "esriFieldTypeSmallInteger",
+      "alias": "ROAD_NUM",
+      "domain": null
+    },
+    {
+      "name": "MU",
+      "type": "esriFieldTypeString",
+      "alias": "MU",
+      "length": 1,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_Mu",
+        "description": "Municipality code as first initial.",
+        "codedValues": [
+          {
+            "name": "B",
+            "code": "B"
+          },
+          {
+            "name": "E",
+            "code": "E"
+          },
+          {
+            "name": "I",
+            "code": "I"
+          },
+          {
+            "name": "N",
+            "code": "N"
+          },
+          {
+            "name": "S",
+            "code": "S"
+          },
+          {
+            "name": "T",
+            "code": "T"
+          },
+          {
+            "name": "W",
+            "code": "W"
+          },
+          {
+            "name": "Z",
+            "code": "Z"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "PARENT_ADDRESSID",
+      "type": "esriFieldTypeInteger",
+      "alias": "PARENT_ADDRESSID",
+      "domain": null
+    },
+    {
+      "name": "DATA_SOURCE",
+      "type": "esriFieldTypeString",
+      "alias": "DATA_SOURCE",
+      "length": 1,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_DataSource",
+        "description": "Data source of address point. \"M\" for municipality, \"C\" for county if no formal notification, \"X\" from developer.",
+        "codedValues": [
+          {
+            "name": "M",
+            "code": "M"
+          },
+          {
+            "name": "C",
+            "code": "C"
+          },
+          {
+            "name": "X",
+            "code": "X"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "XCOORD",
+      "type": "esriFieldTypeDouble",
+      "alias": "XCOORD",
+      "domain": null
+    },
+    {
+      "name": "YCOORD",
+      "type": "esriFieldTypeDouble",
+      "alias": "YCOORD",
+      "domain": null
+    },
+    {
+      "name": "LAT",
+      "type": "esriFieldTypeDouble",
+      "alias": "LAT",
+      "domain": null
+    },
+    {
+      "name": "LONG_",
+      "type": "esriFieldTypeDouble",
+      "alias": "LONG_",
+      "domain": null
+    },
+    {
+      "name": "URBAN",
+      "type": "esriFieldTypeString",
+      "alias": "URBAN",
+      "length": 1,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_YesNo",
+        "description": "Yes no values to be used in urban, IsException, and most DC fields.",
+        "codedValues": [
+          {
+            "name": "N",
+            "code": "N"
+          },
+          {
+            "name": "Y",
+            "code": "Y"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "IS_EXCEPTION",
+      "type": "esriFieldTypeString",
+      "alias": "IS_EXCEPTION",
+      "length": 1,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_YesNo",
+        "description": "Yes no values to be used in urban, IsException, and most DC fields.",
+        "codedValues": [
+          {
+            "name": "N",
+            "code": "N"
+          },
+          {
+            "name": "Y",
+            "code": "Y"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "EXCEPTION_NOTE",
+      "type": "esriFieldTypeString",
+      "alias": "EXCEPTION_NOTE",
+      "length": 50,
+      "domain": null
+    },
+    {
+      "name": "EDIT_USERNAME",
+      "type": "esriFieldTypeString",
+      "alias": "EDIT_USERNAME",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "EDIT_DATE",
+      "type": "esriFieldTypeDate",
+      "alias": "EDIT_DATE",
+      "length": 8,
+      "domain": null
+    },
+    {
+      "name": "END_DATE",
+      "type": "esriFieldTypeDate",
+      "alias": "END_DATE",
+      "length": 8,
+      "domain": null
+    },
+    {
+      "name": "END_USERNAME",
+      "type": "esriFieldTypeString",
+      "alias": "END_USERNAME",
+      "length": 20,
+      "domain": null
+    },
+    {
+      "name": "END_REASON",
+      "type": "esriFieldTypeString",
+      "alias": "END_REASON",
+      "length": 1,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_EndReason",
+        "description": "Reason for enddating an address.",
+        "codedValues": [
+          {
+            "name": "R",
+            "code": "R"
+          },
+          {
+            "name": "E",
+            "code": "E"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "START_DATE",
+      "type": "esriFieldTypeDate",
+      "alias": "START_DATE",
+      "length": 8,
+      "domain": null
+    },
+    {
+      "name": "Community",
+      "type": "esriFieldTypeString",
+      "alias": "Community",
+      "length": 15,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_Community_1",
+        "description": "Community that address is in. Not including Woodstock, Ingersoll or Tillsonburg, as these are urban areas.",
+        "codedValues": [
+          {
+            "name": "BEACHVILLE",
+            "code": "BEACHVILLE"
+          },
+          {
+            "name": "BRIGHT",
+            "code": "BRIGHT"
+          },
+          {
+            "name": "BROWNSVILLE",
+            "code": "BROWNSVILLE"
+          },
+          {
+            "name": "BURGESSVILLE",
+            "code": "BURGESSVILLE"
+          },
+          {
+            "name": "CANNING",
+            "code": "CANNING"
+          },
+          {
+            "name": "CULLODEN",
+            "code": "CULLODEN"
+          },
+          {
+            "name": "CURRIES",
+            "code": "CURRIES"
+          },
+          {
+            "name": "DELMER",
+            "code": "DELMER"
+          },
+          {
+            "name": "DEREHAM CENTRE",
+            "code": "DEREHAM CENTRE"
+          },
+          {
+            "name": "DRUMBO",
+            "code": "DRUMBO"
+          },
+          {
+            "name": "EASTWOOD",
+            "code": "EASTWOOD"
+          },
+          {
+            "name": "EMBRO",
+            "code": "EMBRO"
+          },
+          {
+            "name": "FOLDENS",
+            "code": "FOLDENS"
+          },
+          {
+            "name": "GOBLES",
+            "code": "GOBLES"
+          },
+          {
+            "name": "HARRINGTON",
+            "code": "HARRINGTON"
+          },
+          {
+            "name": "HAWTREY",
+            "code": "HAWTREY"
+          },
+          {
+            "name": "HICKSON",
+            "code": "HICKSON"
+          },
+          {
+            "name": "HOLBROOK",
+            "code": "HOLBROOK"
+          },
+          {
+            "name": "INNERKIP",
+            "code": "INNERKIP"
+          },
+          {
+            "name": "KINTORE",
+            "code": "KINTORE"
+          },
+          {
+            "name": "LAKESIDE",
+            "code": "LAKESIDE"
+          },
+          {
+            "name": "MOUNT ELGIN",
+            "code": "MOUNT ELGIN"
+          },
+          {
+            "name": "NORWICH",
+            "code": "NORWICH"
+          },
+          {
+            "name": "OSTRANDER",
+            "code": "OSTRANDER"
+          },
+          {
+            "name": "OTTERVILLE",
+            "code": "OTTERVILLE"
+          },
+          {
+            "name": "OXFORD CENTRE",
+            "code": "OXFORD CENTRE"
+          },
+          {
+            "name": "PLATTSVILLE",
+            "code": "PLATTSVILLE"
+          },
+          {
+            "name": "PRINCETON",
+            "code": "PRINCETON"
+          },
+          {
+            "name": "SALFORD",
+            "code": "SALFORD"
+          },
+          {
+            "name": "SPRINGFORD",
+            "code": "SPRINGFORD"
+          },
+          {
+            "name": "SWEABURG",
+            "code": "SWEABURG"
+          },
+          {
+            "name": "TAVISTOCK",
+            "code": "TAVISTOCK"
+          },
+          {
+            "name": "THAMESFORD",
+            "code": "THAMESFORD"
+          },
+          {
+            "name": "VERSCHOYLE",
+            "code": "VERSCHOYLE"
+          },
+          {
+            "name": "WASHINGTON",
+            "code": "WASHINGTON"
+          },
+          {
+            "name": "WOLVERTON",
+            "code": "WOLVERTON"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "COMMUNITY_ADDRESS",
+      "type": "esriFieldTypeString",
+      "alias": "COMMUNITY_ADDRESS",
+      "length": 100,
+      "domain": null
+    },
+    {
+      "name": "Shape",
+      "type": "esriFieldTypeGeometry",
+      "alias": "Shape",
+      "domain": null
+    },
+    {
+      "name": "PINParent",
+      "type": "esriFieldTypeString",
+      "alias": "PINParent",
+      "length": 9,
+      "domain": null
+    },
+    {
+      "name": "County_DC",
+      "type": "esriFieldTypeString",
+      "alias": "County_DC",
+      "length": 10,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_YesNo",
+        "description": "Yes no values to be used in urban, IsException, and most DC fields.",
+        "codedValues": [
+          {
+            "name": "N",
+            "code": "N"
+          },
+          {
+            "name": "Y",
+            "code": "Y"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "WaterWW_DC",
+      "type": "esriFieldTypeString",
+      "alias": "WaterWW_DC",
+      "length": 10,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_YesNo",
+        "description": "Yes no values to be used in urban, IsException, and most DC fields.",
+        "codedValues": [
+          {
+            "name": "N",
+            "code": "N"
+          },
+          {
+            "name": "Y",
+            "code": "Y"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "Muni_DC",
+      "type": "esriFieldTypeString",
+      "alias": "Muni_DC",
+      "length": 10,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_YesNo",
+        "description": "Yes no values to be used in urban, IsException, and most DC fields.",
+        "codedValues": [
+          {
+            "name": "N",
+            "code": "N"
+          },
+          {
+            "name": "Y",
+            "code": "Y"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "DC_ServiceArea",
+      "type": "esriFieldTypeString",
+      "alias": "DC_ServiceArea",
+      "length": 50,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_DCServiceArea",
+        "description": "Development charge service area.",
+        "codedValues": [
+          {
+            "name": "DRUMBO",
+            "code": "DRUMBO"
+          },
+          {
+            "name": "INGERSOLL",
+            "code": "INGERSOLL"
+          },
+          {
+            "name": "INNERKIP",
+            "code": "INNERKIP"
+          },
+          {
+            "name": "MOUNT ELGIN",
+            "code": "MOUNT ELGIN"
+          },
+          {
+            "name": "NORWICH",
+            "code": "NORWICH"
+          },
+          {
+            "name": "PLATTSVILLE",
+            "code": "PLATTSVILLE"
+          },
+          {
+            "name": "TAVISTOCK",
+            "code": "TAVISTOCK"
+          },
+          {
+            "name": "THAMESFORD",
+            "code": "THAMESFORD"
+          },
+          {
+            "name": "TILLSONBURG",
+            "code": "TILLSONBURG"
+          },
+          {
+            "name": "WOODSTOCK",
+            "code": "WOODSTOCK"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    },
+    {
+      "name": "PropertyRSN",
+      "type": "esriFieldTypeInteger",
+      "alias": "PropertyRSN",
+      "domain": null
+    },
+    {
+      "name": "ParentPropertyRSN",
+      "type": "esriFieldTypeInteger",
+      "alias": "ParentPropertyRSN",
+      "domain": null
+    },
+    {
+      "name": "Post_Code",
+      "type": "esriFieldTypeString",
+      "alias": "Postal Code",
+      "length": 255,
+      "domain": null
+    },
+    {
+      "name": "Province",
+      "type": "esriFieldTypeString",
+      "alias": "Province",
+      "length": 255,
+      "domain": {
+        "type": "codedValue",
+        "name": "Add_Province",
+        "description": "Province values as required by NENA standard for address points. Default to ON.",
+        "codedValues": [
+          {
+            "name": "Alberta",
+            "code": "AB"
+          },
+          {
+            "name": "British Columbia",
+            "code": "BC"
+          },
+          {
+            "name": "Manitoba",
+            "code": "MB"
+          },
+          {
+            "name": "New Brunswick",
+            "code": "NB"
+          },
+          {
+            "name": "Newfoundland and Labrador",
+            "code": "NL"
+          },
+          {
+            "name": "Nova Scotia",
+            "code": "NS"
+          },
+          {
+            "name": "Northwest Territories",
+            "code": "NT"
+          },
+          {
+            "name": "Nunavut",
+            "code": "NU"
+          },
+          {
+            "name": "Ontario",
+            "code": "ON"
+          },
+          {
+            "name": "Prince Edward Island",
+            "code": "PE"
+          },
+          {
+            "name": "Québec",
+            "code": "QC"
+          },
+          {
+            "name": "Saskatchewan",
+            "code": "SK"
+          },
+          {
+            "name": "Yukon",
+            "code": "YT"
+          }
+        ],
+        "mergePolicy": "esriMPTDefaultValue",
+        "splitPolicy": "esriSPTDefaultValue"
+      }
+    }
+  ],
+  "geometryField": {
+    "name": "Shape",
+    "type": "esriFieldTypeGeometry",
+    "alias": "Shape"
+  },
+  "indexes": [
+    {
+      "name": "R23756_pk",
+      "fields": "OBJECTID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    },
+    {
+      "name": "S15782_idx",
+      "fields": "Shape",
+      "isAscending": true,
+      "isUnique": true,
+      "description": ""
+    }
+  ],
+  "subtypes": [],
+  "relationships": [],
+  "canModifyLayer": true,
+  "canScaleSymbols": false,
+  "hasLabels": false,
+  "capabilities": "Query,Map,Data",
+  "maxRecordCount": 500000,
+  "maxSelectionCount": 2000,
+  "supportsStatistics": true,
+  "supportsExceedsLimitStatistics": true,
+  "supportsAdvancedQueries": true,
+  "hasZ": true,
+  "hasM": true,
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "isDataVersioned": false,
+  "ownershipBasedAccessControlForFeatures": {
+    "allowOthersToQuery": true
+  },
+  "useStandardizedQueries": true,
+  "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelRelation"
+  ],
+  "advancedQueryCapabilities": {
+    "useStandardizedQueries": true,
+    "supportsStatistics": true,
+    "supportsPercentileStatistics": true,
+    "supportsHavingClause": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsCountDistinct": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsPagination": true,
+    "supportsLod": false,
+    "supportsQueryWithLodSR": false,
+    "supportsTrueCurve": true,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsReturningQueryExtent": true,
+    "supportsQueryWithDistance": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsSqlFormat": false,
+    "supportsQueryAnalytic": true,
+    "supportsCurrentUserQueries": true
+  },
+  "supportsDatumTransformation": true,
+  "advancedQueryAnalyticCapabilities": {
+    "supportsLinearRegression": true,
+    "supportsAsync": false,
+    "supportsPercentileAnalytic": true
+  },
+  "dateFieldsTimeReference": null,
+  "preferredTimeReference": null,
+  "datesInUnknownTimezone": false,
+  "hasMetadata": true,
+  "isDataArchived": false,
+  "archivingInfo": {
+    "supportsQueryWithHistoricMoment": false,
+    "startArchivingMoment": -1
+  },
+  "supportsCoordinatesQuantization": true,
+  "supportsDynamicLegends": true
+}

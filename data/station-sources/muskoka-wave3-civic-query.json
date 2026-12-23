@@ -1,0 +1,16 @@
+{
+  "url": "https://maps.muskoka.on.ca/portal/sharing/servers/bd3cb3dcbbe14c1ba31327a4b05a87b2/rest/services/Addressing/Addressing_Service_Public/MapServer/0",
+  "where": "(StreetNumber=225 AND UPPER(StreetName) LIKE '%TAYLOR%') OR (StreetNumber=3448 AND UPPER(StreetName) LIKE '%118%') OR (StreetNumber=190 AND UPPER(StreetName) LIKE '%HARVIE%') OR (StreetNumber=1030 AND UPPER(StreetName) LIKE '%KILWORTHY%') OR (StreetNumber=1622 AND UPPER(StreetName) LIKE '%BARKWAY%') OR (StreetNumber=1 AND UPPER(StreetName) LIKE '%PAYNE%') OR (StreetNumber=387 AND UPPER(StreetName) LIKE '%MARY LAKE%') OR (StreetNumber=1006 AND UPPER(StreetName) LIKE '%BUCKEYE%') OR (StreetNumber=3951 AND UPPER(StreetName) LIKE '%169%') OR (StreetNumber=1015 AND UPPER(StreetName) LIKE '%GREY%') OR (StreetNumber=1030 AND UPPER(StreetName) LIKE '%TORRANCE%') OR (StreetNumber=1074 AND UPPER(StreetName) LIKE '%WALKER%') OR (StreetNumber=1131 AND UPPER(StreetName) LIKE '%JUDDHAVEN%') OR (StreetNumber=1 AND UPPER(StreetName) LIKE '%LEE VALLEY%') OR (StreetNumber=1002 AND UPPER(StreetName) LIKE '%SPRING%') OR (StreetNumber=2201 AND UPPER(StreetName) LIKE '%WINDERMERE%') OR (StreetNumber=1229 AND UPPER(StreetName) LIKE '%MILFORD BAY%') OR (StreetNumber=1230 AND UPPER(StreetName) LIKE '%FOX POINT%') OR (StreetNumber=1007 AND UPPER(StreetName) LIKE '%LIMBERLOST%') OR (StreetNumber=12 AND UPPER(StreetName) LIKE '%UNIVERSITY%') OR (StreetNumber=2309 AND UPPER(StreetName) LIKE '%LIMBERLOST%') OR (StreetNumber=2507 AND UPPER(StreetName) LIKE '%HONEY HARBOUR%') OR (StreetNumber=16 AND UPPER(StreetName) LIKE '%MUSKOKA%') OR (StreetNumber=14 AND UPPER(StreetName) LIKE '%BRESSETTE%')",
+  "outFields": [
+    "OBJECTID",
+    "StreetNumber",
+    "StreetQual",
+    "StreetName",
+    "StreetUnit",
+    "StreetAlias",
+    "Location",
+    "Municipality"
+  ],
+  "fetchedOn": "2026-12-23",
+  "expectedFeatures": 37
+}

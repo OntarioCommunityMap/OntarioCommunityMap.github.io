@@ -1,0 +1,1938 @@
+{
+  "currentVersion": 12,
+  "id": 0,
+  "name": "Public Service",
+  "type": "Feature Layer",
+  "serviceItemId": "b36d77fb4a8145eebc0ab1ff602b55bf",
+  "cacheMaxAge": 3600,
+  "isView": true,
+  "isUpdatableView": true,
+  "sourceSchemaChangesAllowed": true,
+  "displayField": "Service_Name",
+  "description": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN>Includes, Ambulance, and Fire Stations, Hospitals, Government Offices, Airports, Child Care, Schools, Museum</SPAN></P></DIV></DIV></DIV>",
+  "copyrightText": "County of Grey",
+  "defaultVisibility": false,
+  "editingInfo": {
+    "lastEditDate": 1777566522690,
+    "schemaLastEditDate": 1777566522690,
+    "dataLastEditDate": 1777566522690
+  },
+  "relationships": [],
+  "isDataVersioned": false,
+  "hasContingentValuesDefinition": false,
+  "supportsAppend": true,
+  "supportsCalculate": true,
+  "supportsASyncCalculate": true,
+  "supportsTruncate": false,
+  "supportsAttachmentsByUploadId": true,
+  "supportsAttachmentsResizing": true,
+  "supportsRollbackOnFailureParameter": true,
+  "supportsStatistics": true,
+  "supportsExceedsLimitStatistics": true,
+  "supportsAdvancedQueries": true,
+  "supportsValidateSql": true,
+  "supportsCoordinatesQuantization": true,
+  "supportsLayerOverrides": true,
+  "supportsTilesAndBasicQueriesMode": true,
+  "supportsFieldDescriptionProperty": true,
+  "supportsQuantizationEditMode": true,
+  "supportsColumnStoreIndex": true,
+  "supportsApplyEditsWithGlobalIds": false,
+  "supportsReturningQueryGeometry": true,
+  "enableNullGeometry": false,
+  "advancedQueryCapabilities": {
+    "supportsPagination": true,
+    "supportsPaginationOnAggregatedQueries": true,
+    "supportsQueryRelatedPagination": true,
+    "supportsQueryWithDistance": true,
+    "supportsOutDistance": true,
+    "supportsReturningQueryExtent": true,
+    "supportsStatistics": true,
+    "supportsOrderBy": true,
+    "supportsDistinct": true,
+    "supportsQueryWithResultType": true,
+    "supportsSqlExpression": true,
+    "supportsTimeRelation": true,
+    "supportsAdvancedQueryRelated": true,
+    "supportsCountDistinct": true,
+    "supportsPercentileStatistics": true,
+    "supportsApproxPercentileStatistics": true,
+    "supportsSpatialAggregationStatistics": true,
+    "supportedSpatialAggregationStatistics": [
+      "EnvelopeAggregate",
+      "CentroidAggregate",
+      "ConvexHullAggregate"
+    ],
+    "supportsLod": true,
+    "supportsQueryWithLodSR": false,
+    "supportedLodTypes": [
+      "geohash"
+    ],
+    "supportsReturningGeometryCentroid": false,
+    "supportsReturningGeometryEnvelope": false,
+    "supportsQueryWithDatumTransformation": true,
+    "supportsCurrentUserQueries": true,
+    "supportsHavingClause": true,
+    "supportsOutFieldSQLExpression": true,
+    "supportsMaxRecordCountFactor": true,
+    "supportsTopFeaturesQuery": true,
+    "supportsDisjointSpatialRel": true,
+    "supportsQueryWithCacheHint": true,
+    "supportedOperationsWithCacheHint": [
+      "query",
+      "queryTopFilter",
+      "queryAnalytics",
+      "queryAttachments",
+      "queryRelated",
+      "queryBins",
+      "queryPivot"
+    ],
+    "supportsQueryAnalytic": true,
+    "supportsQueryPivot": true,
+    "supportsQueryBins": true,
+    "supportsDefaultSR": true,
+    "supportsTranslations": false,
+    "supportsAggIds": true,
+    "supportsQueryWithCollation": true,
+    "supportsISODOW": true,
+    "supportsISOWeek": true,
+    "supportsFullTextSearch": true,
+    "fullTextSearchCapabilities": {
+      "supportsAccentSensitivity": true,
+      "supportsStopWords": true,
+      "supportsSearchOperator": true,
+      "supportsOperator": true
+    }
+  },
+  "advancedQueryAnalyticCapabilities": {
+    "supportsLinearRegression": true,
+    "supportsTrendlineRegression": true,
+    "supportsAsync": true,
+    "supportsPercentileAnalytic": true
+  },
+  "queryBinsCapabilities": {
+    "supportsAsync": true,
+    "supportsAutoIntervalBin": true,
+    "supportsFixedIntervalBin": true,
+    "supportsFixedBoundariesBin": true,
+    "supportsDateBin": true,
+    "supportsClassificationBin": true,
+    "supportsStackBy": true,
+    "supportsSplitBy": true,
+    "supportsFirstDayOfWeek": true,
+    "supportsSnapToData": true,
+    "supportsReturnFullIntervalBin": true,
+    "supportsReturnStackValueRange": true,
+    "supportsNormalization": true,
+    "supportedStatisticTypes": [
+      "COUNT",
+      "SUM",
+      "AVG",
+      "VAR",
+      "VAR_SAMP",
+      "VAR_POP",
+      "STDDEV",
+      "STDDEV_SAMP",
+      "STDDEV_POP",
+      "MIN",
+      "MAX",
+      "PERCENTILE_CONT",
+      "PERCENTILE_DISC",
+      "APPROX_PERCENTILE_CONT",
+      "APPROX_PERCENTILE_DISC",
+      "CentroidAggregate",
+      "EnvelopeAggregate",
+      "ConvexHullAggregate"
+    ],
+    "supportedNormalizationTypes": [
+      "boxCox",
+      "field",
+      "inverse",
+      "log",
+      "naturalLog",
+      "percentOfTotal",
+      "squareRoot"
+    ]
+  },
+  "supportedOperationsWithCollation": "query,addField,updateField",
+  "advancedEditingCapabilities": {
+    "supportedSqlFormatsInCalculate": [
+      "standard"
+    ],
+    "supportsAsyncApplyEdits": true,
+    "supportsReturnEditResults": true,
+    "supportsApplyEditsbyUploadID": true,
+    "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+    "supportsTranslation": false,
+    "supportsMaxTranslations": 10
+  },
+  "infoInEstimates": [
+    "extent",
+    "count"
+  ],
+  "useStandardizedQueries": true,
+  "geometryType": "esriGeometryPoint",
+  "minScale": 0,
+  "maxScale": 0,
+  "extent": {
+    "xmin": -9040279.9677,
+    "ymin": 5461527.807300001,
+    "xmax": -8928190.5505,
+    "ymax": 5591055.748000003,
+    "spatialReference": {
+      "wkid": 102100,
+      "latestWkid": 3857
+    }
+  },
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857
+  },
+  "drawingInfo": {
+    "renderer": {
+      "type": "uniqueValue",
+      "field1": "Service_Type",
+      "uniqueValueInfos": [
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "78e7cbb88baa599cb80723b573951551",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFb0lEQVRIicXSe2xb9RXA8e992bETJ86rrZqH28RumiZrGyCdJjGa0a4dAtqJ9Y9OI1uhowiBRMW6VpPQAKEJiUqMaaVssFdRh7qWQQeF8lhIYKQS00ja0izFtZ2bl5M2iR0n9rWv77V/+wN1Wpa1S7RpO//9js75ffQ756fyPwr1/wa1tbWpIwMDrQhRD0hClifCuv42gN/vr7Zt268I4QIKZHBJTucHwWBwdFFQfX39ktAsHTPbHm1OVTWApqHGo9Qd/f4DET3yM2Hbm+/bc/+v127cypTmITJr8fL9X38OeGhRUE51PRXb8URzvqaaHAIcCrnlS5i89b7n/Z0vpBSH4/f68OhPN61eWxRP5si4BZ4bN7YTCi4cehzkwzUtO7QVK0jkLEq8LgIujQkrx+CGbbj1cz8uGvg481HnHy/53jrVok8m0KemSRmpYv/Kle15STpbW1vb39XVZV8XOlZVVWp5q4olTQFV0OTW+KLXxUjaYtChMrNmU/meL5jHb2ldyfPHDrHl9m+wv/1r5L+1hZMnX3vp054zFDsyafXLLRcGhuO9AnplVT0VCoVG5kCiqMgpZBVFkSGbJ27nuWLaTFk5yOexipdTIhfgLXbx8N0tfBo8w+GnX6ekqABflZfv3OnnxuZqF9A6kzRbL0au8ODjfygAnp0D2bZte8IfsfTEFIV5haGWTYw2tZKxBaQttKkRTl8aJyEFUJQiLo8XUqjNcs9dN2Alk5jpDHpfCNPIYJkmS30qCJGdN7qamprYkK4/UpUqfWZrczObN5TSvr8dT2U17aUf89X1Kq4m+MV7x3CvuJ2enl7u3nUPB354iNsaXHP2oagSvopyJBiYB3V1ddkNPt/JrGk+Y1kWr5w4wbrKQrKxblJumePdJpoKQ5MSTfUyt7R9hSO/fDHc7M3X/7sfNwcCsGF1aWkZXq+XY5E4M+vuIrP0IVxNazBVJz0zBtNXJgkbMzi6T2LHYj/H63p60ZAkyx53oZtwOITd9k2cq9YjiRy15W4MO894XiKBxliyHOtL36W6r/teyCCArC1QFQlFWgBkmOapnr/8+QO3270xk3qXpOZFq67inJHDFoK4kJEF2LEJvB++nFCN+FPgOnLkrxrpjIUkgVfNsH2N8/pQNBo1otFoW8Dna6yZfes9+9zrVYannIR/LTmRR56NcbM2yPrKCl7t7fuJBh8KATvbd3G25xNUVcMwDEYTPTRdDwJobGjYu2379oPxeFx1JN+mf0ih1f0au+5Is7TcxqHliRr7ePXdPgEgSRAIBHA6nei6zqUzZ6grnz+/eVBFRcXW2OSk8X5n55MP7jAP9ugeVGWcldVJJDmPrAgwPq/NOxzJi5fN87Ikrc3ZNmbGxLIsCtQFQIqm3dl79lzv7j0PHPStCvDEFg/pdJpnOz6js+MdHtv9JyoqP68NBoOTwLpsNiuu9qcNQ7zSm+jvGs0ICcb/JbR61aofNfj9995w003LSssqOX/+ApaVZXo6TmNjI9/etZvuoS0MdfUjCVF4te97ex/+XXFxce3s7Oy0YRjHw7r+m2u+KBAI3LH/wIEfjF+ekI4e/e10PB7rNlKpC3V1dbdFwuGRd958o9dTXHKzt7RswyP79rnGJ2Z2ei3rsU+iUeNCf//OebO6FrSkrKxleGRMOv3mG4nJ2NSyUChkAiiKUiJJkhnW9UcB6n2+W587dKjD56tZFnM6Pfx9YwuEpkZGDr/0qxcR+fzpyPCweTXvdrkcmUym6Oo5PDj4vhBic/DSZxMDAwOXF4LMgS6Ojk4BT/5zwbLly2vHxsa0f8xFhoY6FgrMg64V4Uhkr5zNphd78aKhUCjU958iC4L+W/E3rSJeRpMI4DkAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Government Office",
+          "label": "Administration"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "78e7cbb88baa599cb80723b573951551",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFb0lEQVRIicXSe2xb9RXA8e992bETJ86rrZqH28RumiZrGyCdJjGa0a4dAtqJ9Y9OI1uhowiBRMW6VpPQAKEJiUqMaaVssFdRh7qWQQeF8lhIYKQS00ja0izFtZ2bl5M2iR0n9rWv77V/+wN1Wpa1S7RpO//9js75ffQ756fyPwr1/wa1tbWpIwMDrQhRD0hClifCuv42gN/vr7Zt268I4QIKZHBJTucHwWBwdFFQfX39ktAsHTPbHm1OVTWApqHGo9Qd/f4DET3yM2Hbm+/bc/+v127cypTmITJr8fL9X38OeGhRUE51PRXb8URzvqaaHAIcCrnlS5i89b7n/Z0vpBSH4/f68OhPN61eWxRP5si4BZ4bN7YTCi4cehzkwzUtO7QVK0jkLEq8LgIujQkrx+CGbbj1cz8uGvg481HnHy/53jrVok8m0KemSRmpYv/Kle15STpbW1vb39XVZV8XOlZVVWp5q4olTQFV0OTW+KLXxUjaYtChMrNmU/meL5jHb2ldyfPHDrHl9m+wv/1r5L+1hZMnX3vp054zFDsyafXLLRcGhuO9AnplVT0VCoVG5kCiqMgpZBVFkSGbJ27nuWLaTFk5yOexipdTIhfgLXbx8N0tfBo8w+GnX6ekqABflZfv3OnnxuZqF9A6kzRbL0au8ODjfygAnp0D2bZte8IfsfTEFIV5haGWTYw2tZKxBaQttKkRTl8aJyEFUJQiLo8XUqjNcs9dN2Alk5jpDHpfCNPIYJkmS30qCJGdN7qamprYkK4/UpUqfWZrczObN5TSvr8dT2U17aUf89X1Kq4m+MV7x3CvuJ2enl7u3nUPB354iNsaXHP2oagSvopyJBiYB3V1ddkNPt/JrGk+Y1kWr5w4wbrKQrKxblJumePdJpoKQ5MSTfUyt7R9hSO/fDHc7M3X/7sfNwcCsGF1aWkZXq+XY5E4M+vuIrP0IVxNazBVJz0zBtNXJgkbMzi6T2LHYj/H63p60ZAkyx53oZtwOITd9k2cq9YjiRy15W4MO894XiKBxliyHOtL36W6r/teyCCArC1QFQlFWgBkmOapnr/8+QO3270xk3qXpOZFq67inJHDFoK4kJEF2LEJvB++nFCN+FPgOnLkrxrpjIUkgVfNsH2N8/pQNBo1otFoW8Dna6yZfes9+9zrVYannIR/LTmRR56NcbM2yPrKCl7t7fuJBh8KATvbd3G25xNUVcMwDEYTPTRdDwJobGjYu2379oPxeFx1JN+mf0ih1f0au+5Is7TcxqHliRr7ePXdPgEgSRAIBHA6nei6zqUzZ6grnz+/eVBFRcXW2OSk8X5n55MP7jAP9ugeVGWcldVJJDmPrAgwPq/NOxzJi5fN87Ikrc3ZNmbGxLIsCtQFQIqm3dl79lzv7j0PHPStCvDEFg/pdJpnOz6js+MdHtv9JyoqP68NBoOTwLpsNiuu9qcNQ7zSm+jvGs0ICcb/JbR61aofNfj9995w003LSssqOX/+ApaVZXo6TmNjI9/etZvuoS0MdfUjCVF4te97ex/+XXFxce3s7Oy0YRjHw7r+m2u+KBAI3LH/wIEfjF+ekI4e/e10PB7rNlKpC3V1dbdFwuGRd958o9dTXHKzt7RswyP79rnGJ2Z2ei3rsU+iUeNCf//OebO6FrSkrKxleGRMOv3mG4nJ2NSyUChkAiiKUiJJkhnW9UcB6n2+W587dKjD56tZFnM6Pfx9YwuEpkZGDr/0qxcR+fzpyPCweTXvdrkcmUym6Oo5PDj4vhBic/DSZxMDAwOXF4LMgS6Ojk4BT/5zwbLly2vHxsa0f8xFhoY6FgrMg64V4Uhkr5zNphd78aKhUCjU958iC4L+W/E3rSJeRpMI4DkAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Licensing",
+          "label": "Administration"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "78e7cbb88baa599cb80723b573951551",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFb0lEQVRIicXSe2xb9RXA8e992bETJ86rrZqH28RumiZrGyCdJjGa0a4dAtqJ9Y9OI1uhowiBRMW6VpPQAKEJiUqMaaVssFdRh7qWQQeF8lhIYKQS00ja0izFtZ2bl5M2iR0n9rWv77V/+wN1Wpa1S7RpO//9js75ffQ756fyPwr1/wa1tbWpIwMDrQhRD0hClifCuv42gN/vr7Zt268I4QIKZHBJTucHwWBwdFFQfX39ktAsHTPbHm1OVTWApqHGo9Qd/f4DET3yM2Hbm+/bc/+v127cypTmITJr8fL9X38OeGhRUE51PRXb8URzvqaaHAIcCrnlS5i89b7n/Z0vpBSH4/f68OhPN61eWxRP5si4BZ4bN7YTCi4cehzkwzUtO7QVK0jkLEq8LgIujQkrx+CGbbj1cz8uGvg481HnHy/53jrVok8m0KemSRmpYv/Kle15STpbW1vb39XVZV8XOlZVVWp5q4olTQFV0OTW+KLXxUjaYtChMrNmU/meL5jHb2ldyfPHDrHl9m+wv/1r5L+1hZMnX3vp054zFDsyafXLLRcGhuO9AnplVT0VCoVG5kCiqMgpZBVFkSGbJ27nuWLaTFk5yOexipdTIhfgLXbx8N0tfBo8w+GnX6ekqABflZfv3OnnxuZqF9A6kzRbL0au8ODjfygAnp0D2bZte8IfsfTEFIV5haGWTYw2tZKxBaQttKkRTl8aJyEFUJQiLo8XUqjNcs9dN2Alk5jpDHpfCNPIYJkmS30qCJGdN7qamprYkK4/UpUqfWZrczObN5TSvr8dT2U17aUf89X1Kq4m+MV7x3CvuJ2enl7u3nUPB354iNsaXHP2oagSvopyJBiYB3V1ddkNPt/JrGk+Y1kWr5w4wbrKQrKxblJumePdJpoKQ5MSTfUyt7R9hSO/fDHc7M3X/7sfNwcCsGF1aWkZXq+XY5E4M+vuIrP0IVxNazBVJz0zBtNXJgkbMzi6T2LHYj/H63p60ZAkyx53oZtwOITd9k2cq9YjiRy15W4MO894XiKBxliyHOtL36W6r/teyCCArC1QFQlFWgBkmOapnr/8+QO3270xk3qXpOZFq67inJHDFoK4kJEF2LEJvB++nFCN+FPgOnLkrxrpjIUkgVfNsH2N8/pQNBo1otFoW8Dna6yZfes9+9zrVYannIR/LTmRR56NcbM2yPrKCl7t7fuJBh8KATvbd3G25xNUVcMwDEYTPTRdDwJobGjYu2379oPxeFx1JN+mf0ih1f0au+5Is7TcxqHliRr7ePXdPgEgSRAIBHA6nei6zqUzZ6grnz+/eVBFRcXW2OSk8X5n55MP7jAP9ugeVGWcldVJJDmPrAgwPq/NOxzJi5fN87Ikrc3ZNmbGxLIsCtQFQIqm3dl79lzv7j0PHPStCvDEFg/pdJpnOz6js+MdHtv9JyoqP68NBoOTwLpsNiuu9qcNQ7zSm+jvGs0ICcb/JbR61aofNfj9995w003LSssqOX/+ApaVZXo6TmNjI9/etZvuoS0MdfUjCVF4te97ex/+XXFxce3s7Oy0YRjHw7r+m2u+KBAI3LH/wIEfjF+ekI4e/e10PB7rNlKpC3V1dbdFwuGRd958o9dTXHKzt7RswyP79rnGJ2Z2ei3rsU+iUeNCf//OebO6FrSkrKxleGRMOv3mG4nJ2NSyUChkAiiKUiJJkhnW9UcB6n2+W587dKjD56tZFnM6Pfx9YwuEpkZGDr/0qxcR+fzpyPCweTXvdrkcmUym6Oo5PDj4vhBic/DSZxMDAwOXF4LMgS6Ojk4BT/5zwbLly2vHxsa0f8xFhoY6FgrMg64V4Uhkr5zNphd78aKhUCjU958iC4L+W/E3rSJeRpMI4DkAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "School Board",
+          "label": "Administration"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "684daf73919e802cd900cf3c9beb6b78",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAADtUlEQVRIie3Vf0xVZRzH8fe9cEckqOBQszudMZQfQQlm+UctTJrTNqtRUwe52CxQhoatOUeZq8mWwQx1jrtF6NLZkpbYgmXqtRx/BMiIEIMQEwWBGBj33nPO8zznnP5g3gILTO2/vv8+z/N5nefnCeU/rtD/gXsBOENdrpKEh5NTZ8bMegCgf6Cvt6Xp/E7AC1h3A6xIWvRYyWfVXye6Z0YT5nSAAwzTjttbXnHq6CeeC61N9VuB2n8LhIRPiSjNeWtnQf6mfKQJ3i4/g36JUiYRLti04VUy172SuG//vpqKD3aUaX5fIWDeDuCInD6jcnv50az1q5Zx3W/y1c83EEIhpEJIiRCK79sHWJ0cw/atm3HHpxTsyl0TPTI0mD0p4HQ6CzcUl2dlr0qnsU/Q2q+PhguJbhgIqZDKxhfQ8XzXxePzhshamc7ArvKs0rzMyYHik20frlkcy+GWEQypEELxeuo03FHhY/qt3X8Wn+6gprmb6oYuyrLT2RsWvkca2paJAOcT8fP4oUcLhhuGwB0VznBA4PF2YJoWG59ZyItpbvad7kSaNkIoKs92ELt0+bqL3hOF/OVkjQcS5kaEcO6SL7jmuqEjTYua5ms09mgIIUlq68UdPQVhCKTlQEjFmdYe5qQsjbnoPZEAtP4TEOewbTRDBjdUmTbrK+oRysRyhGIbGknuKBo6+xDKGp2BVBhCEjk3DmDBRMBUy7LHnBahLCynC8vh4H5LZ8faNGJnTSXX4x0TLqTCckUARE60B4267UDTdAI3ZyEkPr+O5h/hyJvLuc8VQsZ71XQPy2CwkAosi+62ZoDGiYC2HwclcTPCqP91dL1vBgipyPOcQSmT3qEAhuTPNqHISHmQui+/GADaJgKsqoZLvJM+n7pffgsOFlIS6rDZ9kIatg155WcY6g8E26VS5K98hONvnz7CuLfplntQV7lba1p0IHzZgmiOn78W/EqXMlk4JwoAB/YY/LWMJLpDpqMMrXR83i3AtW8/Ldp96NmSA/mZ9A8HOPlTD0IoAoZgy8delGlxddAXDH9+yUO8tGIJG/dXAVyZFMCySluKsz56ek9u6eyXtxVk5uTxVPgIde19XBn4HalMlj86n5znFnO4Q+dYxQGOFWWWKc1XeEvW3wKjZSrNt/nqwaIaz7mqkvb3P09Mi43nyWQnAP0Bi9Xvehg+dehCoLPpjp7rm1Ub6Gz6pjY7vuS0OyE1ZFrMbADzxsB1/XLLPfnhAFiWUm/ol1tuo+udAXdVfwCleymaYAfPXAAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Information Services",
+          "label": "Information"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "c286628b07c63a0ebf8e7f266f9d78b3",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEOElEQVRIie3Tf2jUdRzH8ef3vt/d7jY3t3nbbZ27c5vaTFNsoc2EmcvUQOmXSSVFREalVCiF/ZNEkIFCFBIR/YAQhUWggVLJLMNtOvcrddN5u23nNrfdL3fbbnff+36+n/5YiHqOLKM/pNc/X/jw5vN4fz7f90fjP4r2P3RnQ2Uez/aqxc73AyMyeM43/Kavt/f7fw3aAOopj6dAk/IuCVU7Hx21d42UFW/9bGhXSUnJWHd390+3DFVUVKRFgsF1ipQuFMVps8hF7gylKMdKUZYmnc+kSTXPCjPSJPGmCeyhNj5eIObs7ZY1qttd6fX7228Jio2OfrRjfeVbsv04Y0lBIJZgudOGYYLVopCbbmG61ULSlESCglBcEDMkax1G9lA8/ZDmci09398fmhKaP3Nm3r3Llv2+972nXWN9bYQ9M2g6XIMz14opIaKbBOOCsG7y5M5PWTg/neBQBnXbnmfckMQMkyWZ8bI+TQsaVs9eb3fvlptCNofj8w/efdmV6DtEIhojf2k1HPmOfJuFhJBX61a/uoNFc8cxAmfI1rKgwEOo20vMkIwnJYg4LkV5nVmzfvD29Px4HVTqdle/8/YbTzmNBkaZ3DQ20onrgUeY1lFLQggAFq3bxPJqN0awFSEEYiLIC7v28NXuTxgaHma2uwxXyRyyc3PY8+WB1SmQq7h49folKnogerXzscFOSlesIdRRO1lTUcVDm1ZhBk5gChPTMBHCRL94gM3bXqI/rHGp4SA2umg73s6lvsAvKVd3eWDg9HBvK47C2WjJAET9ABixyW+W524qt74CoWMIYSIMMYkJE0tmIWO+Xwl0DnC+5FkyjFE4046AKymQAFOYkjp9Hl7lPlbyBZlly4mHg8ze8TVZDg0t+humNR8l00GaNR81vYDOSBq+mI2HsxuIN7ZRHmnFngjQesMkXzcMhjAZn0jg6xthpQYtchZeWzlz9+9k7cZlWD2raJyYT2g8zsFTPp6rcLD75wY2V5ZjyiRSSkKnD5GVkfpqUlaqbS08WF5A2At2BHY9DlJiGkmkkUAzxvFkqny4ZiF50+yseO1xAAKNjQhh0hdJctk/wYVhPawoyuUUSFEUmdAFZiKMHu0HoNi3n9xojEFAj+vYDJP7PU4U1QYWFaRACh1QEIbg2IVRDp8MF53r6Rmc8kR20zyxcfuRbyoXOtcvvceRt7h0OpZrCoUhkHJy7KVIgAAsKrqwsH/fPk4eOxxtPBs5ntC0SMq9XQv92cWLtqyctNrms1XpFp5YUDL9sQUzM4vm5ShIYYKiMTgcoqW5heaWFjo6zl9sa22rn9D13T6fr51J/qZJ+UdNTU1J4ChwtMPLlma3u3JOof3bo/5koXegrrGn/0qdRVXrUdV6r9cbmGrjv4RuiNnl95/o8lO6wbNBra2vmbLj24WupqbmnyN/C7rd3HnQH4f1+saKvmGbAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Community Centre",
+          "label": "Community Centre"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "c286628b07c63a0ebf8e7f266f9d78b3",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEOElEQVRIie3Tf2jUdRzH8ef3vt/d7jY3t3nbbZ27c5vaTFNsoc2EmcvUQOmXSSVFREalVCiF/ZNEkIFCFBIR/YAQhUWggVLJLMNtOvcrddN5u23nNrfdL3fbbnff+36+n/5YiHqOLKM/pNc/X/jw5vN4fz7f90fjP4r2P3RnQ2Uez/aqxc73AyMyeM43/Kavt/f7fw3aAOopj6dAk/IuCVU7Hx21d42UFW/9bGhXSUnJWHd390+3DFVUVKRFgsF1ipQuFMVps8hF7gylKMdKUZYmnc+kSTXPCjPSJPGmCeyhNj5eIObs7ZY1qttd6fX7228Jio2OfrRjfeVbsv04Y0lBIJZgudOGYYLVopCbbmG61ULSlESCglBcEDMkax1G9lA8/ZDmci09398fmhKaP3Nm3r3Llv2+972nXWN9bYQ9M2g6XIMz14opIaKbBOOCsG7y5M5PWTg/neBQBnXbnmfckMQMkyWZ8bI+TQsaVs9eb3fvlptCNofj8w/efdmV6DtEIhojf2k1HPmOfJuFhJBX61a/uoNFc8cxAmfI1rKgwEOo20vMkIwnJYg4LkV5nVmzfvD29Px4HVTqdle/8/YbTzmNBkaZ3DQ20onrgUeY1lFLQggAFq3bxPJqN0awFSEEYiLIC7v28NXuTxgaHma2uwxXyRyyc3PY8+WB1SmQq7h49folKnogerXzscFOSlesIdRRO1lTUcVDm1ZhBk5gChPTMBHCRL94gM3bXqI/rHGp4SA2umg73s6lvsAvKVd3eWDg9HBvK47C2WjJAET9ABixyW+W524qt74CoWMIYSIMMYkJE0tmIWO+Xwl0DnC+5FkyjFE4046AKymQAFOYkjp9Hl7lPlbyBZlly4mHg8ze8TVZDg0t+humNR8l00GaNR81vYDOSBq+mI2HsxuIN7ZRHmnFngjQesMkXzcMhjAZn0jg6xthpQYtchZeWzlz9+9k7cZlWD2raJyYT2g8zsFTPp6rcLD75wY2V5ZjyiRSSkKnD5GVkfpqUlaqbS08WF5A2At2BHY9DlJiGkmkkUAzxvFkqny4ZiF50+yseO1xAAKNjQhh0hdJctk/wYVhPawoyuUUSFEUmdAFZiKMHu0HoNi3n9xojEFAj+vYDJP7PU4U1QYWFaRACh1QEIbg2IVRDp8MF53r6Rmc8kR20zyxcfuRbyoXOtcvvceRt7h0OpZrCoUhkHJy7KVIgAAsKrqwsH/fPk4eOxxtPBs5ntC0SMq9XQv92cWLtqyctNrms1XpFp5YUDL9sQUzM4vm5ShIYYKiMTgcoqW5heaWFjo6zl9sa22rn9D13T6fr51J/qZJ+UdNTU1J4ChwtMPLlma3u3JOof3bo/5koXegrrGn/0qdRVXrUdV6r9cbmGrjv4RuiNnl95/o8lO6wbNBra2vmbLj24WupqbmnyN/C7rd3HnQH4f1+saKvmGbAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Community Hall",
+          "label": "Community Centre"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "afed706e2825bec48f3fea8ee27c822e",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADtElEQVQ4ja2UbUidZRjHf9fzPMfzotNw1raT2jm6KSZzy3NcLpvI0qDoSx9qG0ULoy9F9KHGgiIoigiG9rEi+tBYr8xRBGtjhWIwnHuxubE87ukcPXuplWsvep5znre7DzpzyIxBF9yf7psf9/+6Ln4G/3MZS13GYrGYIdLkK9UIgFInjWBwJJVKnb9doBavaxiZqX9grbU6iVXbDArCZ4eJjA8RVwynx1P3A2pJYE1VVdJZHt1/aetbFS93ZtlYOsT13B4s52P04Hri2z8hGnqB/j+sli2fHvRXfPP2uYlTJ6puCXQrKg9c7O4tr4tarAkO8hdJjGAxTtkzXNfqOHTJpqLQR3JlM09sbuPLZR9U1vc+HR3LZi8sAiYSicDo1nfKV1dX8mpTBRJ6kIAGugglvqLIuYA+9Tx2IcvApRC7Wo8i0sCgUbQH2HwjvgHQ0dFhpKeuZba3J+iMRig1hBUhIawJAQ2unF9N3tXwxQBdx/ULfDXYzuvJPu7dubcj1rNtNJM6sxZQBsC5dLppuu3JaOtdYQIaFGkQ0YRiA4K64Ja9gn25FxEQUWgiON51RtIfcV9lN5MNmxprPbvWNM2zBoAP63NrNmBogi6CrgkBHUL6LPRP+zhKzYZScwfAvPg9j1a+RE/dBkpGD60DZoEYRpNV04xYh/H0jXg+2J5gicJXwtTVAWxPKHgajic4Prg+FNwCXavCvFubRDxvHbD3pimra5/jFG+k4EPOUyiEvCjyruB4Go7HHExwffAWbeGNKbvuyfBvx5mO/owt71G48zV8NIo0hS7wtxXA9YUZWyi4GgVPyLmC5Qj7z+cIm0dRuv7LPFCDkcj4EfKtBurKt7jBJMYdXQQENA3yUoMXWEU+NzQXXbA9wfE1DmRniKSOICL/Aivj8ZPO6I8Xhq1N0ZbQAMbFnVwt7sQQ0AS8lftwFOSnWrB9KLiC7QorShv5dXKKqjODp03TNOeB/f39biKRiPWZj9tD0S62lH6IZ83G1QBfgaMgYIdwXBvHE+qjj/GD+yLV77f1p9PmzYsNcOzYMafaf+Nytru3fLfs4GFHzf6Q2eY7CkrdIJ7j4niwz3qOgdNj1Lj2UyyQxE1TnjxxePk9u7bEdSO4+7MdX7dJcRnlJUGWRYK4CqbkC/LONdR0jtibDx24W3nPjmWzv99SDgATExNpoD3es21eX5cX6Gv5+BCR8aFhM20+wn/pa0H56dSZpphtxUpP/bRYsOO3L1gAMplMBsgA3y31bmH9Ay/WrFY4nNUdAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Organizations",
+          "label": "Community Social Service"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "afed706e2825bec48f3fea8ee27c822e",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADtElEQVQ4ja2UbUidZRjHf9fzPMfzotNw1raT2jm6KSZzy3NcLpvI0qDoSx9qG0ULoy9F9KHGgiIoigiG9rEi+tBYr8xRBGtjhWIwnHuxubE87ukcPXuplWsvep5znre7DzpzyIxBF9yf7psf9/+6Ln4G/3MZS13GYrGYIdLkK9UIgFInjWBwJJVKnb9doBavaxiZqX9grbU6iVXbDArCZ4eJjA8RVwynx1P3A2pJYE1VVdJZHt1/aetbFS93ZtlYOsT13B4s52P04Hri2z8hGnqB/j+sli2fHvRXfPP2uYlTJ6puCXQrKg9c7O4tr4tarAkO8hdJjGAxTtkzXNfqOHTJpqLQR3JlM09sbuPLZR9U1vc+HR3LZi8sAiYSicDo1nfKV1dX8mpTBRJ6kIAGugglvqLIuYA+9Tx2IcvApRC7Wo8i0sCgUbQH2HwjvgHQ0dFhpKeuZba3J+iMRig1hBUhIawJAQ2unF9N3tXwxQBdx/ULfDXYzuvJPu7dubcj1rNtNJM6sxZQBsC5dLppuu3JaOtdYQIaFGkQ0YRiA4K64Ja9gn25FxEQUWgiON51RtIfcV9lN5MNmxprPbvWNM2zBoAP63NrNmBogi6CrgkBHUL6LPRP+zhKzYZScwfAvPg9j1a+RE/dBkpGD60DZoEYRpNV04xYh/H0jXg+2J5gicJXwtTVAWxPKHgajic4Prg+FNwCXavCvFubRDxvHbD3pimra5/jFG+k4EPOUyiEvCjyruB4Go7HHExwffAWbeGNKbvuyfBvx5mO/owt71G48zV8NIo0hS7wtxXA9YUZWyi4GgVPyLmC5Qj7z+cIm0dRuv7LPFCDkcj4EfKtBurKt7jBJMYdXQQENA3yUoMXWEU+NzQXXbA9wfE1DmRniKSOICL/Aivj8ZPO6I8Xhq1N0ZbQAMbFnVwt7sQQ0AS8lftwFOSnWrB9KLiC7QorShv5dXKKqjODp03TNOeB/f39biKRiPWZj9tD0S62lH6IZ83G1QBfgaMgYIdwXBvHE+qjj/GD+yLV77f1p9PmzYsNcOzYMafaf+Nytru3fLfs4GFHzf6Q2eY7CkrdIJ7j4niwz3qOgdNj1Lj2UyyQxE1TnjxxePk9u7bEdSO4+7MdX7dJcRnlJUGWRYK4CqbkC/LONdR0jtibDx24W3nPjmWzv99SDgATExNpoD3es21eX5cX6Gv5+BCR8aFhM20+wn/pa0H56dSZpphtxUpP/bRYsOO3L1gAMplMBsgA3y31bmH9Ay/WrFY4nNUdAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Satellite Office",
+          "label": "Community Social Service"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "afed706e2825bec48f3fea8ee27c822e",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADtElEQVQ4ja2UbUidZRjHf9fzPMfzotNw1raT2jm6KSZzy3NcLpvI0qDoSx9qG0ULoy9F9KHGgiIoigiG9rEi+tBYr8xRBGtjhWIwnHuxubE87ukcPXuplWsvep5znre7DzpzyIxBF9yf7psf9/+6Ln4G/3MZS13GYrGYIdLkK9UIgFInjWBwJJVKnb9doBavaxiZqX9grbU6iVXbDArCZ4eJjA8RVwynx1P3A2pJYE1VVdJZHt1/aetbFS93ZtlYOsT13B4s52P04Hri2z8hGnqB/j+sli2fHvRXfPP2uYlTJ6puCXQrKg9c7O4tr4tarAkO8hdJjGAxTtkzXNfqOHTJpqLQR3JlM09sbuPLZR9U1vc+HR3LZi8sAiYSicDo1nfKV1dX8mpTBRJ6kIAGugglvqLIuYA+9Tx2IcvApRC7Wo8i0sCgUbQH2HwjvgHQ0dFhpKeuZba3J+iMRig1hBUhIawJAQ2unF9N3tXwxQBdx/ULfDXYzuvJPu7dubcj1rNtNJM6sxZQBsC5dLppuu3JaOtdYQIaFGkQ0YRiA4K64Ja9gn25FxEQUWgiON51RtIfcV9lN5MNmxprPbvWNM2zBoAP63NrNmBogi6CrgkBHUL6LPRP+zhKzYZScwfAvPg9j1a+RE/dBkpGD60DZoEYRpNV04xYh/H0jXg+2J5gicJXwtTVAWxPKHgajic4Prg+FNwCXavCvFubRDxvHbD3pimra5/jFG+k4EPOUyiEvCjyruB4Go7HHExwffAWbeGNKbvuyfBvx5mO/owt71G48zV8NIo0hS7wtxXA9YUZWyi4GgVPyLmC5Qj7z+cIm0dRuv7LPFCDkcj4EfKtBurKt7jBJMYdXQQENA3yUoMXWEU+NzQXXbA9wfE1DmRniKSOICL/Aivj8ZPO6I8Xhq1N0ZbQAMbFnVwt7sQQ0AS8lftwFOSnWrB9KLiC7QorShv5dXKKqjODp03TNOeB/f39biKRiPWZj9tD0S62lH6IZ83G1QBfgaMgYIdwXBvHE+qjj/GD+yLV77f1p9PmzYsNcOzYMafaf+Nytru3fLfs4GFHzf6Q2eY7CkrdIJ7j4niwz3qOgdNj1Lj2UyyQxE1TnjxxePk9u7bEdSO4+7MdX7dJcRnlJUGWRYK4CqbkC/LONdR0jtibDx24W3nPjmWzv99SDgATExNpoD3es21eX5cX6Gv5+BCR8aFhM20+wn/pa0H56dSZpphtxUpP/bRYsOO3L1gAMplMBsgA3y31bmH9Ay/WrFY4nNUdAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 15,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Main Office",
+          "label": "Community Social Service"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "2d5004711c4f25496d8be82a7052e6ee",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEz0lEQVRIicXVWWxUZRTA8f/c2ZdOZ1q6TCntlAJBLMHIVpaYRlAMSzRFSCgtCokSUBJs4UWpEYnBN4IYiIoGNAYoCCExNrZIwIplFxTSlq0NpTOlt7O0M9NZ7v3u+GYMtCou8bye853fw/lyjoH/OAz/F6AHlrnttuqJntxyo05v6woErt0Nho8CHwGhfwKML8xyHVg1p3zq1NISusODCCFQVWX6LZ9/euvNO5uu+XrXAl/9HcC6o3r5DYvDwbRxpah6PT1qF42XrjAYj6MoKuvmPZWdpePIis8byoFzjwpsdDocFHvyOXzxCu33+wgMRpg2rpQ8u5VMox6LULFLUODM2OEbjMx+FED3WH7OOoAdTafoj8Uo83pZPu9ppheNJj44wNDAAOFggFs9PiZ6cmf5BiNPApf/KjDJYrGNabj8M6WefGqfX4R3zBjMdjuXrl2n2+cjFR+CVJIci5mF47yc7Lj97KMAEx7PzWZJ+VSKPR4sNgttXV30DkQYm+2ifKyXRGSAcCjE6V+uc9Yvk5OT86osywVAM9AIqH8ERF0GiZs9PTgMBpzJBNkmM0azga9bz3O49Ryvb6xl3bY3cV29SkvdJspyPSU2u2PD1q3vbPCWeBmVnb0R2DkScLn1nl97a+I4iVSCeARuh3vY1XKO/lCILfVvU1VVBYDX66WiooL+QIDNmzczYcJ4UqkU27Zt21FfX38XODYcEOjsD51Uk6n5aBoilaLQbKAoM4NJU6ZQuXQp6XQaHZCXn8/297cTDIVwZmSQTKYQmiDDkaEr8Zbs6ezqbAaiDwIEh4beuxuNzS9y2BCqik6SeGXSWJILKvl07ycsXryE0tJSEvEEJpMJSZKIxxMITaAJjba2NjJdrjxgNbDrIQA4dac/SCiZwqrXU2C34jAaOHK4gUAgSFnZZApGj8ag16NpGpIkMRSPo2kamibIzcvD7XbjcDgqo9HosAC7z1x4blSuuWHyE5lOIUOkUw+uPJzOTGKxGEJVgTRrVq6m1+/HYrVS7PVSt2kTVStXYrc7MBiNFc1N3z40AwAqVxR+s/6NEslm0aEKHWllOVtqDzJjxkzKJk8mFA5jNpvp7LyD1WIF4H5vL+FwGLPZQvmsWZz47kRiuCEDZKyvK5Vc1jRWU5pIXE9GphtNirBw8WJisSFMJiOKomIymX57pNPpsNlsyHI/kl6Pz9fTMRLwTFoZi84WxGIpxu1awM17XzKqMESv3487KwtFMWEyKSxctIgL58/j8XiYM3custxPMBhCFSrtbW2NIwEeneTEYZ+GImTu+3eSUhJ48r30yTIWqxVFUVAUE9U1q6iuqUGINJDG5/Nz9scz3PP1KJqmfTwS8Fl38MqHcvQKBe7puJ0vcbt3H4e+aDlj1ncYckflzDRbzFitNjbW1pFOp9G0NJqmcfzYUQ41HDwuhHiR362MB4H4gQ+Sqfp3XzNFkx3c6NiL3JckJCfWQK9PluU92VlZ1fl5+QSDQaxWG0ajke7uu5w+fUoIIZbxwD566Bc1NZ6d/UPLxfqi8ZmzhKopXe0DTcANACFETZ8s7+4PBNbu37+vRi9J6T65705He3uzEGI3oDzYb7iTeWkoqr7Q/lNgmBQArZqmtbZ8f/rlkQr+DPhX41di/hV72QmBCwAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Recreational Services",
+          "label": "Recreation"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "2d5004711c4f25496d8be82a7052e6ee",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEz0lEQVRIicXVWWxUZRTA8f/c2ZdOZ1q6TCntlAJBLMHIVpaYRlAMSzRFSCgtCokSUBJs4UWpEYnBN4IYiIoGNAYoCCExNrZIwIplFxTSlq0NpTOlt7O0M9NZ7v3u+GYMtCou8bye853fw/lyjoH/OAz/F6AHlrnttuqJntxyo05v6woErt0Nho8CHwGhfwKML8xyHVg1p3zq1NISusODCCFQVWX6LZ9/euvNO5uu+XrXAl/9HcC6o3r5DYvDwbRxpah6PT1qF42XrjAYj6MoKuvmPZWdpePIis8byoFzjwpsdDocFHvyOXzxCu33+wgMRpg2rpQ8u5VMox6LULFLUODM2OEbjMx+FED3WH7OOoAdTafoj8Uo83pZPu9ppheNJj44wNDAAOFggFs9PiZ6cmf5BiNPApf/KjDJYrGNabj8M6WefGqfX4R3zBjMdjuXrl2n2+cjFR+CVJIci5mF47yc7Lj97KMAEx7PzWZJ+VSKPR4sNgttXV30DkQYm+2ifKyXRGSAcCjE6V+uc9Yvk5OT86osywVAM9AIqH8ERF0GiZs9PTgMBpzJBNkmM0azga9bz3O49Ryvb6xl3bY3cV29SkvdJspyPSU2u2PD1q3vbPCWeBmVnb0R2DkScLn1nl97a+I4iVSCeARuh3vY1XKO/lCILfVvU1VVBYDX66WiooL+QIDNmzczYcJ4UqkU27Zt21FfX38XODYcEOjsD51Uk6n5aBoilaLQbKAoM4NJU6ZQuXQp6XQaHZCXn8/297cTDIVwZmSQTKYQmiDDkaEr8Zbs6ezqbAaiDwIEh4beuxuNzS9y2BCqik6SeGXSWJILKvl07ycsXryE0tJSEvEEJpMJSZKIxxMITaAJjba2NjJdrjxgNbDrIQA4dac/SCiZwqrXU2C34jAaOHK4gUAgSFnZZApGj8ag16NpGpIkMRSPo2kamibIzcvD7XbjcDgqo9HosAC7z1x4blSuuWHyE5lOIUOkUw+uPJzOTGKxGEJVgTRrVq6m1+/HYrVS7PVSt2kTVStXYrc7MBiNFc1N3z40AwAqVxR+s/6NEslm0aEKHWllOVtqDzJjxkzKJk8mFA5jNpvp7LyD1WIF4H5vL+FwGLPZQvmsWZz47kRiuCEDZKyvK5Vc1jRWU5pIXE9GphtNirBw8WJisSFMJiOKomIymX57pNPpsNlsyHI/kl6Pz9fTMRLwTFoZi84WxGIpxu1awM17XzKqMESv3487KwtFMWEyKSxctIgL58/j8XiYM3custxPMBhCFSrtbW2NIwEeneTEYZ+GImTu+3eSUhJ48r30yTIWqxVFUVAUE9U1q6iuqUGINJDG5/Nz9scz3PP1KJqmfTwS8Fl38MqHcvQKBe7puJ0vcbt3H4e+aDlj1ncYckflzDRbzFitNjbW1pFOp9G0NJqmcfzYUQ41HDwuhHiR362MB4H4gQ+Sqfp3XzNFkx3c6NiL3JckJCfWQK9PluU92VlZ1fl5+QSDQaxWG0ajke7uu5w+fUoIIZbxwD566Bc1NZ6d/UPLxfqi8ZmzhKopXe0DTcANACFETZ8s7+4PBNbu37+vRi9J6T65705He3uzEGI3oDzYb7iTeWkoqr7Q/lNgmBQArZqmtbZ8f/rlkQr+DPhX41di/hV72QmBCwAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Community Centre / Recreational Services",
+          "label": "Recreation"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "8cdbb45256cbb9625ca52d3e1b12d7b6",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABcAAAAXCAYAAADgKtSgAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACAklEQVRIid3VTWjTYBzH8W/SzNZ21ejqS6sEqlNhh9kdhsjoFDxMEeZt+HITPXgpq4onDyKiiODYqBteVIbKEOthOnoRBWUgKuKsm4Mp7ZhYu7EyJrautakHYTa2zRJ1F/+n5Pf8nw/JQ/I8EotY0v+BX7s/fOvj5NfGAgXBLCQKYt5prwq17/eFyuJPhxIHrz9498dPevxAw2GgPJ7NqZpmj8tBR7sfd42dizdfMTAY18Vzubyl+F53zXtO7aTV7wWgsW4Nyr4bTM1kDLyDAXzjuuXz17YlFlavXPrv8CvhN4RO7EAUBQYG44zEUobhBfG5rEpiOs3pq8/ojYxSKGjHBYGSzBAeaNtKZ9APwNjEDKr6S2nbVYuy1slkKkNvZNQ8fqS1rmzesk3h9tkWLKJA7NMsdx+/J/3tuzncXeMoybYoK+g79xMG8HqW0Rls5uiFR+bw30uuttJ/aS9ytVWTRz9MV5xjGK+SRMY/f2GzIs9n3eEoXXeG/g5v9nlwyTZ67kWx2ySa6t08fDFB4PIT3XmG8PPHtpdkz0eS5FWd79AoXlzJVJqOvtd0h98u2KvBhaKNdnewH8lSuvMmUxniidmymCBq+zW4b9OqGODV++tq18s01btLclEEj8vxsiJ+8lDDBvZ0Wck4TR8WTI2rDJ/JVsQBiATmTMMValHP0B+VvJNAxJzI7gAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 17,
+            "height": 17,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Public Library",
+          "label": "Public Library"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "f4f67ff72a140f5e0bbc5d03da03eecf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIElEQVRIic3WeWxURRzA8e+89/btbruxtS2FVtKW7luONOgflqsYEvEgIWqCV2IpchTEGK6QgKt/kLYpFgkGoiQiSpEg0LScBgwaFK2BBtxtJYXabbeVsBwBKbXQdnu8feMfIsJuqyiSOMlkZpLfm0/mNzMvo3Gfi/a/AMZkZ3sy3e4PQucvZKia6rTrut2CTL/f3/+fAC/m59d6vV5X/enTrC4tRQiFq1d/OT46O3tmY2tr0z0BE8aNq+mqqHKVh/fRcKybuTlPMc27ku+qducW7d29nNbW1+8J6GhvL7qBefjhMXFcuWFSu+9zko4cxacJxIMJeYZhDA8Gg+f/NSCFSNeEk1VbIlxpkyzS7UhAVVXcHs9YPRSq0SxremNra/0/BkYZRuGSpUs3l5eXo0udpOR4hHkNIhYdCQ8gFAW34RnudDi+l0LMCLS0HL1rYKRhvLHS6904/dFcYZomFRUVaJqNLzLT+dGCX1OHYAOEgBFuI8EZH3840NJi/1sgZ/Ro76ri4rLxqcPYW/Aqh8wIetowDu2p5ERTgA3r13Ne1XBFfZeRkakvWLBQ+n0nN7oNY1lVVVVkQKC0rKxsbLyLPTNnkWxJshxOfrp4kR3Tn+GlygqKiop4d+3aAVednJJC/syCRZ+Wb7kEvBMDjM3JWZOjO9g3ex5DJWTanUgkbkccZ9s72PXcDJ7/bBulpaWUFJfEAAtfW8Cl0Dk++WjTxZgUjfJ4lhSXlLx5YN580hSVLIcDS4IEFCDT4STU00PVy6/w7MebSExMpKu7G1VVmTRpItOmPc3JpcvZUXO8Nz41pTIGsODEzm3b+l5QVD3L7sQ5ZTIdiQl0NQfpPFVPnKLykG5H6evlwNz5lNTXUV1dzRNTp9Jz0sepwoWEfvARcdg6/X5/dwzQ3Nx8QoHdKxzOfEtCyqSJJPb0cvbAQcZsL+dYwRySNRtDdTtDpMSXm8cQVaVhpIdwby/uZYtxjcvly61bLt+etjv2QELnnwOJUJQBNxPApWoY779He1YGrFlHv2nSH+7GFEr37XF3niIpb9xKWV8fQrcTEpABiChAURXqhKRu/36mhHtwaiqBXZWYiuy8PS76mHZGjUmWv7ciilBtNtLS00lLSqLtq2+oWbwcs68X0+XoGhRQhLgFyP5+VJeLuGjxD0DVSK09RdPGD+lqa0NaEX62qbQr6oVBgcbm5nWzDOOygMfz6nxzCgoLxSPVX3M9GIxJEeEwLavXcEVaHNSVnlpV3dAYDL4VHRZzk5uCwe3A9gisO+bzPaZA3pMTJs6+5NCkIYUYYcEwKQkj2a9I+a0qdpp2+9uNZ86cG2ilg/7sgsFgA9AAbDYtawmqoF5RxmNZeS6UyXYs/ZqqrggEAr7B5vhLIAq7frN75Ga963LfXxW/AScRilHiyT1LAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Post Secondary School",
+          "label": "School"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "f4f67ff72a140f5e0bbc5d03da03eecf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIElEQVRIic3WeWxURRzA8e+89/btbruxtS2FVtKW7luONOgflqsYEvEgIWqCV2IpchTEGK6QgKt/kLYpFgkGoiQiSpEg0LScBgwaFK2BBtxtJYXabbeVsBwBKbXQdnu8feMfIsJuqyiSOMlkZpLfm0/mNzMvo3Gfi/a/AMZkZ3sy3e4PQucvZKia6rTrut2CTL/f3/+fAC/m59d6vV5X/enTrC4tRQiFq1d/OT46O3tmY2tr0z0BE8aNq+mqqHKVh/fRcKybuTlPMc27ku+qducW7d29nNbW1+8J6GhvL7qBefjhMXFcuWFSu+9zko4cxacJxIMJeYZhDA8Gg+f/NSCFSNeEk1VbIlxpkyzS7UhAVVXcHs9YPRSq0SxremNra/0/BkYZRuGSpUs3l5eXo0udpOR4hHkNIhYdCQ8gFAW34RnudDi+l0LMCLS0HL1rYKRhvLHS6904/dFcYZomFRUVaJqNLzLT+dGCX1OHYAOEgBFuI8EZH3840NJi/1sgZ/Ro76ri4rLxqcPYW/Aqh8wIetowDu2p5ERTgA3r13Ne1XBFfZeRkakvWLBQ+n0nN7oNY1lVVVVkQKC0rKxsbLyLPTNnkWxJshxOfrp4kR3Tn+GlygqKiop4d+3aAVednJJC/syCRZ+Wb7kEvBMDjM3JWZOjO9g3ex5DJWTanUgkbkccZ9s72PXcDJ7/bBulpaWUFJfEAAtfW8Cl0Dk++WjTxZgUjfJ4lhSXlLx5YN580hSVLIcDS4IEFCDT4STU00PVy6/w7MebSExMpKu7G1VVmTRpItOmPc3JpcvZUXO8Nz41pTIGsODEzm3b+l5QVD3L7sQ5ZTIdiQl0NQfpPFVPnKLykG5H6evlwNz5lNTXUV1dzRNTp9Jz0sepwoWEfvARcdg6/X5/dwzQ3Nx8QoHdKxzOfEtCyqSJJPb0cvbAQcZsL+dYwRySNRtDdTtDpMSXm8cQVaVhpIdwby/uZYtxjcvly61bLt+etjv2QELnnwOJUJQBNxPApWoY779He1YGrFlHv2nSH+7GFEr37XF3niIpb9xKWV8fQrcTEpABiChAURXqhKRu/36mhHtwaiqBXZWYiuy8PS76mHZGjUmWv7ciilBtNtLS00lLSqLtq2+oWbwcs68X0+XoGhRQhLgFyP5+VJeLuGjxD0DVSK09RdPGD+lqa0NaEX62qbQr6oVBgcbm5nWzDOOygMfz6nxzCgoLxSPVX3M9GIxJEeEwLavXcEVaHNSVnlpV3dAYDL4VHRZzk5uCwe3A9gisO+bzPaZA3pMTJs6+5NCkIYUYYcEwKQkj2a9I+a0qdpp2+9uNZ86cG2ilg/7sgsFgA9AAbDYtawmqoF5RxmNZeS6UyXYs/ZqqrggEAr7B5vhLIAq7frN75Ga963LfXxW/AScRilHiyT1LAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Secondary School (Public)",
+          "label": "School"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "f4f67ff72a140f5e0bbc5d03da03eecf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIElEQVRIic3WeWxURRzA8e+89/btbruxtS2FVtKW7luONOgflqsYEvEgIWqCV2IpchTEGK6QgKt/kLYpFgkGoiQiSpEg0LScBgwaFK2BBtxtJYXabbeVsBwBKbXQdnu8feMfIsJuqyiSOMlkZpLfm0/mNzMvo3Gfi/a/AMZkZ3sy3e4PQucvZKia6rTrut2CTL/f3/+fAC/m59d6vV5X/enTrC4tRQiFq1d/OT46O3tmY2tr0z0BE8aNq+mqqHKVh/fRcKybuTlPMc27ku+qducW7d29nNbW1+8J6GhvL7qBefjhMXFcuWFSu+9zko4cxacJxIMJeYZhDA8Gg+f/NSCFSNeEk1VbIlxpkyzS7UhAVVXcHs9YPRSq0SxremNra/0/BkYZRuGSpUs3l5eXo0udpOR4hHkNIhYdCQ8gFAW34RnudDi+l0LMCLS0HL1rYKRhvLHS6904/dFcYZomFRUVaJqNLzLT+dGCX1OHYAOEgBFuI8EZH3840NJi/1sgZ/Ro76ri4rLxqcPYW/Aqh8wIetowDu2p5ERTgA3r13Ne1XBFfZeRkakvWLBQ+n0nN7oNY1lVVVVkQKC0rKxsbLyLPTNnkWxJshxOfrp4kR3Tn+GlygqKiop4d+3aAVednJJC/syCRZ+Wb7kEvBMDjM3JWZOjO9g3ex5DJWTanUgkbkccZ9s72PXcDJ7/bBulpaWUFJfEAAtfW8Cl0Dk++WjTxZgUjfJ4lhSXlLx5YN580hSVLIcDS4IEFCDT4STU00PVy6/w7MebSExMpKu7G1VVmTRpItOmPc3JpcvZUXO8Nz41pTIGsODEzm3b+l5QVD3L7sQ5ZTIdiQl0NQfpPFVPnKLykG5H6evlwNz5lNTXUV1dzRNTp9Jz0sepwoWEfvARcdg6/X5/dwzQ3Nx8QoHdKxzOfEtCyqSJJPb0cvbAQcZsL+dYwRySNRtDdTtDpMSXm8cQVaVhpIdwby/uZYtxjcvly61bLt+etjv2QELnnwOJUJQBNxPApWoY779He1YGrFlHv2nSH+7GFEr37XF3niIpb9xKWV8fQrcTEpABiChAURXqhKRu/36mhHtwaiqBXZWYiuy8PS76mHZGjUmWv7ciilBtNtLS00lLSqLtq2+oWbwcs68X0+XoGhRQhLgFyP5+VJeLuGjxD0DVSK09RdPGD+lqa0NaEX62qbQr6oVBgcbm5nWzDOOygMfz6nxzCgoLxSPVX3M9GIxJEeEwLavXcEVaHNSVnlpV3dAYDL4VHRZzk5uCwe3A9gisO+bzPaZA3pMTJs6+5NCkIYUYYcEwKQkj2a9I+a0qdpp2+9uNZ86cG2ilg/7sgsFgA9AAbDYtawmqoF5RxmNZeS6UyXYs/ZqqrggEAr7B5vhLIAq7frN75Ga963LfXxW/AScRilHiyT1LAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Private School",
+          "label": "School"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "f4f67ff72a140f5e0bbc5d03da03eecf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIElEQVRIic3WeWxURRzA8e+89/btbruxtS2FVtKW7luONOgflqsYEvEgIWqCV2IpchTEGK6QgKt/kLYpFgkGoiQiSpEg0LScBgwaFK2BBtxtJYXabbeVsBwBKbXQdnu8feMfIsJuqyiSOMlkZpLfm0/mNzMvo3Gfi/a/AMZkZ3sy3e4PQucvZKia6rTrut2CTL/f3/+fAC/m59d6vV5X/enTrC4tRQiFq1d/OT46O3tmY2tr0z0BE8aNq+mqqHKVh/fRcKybuTlPMc27ku+qducW7d29nNbW1+8J6GhvL7qBefjhMXFcuWFSu+9zko4cxacJxIMJeYZhDA8Gg+f/NSCFSNeEk1VbIlxpkyzS7UhAVVXcHs9YPRSq0SxremNra/0/BkYZRuGSpUs3l5eXo0udpOR4hHkNIhYdCQ8gFAW34RnudDi+l0LMCLS0HL1rYKRhvLHS6904/dFcYZomFRUVaJqNLzLT+dGCX1OHYAOEgBFuI8EZH3840NJi/1sgZ/Ro76ri4rLxqcPYW/Aqh8wIetowDu2p5ERTgA3r13Ne1XBFfZeRkakvWLBQ+n0nN7oNY1lVVVVkQKC0rKxsbLyLPTNnkWxJshxOfrp4kR3Tn+GlygqKiop4d+3aAVednJJC/syCRZ+Wb7kEvBMDjM3JWZOjO9g3ex5DJWTanUgkbkccZ9s72PXcDJ7/bBulpaWUFJfEAAtfW8Cl0Dk++WjTxZgUjfJ4lhSXlLx5YN580hSVLIcDS4IEFCDT4STU00PVy6/w7MebSExMpKu7G1VVmTRpItOmPc3JpcvZUXO8Nz41pTIGsODEzm3b+l5QVD3L7sQ5ZTIdiQl0NQfpPFVPnKLykG5H6evlwNz5lNTXUV1dzRNTp9Jz0sepwoWEfvARcdg6/X5/dwzQ3Nx8QoHdKxzOfEtCyqSJJPb0cvbAQcZsL+dYwRySNRtDdTtDpMSXm8cQVaVhpIdwby/uZYtxjcvly61bLt+etjv2QELnnwOJUJQBNxPApWoY779He1YGrFlHv2nSH+7GFEr37XF3niIpb9xKWV8fQrcTEpABiChAURXqhKRu/36mhHtwaiqBXZWYiuy8PS76mHZGjUmWv7ciilBtNtLS00lLSqLtq2+oWbwcs68X0+XoGhRQhLgFyP5+VJeLuGjxD0DVSK09RdPGD+lqa0NaEX62qbQr6oVBgcbm5nWzDOOygMfz6nxzCgoLxSPVX3M9GIxJEeEwLavXcEVaHNSVnlpV3dAYDL4VHRZzk5uCwe3A9gisO+bzPaZA3pMTJs6+5NCkIYUYYcEwKQkj2a9I+a0qdpp2+9uNZ86cG2ilg/7sgsFgA9AAbDYtawmqoF5RxmNZeS6UyXYs/ZqqrggEAr7B5vhLIAq7frN75Ga963LfXxW/AScRilHiyT1LAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Elementary School (Catholic)",
+          "label": "School"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "f4f67ff72a140f5e0bbc5d03da03eecf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIElEQVRIic3WeWxURRzA8e+89/btbruxtS2FVtKW7luONOgflqsYEvEgIWqCV2IpchTEGK6QgKt/kLYpFgkGoiQiSpEg0LScBgwaFK2BBtxtJYXabbeVsBwBKbXQdnu8feMfIsJuqyiSOMlkZpLfm0/mNzMvo3Gfi/a/AMZkZ3sy3e4PQucvZKia6rTrut2CTL/f3/+fAC/m59d6vV5X/enTrC4tRQiFq1d/OT46O3tmY2tr0z0BE8aNq+mqqHKVh/fRcKybuTlPMc27ku+qducW7d29nNbW1+8J6GhvL7qBefjhMXFcuWFSu+9zko4cxacJxIMJeYZhDA8Gg+f/NSCFSNeEk1VbIlxpkyzS7UhAVVXcHs9YPRSq0SxremNra/0/BkYZRuGSpUs3l5eXo0udpOR4hHkNIhYdCQ8gFAW34RnudDi+l0LMCLS0HL1rYKRhvLHS6904/dFcYZomFRUVaJqNLzLT+dGCX1OHYAOEgBFuI8EZH3840NJi/1sgZ/Ro76ri4rLxqcPYW/Aqh8wIetowDu2p5ERTgA3r13Ne1XBFfZeRkakvWLBQ+n0nN7oNY1lVVVVkQKC0rKxsbLyLPTNnkWxJshxOfrp4kR3Tn+GlygqKiop4d+3aAVednJJC/syCRZ+Wb7kEvBMDjM3JWZOjO9g3ex5DJWTanUgkbkccZ9s72PXcDJ7/bBulpaWUFJfEAAtfW8Cl0Dk++WjTxZgUjfJ4lhSXlLx5YN580hSVLIcDS4IEFCDT4STU00PVy6/w7MebSExMpKu7G1VVmTRpItOmPc3JpcvZUXO8Nz41pTIGsODEzm3b+l5QVD3L7sQ5ZTIdiQl0NQfpPFVPnKLykG5H6evlwNz5lNTXUV1dzRNTp9Jz0sepwoWEfvARcdg6/X5/dwzQ3Nx8QoHdKxzOfEtCyqSJJPb0cvbAQcZsL+dYwRySNRtDdTtDpMSXm8cQVaVhpIdwby/uZYtxjcvly61bLt+etjv2QELnnwOJUJQBNxPApWoY779He1YGrFlHv2nSH+7GFEr37XF3niIpb9xKWV8fQrcTEpABiChAURXqhKRu/36mhHtwaiqBXZWYiuy8PS76mHZGjUmWv7ciilBtNtLS00lLSqLtq2+oWbwcs68X0+XoGhRQhLgFyP5+VJeLuGjxD0DVSK09RdPGD+lqa0NaEX62qbQr6oVBgcbm5nWzDOOygMfz6nxzCgoLxSPVX3M9GIxJEeEwLavXcEVaHNSVnlpV3dAYDL4VHRZzk5uCwe3A9gisO+bzPaZA3pMTJs6+5NCkIYUYYcEwKQkj2a9I+a0qdpp2+9uNZ86cG2ilg/7sgsFgA9AAbDYtawmqoF5RxmNZeS6UyXYs/ZqqrggEAr7B5vhLIAq7frN75Ga963LfXxW/AScRilHiyT1LAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Secondary School (Catholic)",
+          "label": "School"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "f4f67ff72a140f5e0bbc5d03da03eecf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIElEQVRIic3WeWxURRzA8e+89/btbruxtS2FVtKW7luONOgflqsYEvEgIWqCV2IpchTEGK6QgKt/kLYpFgkGoiQiSpEg0LScBgwaFK2BBtxtJYXabbeVsBwBKbXQdnu8feMfIsJuqyiSOMlkZpLfm0/mNzMvo3Gfi/a/AMZkZ3sy3e4PQucvZKia6rTrut2CTL/f3/+fAC/m59d6vV5X/enTrC4tRQiFq1d/OT46O3tmY2tr0z0BE8aNq+mqqHKVh/fRcKybuTlPMc27ku+qducW7d29nNbW1+8J6GhvL7qBefjhMXFcuWFSu+9zko4cxacJxIMJeYZhDA8Gg+f/NSCFSNeEk1VbIlxpkyzS7UhAVVXcHs9YPRSq0SxremNra/0/BkYZRuGSpUs3l5eXo0udpOR4hHkNIhYdCQ8gFAW34RnudDi+l0LMCLS0HL1rYKRhvLHS6904/dFcYZomFRUVaJqNLzLT+dGCX1OHYAOEgBFuI8EZH3840NJi/1sgZ/Ro76ri4rLxqcPYW/Aqh8wIetowDu2p5ERTgA3r13Ne1XBFfZeRkakvWLBQ+n0nN7oNY1lVVVVkQKC0rKxsbLyLPTNnkWxJshxOfrp4kR3Tn+GlygqKiop4d+3aAVednJJC/syCRZ+Wb7kEvBMDjM3JWZOjO9g3ex5DJWTanUgkbkccZ9s72PXcDJ7/bBulpaWUFJfEAAtfW8Cl0Dk++WjTxZgUjfJ4lhSXlLx5YN580hSVLIcDS4IEFCDT4STU00PVy6/w7MebSExMpKu7G1VVmTRpItOmPc3JpcvZUXO8Nz41pTIGsODEzm3b+l5QVD3L7sQ5ZTIdiQl0NQfpPFVPnKLykG5H6evlwNz5lNTXUV1dzRNTp9Jz0sepwoWEfvARcdg6/X5/dwzQ3Nx8QoHdKxzOfEtCyqSJJPb0cvbAQcZsL+dYwRySNRtDdTtDpMSXm8cQVaVhpIdwby/uZYtxjcvly61bLt+etjv2QELnnwOJUJQBNxPApWoY779He1YGrFlHv2nSH+7GFEr37XF3niIpb9xKWV8fQrcTEpABiChAURXqhKRu/36mhHtwaiqBXZWYiuy8PS76mHZGjUmWv7ciilBtNtLS00lLSqLtq2+oWbwcs68X0+XoGhRQhLgFyP5+VJeLuGjxD0DVSK09RdPGD+lqa0NaEX62qbQr6oVBgcbm5nWzDOOygMfz6nxzCgoLxSPVX3M9GIxJEeEwLavXcEVaHNSVnlpV3dAYDL4VHRZzk5uCwe3A9gisO+bzPaZA3pMTJs6+5NCkIYUYYcEwKQkj2a9I+a0qdpp2+9uNZ86cG2ilg/7sgsFgA9AAbDYtawmqoF5RxmNZeS6UyXYs/ZqqrggEAr7B5vhLIAq7frN75Ga963LfXxW/AScRilHiyT1LAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Elementary School (Public)",
+          "label": "School"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "f4f67ff72a140f5e0bbc5d03da03eecf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIElEQVRIic3WeWxURRzA8e+89/btbruxtS2FVtKW7luONOgflqsYEvEgIWqCV2IpchTEGK6QgKt/kLYpFgkGoiQiSpEg0LScBgwaFK2BBtxtJYXabbeVsBwBKbXQdnu8feMfIsJuqyiSOMlkZpLfm0/mNzMvo3Gfi/a/AMZkZ3sy3e4PQucvZKia6rTrut2CTL/f3/+fAC/m59d6vV5X/enTrC4tRQiFq1d/OT46O3tmY2tr0z0BE8aNq+mqqHKVh/fRcKybuTlPMc27ku+qducW7d29nNbW1+8J6GhvL7qBefjhMXFcuWFSu+9zko4cxacJxIMJeYZhDA8Gg+f/NSCFSNeEk1VbIlxpkyzS7UhAVVXcHs9YPRSq0SxremNra/0/BkYZRuGSpUs3l5eXo0udpOR4hHkNIhYdCQ8gFAW34RnudDi+l0LMCLS0HL1rYKRhvLHS6904/dFcYZomFRUVaJqNLzLT+dGCX1OHYAOEgBFuI8EZH3840NJi/1sgZ/Ro76ri4rLxqcPYW/Aqh8wIetowDu2p5ERTgA3r13Ne1XBFfZeRkakvWLBQ+n0nN7oNY1lVVVVkQKC0rKxsbLyLPTNnkWxJshxOfrp4kR3Tn+GlygqKiop4d+3aAVednJJC/syCRZ+Wb7kEvBMDjM3JWZOjO9g3ex5DJWTanUgkbkccZ9s72PXcDJ7/bBulpaWUFJfEAAtfW8Cl0Dk++WjTxZgUjfJ4lhSXlLx5YN580hSVLIcDS4IEFCDT4STU00PVy6/w7MebSExMpKu7G1VVmTRpItOmPc3JpcvZUXO8Nz41pTIGsODEzm3b+l5QVD3L7sQ5ZTIdiQl0NQfpPFVPnKLykG5H6evlwNz5lNTXUV1dzRNTp9Jz0sepwoWEfvARcdg6/X5/dwzQ3Nx8QoHdKxzOfEtCyqSJJPb0cvbAQcZsL+dYwRySNRtDdTtDpMSXm8cQVaVhpIdwby/uZYtxjcvly61bLt+etjv2QELnnwOJUJQBNxPApWoY779He1YGrFlHv2nSH+7GFEr37XF3niIpb9xKWV8fQrcTEpABiChAURXqhKRu/36mhHtwaiqBXZWYiuy8PS76mHZGjUmWv7ciilBtNtLS00lLSqLtq2+oWbwcs68X0+XoGhRQhLgFyP5+VJeLuGjxD0DVSK09RdPGD+lqa0NaEX62qbQr6oVBgcbm5nWzDOOygMfz6nxzCgoLxSPVX3M9GIxJEeEwLavXcEVaHNSVnlpV3dAYDL4VHRZzk5uCwe3A9gisO+bzPaZA3pMTJs6+5NCkIYUYYcEwKQkj2a9I+a0qdpp2+9uNZ86cG2ilg/7sgsFgA9AAbDYtawmqoF5RxmNZeS6UyXYs/ZqqrggEAr7B5vhLIAq7frN75Ga963LfXxW/AScRilHiyT1LAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 18,
+            "height": 18,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Mennonite School",
+          "label": "School"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "bc2e7629affecb3398fdb9727c5346ee",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAWCAYAAADAQbwGAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB90lEQVQ4jdXTT0jTYRjA8e+7LZzIOnRqS1k7TKSdJJQOQWE/hDEEYR06eTAZDKUckyHo4efJtSVMXA7WGHRMdxUGrtHBOrgIMYzcvIjWLqEQtXBkb4fBWvvjFLrsOb7v837e533e99Xxn0PX+qCcmbnG3t4Ldnf76O9/jsnkE6r6+8JgGVpeHuD4WACwteWlu3tculzPGsE1YF2oMrJZPdmsF6t1XLpcEUymqUq4DMpY7Arr6ysNoerI5fTkch6sVrd0u5dEJOL7Bww+PBq2mU337J9vIDbeNPVK5ej4efO2Piy9HqgCDzi47FOWMCtmwqnHOObeNYZ1Ogr3Rwi2zeJ/aUGr/evU9HCffYaURTqVTsKpCYbm3qPZeFuGfjhHeHJplsCqhZOT0nBHR8VejU5zyCHDShijYiSccjOw2sbT748IJiwUi2d0ofFUKfLkcSoRRl9/IR41Nktvpa/XTvsHI8bTPHntRRGbjaPNzSowIAKvVKle3WEnscbanQKFplBXF7/sdhajUTFVUyGAKtSvwN1pOd2XIbOSJn1dImsggwHpcJDs6eGBqopvlXN1e+gX/gxgmZSTo2nSoW22DQAaDQwO8qm3F+f8vPhYb+2ZlxISoTgQH5NjYaOleMvjwb+wIBLJZOM157rlmIhNQOw8qS3wDv8AVSuvnDp5UjoAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 16,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Ontario Early Years Centre",
+          "label": "Ontario Early Years Centre"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "bc2e7629affecb3398fdb9727c5346ee",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAWCAYAAADAQbwGAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB90lEQVQ4jdXTT0jTYRjA8e+7LZzIOnRqS1k7TKSdJJQOQWE/hDEEYR06eTAZDKUckyHo4efJtSVMXA7WGHRMdxUGrtHBOrgIMYzcvIjWLqEQtXBkb4fBWvvjFLrsOb7v837e533e99Xxn0PX+qCcmbnG3t4Ldnf76O9/jsnkE6r6+8JgGVpeHuD4WACwteWlu3tculzPGsE1YF2oMrJZPdmsF6t1XLpcEUymqUq4DMpY7Arr6ysNoerI5fTkch6sVrd0u5dEJOL7Bww+PBq2mU337J9vIDbeNPVK5ej4efO2Piy9HqgCDzi47FOWMCtmwqnHOObeNYZ1Ogr3Rwi2zeJ/aUGr/evU9HCffYaURTqVTsKpCYbm3qPZeFuGfjhHeHJplsCqhZOT0nBHR8VejU5zyCHDShijYiSccjOw2sbT748IJiwUi2d0ofFUKfLkcSoRRl9/IR41Nktvpa/XTvsHI8bTPHntRRGbjaPNzSowIAKvVKle3WEnscbanQKFplBXF7/sdhajUTFVUyGAKtSvwN1pOd2XIbOSJn1dImsggwHpcJDs6eGBqopvlXN1e+gX/gxgmZSTo2nSoW22DQAaDQwO8qm3F+f8vPhYb+2ZlxISoTgQH5NjYaOleMvjwb+wIBLJZOM157rlmIhNQOw8qS3wDv8AVSuvnDp5UjoAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 16,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Ontario Early Years Centre - Main Site",
+          "label": "Ontario Early Years Centre"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "bc2e7629affecb3398fdb9727c5346ee",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAWCAYAAADAQbwGAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB90lEQVQ4jdXTT0jTYRjA8e+7LZzIOnRqS1k7TKSdJJQOQWE/hDEEYR06eTAZDKUckyHo4efJtSVMXA7WGHRMdxUGrtHBOrgIMYzcvIjWLqEQtXBkb4fBWvvjFLrsOb7v837e533e99Xxn0PX+qCcmbnG3t4Ldnf76O9/jsnkE6r6+8JgGVpeHuD4WACwteWlu3tculzPGsE1YF2oMrJZPdmsF6t1XLpcEUymqUq4DMpY7Arr6ysNoerI5fTkch6sVrd0u5dEJOL7Bww+PBq2mU337J9vIDbeNPVK5ej4efO2Piy9HqgCDzi47FOWMCtmwqnHOObeNYZ1Ogr3Rwi2zeJ/aUGr/evU9HCffYaURTqVTsKpCYbm3qPZeFuGfjhHeHJplsCqhZOT0nBHR8VejU5zyCHDShijYiSccjOw2sbT748IJiwUi2d0ofFUKfLkcSoRRl9/IR41Nktvpa/XTvsHI8bTPHntRRGbjaPNzSowIAKvVKle3WEnscbanQKFplBXF7/sdhajUTFVUyGAKtSvwN1pOd2XIbOSJn1dImsggwHpcJDs6eGBqopvlXN1e+gX/gxgmZSTo2nSoW22DQAaDQwO8qm3F+f8vPhYb+2ZlxISoTgQH5NjYaOleMvjwb+wIBLJZOM157rlmIhNQOw8qS3wDv8AVSuvnDp5UjoAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 16,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Ontario Early Years Centre - Early Learning",
+          "label": "Ontario Early Years Centre"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "393502ebf2a1feee8c364ac13b99aad8",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAWCAYAAADAQbwGAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB10lEQVQ4jdXTT0jTYRjA8e/jNvipuWCI/jaNCloJClY2T4KWUISHAi+dIwSxQ6JI0GUHoQgCpT9CieB1eBWkP6OzazD6R2qHaoPhtmY12qa0vR0Wa/bbr23gxQde3sPzPh8e3ud9rexxWPc/qEK32sh8XCS15sHR+4Qe15SIN18zWIQ+PTrHzpYA8C00Qfz4mHo18tAMNoBlodJIrWuk1ieIu8dUcGSO067JUrgIqvC8g8gznylkgDc0UhvjxNyjKjh6X3rmpnZ3+DN5GdQgB9yQXK3oASBWaDymsZ0YB/4BM2E7YR80HIb2YUh/gWTAHGodBLFB7DmIpegYh5L+XFj17eC6BJkIbAX/Qi1nC3vMD/ntP0oj5mCx40hhaU5wDoFYIJeF+EvI75iWVX7Y2ShEl0G/AJtPKx7fT1+vrv4NmjNHNmqpWbF3JmF1Nyjdd1+oNa/O13dLRJf7yaUrQw2HfqFfnJUzjyeNHQJywpsABtTbmx4SAR8x/xFQRsjWpNCHVmjuuCJu74/SVNk7lK47AeCoCt24yqZ/hu+vmwqJOtDPf8Bxalg6b78vV/vfocjJmQVgQQWuPcBm7+Ng17R031uCFdOaqqYsnvnr1ZyrGqwl9hz8DQ3To+lDQ6WHAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 16,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Child Care",
+          "label": "Child Care"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "b634eb223b7246e710847c4bd44c258a",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAWCAYAAADAQbwGAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACB0lEQVQ4jdXTT4gSYRgG8CdnBEX00KkxxQJHBL14WE9BmaDIHAy8dA4RZDu47LIIXuYQKIJgVAomC11lrwOiNnh2EMQw8s9FHfAiCh1EpZoOpbjppMJe9rl+7/fj5X2/j8Qth7z7YCwWe9jr9T612+0Tp9P5Ua/XX7Is++tocAVlMpnn0+n0HgA0Go1zi8VyGgqFPsjBW+AuaDOdTkfV6XTOaZo+DYVCWb1ef7EJr8F8Pn+/XC4X5KB/0+12Vd1u94ym6XA4HH6XzWYvb4CTyeSFJElumqZRq9X2eX+6IUmYzWbVeDw+A3ATHA6HukKhAJPJhEAggMFgAEEQZCG32w2lUolKpQKCINbO1gz7/T76/T4MBgP8fj9EUUS9Xl9DLpcLJEmC53ksFgsAgEajgSy4iiiKEEURFEWBYRgQBIH5fI5qtYrlcik/BtmTvxmNRuA4Dl6vF6VSaV/5Xfp6arX6C0VRP0ejEXEsYrPZJquntgaTyeRnlmUftFqta47jns5ms72Q0Wj84fP53uZyuYutDgGAZdkxgGfRaPREEIQCz/OPJEnagrRarcQwTNFqtb5kWfb75tnOGSYSCQHA40gk8orn+XSz2dQCgEKhgMfj+eZwOALxePzrrrv/XUo6nb4CcBUMBt/rdLondrv9TSqVui4Wi7J3DtpyPp9/fUjdweAxuXXwNxFV0650fWImAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 15,
+            "height": 16,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Long Term Care Facility",
+          "label": "Long Term Care Facility"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "44a80d134f67d812116d2d3c48f68acf",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABcAAAAXCAYAAADgKtSgAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAz0lEQVRIie3TQUpCYRTF8Z+gEDR1A0KjJuHMgU7EPTQKQwreoJG4H2ngIoImrkDaQUuoSaIINrnBQ74XZU9D8cDlHg73/gff5avaoapHA++iicoWrBWmmBXBb3CLVzxFdolOAjbGEmfoRzb6Dl6L/oIsfFYAH+IN9Ry8lh84noPuHb7AeyJflwEfR/1a//4sPdwl8gE+/gq/wHUiz8qAb60T/Efwr4/RwEP4dsHuPeY4T+wn4c/RK2iFX2GSgF/l/CTmZvmBTfhjVCk63IN+AvpNH7+WOIF4AAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 17,
+            "height": 17,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Hospital",
+          "label": "Hospital"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "b426dc807324443f0a91f42280d846b6",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABcAAAAXCAYAAADgKtSgAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB9UlEQVRIid3US2gTQRzH8e9sVhtTiKRiECrY+iKtIRCLD/SgCGIp9lAQrM8eQqUHQSzm4EEQjxa91J57SRWlp9aoEaRoqHowbREhXS02qNGaQqRpjDGb3XhSXJuHCaYHf7cZZj4zw39mZKoY+f/AB/3hofdzizty5ES5kCQkzVpb03/uqGsgL/5kMnp88G644p32HnN7gPx4RtUrhgFUVTP93l7+ggoBuVwVcNkk4b92mJUrTPgeKAyPzbCQzPwbPKvptJ4foautib6zexnw7mM0OIsvoHD/2TsyqmYYv6pG5ruqoetLj7oEt5hlUuksn+MpXKducaV7F572Zo4c2Ew8kebOoxkeT0ZxbLCx27mO/dvriS+kudA/Xhpvcdi57NnJpvWr+RBLcvPha6bezOPeupY6q5meDic9HU4Akt9Unr+aYywUxf80wulWR3E8OPUR741x7l1vp6nBhveEG4DIpwR2mwWLWUbN6uw5M0xoOla08Hlvy4QyT1vvKEIIQtOxX/0b660ot08yFFB4EY7lm1oa/7nAn3kbTaBmda76JkrCRfFC6bwUIBz5Uh18JDj712OX7/mLsj9aY4RkBAz4tsY1kc6DWxoq+VckIbDbzIZKG/CLXS2NuPpqqbOUf4ZFWSd0KFUQB+Cl92vZcIFUtaA/AM3Ap4DTIt1qAAAAAElFTkSuQmCC",
+            "contentType": "image/png",
+            "width": 17,
+            "height": 17,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Airport",
+          "label": "Airport"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "0f3be60421cde3dcf7cdae714bf631c1",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFxklEQVRIicXUf0zU9xnA8ffdcT+EehDgQDjU4zh+yI8NpYWO0cgIepq03TLbYWelUn/EZbGjmlIHOlTsX7Pqau0S25G2YqtlObFLnWCtWJsW22loFeYhxx0dcHgIB3jAHff9sT/WbheB/kiW7fnvk8/zPK98n883Txj/owj7v0Nms7koQiWtn5Zkj93Ru3uONLVKpXo8Nzc3v729/booiteA64DwnaGYCPXrRZb5Kf+47cXuYFZIr9fXnzp16snBPgeJPR9w9totboxPTnU4Jy4MDg7uB658K5S80Bhbvu5nnLtwkT9/7Jgt5bHaPXuePHHixGRDQ8O6BHVYZU5O7ENx8dHz6mzHHz5w4ECJzWYzAqPfBCnGfJNTQKT1p2UcO9f+A6fT+UXI/byCgoKD8fHxNDQ0/BZocgeFJve1wSQYjOro3/pWVVVVjs1mMwHtc0Jmk6lq7YYtC8Y14RSVriEjtf6sLMtrXC7X16P4deWz2xfu27vnOnA0pLQPGLRYLAvtdjvA4IzRpaWlGQVBSJYk6c6PCwurNlRUULd3L3klAd6x2Yz5y5ZVAeXAyqVLl21zuwf4+7gQjWXZFZzXryIG24C/AFnFxcVRjY2NjlkhhShuLSkp3TXh8zE6NsaQx8NKq5UR7yiJiQlExRhWhRVl3I5Pz44oivBxrvUyuYffMSJLRuZH5wU7PtvS3WwLKNvO9mdlZ1NZWWkLndK/IbvDsTsoSeElpSu25yToOPS7Z6k5+CqiKNLfP8CgxyMKzk+OTHR+tCLv8OEHjrz00hbO2F4N6ZWQmpp6c9+xY+an//g2sin7MXq+2A0EZrzRdDC46+L5FuNwZnpZ6kIDw8MjaHU6jvzhMEoxuAVJOv1gfsG2K21tAO+H1mq12p3VNbv0tbW1fVMPPmzM/FVNcsdzZcVA8wyor69vymKx1BQULS/buHkzb77xJhIyDodDFqEJKPc89Mv5V5vqPYAzpHRF+VMbtrW0tAhdXfY1TMqH0iq2F6LWLiEYmAkBJCUl9brdbvR6PRs3bUIQRe4MDSk62ttNRMasXpRXxLW6redDaxJyCxtSUtMU1c8/9wLwKRPjI6IyDMI0GoIBZoVaW1uFrIwMUa1Wq4ZHvKg1anQ6HUGFQk/UggXS2Aj4J3pC3/mH+16P27vV+rkkSfsBpdKUsVRwfwlTd/tn/AyhIctyUKFQqIRgELVGjUoVhkqWlQx031CptT+Ke3RTlaflZDp+n4MY4/LOk6/IUwPOSv614x5ZVPqo0fn+uwB/mxMym82psQaDDiAQCKALD8dgMCDJcgrBwP73nl9vLa57bZHuN3W/YHwY7X2RNFoXvwC0AvMUyVm/j/3JI7gqSj8B7HNCsixbl2RmAhCYngZk0pcsQaFQrATGhYj7xKmYaM4/8/NJefj2TcaGfEjSLgB0EUczdx5Mt9cfkrjduz207wzI6XS+vLu6+saL9vGLn2db0Rw/i9bdRcTSkvKoQn356KX3XJdXJK8F/goUAeNERL2RVHWoPDw2no4dZafxjT4OiN8IAUhKZY9yqB9ZrUXjcTGdkIzi3aNHRr3e48BVICstLaOr4umKeJ/vLl+mFPKBe5yunevO4Bt94l5kTgiIl/wTAGj77ATMmURFRnYMe72fAYb773/gQnVNjWH16lUIgsAzO6rE/j+99iLCdPVsyKyQ2WSqSE9Nr880J5JjP4P9bg9X9TFIshzzVcrKsrVPGC5d+pBEo5EwpQqVOK1AmK6dC5kVUsKAd2R46HLTSf+doaGPFCCU9H64/haMfZUi+/1TWFdZuXSxlRRLCiMj3rn6zw11u1zN3S5X3NfnlMWLa6Ldt5D+s3JaGhpOeFIsqXHLi4vRaDS0tDQ3Av7vBd0bCrX69JW2j715+fnNPb29AHfsNztzN2+sWGcyJaf7A36/z+fb8b2/6N7o7u7uBDq7e0K3Du6JiYkDHR03vq38u0P/rfgnw8VxT31YRSIAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Clinic",
+          "label": "Clinic"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "4b6d2cd74781c1aa912fbbd90f3c22fa",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEn0lEQVRIieXWW2yTdRjH8W8PW9etazfWrTvKJjvAsomEbIKEsxgxZhCQiNMELzRBjUgCxiPKYBcmEJUQIjoTEzExRORYxmDgYiBQlNFBZrZ269aupbbMjWxvu3dvD+/rBWRBNmBgYkz8Jf+7//N88n/yXPy1/EvR/m+hHMB865gAO+B5WKgA2ABkJicnZ2ZnZ2eYzebMtLS0jOLiYpPZbMZsNmM0GrHZbLS0tDgdDsdp4DRwaNJQZmbm+hNNTZtLiosxGo33LFq3bh1AqdPpLG1ubn6jvr7+YiAQ2A4cvy9kMpl0GUl6QuERNBoNycnJqFSqsYtxQYCEBBStlngshvRbKyn2Np5KT2N+08knalbUbPF4PPeHFEXRDp1pIamoEGXmY4RHRnA6u5EiEYp2foGMQkiBrM0bMc2pRjN7FqFPtnE9ECS44ln0en3SpEYHqC1rVqPE41zf/yOGygq6enoJ7NmNdWSUlMEb9APxnVEks5lwOAxyhJpNG6ieO5f4TwfSgXzAd09IrVajTdASjkZRP72MVEsW6kCQsrrtvLOyBu2tKY7KCv2STDAiE5BkrklxdoVizDzw6yMbz+/3vvn6+lVMsBxjkByJoJJlEhO0KIqCWn2zc25uDlPP9tM4K50PXQKKAlqVCr0ajBoVeuBIl0AwHGPVvOfQ6/W1oijeHRK9Pq6uqWX6ZzvIL5w6dsGckYH/nEB/iYGOvhGesejQo6DEZGzeIS75BSLDAkQkWhItLF26dLnVatUD4oRQStGjZK9aScfqtRRsfIuMl18EwGAwgOsKLp+O7ICfeEyH889hzvzuYyQsQkSC0BAqSeTnrgibli9PsVqtLwHfTDw6ZLqKCjFu28KNLxsYOt5Iv1ZFOBKh2n4Sf24NpREDF0+5uerwoJWGMckihRYTLyx5nOqKaVRVzSY1NZULNtueffv2uYCWcZDL5epJ0GpwiCK11oP4Pt3B6LHDBD/fRXnZNKbqRNYsrqIjX6bglSry8/PJyclBo9GM27CGhobE9vb27+12ewEg/w0C/vD6fISGh4ir1eR99AEFlZUUPjmHrc/XYs7JI6mkiIrpxeMa3x5ZgVFVIvPKEnLtdtKBgTuhS1/v3YslK4tFSxZTVloKgKTWkLD5bQY3vYdhwXxStn9MYqZ5rEgURU42NeHo7KS728Vr724lNy8P3eAQgH7c6ABX6+VWFUBj0wm9TqfbrdVqLampqYVer7eivqubGeUzWNB+HlP0KDfmfYUkDHH57BkWLFzE/IUL8Xj66L5io/GHDrr15YBjGfDtndDtESVJelWSJMLhsMF3zS+UlBTTZrczfe1a0kp3M4Uow6oY5RWVnGo+TSAQICQIDAsCgwMDOBydAFcnetHdEopGIyTrk/D7/QSCQfp8PixZWYRCYUKhEIMDA/T29uB0OvG43W63u7c5Go0eA1ofBOLokSOIIyLOzg4OHzrIlAwzoODudeN298ZstgvfybJ8DvgF6Jmox6Sgurq64Slp6UZxVMR+pa1PkqT3ublNXsAFSPfrMSlIEIRKQRCqATfQBsQmU/fAENB36zx0/nO/oH+cvwDTjvQ9Mgd/BAAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Ambulance Station",
+          "label": "Ambulance Station"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "06dc8bda437df6a0c76f0ae4dbae0fdc",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEIklEQVRIie3VfWhVdRzH8fc527nn3Ltz792DuAe3uWXZpjEqXeoSQ2IZmrNFRC2xP5IsAvEJN0X9w9BIgzQS9B//sGIsKDdn3tx1ST6iOY01b1tLmQ+7d3e7d9u9u7tPZ/ec/ghXPtCFFUHgB3584Qe/7wt+vy/8UvmPkvoQ+t9DM4Dlsiw/npWVlSGl2ew3BKsdHZm+612E/CuBnn8KLSxMkQ5+/uSsItusp7GvXY1osfBT0KD2Qojbp5z5o4fWvA/UAvpEoTVrN9Z9smrZMmx7PsM7NIxkGMhmM2VKKpsrrKjlr9DxRGLDvo8/mtff3z9/IlDF6zU1u3sWr+Upn0bF+r1UZivoBugjIAkgWaApYOXq/BW8O7P82e1LFiRz/oRUVd1RXf3q5qLiYi5kzOHE9y50k0Jrp8zII+ksyDFzvjfEWfco6Pr42q5LlJWV9ba3t88EhpNCdnvGFHt6OpFIlMO1C+gJxFi1dRdxKQ1dqqDNI3C2ux/0xB9I4k7VKH/+pbzhQODazRs3DgL7gWt/c3W6EomEycnJxmIxM8NiZvE0Gy6Xi1s3rfzYdgUlOopZTGARdVTJwG7SmaSIZGXP5M3lb2X2e70bLrddWudydbTEYrGdwOn7oHA4HJ9aOBU1LW2c3rSpDofjO5zOVqaXmpHlDMQUEVEUEQRhvAqCCEBObi5LllaJlS8serGp8ZuFXV2dxYDnLiiRSPTU1LxBS0sLZ8+d55ny2aSmptLQ8BU2m42szHRu97rJyMzCMAwEQRivAIIgYFbMTM4vZE5FBXmPlchrVq6Ydh8UiUSGhoYGGfT7KZ89C4fDgUmS8Ljd9PV5MJlMKLKCIYjkFxUjWVTCg36Cw4P4fQP4fT487tssqX4Ne/YUcvOmoCjKc9Fo9MxdkKZpbR/u3ImmaYyMjFBVVUVzczNjYxpaPE5YEDDJCtsOfEmhmkJfxODSDyfYuvodZFlm8uRs8vMLMLQYR784SDwaoaBg6ozu7q57h4HTjU2NH4iiWFpSUlJUX18/WxAEli57meOOY/R7vcRjMX69eApx+qOMxjQmWc2sr61DVa2EQiGikSidv7jIzLCyqFTjU02LPmDqMHRd36brOj6fj8rKSgH4+pjjePXJ1lZCI0ESiQQb33sbQRCp3biOucUJOn3d7DlwhvqGBnJzspk3dy4ej5sdly/H3B73lgdB98YAnNev/VYdDAbHHx1AVdM4f/EKp89paGNjGHqC5iNNOJ1OgsHg4NFvjx4C9t0ZhGQQwJED+/fvNUkmKSVFwjswgFlRsKen09HxM+HwKOFwGL/P11tbV3dS1/XDwDEgem+jZFDvVdfVLVZV3RwJR8/Fx+K7hwOB6R6vtwAYBG4B14G2JH2Sf3y6ru8KBIO7/rJ1MtmZCUH/Vh5CE87vm8O5TBGMOFYAAAAASUVORK5CYII=",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Police",
+          "label": "Police Station"
+        },
+        {
+          "symbol": {
+            "type": "esriPMS",
+            "url": "6d88a394d9464c623f1b00464e02b6b8",
+            "imageData": "iVBORw0KGgoAAAANSUhEUgAAABoAAAAaCAYAAACpSkzOAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAEDElEQVRIieXVXVBUZRzH8e85h91lRUA0hdQ0ocUUhZh4SQFzGMYmvImygmK07EUrxAsnnfLCrAutGBuhRh3HQKpxgoFWAQcYcQKywNkpxEgExog3QVh3gd1l9+yes11oWoINJONN/6vnmXnO7/PM7+I8Ptyn8fnfQ1HAWuBxURRVVVXLgSpgdFqheVpt7dsvZwYmZmaieBR+qKnZZDxe4Lw40K+fTihkhizr5fwvaayq4sWIaGI6riA6Pb4XwRdw3iuUHBoadjgyKtKwwj8AtfA49r5efFQNguRDWloalZeaB0wmU4WiKMXcqNIxZUiv139aUlpq0Ol0yMPDNKsqHaUlACghwQTEx5G/a0fA4OBgRn19XcZnBw40mM3mVVOGRFGUDubm8UR8PHFxscTs3k1kVhaO6xYcSx5GEASC580lLCyUNUmJFBcVBZnN5nE5d4PCgWRJkpIfXbhwaVBhAc0/nqN+2TI8vnre2rqFJ59+CgC1pxf7lmzs503YPR7Uwe4JA8dBkiR9tWHD85mJSYnExsahlWX2JSVia73EY+1tjIQ9gtCShNP0C3LVGZTfWvGJWolmdTzuunN3bWYcpNFoHvIPnMXsOQ/g7++PIAjEGgyY2tvpVRRG2i4j7t7DWEAQmrVr0G3KRPfSC8hfn5gaJLlczKiu4vRAP40NjaSkpLDeeJJlxu+4kJfH1f7+G+ceDGFmwRFQFMY+2o9cUXlXZEIIr5eZnb/j193FcPhSTvT28MY7WYQ9+xzhaWmY9u6F6u9vHR/LOYjz2HHweKYI3Zzo9HRcNhstZac46qNh38f7WLxoEYPLl+P9G6RJSgDHGM5jBZOG5gOv6QOkCEYU5hgM+KemkrBjB4dT1+P2C2C4uQVneys6QbwdsDqesf05twsBERBuLCeAdDpxT8b2BW8uX+GHdWMrADt37kSr1RJjG0UtO42q0Y67qfPzw3h+brq1N6wONHResFywWdx5QCHg+gfkcqlbCj7pzgY+SFg3692VcU2S9vwoXVfsxExQhVdRcFdUIhvL6DeItCRKdEQIhA4FEumnrGyqG97sGPU0A413VsdN/b1z1dZT7b+eLngle374ipi58OF4SO27inX7NrpWSTSka7jc7KA21+xuOW8rVhQ19y9gXHV3zE/X+uTonPc79697ZiQraamvgAXsiwXkCD+EFjetyRq6EyTsopecbVcGO9vGjgCHgL6JAv/tX+dQVbIrS68bU44uqekJ0SMvEPGqOhxe6LrmoaJogJoya5NlyL2KaXgmzu7a+kf+ho2zX309O5j2Nicl35iV+jPDJ2WXNxeonUTG5B4+RVE3f5s/VFpltO61WjxngS+Azsl8OyXo5pRbLZ7yqYT/V+ie5r5BfwKbrKKChTdEpwAAAABJRU5ErkJggg==",
+            "contentType": "image/png",
+            "width": 19,
+            "height": 19,
+            "angle": 0,
+            "xoffset": 0,
+            "yoffset": 0
+          },
+          "value": "Fire Station",
+          "label": "Fire Station"
+        }
+      ],
+      "fieldDelimiter": ",",
+      "authoringInfo": {
+        "colorRamp": {
+          "type": "multipart",
+          "colorRamps": [
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                50,
+                145,
+                38,
+                255
+              ],
+              "toColor": [
+                50,
+                145,
+                38,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                156,
+                65,
+                142,
+                255
+              ],
+              "toColor": [
+                156,
+                65,
+                142,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                145,
+                80,
+                39,
+                255
+              ],
+              "toColor": [
+                145,
+                80,
+                39,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                70,
+                130,
+                140,
+                255
+              ],
+              "toColor": [
+                70,
+                130,
+                140,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                50,
+                36,
+                173,
+                255
+              ],
+              "toColor": [
+                50,
+                36,
+                173,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                29,
+                62,
+                130,
+                255
+              ],
+              "toColor": [
+                29,
+                62,
+                130,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                176,
+                174,
+                69,
+                255
+              ],
+              "toColor": [
+                176,
+                174,
+                69,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                37,
+                161,
+                119,
+                255
+              ],
+              "toColor": [
+                37,
+                161,
+                119,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                171,
+                44,
+                61,
+                255
+              ],
+              "toColor": [
+                171,
+                44,
+                61,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                128,
+                60,
+                60,
+                255
+              ],
+              "toColor": [
+                128,
+                60,
+                60,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                173,
+                38,
+                106,
+                255
+              ],
+              "toColor": [
+                173,
+                38,
+                106,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                108,
+                32,
+                140,
+                255
+              ],
+              "toColor": [
+                108,
+                32,
+                140,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                91,
+                135,
+                68,
+                255
+              ],
+              "toColor": [
+                91,
+                135,
+                68,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                168,
+                135,
+                74,
+                255
+              ],
+              "toColor": [
+                168,
+                135,
+                74,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                60,
+                120,
+                176,
+                255
+              ],
+              "toColor": [
+                60,
+                120,
+                176,
+                255
+              ]
+            },
+            {
+              "type": "algorithmic",
+              "algorithm": "esriCIELabAlgorithm",
+              "fromColor": [
+                110,
+                80,
+                166,
+                255
+              ],
+              "toColor": [
+                110,
+                80,
+                166,
+                255
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scaleSymbols": true,
+    "transparency": 0,
+    "labelingInfo": null
+  },
+  "allowGeometryUpdates": true,
+  "hasAttachments": false,
+  "viewSourceHasAttachments": false,
+  "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+  "hasMetadata": true,
+  "hasM": false,
+  "hasZ": false,
+  "objectIdField": "OBJECTID",
+  "uniqueIdField": {
+    "name": "OBJECTID",
+    "isSystemMaintained": true
+  },
+  "globalIdField": "",
+  "typeIdField": "Service_Type",
+  "collation": {
+    "locale": "neutral",
+    "caseSensitive": false,
+    "accentSensitive": true
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID",
+      "sqlType": "sqlTypeOther",
+      "nullable": false,
+      "editable": false,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "ARN",
+      "type": "esriFieldTypeString",
+      "alias": "Roll Number",
+      "sqlType": "sqlTypeOther",
+      "length": 20,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Service_Type",
+      "type": "esriFieldTypeString",
+      "alias": "Service_Type",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Service_Category",
+      "type": "esriFieldTypeString",
+      "alias": "Service_Category",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Service_Name",
+      "type": "esriFieldTypeString",
+      "alias": "Service_Name",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Street_Address",
+      "type": "esriFieldTypeString",
+      "alias": "Street_Address",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Postal_Code",
+      "type": "esriFieldTypeString",
+      "alias": "Postal_Code",
+      "sqlType": "sqlTypeOther",
+      "length": 7,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Municipality",
+      "type": "esriFieldTypeString",
+      "alias": "Municipality",
+      "sqlType": "sqlTypeOther",
+      "length": 30,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "EDITOR",
+      "type": "esriFieldTypeString",
+      "alias": "EDITOR",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "EDIT_DATE",
+      "type": "esriFieldTypeDate",
+      "alias": "EDIT DATE",
+      "sqlType": "sqlTypeOther",
+      "length": 8,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null,
+      "precision": 1
+    },
+    {
+      "name": "Website",
+      "type": "esriFieldTypeString",
+      "alias": "Website",
+      "sqlType": "sqlTypeOther",
+      "length": 250,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    },
+    {
+      "name": "Phone",
+      "type": "esriFieldTypeString",
+      "alias": "Phone",
+      "sqlType": "sqlTypeOther",
+      "length": 50,
+      "nullable": true,
+      "editable": true,
+      "domain": null,
+      "defaultValue": null
+    }
+  ],
+  "indexes": [
+    {
+      "name": "PK__GC_REFER__F4B70D856E9F4F74",
+      "fields": "OBJECTID",
+      "isAscending": true,
+      "isUnique": true,
+      "description": "",
+      "indexType": "Attribute"
+    },
+    {
+      "name": "user_12628.GC_REFERENCELAYERS_PUBLIC_SERVICE_Shape_sidx",
+      "fields": "Shape",
+      "isAscending": true,
+      "isUnique": false,
+      "description": "",
+      "indexType": "Spatial"
+    }
+  ],
+  "dateFieldsTimeReference": {
+    "timeZone": "UTC",
+    "timeZoneIANA": "Etc/UTC",
+    "respectsDaylightSaving": false
+  },
+  "preferredTimeReference": null,
+  "types": [
+    {
+      "id": "Government Office",
+      "name": "Administration",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Government Office",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Government Office",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Licensing",
+      "name": "Administration",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Licensing",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Licensing",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "School Board",
+      "name": "Administration",
+      "domains": {},
+      "templates": [
+        {
+          "name": "School Board",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "School Board",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Information Services",
+      "name": "Information",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Information Services",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Information Services",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Community Centre",
+      "name": "Community Centre",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Community Centre",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Community Centre",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Community Hall",
+      "name": "Community Centre",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Community Hall",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Community Hall",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Organizations",
+      "name": "Community Social Service",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Organizations",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Organizations",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Satellite Office",
+      "name": "Community Social Service",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Satellite Office",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Satellite Office",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Main Office",
+      "name": "Community Social Service",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Main Office",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Main Office",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Recreational Services",
+      "name": "Recreation",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Recreational Services",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Recreational Services",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Community Centre / Recreational Services",
+      "name": "Recreation",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Community Centre / Recreational Services",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Community Centre / Recreational Services",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Public Library",
+      "name": "Public Library",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Public Library",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Public Library",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Post Secondary School",
+      "name": "School",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Post Secondary School",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Post Secondary School",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Secondary School (Public)",
+      "name": "School",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Secondary School (Public)",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Secondary School (Public)",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Private School",
+      "name": "School",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Private School",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Private School",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Elementary School (Catholic)",
+      "name": "School",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Elementary School (Catholic)",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Elementary School (Catholic)",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Secondary School (Catholic)",
+      "name": "School",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Secondary School (Catholic)",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Secondary School (Catholic)",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Elementary School (Public)",
+      "name": "School",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Elementary School (Public)",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Elementary School (Public)",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Mennonite School",
+      "name": "School",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Mennonite School",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Mennonite School",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ontario Early Years Centre",
+      "name": "Ontario Early Years Centre",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Ontario Early Years Centre",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Ontario Early Years Centre",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ontario Early Years Centre - Main Site",
+      "name": "Ontario Early Years Centre",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Ontario Early Years Centre - Main Site",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Ontario Early Years Centre - Main Site",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ontario Early Years Centre - Early Learning",
+      "name": "Ontario Early Years Centre",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Ontario Early Years Centre - Early Learning",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Ontario Early Years Centre - Early Learning",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Child Care",
+      "name": "Child Care",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Child Care",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Child Care",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Long Term Care Facility",
+      "name": "Long Term Care Facility",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Long Term Care Facility",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Long Term Care Facility",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Hospital",
+      "name": "Hospital",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Hospital",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Hospital",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Airport",
+      "name": "Airport",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Airport",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Airport",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Clinic",
+      "name": "Clinic",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Clinic",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Clinic",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ambulance Station",
+      "name": "Ambulance Station",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Ambulance Station",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Ambulance Station",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Police",
+      "name": "Police Station",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Police",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Police",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "Fire Station",
+      "name": "Fire Station",
+      "domains": {},
+      "templates": [
+        {
+          "name": "Fire Station",
+          "description": "",
+          "drawingTool": "esriFeatureEditToolPoint",
+          "prototype": {
+            "attributes": {
+              "Website": null,
+              "Phone": null,
+              "ARN": null,
+              "Service_Type": "Fire Station",
+              "Service_Category": null,
+              "Service_Name": null,
+              "Street_Address": null,
+              "Postal_Code": null,
+              "Municipality": null,
+              "EDITOR": null,
+              "EDIT_DATE": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "templates": [],
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+  "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+  "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+  "supportedConvertFileFormats": "JSON,PBF,Parquet",
+  "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+  "supportedSpatialRelationships": [
+    "esriSpatialRelIntersects",
+    "esriSpatialRelContains",
+    "esriSpatialRelCrosses",
+    "esriSpatialRelEnvelopeIntersects",
+    "esriSpatialRelIndexIntersects",
+    "esriSpatialRelOverlaps",
+    "esriSpatialRelTouches",
+    "esriSpatialRelWithin",
+    "esriSpatialRelDisjoint",
+    "esriSpatialRelRelation"
+  ],
+  "guidFormat": "",
+  "supportsContingentValues": true,
+  "supportsEditingContingentValues": true,
+  "supportedContingentValuesFormats": "JSON, PBF",
+  "supportsFieldGroups": true,
+  "supportedSyncDataOptions": 49412,
+  "hasStaticData": false,
+  "maxRecordCount": 2000,
+  "standardMaxRecordCount": 16000,
+  "maxIdsCount": 1000000,
+  "standardMaxRecordCountNoGeometry": 32000,
+  "tileMaxRecordCount": 8000,
+  "maxRecordCountFactor": 1,
+  "capabilities": "Query"
+}

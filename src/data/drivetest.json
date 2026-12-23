@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "dt-arnprior",
+    "kind": "drive_test",
+    "city": "Arnprior",
+    "area": "Renfrew",
+    "name": "DriveTest — Arnprior",
+    "address": "Royal Canadian Legion, 49 Daniel St N",
+    "locality": "Arnprior",
+    "coordinates": [
+      -76.35511626488021,
+      45.43138808635407
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-atikokan",
+    "kind": "drive_test",
+    "city": "Atikokan",
+    "area": "Other Ontario",
+    "name": "DriveTest — Atikokan",
+    "address": "Royal Canadian Legion, 115 O Brien St",
+    "locality": "Atikokan",
+    "coordinates": [
+      -91.62855204206129,
+      48.75592071780075
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-bancroft",
+    "kind": "drive_test",
+    "city": "Bancroft",
+    "area": "Hastings",
+    "name": "DriveTest — Bancroft",
+    "address": "141 Hastings St N, Unit 2",
+    "locality": "Bancroft",
+    "coordinates": [
+      -77.85703459990992,
+      45.06312367956656
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-barrie",
+    "kind": "drive_test",
+    "city": "Barrie",
+    "area": "Simcoe",
+    "name": "DriveTest — Barrie",
+    "address": "520 Bryne Dr, Unit 7",
+    "locality": "Barrie",
+    "coordinates": [
+      -79.68849319999998,
+      44.329904699999986
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-barrys-bay",
+    "kind": "drive_test",
+    "city": "Barry's Bay",
+    "area": "Other Ontario",
+    "name": "DriveTest — Barry's Bay",
+    "address": "Paul J. Yakabuski Community Centre, 65 Arena Rd",
+    "locality": "Barry's Bay",
+    "coordinates": [
+      -77.6681309,
+      45.4883028
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-belleville",
+    "kind": "drive_test",
+    "city": "Belleville",
+    "area": "Hastings",
+    "name": "DriveTest — Belleville",
+    "address": "345 College St E, Unit 12, RR#6",
+    "locality": "Belleville",
+    "coordinates": [
+      -77.36854310000001,
+      44.18452180000003
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-blind-river",
+    "kind": "drive_test",
+    "city": "Blind River",
+    "area": "Algoma",
+    "name": "DriveTest — Blind River",
+    "address": "110 Indiana Avenue",
+    "locality": "Blind River",
+    "coordinates": [
+      -82.9638077,
+      46.1834865
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-brampton",
+    "kind": "drive_test",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "DriveTest — Brampton",
+    "address": "Shoppers World Mall, 499 Main St. S., Unit 064 (Enter near Mall Entrance 3)",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.7368058,
+      43.6647769
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-brantford",
+    "kind": "drive_test",
+    "city": "Brantford",
+    "area": "Brant",
+    "name": "DriveTest — Brantford",
+    "address": "41 Morton Ave E, Unit 2",
+    "locality": "Brantford",
+    "coordinates": [
+      -80.24936780074734,
+      43.15999564967326
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-brockville",
+    "kind": "drive_test",
+    "city": "Brockville",
+    "area": "Other Ontario",
+    "name": "DriveTest — Brockville",
+    "address": "2211 Parkedale Ave (Office faces Ormond St.)",
+    "locality": "Brockville",
+    "coordinates": [
+      -75.69286833673466,
+      44.60882267959186
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-burlington",
+    "kind": "drive_test",
+    "city": "Burlington",
+    "area": "Halton",
+    "name": "DriveTest — Burlington",
+    "address": "Burlington Power Centre, 1250 Brant St, Unit 2",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.8300846,
+      43.3436809
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-carleton-place",
+    "kind": "drive_test",
+    "city": "Carleton Place",
+    "area": "Other Ontario",
+    "name": "DriveTest — Carleton Place",
+    "address": "Carleton Place Community Centre, 75 Neelin St",
+    "locality": "Carleton Place",
+    "coordinates": [
+      -76.13889978000002,
+      45.1423645
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-casselman",
+    "kind": "drive_test",
+    "city": "Casselman",
+    "area": "Other Ontario",
+    "name": "DriveTest — Casselman",
+    "address": "756 Brébeuf St",
+    "locality": "Casselman",
+    "coordinates": [
+      -75.0868781,
+      45.3148607
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-chapleau",
+    "kind": "drive_test",
+    "city": "Chapleau",
+    "area": "Sudbury",
+    "name": "DriveTest — Chapleau",
+    "address": "Aux Trois Moulins Motel, 154 Martel Rd",
+    "locality": "Chapleau",
+    "coordinates": [
+      -83.41437409999997,
+      47.849039600000026
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-chatham",
+    "kind": "drive_test",
+    "city": "Chatham",
+    "area": "Other Ontario",
+    "name": "DriveTest — Chatham",
+    "address": "171 Keil Dr S, Unit 4-5",
+    "locality": "Chatham",
+    "coordinates": [
+      -82.20414961818182,
+      42.38935979999999
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-clinton",
+    "kind": "drive_test",
+    "city": "Clinton",
+    "area": "Other Ontario",
+    "name": "DriveTest — Clinton",
+    "address": "154 Beech St",
+    "locality": "Clinton",
+    "coordinates": [
+      -81.5372859,
+      43.6214081
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-cochrane",
+    "kind": "drive_test",
+    "city": "Cochrane",
+    "area": "Other Ontario",
+    "name": "DriveTest — Cochrane",
+    "address": "Board of Trade, 4 Third Ave",
+    "locality": "Cochrane",
+    "coordinates": [
+      -81.028625,
+      49.062233
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-collingwood",
+    "kind": "drive_test",
+    "city": "Collingwood",
+    "area": "Simcoe",
+    "name": "DriveTest — Collingwood",
+    "address": "ServiceOntario, 191 Hurontario St, Unit 6",
+    "locality": "Collingwood",
+    "coordinates": [
+      -80.21646476111111,
+      44.49807989000002
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-cornwall",
+    "kind": "drive_test",
+    "city": "Cornwall",
+    "area": "Stormont, Dundas and Glengarry",
+    "name": "DriveTest — Cornwall",
+    "address": "120 Tollgate Rd W",
+    "locality": "Cornwall",
+    "coordinates": [
+      -74.75328692222223,
+      45.04395438888891
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-dryden",
+    "kind": "drive_test",
+    "city": "Dryden",
+    "area": "Other Ontario",
+    "name": "DriveTest — Dryden",
+    "address": "Golden Mile Plaza, 539 Government St, Unit 8",
+    "locality": "Dryden",
+    "coordinates": [
+      -92.8461057,
+      49.7872675
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-dubreuilville",
+    "kind": "drive_test",
+    "city": "Dubreuilville",
+    "area": "Algoma",
+    "name": "DriveTest — Dubreuilville",
+    "address": "23 Pins St, PO Box 367",
+    "locality": "Dubreuilville",
+    "coordinates": [
+      -84.54733813759479,
+      48.35118493377646
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-ear-falls",
+    "kind": "drive_test",
+    "city": "Ear Falls",
+    "area": "Other Ontario",
+    "name": "DriveTest — Ear Falls",
+    "address": "Ear Falls Town Office, 2 Willow Cres, PO Box 309",
+    "locality": "Ear Falls",
+    "coordinates": [
+      -93.24185411314177,
+      50.64122320827574
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-elliot-lake",
+    "kind": "drive_test",
+    "city": "Elliot Lake",
+    "area": "Algoma",
+    "name": "DriveTest — Elliot Lake",
+    "address": "25 Dunn Road",
+    "locality": "Elliot Lake",
+    "coordinates": [
+      -82.65739839999998,
+      46.370539199999996
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-espanola",
+    "kind": "drive_test",
+    "city": "Espanola",
+    "area": "Sudbury",
+    "name": "DriveTest — Espanola",
+    "address": "Espanola Mall, 800 Centre St, Unit 101D",
+    "locality": "Espanola",
+    "coordinates": [
+      -81.7571017,
+      46.2485558
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-fort-frances",
+    "kind": "drive_test",
+    "city": "Fort Frances",
+    "area": "Other Ontario",
+    "name": "DriveTest — Fort Frances",
+    "address": "533 Mowat Ave",
+    "locality": "Fort Frances",
+    "coordinates": [
+      -93.3986219,
+      48.6109645
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-geraldton",
+    "kind": "drive_test",
+    "city": "Geraldton",
+    "area": "Other Ontario",
+    "name": "DriveTest — Geraldton",
+    "address": "Royal Canadian Legion, located at 522 Main St",
+    "locality": "Geraldton",
+    "coordinates": [
+      -86.9498377,
+      49.7210255
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-sudbury",
+    "kind": "drive_test",
+    "city": "Greater Sudbury",
+    "area": "Sudbury",
+    "name": "DriveTest — Sudbury",
+    "address": "Montrose Mall, 782 LaSalle Blvd",
+    "locality": "Greater Sudbury",
+    "coordinates": [
+      -80.96442659117645,
+      46.52211925588236
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-guelph",
+    "kind": "drive_test",
+    "city": "Guelph",
+    "area": "Wellington",
+    "name": "DriveTest — Guelph",
+    "address": "255 Woodlawn Rd W., Unit 106",
+    "locality": "Guelph",
+    "coordinates": [
+      -80.29536862286508,
+      43.55200335244149
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-haliburton",
+    "kind": "drive_test",
+    "city": "Haliburton",
+    "area": "Other Ontario",
+    "name": "DriveTest — Haliburton",
+    "address": "Royal Canadian Legion, 719 Mountain St",
+    "locality": "Haliburton",
+    "coordinates": [
+      -78.5077396,
+      45.0317528
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-hamilton",
+    "kind": "drive_test",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "name": "DriveTest — Hamilton",
+    "address": "370 Kenora Ave N",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.76428148561398,
+      43.24109812102782
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-hawkesbury",
+    "kind": "drive_test",
+    "city": "Hawkesbury",
+    "area": "Other Ontario",
+    "name": "DriveTest — Hawkesbury",
+    "address": "Hawkesbury Mall, 400 Spence Ave, Unit 19",
+    "locality": "Hawkesbury",
+    "coordinates": [
+      -74.61168386438355,
+      45.598648116438355
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-hearst",
+    "kind": "drive_test",
+    "city": "Hearst",
+    "area": "Other Ontario",
+    "name": "DriveTest — Hearst",
+    "address": "Two Ice Tournament Community Hall, Claude Larose Recreation Centre, 34 Tenth St",
+    "locality": "Hearst",
+    "coordinates": [
+      -83.658455,
+      49.6884
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-hornepayne",
+    "kind": "drive_test",
+    "city": "Hornepayne",
+    "area": "Algoma",
+    "name": "DriveTest — Hornepayne",
+    "address": "Royal Canadian Legion, 48 Sixth Ave, PO Box 339",
+    "locality": "Hornepayne",
+    "coordinates": [
+      -84.77484,
+      49.218304
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-huntsville",
+    "kind": "drive_test",
+    "city": "Huntsville",
+    "area": "Muskoka",
+    "name": "DriveTest — Huntsville",
+    "address": "215 Main St W, 1st Floor",
+    "locality": "Huntsville",
+    "coordinates": [
+      -79.24034668229983,
+      45.31586842088002
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-ignace",
+    "kind": "drive_test",
+    "city": "Ignace",
+    "area": "Other Ontario",
+    "name": "DriveTest — Ignace",
+    "address": "North Woods Motor Inn, Highway 17 (1000 Main St)",
+    "locality": "Ignace",
+    "coordinates": [
+      -91.6610979,
+      49.416669
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-kapuskasing",
+    "kind": "drive_test",
+    "city": "Kapuskasing",
+    "area": "Other Ontario",
+    "name": "DriveTest — Kapuskasing",
+    "address": "Model City Hall, 25 Brunetville Rd, Unit 56",
+    "locality": "Kapuskasing",
+    "coordinates": [
+      -82.4192132591567,
+      49.42030346842537
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-kenora",
+    "kind": "drive_test",
+    "city": "Kenora",
+    "area": "Other Ontario",
+    "name": "DriveTest — Kenora",
+    "address": "Kenora Shoppers Mall, 534 Park St, Unit 2B",
+    "locality": "Kenora",
+    "coordinates": [
+      -94.4852158,
+      49.7665694
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-kingston",
+    "kind": "drive_test",
+    "city": "Kingston",
+    "area": "Frontenac",
+    "name": "DriveTest — Kingston",
+    "address": "381 Select Dr, Units 1-5",
+    "locality": "Kingston",
+    "coordinates": [
+      -76.55576000000002,
+      44.25690580000003
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-kirkland-lake",
+    "kind": "drive_test",
+    "city": "Kirkland Lake",
+    "area": "Other Ontario",
+    "name": "DriveTest — Kirkland Lake",
+    "address": "Kirkland Lake Shopping Centre, 150 Government Rd W",
+    "locality": "Kirkland Lake",
+    "coordinates": [
+      -80.04536850985657,
+      48.14728610741597
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-kitchener",
+    "kind": "drive_test",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "name": "DriveTest — Kitchener",
+    "address": "1405 Ottawa St N, Unit 112",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.4318461761696,
+      43.45643823049332
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-leamington",
+    "kind": "drive_test",
+    "city": "Leamington",
+    "area": "Essex",
+    "name": "DriveTest — Leamington",
+    "address": "Leamington & District Half Century Centre, 160 Talbot St E",
+    "locality": "Leamington",
+    "coordinates": [
+      -82.59183399999998,
+      42.055010100000004
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-lindsay",
+    "kind": "drive_test",
+    "city": "Lindsay",
+    "area": "Other Ontario",
+    "name": "DriveTest — Lindsay",
+    "address": "Lindsay Square Mall, 401 Kent St W, Unit 20",
+    "locality": "Lindsay",
+    "coordinates": [
+      -78.7600588,
+      44.3484187
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-little-current",
+    "kind": "drive_test",
+    "city": "Little Current",
+    "area": "Other Ontario",
+    "name": "DriveTest — Little Current",
+    "address": "Howland Recreational Arena, 9001 Highway 6 S",
+    "locality": "Little Current",
+    "coordinates": [
+      -81.92772,
+      45.97873
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-london",
+    "kind": "drive_test",
+    "city": "London",
+    "area": "Middlesex",
+    "name": "DriveTest — London",
+    "address": "4380 Wellington Rd S",
+    "locality": "London",
+    "coordinates": [
+      -81.20924095945995,
+      42.91761216524593
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-madoc",
+    "kind": "drive_test",
+    "city": "Madoc",
+    "area": "Hastings",
+    "name": "DriveTest — Madoc",
+    "address": "O'Neill Parish Hall, 15 Prince Albert St",
+    "locality": "Madoc",
+    "coordinates": [
+      -77.472741,
+      44.5073395
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-manitouwadge",
+    "kind": "drive_test",
+    "city": "Manitouwadge",
+    "area": "Thunder Bay",
+    "name": "DriveTest — Manitouwadge",
+    "address": "Manitouwadge Recreational Centre, 2 Manitou Rd",
+    "locality": "Manitouwadge",
+    "coordinates": [
+      -85.8501125,
+      49.1012014
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-marathon",
+    "kind": "drive_test",
+    "city": "Marathon",
+    "area": "Thunder Bay",
+    "name": "DriveTest — Marathon",
+    "address": "Zero-100 Motel, 37 Peninsula Rd",
+    "locality": "Marathon",
+    "coordinates": [
+      -86.3755486,
+      48.7212023
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-mattawa",
+    "kind": "drive_test",
+    "city": "Mattawa",
+    "area": "Nipissing",
+    "name": "DriveTest — Mattawa",
+    "address": "Town Hall, 160 Water St.",
+    "locality": "Mattawa",
+    "coordinates": [
+      -78.705695,
+      46.3192527
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-mississauga",
+    "kind": "drive_test",
+    "city": "Mississauga",
+    "area": "Peel",
+    "name": "DriveTest — Mississauga",
+    "address": "255 Longside Drive (Boulevard)",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.7043099,
+      43.6418247
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-moosonee",
+    "kind": "drive_test",
+    "city": "Moosonee",
+    "area": "Other Ontario",
+    "name": "DriveTest — Moosonee",
+    "address": "Moosonee Curling Club, 1 Arena Rd",
+    "locality": "Moosonee",
+    "coordinates": [
+      -80.6468419,
+      51.274779850000016
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-new-liskeard",
+    "kind": "drive_test",
+    "city": "New Liskeard",
+    "area": "Other Ontario",
+    "name": "DriveTest — New Liskeard",
+    "address": "Timiskaming Square, 883303 ON-65, Unit 4A",
+    "locality": "New Liskeard",
+    "coordinates": [
+      -79.6726517,
+      47.5243649
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-newmarket",
+    "kind": "drive_test",
+    "city": "Newmarket",
+    "area": "York",
+    "name": "DriveTest — Newmarket",
+    "address": "320 Harry Walker Parkway S",
+    "locality": "Newmarket",
+    "coordinates": [
+      -79.4210473,
+      44.0566064
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-nipigon",
+    "kind": "drive_test",
+    "city": "Nipigon",
+    "area": "Thunder Bay",
+    "name": "DriveTest — Nipigon",
+    "address": "Nipigon Arena, 138 Wadsworth Dr",
+    "locality": "Nipigon",
+    "coordinates": [
+      -88.2664748,
+      49.0090667
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-north-bay",
+    "kind": "drive_test",
+    "city": "North Bay",
+    "area": "Nipissing",
+    "name": "DriveTest — North Bay",
+    "address": "New North Bay Mall, 300 Lakeshore Dr, Unit 502",
+    "locality": "North Bay",
+    "coordinates": [
+      -79.4465245,
+      46.2841208
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-oakville",
+    "kind": "drive_test",
+    "city": "Oakville",
+    "area": "Halton",
+    "name": "DriveTest — Oakville",
+    "address": "2370 Wyecroft Rd",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.73234459999999,
+      43.411778539583324
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-orangeville",
+    "kind": "drive_test",
+    "city": "Orangeville",
+    "area": "Dufferin",
+    "name": "DriveTest — Orangeville",
+    "address": "50 Fourth Ave",
+    "locality": "Orangeville",
+    "coordinates": [
+      -80.0941811,
+      43.9263355
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-orillia",
+    "kind": "drive_test",
+    "city": "Orillia",
+    "area": "Simcoe",
+    "name": "DriveTest — Orillia",
+    "address": "404 Laclie St, Unit 3",
+    "locality": "Orillia",
+    "coordinates": [
+      -79.42258125454548,
+      44.62439420000001
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-oshawa",
+    "kind": "drive_test",
+    "city": "Oshawa",
+    "area": "Durham",
+    "name": "DriveTest — Oshawa",
+    "address": "Midtown Mall, 200 John St W",
+    "locality": "Oshawa",
+    "coordinates": [
+      -78.86886770000001,
+      43.8924442
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-ottawa-canotek",
+    "kind": "drive_test",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "DriveTest — Ottawa Canotek",
+    "address": "5303 Canotek Rd., Unit 14",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.5890455,
+      45.452215000000024
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-ottawa-walkley",
+    "kind": "drive_test",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "DriveTest — Ottawa Walkley",
+    "address": "1570 Walkley Rd",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.64877040045437,
+      45.37638969206438
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-owen-sound",
+    "kind": "drive_test",
+    "city": "Owen Sound",
+    "area": "Grey",
+    "name": "DriveTest — Owen Sound",
+    "address": "Spring Mount Business Park, 107 Jason St, RR#5, Unit 1",
+    "locality": "Owen Sound",
+    "coordinates": [
+      -80.9908373,
+      44.5635622
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-parry-sound",
+    "kind": "drive_test",
+    "city": "Parry Sound",
+    "area": "Other Ontario",
+    "name": "DriveTest — Parry Sound",
+    "address": "The Kinsmen Club, 110 Parry Sound Dr",
+    "locality": "Parry Sound",
+    "coordinates": [
+      -80.03784999999999,
+      45.338837
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-pembroke",
+    "kind": "drive_test",
+    "city": "Pembroke",
+    "area": "Renfrew",
+    "name": "DriveTest — Pembroke",
+    "address": "513 Eganville Rd",
+    "locality": "Pembroke",
+    "coordinates": [
+      -77.12549601764704,
+      45.81605236470586
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-peterborough",
+    "kind": "drive_test",
+    "city": "Peterborough",
+    "area": "Peterborough",
+    "name": "DriveTest — Peterborough",
+    "address": "724 Lansdowne St W",
+    "locality": "Peterborough",
+    "coordinates": [
+      -78.33377758593753,
+      44.2848365078125
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-pickle-lake",
+    "kind": "drive_test",
+    "city": "Pickle Lake",
+    "area": "Other Ontario",
+    "name": "DriveTest — Pickle Lake",
+    "address": "Pickle Lake Community Centre, 2 Anne St",
+    "locality": "Pickle Lake",
+    "coordinates": [
+      -90.19169,
+      51.46709
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-port-hope",
+    "kind": "drive_test",
+    "city": "Port Hope",
+    "area": "Other Ontario",
+    "name": "DriveTest — Port Hope",
+    "address": "Port Hope Knights of Columbus Hall, 1 Elias St",
+    "locality": "Port Hope",
+    "coordinates": [
+      -78.29393470449942,
+      43.95015487933621
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-rainy-river",
+    "kind": "drive_test",
+    "city": "Rainy River",
+    "area": "Other Ontario",
+    "name": "DriveTest — Rainy River",
+    "address": "Royal Canadian Legion, 319 Fourth St",
+    "locality": "Rainy River",
+    "coordinates": [
+      -94.568,
+      48.7212
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-red-lake",
+    "kind": "drive_test",
+    "city": "Red Lake",
+    "area": "Other Ontario",
+    "name": "DriveTest — Red Lake",
+    "address": "Royal Canadian Legion, Hwy 105",
+    "locality": "Red Lake",
+    "coordinates": [
+      -93.8214593,
+      51.0162496
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-renfrew",
+    "kind": "drive_test",
+    "city": "Renfrew",
+    "area": "Renfrew",
+    "name": "DriveTest — Renfrew",
+    "address": "115 Plaunt St S",
+    "locality": "Renfrew",
+    "coordinates": [
+      -76.68449152759199,
+      45.47339592081879
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-rockland",
+    "kind": "drive_test",
+    "city": "Rockland",
+    "area": "Other Ontario",
+    "name": "DriveTest — Rockland",
+    "address": "Club Powers, 954 Giroux St",
+    "locality": "Rockland",
+    "coordinates": [
+      -75.28938854545453,
+      45.54586683636363
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-sarnia",
+    "kind": "drive_test",
+    "city": "Sarnia",
+    "area": "Lambton",
+    "name": "DriveTest — Sarnia",
+    "address": "1362 Lambton Mall Rd, Suite 5",
+    "locality": "Sarnia",
+    "coordinates": [
+      -82.3552769996478,
+      42.98012438485001
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-sault-ste-marie",
+    "kind": "drive_test",
+    "city": "Sault Ste. Marie",
+    "area": "Algoma",
+    "name": "DriveTest — Sault Ste Marie",
+    "address": "Churchill Plaza, 150 Churchill Blvd, C15-16",
+    "locality": "Sault Ste. Marie",
+    "coordinates": [
+      -84.35823009502342,
+      46.53938953576646
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-schreiber",
+    "kind": "drive_test",
+    "city": "Schreiber",
+    "area": "Thunder Bay",
+    "name": "DriveTest — Schreiber",
+    "address": "Schreiber Municipal Complex, 204 Alberta St",
+    "locality": "Schreiber",
+    "coordinates": [
+      -87.2653884,
+      48.8032731
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-simcoe",
+    "kind": "drive_test",
+    "city": "Simcoe",
+    "area": "Other Ontario",
+    "name": "DriveTest — Simcoe",
+    "address": "140 Queensway Dr E",
+    "locality": "Simcoe",
+    "coordinates": [
+      -80.29132066,
+      42.848518994999985
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-sioux-lookout",
+    "kind": "drive_test",
+    "city": "Sioux Lookout",
+    "area": "Other Ontario",
+    "name": "DriveTest — Sioux Lookout",
+    "address": "Sioux Lookout Public Library, 21 Fifth Ave, PO Box 1028",
+    "locality": "Sioux Lookout",
+    "coordinates": [
+      -91.9192306,
+      50.099294
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-smiths-falls",
+    "kind": "drive_test",
+    "city": "Smiths Falls",
+    "area": "Other Ontario",
+    "name": "DriveTest — Smiths Falls",
+    "address": "Settlers Ridge Mall, 283 Brockville St, Unit 3 (Office faces Percy St)",
+    "locality": "Smiths Falls",
+    "coordinates": [
+      -76.01648948459105,
+      44.88195356611636
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-st-catharines",
+    "kind": "drive_test",
+    "city": "St. Catharines",
+    "area": "Niagara",
+    "name": "DriveTest — St. Catharines",
+    "address": "Bunting Square, 285 Bunting Rd, Unit 1",
+    "locality": "St. Catharines",
+    "coordinates": [
+      -79.21024639702141,
+      43.17790979794211
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-stratford",
+    "kind": "drive_test",
+    "city": "Stratford",
+    "area": "Other Ontario",
+    "name": "DriveTest — Stratford",
+    "address": "59 Lorne Ave E, Unit 3",
+    "locality": "Stratford",
+    "coordinates": [
+      -80.995166625,
+      43.35548729999999
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-thessalon",
+    "kind": "drive_test",
+    "city": "Thessalon",
+    "area": "Algoma",
+    "name": "DriveTest — Thessalon",
+    "address": "Dave Seabrook Motors, 214 Main St",
+    "locality": "Thessalon",
+    "coordinates": [
+      -83.5562372,
+      46.25816370000001
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-thunder-bay",
+    "kind": "drive_test",
+    "city": "Thunder Bay",
+    "area": "Thunder Bay",
+    "name": "DriveTest — Thunder Bay",
+    "address": "McIntyre Centre, 1186 Memorial Ave, Unit 2",
+    "locality": "Thunder Bay",
+    "coordinates": [
+      -89.24552569999997,
+      48.400584200000026
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-tillsonburg",
+    "kind": "drive_test",
+    "city": "Tillsonburg",
+    "area": "Oxford",
+    "name": "DriveTest — Tillsonburg",
+    "address": "Tillson Ave Mall, 107 Concession St E",
+    "locality": "Tillsonburg",
+    "coordinates": [
+      -80.72392259999998,
+      42.867265599999996
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-timmins",
+    "kind": "drive_test",
+    "city": "Timmins",
+    "area": "Other Ontario",
+    "name": "DriveTest — Timmins",
+    "address": "The Porcupine Mall, 4900 Highway 101 East, Unit 160",
+    "locality": "Timmins",
+    "coordinates": [
+      -81.19491319829493,
+      48.49128661177509
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-toronto-downsview",
+    "kind": "drive_test",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "DriveTest — Toronto Downsview",
+    "address": "Downsview Park, 37 Carl Hall Rd (Use back entrance)",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.47762510999999,
+      43.74735428000001
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-toronto-etobicoke",
+    "kind": "drive_test",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "DriveTest — Toronto Etobicoke",
+    "address": "Centennial Park Plaza, 5555 Eglinton Ave W, Unit E120-124",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.60470482324287,
+      43.65010081698964
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-toronto-metro-east",
+    "kind": "drive_test",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "DriveTest — Toronto Metro East",
+    "address": "Victoria Terrace Plaza, 1448 Lawrence Ave E, Unit 15",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.31065522194518,
+      43.74195509169663
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-toronto-port-union",
+    "kind": "drive_test",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "DriveTest — Toronto Port Union",
+    "address": "The Village of Abbey Lane Shopping Centre, 91 Rylander Blvd, Unit 109A",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.15277809999998,
+      43.79789929999998
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-walkerton",
+    "kind": "drive_test",
+    "city": "Walkerton",
+    "area": "Other Ontario",
+    "name": "DriveTest — Walkerton",
+    "address": "Saugeen Business Park, 200 McNab St",
+    "locality": "Walkerton",
+    "coordinates": [
+      -81.1440645,
+      44.1299428
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-wawa",
+    "kind": "drive_test",
+    "city": "Wawa",
+    "area": "Algoma",
+    "name": "DriveTest — Wawa",
+    "address": "Michipicoten Memorial Community Centre, 85-90 Chris Simon Dr, PO Box 500",
+    "locality": "Wawa",
+    "coordinates": [
+      -84.7807713,
+      47.9870408
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-white-river",
+    "kind": "drive_test",
+    "city": "White River",
+    "area": "Algoma",
+    "name": "DriveTest — White River",
+    "address": "Municipal Building, 102 Durham St, PO Box 307",
+    "locality": "White River",
+    "coordinates": [
+      -85.2753208,
+      48.5898813
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "approximate",
+    "siteType": "travel_point"
+  },
+  {
+    "id": "dt-winchester",
+    "kind": "drive_test",
+    "city": "Winchester",
+    "area": "Other Ontario",
+    "name": "DriveTest — Winchester",
+    "address": "12028 Dawley Dr, Unit 1",
+    "locality": "Winchester",
+    "coordinates": [
+      -75.37149368045328,
+      45.08534669546292
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-windsor",
+    "kind": "drive_test",
+    "city": "Windsor",
+    "area": "Essex",
+    "name": "DriveTest — Windsor",
+    "address": "2470 Dougall Ave",
+    "locality": "Windsor",
+    "coordinates": [
+      -83.02323147420458,
+      42.28745425487275
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  },
+  {
+    "id": "dt-woodstock",
+    "kind": "drive_test",
+    "city": "Woodstock",
+    "area": "Oxford",
+    "name": "DriveTest — Woodstock",
+    "address": "476 Peel St",
+    "locality": "Woodstock",
+    "coordinates": [
+      -80.75691990796275,
+      43.129079654613435
+    ],
+    "website": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "source": "https://drivetest.ca/find-a-drivetest-centre/alphabetical_list/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "address",
+    "siteType": "full_time"
+  }
+]

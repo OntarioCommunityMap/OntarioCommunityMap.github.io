@@ -1,0 +1,11 @@
+{
+  "reviewedOn": "2026-12-23",
+  "portal": "https://opengis.simcoe.ca/",
+  "layer": "Fire Hall",
+  "metadata": "https://opengis.simcoe.ca/geoserver/rest/layers/simcoe%3AFire_Hall.json",
+  "licence": "https://maps.simcoe.ca/openlicense.html",
+  "review": "The public portal marks Fire Hall as downloadable. Its Layer Info panel describes municipal fire halls, lists the public GeoServer source and links directly to the Simcoe County Open Data License. No agreement was accepted in the browser. All 59 downloaded open-layer points were compared with the public ArcGIS snapshot by name and geometry; all matched within 0.00001 degrees. Municipal pages supply corrections for stale addresses and replacements.",
+  "openSnapshot": "simcoe-open-fire-halls.geojson",
+  "stableIdSnapshot": "simcoe-next-8.geojson",
+  "matchedPoints": 59
+}

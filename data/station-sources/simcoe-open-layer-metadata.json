@@ -1,0 +1,21 @@
+{
+  "layer": {
+    "name": "Fire_Hall",
+    "type": "VECTOR",
+    "defaultStyle": {
+      "name": "simcoe:Fire_Station",
+      "workspace": "simcoe",
+      "href": "https://opengis.simcoe.ca/geoserver/rest/workspaces/simcoe/styles/Fire_Station.json"
+    },
+    "resource": {
+      "@class": "featureType",
+      "name": "simcoe:Fire_Hall",
+      "href": "https://opengis.simcoe.ca/geoserver/rest/workspaces/simcoe/datastores/sandy_postgres_weblive_sde_public/featuretypes/Fire_Hall.json"
+    },
+    "attribution": {
+      "logoWidth": 0,
+      "logoHeight": 0
+    },
+    "dateModified": "2021-03-04 19:02:22.301 UTC"
+  }
+}

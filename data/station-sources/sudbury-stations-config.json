@@ -1,0 +1,214 @@
+{
+  "layers": [
+    {
+      "id": 0,
+      "blendMode": "normal",
+      "layerDefinition": {
+        "defaultVisibility": true
+      },
+      "disablePopup": false,
+      "popupInfo": {
+        "title": "{NAME}",
+        "mediaInfos": [],
+        "popupElements": [
+          {
+            "fieldInfos": [
+              {
+                "fieldName": "AMENITYNAME",
+                "isEditable": true,
+                "visible": true,
+                "label": "Amenity name"
+              },
+              {
+                "fieldName": "OBJECTID_1",
+                "isEditable": false,
+                "format": {
+                  "places": 0,
+                  "digitSeparator": false
+                },
+                "visible": true,
+                "label": "OBJECTID"
+              },
+              {
+                "fieldName": "ADDRESSID",
+                "isEditable": true,
+                "visible": true,
+                "label": "ADDRESSID"
+              },
+              {
+                "fieldName": "FULLADDRESSTEXT",
+                "isEditable": true,
+                "visible": true,
+                "label": "FULLADDRESSTEXT"
+              },
+              {
+                "fieldName": "ADDRESSALIAS",
+                "isEditable": true,
+                "visible": true,
+                "label": "ADDRESSALIAS"
+              },
+              {
+                "fieldName": "ALTERNATENAME1",
+                "isEditable": true,
+                "visible": true,
+                "label": "ALTERNATENAME1"
+              },
+              {
+                "fieldName": "ALTERNATENAME2",
+                "isEditable": true,
+                "visible": true,
+                "label": "ALTERNATENAME2"
+              },
+              {
+                "fieldName": "COMMUNITY",
+                "isEditable": true,
+                "visible": true,
+                "label": "COMMUNITY"
+              },
+              {
+                "fieldName": "UNIT_AMENITY_TYPE",
+                "isEditable": true,
+                "visible": true,
+                "label": "UNIT_AMENITY_TYPE"
+              },
+              {
+                "fieldName": "NAME",
+                "isEditable": true,
+                "visible": true,
+                "label": "NAME"
+              },
+              {
+                "fieldName": "AMENITYTYPE",
+                "isEditable": true,
+                "visible": true,
+                "label": "Amenity type"
+              }
+            ],
+            "type": "fields"
+          }
+        ],
+        "fieldInfos": [
+          {
+            "fieldName": "AMENITYNAME",
+            "isEditable": true,
+            "visible": true,
+            "label": "Amenity name"
+          },
+          {
+            "fieldName": "OBJECTID_1",
+            "isEditable": false,
+            "format": {
+              "places": 0,
+              "digitSeparator": false
+            },
+            "visible": true,
+            "label": "OBJECTID"
+          },
+          {
+            "fieldName": "ADDRESSID",
+            "isEditable": true,
+            "visible": true,
+            "label": "ADDRESSID"
+          },
+          {
+            "fieldName": "FULLADDRESSTEXT",
+            "isEditable": true,
+            "visible": true,
+            "label": "FULLADDRESSTEXT"
+          },
+          {
+            "fieldName": "ADDRESSALIAS",
+            "isEditable": true,
+            "visible": true,
+            "label": "ADDRESSALIAS"
+          },
+          {
+            "fieldName": "ALTERNATENAME1",
+            "isEditable": true,
+            "visible": true,
+            "label": "ALTERNATENAME1"
+          },
+          {
+            "fieldName": "ALTERNATENAME2",
+            "isEditable": true,
+            "visible": true,
+            "label": "ALTERNATENAME2"
+          },
+          {
+            "fieldName": "COMMUNITY",
+            "isEditable": true,
+            "visible": true,
+            "label": "COMMUNITY"
+          },
+          {
+            "fieldName": "UNIT_AMENITY_TYPE",
+            "isEditable": true,
+            "visible": true,
+            "label": "UNIT_AMENITY_TYPE"
+          },
+          {
+            "fieldName": "NAME",
+            "isEditable": true,
+            "visible": true,
+            "label": "NAME"
+          },
+          {
+            "fieldName": "AMENITYTYPE",
+            "isEditable": true,
+            "visible": true,
+            "label": "Amenity type"
+          },
+          {
+            "fieldName": "Website",
+            "label": "Website",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox"
+          },
+          {
+            "fieldName": "Eligibility",
+            "label": "Eligibility",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox"
+          },
+          {
+            "fieldName": "Adresse",
+            "label": "Adresse",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox"
+          },
+          {
+            "fieldName": "Nom",
+            "label": "Nom",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox"
+          },
+          {
+            "fieldName": "Admissibilité",
+            "label": "Admissibilité",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox"
+          },
+          {
+            "fieldName": "LifeCycleStatus",
+            "label": "Lice Cycle Status",
+            "isEditable": true,
+            "tooltip": "",
+            "visible": true,
+            "stringFieldOption": "textbox"
+          }
+        ],
+        "expressionInfos": []
+      }
+    }
+  ]
+}

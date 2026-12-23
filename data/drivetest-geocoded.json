@@ -1,0 +1,1550 @@
+[
+  {
+    "name": "Brampton",
+    "city": "Brampton",
+    "area": "GTA",
+    "address": "Shoppers World Mall, 499 Main St. S., Unit 064 (Enter near Mall Entrance 3) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/brampton",
+    "streetGuess": "499 Main St",
+    "coordinates": [
+      -79.7368058,
+      43.6647769
+    ],
+    "geocodeName": "Iqbal Foods, 499, Main Street South, Brampton, Peel Region, Ontario, L6Y 1N7, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Burlington",
+    "city": "Burlington",
+    "area": "GTA",
+    "address": "Burlington Power Centre, 1250 Brant St, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/burlington",
+    "streetGuess": "1250 Brant St",
+    "coordinates": [
+      -79.8300846,
+      43.3436809
+    ],
+    "geocodeName": "Cineplex, 1250, Brant Street, Burlington, Halton Region, Ontario, L7P 1X8, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Mississauga",
+    "city": "Mississauga",
+    "area": "GTA",
+    "address": "255 Longside Drive (Boulevard) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/mississauga",
+    "streetGuess": "255 Longside Drive",
+    "coordinates": [
+      -79.7043099,
+      43.6418247
+    ],
+    "geocodeName": "Longside Drive, Derry West, Mississauga, Peel Region, Ontario, L4W 1N5, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Newmarket",
+    "city": "Newmarket",
+    "area": "GTA",
+    "address": "320 Harry Walker Parkway S ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/newmarket",
+    "streetGuess": "320 Harry Walker Parkway",
+    "coordinates": [
+      -79.4210473,
+      44.0566064
+    ],
+    "geocodeName": "DriveTest Newmarket, 320, Harry Walker Parkway South, Bogarttown, Newmarket, York Region, Ontario, L3Y 7B4, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Oakville",
+    "city": "Oakville",
+    "area": "GTA",
+    "address": "2370 Wyecroft Rd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/oakville",
+    "streetGuess": "2370 Wyecroft Rd",
+    "coordinates": [
+      -79.73234459999999,
+      43.411778539583324
+    ],
+    "geocodeName": "2370 Wyecroft Road, Town Of Oakville, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Oshawa",
+    "city": "Oshawa",
+    "area": "GTA",
+    "address": "Midtown Mall, 200 John St W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/oshawa",
+    "streetGuess": "200 John St",
+    "coordinates": [
+      -78.86886770000001,
+      43.8924442
+    ],
+    "geocodeName": "200 John Street West, City Of Oshawa, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Toronto Downsview",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "Downsview Park, 37 Carl Hall Rd (Use back entrance) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-downsview",
+    "streetGuess": "37 Carl Hall Rd",
+    "coordinates": [
+      -79.47762510999999,
+      43.74735428000001
+    ],
+    "geocodeName": "37 Carl Hall Road, City Of Toronto, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Toronto Etobicoke",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "Centennial Park Plaza, 5555 Eglinton Ave W, Unit E120-124 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-etobicoke",
+    "streetGuess": "5555 Eglinton Ave",
+    "coordinates": [
+      -79.60470482324287,
+      43.65010081698964
+    ],
+    "geocodeName": "5555 Eglinton Avenue West, City Of Toronto, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Toronto Metro East",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "Victoria Terrace Plaza, 1448 Lawrence Ave E, Unit 15 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-metro-east",
+    "streetGuess": "1448 Lawrence Ave",
+    "coordinates": [
+      -79.31065522194518,
+      43.74195509169663
+    ],
+    "geocodeName": "1448 Lawrence Avenue East, City Of Toronto, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Toronto Port Union",
+    "city": "Toronto",
+    "area": "GTA",
+    "address": "The Village of Abbey Lane Shopping Centre, 91 Rylander Blvd, Unit 109A ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/toronto-port-union",
+    "streetGuess": "91 Rylander Blvd",
+    "coordinates": [
+      -79.15277809999998,
+      43.79789929999998
+    ],
+    "geocodeName": "91 Rylander Boulevard, City Of Toronto, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Brantford",
+    "city": "Brantford",
+    "area": "Southwest",
+    "address": "41 Morton Ave E, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/brantford",
+    "streetGuess": "41 Morton Ave",
+    "coordinates": [
+      -80.24936780074734,
+      43.15999564967326
+    ],
+    "geocodeName": "41 Morton Avenue East, City Of Brantford, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Chatham",
+    "city": "Chatham",
+    "area": "Southwest",
+    "address": "171 Keil Dr S, Unit 4-5 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/chatham",
+    "streetGuess": "171 Keil Dr",
+    "coordinates": [
+      -82.20414961818182,
+      42.38935979999999
+    ],
+    "geocodeName": "171 Keil Drive South, Municipality Of Chatham-Kent, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Hamilton",
+    "city": "Hamilton",
+    "area": "Southwest",
+    "address": "370 Kenora Ave N ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/hamilton",
+    "streetGuess": "370 Kenora Ave",
+    "coordinates": [
+      -79.76428148561398,
+      43.24109812102782
+    ],
+    "geocodeName": "370 Kenora Avenue, City Of Hamilton, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Leamington",
+    "city": "Leamington",
+    "area": "Southwest",
+    "address": "Leamington & District Half Century Centre, 160 Talbot St E ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/leamington",
+    "streetGuess": "160 Talbot St",
+    "coordinates": [
+      -82.59183399999998,
+      42.055010100000004
+    ],
+    "geocodeName": "160 Talbot Street East, Municipality Of Leamington, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "London",
+    "city": "London",
+    "area": "Southwest",
+    "address": "4380 Wellington Rd S ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/london",
+    "streetGuess": "4380 Wellington Rd",
+    "coordinates": [
+      -81.20924095945995,
+      42.91761216524593
+    ],
+    "geocodeName": "4380 Wellington Road South, City Of London, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Sarnia",
+    "city": "Sarnia",
+    "area": "Southwest",
+    "address": "1362 Lambton Mall Rd, Suite 5 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/sarnia",
+    "streetGuess": "1362 Lambton Mall Rd",
+    "coordinates": [
+      -82.3552769996478,
+      42.98012438485001
+    ],
+    "geocodeName": "1362 Lambton Mall Road, City Of Sarnia, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Simcoe",
+    "city": "Simcoe",
+    "area": "Southwest",
+    "address": "140 Queensway Dr E ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/simcoe",
+    "streetGuess": "140 Queensway Dr",
+    "coordinates": [
+      -80.29132066,
+      42.848518994999985
+    ],
+    "geocodeName": "140 Queensway East, Norfolk County, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "St. Catharines",
+    "city": "St. Catharines",
+    "area": "Southwest",
+    "address": "Bunting Square, 285 Bunting Rd, Unit 1 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/st-catharines",
+    "streetGuess": "285 Bunting Rd",
+    "coordinates": [
+      -79.21024639702141,
+      43.17790979794211
+    ],
+    "geocodeName": "285 Bunting Road, City Of St. Catharines, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Tillsonburg",
+    "city": "Tillsonburg",
+    "area": "Southwest",
+    "address": "Tillson Ave Mall, 107 Concession St E ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/tillsonburg",
+    "streetGuess": "107 Concession St",
+    "coordinates": [
+      -80.72392259999998,
+      42.867265599999996
+    ],
+    "geocodeName": "107 Concession Street East, Town Of Tillsonburg, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Windsor",
+    "city": "Windsor",
+    "area": "Southwest",
+    "address": "2470 Dougall Ave ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/windsor",
+    "streetGuess": "2470 Dougall Ave",
+    "coordinates": [
+      -83.02323147420458,
+      42.28745425487275
+    ],
+    "geocodeName": "2470 Dougall Avenue, City Of Windsor, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Barrie",
+    "city": "Barrie",
+    "area": "Central",
+    "address": "520 Bryne Dr, Unit 7 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/barrie",
+    "streetGuess": "520 Bryne Dr",
+    "coordinates": [
+      -79.68849319999998,
+      44.329904699999986
+    ],
+    "geocodeName": "520 Bryne Drive, City Of Barrie, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Clinton",
+    "city": "Clinton",
+    "area": "Central",
+    "address": "154 Beech St ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/clinton",
+    "streetGuess": "154 Beech St",
+    "coordinates": [
+      -81.5372859,
+      43.6214081
+    ],
+    "geocodeName": "County Club Squash & Fitness, 154, Beech Street, Clinton, Central Huron, Huron County, Southwestern Ontario, Ontario, N0M 1L0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Collingwood",
+    "city": "Collingwood",
+    "area": "Central",
+    "address": "ServiceOntario, 191 Hurontario St, Unit 6 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/collingwood",
+    "streetGuess": "191 Hurontario St",
+    "coordinates": [
+      -80.21646476111111,
+      44.49807989000002
+    ],
+    "geocodeName": "191 Hurontario Street, Town Of Collingwood, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Guelph",
+    "city": "Guelph",
+    "area": "Central",
+    "address": "255 Woodlawn Rd W., Unit 106 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/guelph",
+    "streetGuess": "255 Woodlawn Rd",
+    "coordinates": [
+      -80.29536862286508,
+      43.55200335244149
+    ],
+    "geocodeName": "255 Woodlawn Road West, City Of Guelph, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Kitchener",
+    "city": "Kitchener",
+    "area": "Central",
+    "address": "1405 Ottawa St N, Unit 112 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kitchener",
+    "streetGuess": "1405 Ottawa St",
+    "coordinates": [
+      -80.4318461761696,
+      43.45643823049332
+    ],
+    "geocodeName": "1405 Ottawa Street North, City Of Kitchener, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Orangeville",
+    "city": "Orangeville",
+    "area": "Central",
+    "address": "50 Fourth Ave ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/orangeville",
+    "streetGuess": "50 Fourth Ave",
+    "coordinates": [
+      -80.10867579555895,
+      43.921931679402576
+    ],
+    "geocodeName": "50 College Avenue, Town Of Orangeville, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Orillia",
+    "city": "Orillia",
+    "area": "Central",
+    "address": "404 Laclie St, Unit 3 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/orillia",
+    "streetGuess": "404 Laclie St",
+    "coordinates": [
+      -79.42258125454548,
+      44.62439420000001
+    ],
+    "geocodeName": "404 Laclie Street, City Of Orillia, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Owen Sound",
+    "city": "Owen Sound",
+    "area": "Central",
+    "address": "Spring Mount Business Park, 107 Jason St, RR#5, Unit 1 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/owen-sound",
+    "streetGuess": "107 Jason St",
+    "coordinates": [
+      -80.39356859999998,
+      44.169707500000015
+    ],
+    "geocodeName": "107 Owen Sound Street, Township Of Southgate, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Stratford",
+    "city": "Stratford",
+    "area": "Central",
+    "address": "59 Lorne Ave E, Unit 3 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/stratford",
+    "streetGuess": "59 Lorne Ave",
+    "coordinates": [
+      -80.995166625,
+      43.35548729999999
+    ],
+    "geocodeName": "59 Lorne Avenue East, City Of Stratford, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Walkerton",
+    "city": "Walkerton",
+    "area": "Central",
+    "address": "Saugeen Business Park, 200 McNab St ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/walkerton",
+    "streetGuess": "200 McNab St",
+    "coordinates": [
+      -81.1440645,
+      44.1299428
+    ],
+    "geocodeName": "Service Canada, 200, McNab Street, Walkerton, Brockton, Bruce County, Southwestern Ontario, Ontario, N0G 2V0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Woodstock",
+    "city": "Woodstock",
+    "area": "Central",
+    "address": "476 Peel St ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/woodstock",
+    "streetGuess": "476 Peel St",
+    "coordinates": [
+      -80.75691990796275,
+      43.129079654613435
+    ],
+    "geocodeName": "476 Peel Street, City Of Woodstock, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Arnprior",
+    "city": "Arnprior",
+    "area": "East",
+    "address": "Royal Canadian Legion, 49 Daniel St N ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/arnprior",
+    "streetGuess": "49 Daniel St",
+    "coordinates": [
+      -76.35511626488021,
+      45.43138808635407
+    ],
+    "geocodeName": "49 Daniel Street North, Town Of Arnprior, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Bancroft",
+    "city": "Bancroft",
+    "area": "East",
+    "address": "141 Hastings St N, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/bancroft",
+    "streetGuess": "141 Hastings St",
+    "coordinates": [
+      -77.85703459990992,
+      45.06312367956656
+    ],
+    "geocodeName": "141 Hastings Street North, Town Of Bancroft, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Barry's Bay",
+    "city": "Barry's Bay",
+    "area": "East",
+    "address": "Paul J. Yakabuski Community Centre, 65 Arena Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/barrys-bay",
+    "streetGuess": "65 Arena Rd",
+    "coordinates": [
+      -77.6681309,
+      45.4883028
+    ],
+    "geocodeName": "65, Arena Road, Barry's Bay, Madawaska Valley, Renfrew County, Eastern Ontario, Ontario, K0J 1B0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Belleville",
+    "city": "Belleville",
+    "area": "East",
+    "address": "345 College St E, Unit 12, RR#6 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/belleville",
+    "streetGuess": "345 College St",
+    "coordinates": [
+      -77.36854310000001,
+      44.18452180000003
+    ],
+    "geocodeName": "345 College Street East, City Of Belleville, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Brockville",
+    "city": "Brockville",
+    "area": "East",
+    "address": "2211 Parkedale Ave (Office faces Ormond St.) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/brockville",
+    "streetGuess": "2211 Parkedale Ave",
+    "coordinates": [
+      -75.69286833673466,
+      44.60882267959186
+    ],
+    "geocodeName": "2211 Parkedale Avenue, City Of Brockville, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Carleton Place",
+    "city": "Carleton Place",
+    "area": "East",
+    "address": "Carleton Place Community Centre, 75 Neelin St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/carleton-place",
+    "streetGuess": "75 Neelin St",
+    "coordinates": [
+      -76.13889978000002,
+      45.1423645
+    ],
+    "geocodeName": "75 Neelin Street, Town Of Carleton Place, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Casselman",
+    "city": "Casselman",
+    "area": "East",
+    "address": "756 Brébeuf St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/casselman",
+    "streetGuess": "756 Brébeuf St",
+    "coordinates": [
+      -75.0868781,
+      45.3148607
+    ],
+    "geocodeName": "756, rue Brebeuf, Casselman, Prescott and Russell Counties, Eastern Ontario, Ontario, K0A 1M0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Cornwall",
+    "city": "Cornwall",
+    "area": "East",
+    "address": "120 Tollgate Rd W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/cornwall",
+    "streetGuess": "120 Tollgate Rd",
+    "coordinates": [
+      -74.75328692222223,
+      45.04395438888891
+    ],
+    "geocodeName": "120 Tollgate Road West, City Of Cornwall, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Hawkesbury",
+    "city": "Hawkesbury",
+    "area": "East",
+    "address": "Hawkesbury Mall, 400 Spence Ave, Unit 19 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/hawkesbury",
+    "streetGuess": "400 Spence Ave",
+    "coordinates": [
+      -74.61168386438355,
+      45.598648116438355
+    ],
+    "geocodeName": "400 Spence Avenue, Town Of Hawkesbury, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Kingston",
+    "city": "Kingston",
+    "area": "East",
+    "address": "381 Select Dr, Units 1-5 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kingston",
+    "streetGuess": "381 Select Dr",
+    "coordinates": [
+      -76.55576000000002,
+      44.25690580000003
+    ],
+    "geocodeName": "381 Select Drive, City Of Kingston, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Lindsay",
+    "city": "Lindsay",
+    "area": "East",
+    "address": "Lindsay Square Mall, 401 Kent St W, Unit 20 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/lindsay",
+    "streetGuess": "401 Kent St",
+    "coordinates": [
+      -78.7600588,
+      44.3484187
+    ],
+    "geocodeName": "Lindsay Square, 401, Kent Street West, Lindsay, Kawartha Lakes, Central Ontario, Ontario, K9V 6K2, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Madoc",
+    "city": "Madoc",
+    "area": "East",
+    "address": "O'Neill Parish Hall, 15 Prince Albert St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/madoc",
+    "streetGuess": "15 Prince Albert St",
+    "coordinates": [
+      -77.472741,
+      44.5073395
+    ],
+    "geocodeName": "15, Prince Albert Street East, Madoc, Centre Hastings, Hastings County, Central Ontario, Ontario, K0K 2K0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Ottawa Canotek",
+    "city": "Ottawa",
+    "area": "East",
+    "address": "5303 Canotek Rd., Unit 14 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/ottawa-canotek",
+    "streetGuess": "5303 Canotek Rd",
+    "coordinates": [
+      -75.5890455,
+      45.452215000000024
+    ],
+    "geocodeName": "5303 Canotek Road, City Of Ottawa, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Ottawa Walkley",
+    "city": "Ottawa",
+    "area": "East",
+    "address": "1570 Walkley Rd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/ottawa-walkley",
+    "streetGuess": "1570 Walkley Rd",
+    "coordinates": [
+      -75.64877040045437,
+      45.37638969206438
+    ],
+    "geocodeName": "1570 Walkley Road, City Of Ottawa, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Pembroke",
+    "city": "Pembroke",
+    "area": "East",
+    "address": "513 Eganville Rd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/pembroke",
+    "streetGuess": "513 Eganville Rd",
+    "coordinates": [
+      -77.12549601764704,
+      45.81605236470586
+    ],
+    "geocodeName": "513 Eganville Road, City Of Pembroke, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Peterborough",
+    "city": "Peterborough",
+    "area": "East",
+    "address": "724 Lansdowne St W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/peterborough",
+    "streetGuess": "724 Lansdowne St",
+    "coordinates": [
+      -78.33377758593753,
+      44.2848365078125
+    ],
+    "geocodeName": "724 Lansdowne Street West, City Of Peterborough, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Port Hope",
+    "city": "Port Hope",
+    "area": "East",
+    "address": "Port Hope Knights of Columbus Hall, 1 Elias St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/port-hope",
+    "streetGuess": "1 Elias St",
+    "coordinates": [
+      -78.29393470449942,
+      43.95015487933621
+    ],
+    "geocodeName": "1 Elias Street, Municipality Of Port Hope, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Renfrew",
+    "city": "Renfrew",
+    "area": "East",
+    "address": "115 Plaunt St S ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/renfrew",
+    "streetGuess": "115 Plaunt St",
+    "coordinates": [
+      -76.68449152759199,
+      45.47339592081879
+    ],
+    "geocodeName": "115 Plaunt Street South, Town Of Renfrew, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Rockland",
+    "city": "Rockland",
+    "area": "East",
+    "address": "Club Powers, 954 Giroux St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/rockland",
+    "streetGuess": "954 Giroux St",
+    "coordinates": [
+      -75.28938854545453,
+      45.54586683636363
+    ],
+    "geocodeName": "954 Giroux Street, City Of Clarence-Rockland, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Smiths Falls",
+    "city": "Smiths Falls",
+    "area": "East",
+    "address": "Settlers Ridge Mall, 283 Brockville St, Unit 3 (Office faces Percy St) ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/smiths-falls",
+    "streetGuess": "283 Brockville St",
+    "coordinates": [
+      -76.01648948459105,
+      44.88195356611636
+    ],
+    "geocodeName": "283 Brockville Street, Town Of Smiths Falls, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Winchester",
+    "city": "Winchester",
+    "area": "East",
+    "address": "12028 Dawley Dr, Unit 1 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/winchester",
+    "streetGuess": "12028 Dawley Dr",
+    "coordinates": [
+      -75.37149368045328,
+      45.08534669546292
+    ],
+    "geocodeName": "12028 Dawley Drive, Township Of North Dundas, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Atikokan",
+    "city": "Atikokan",
+    "area": "North",
+    "address": "Royal Canadian Legion, 115 O Brien St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/atikokan",
+    "streetGuess": "115 O Brien St",
+    "coordinates": [
+      -91.62855204206129,
+      48.75592071780075
+    ],
+    "geocodeName": "115 West Street, Township Of Atikokan, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Blind River",
+    "city": "Blind River",
+    "area": "North",
+    "address": "110 Indiana Avenue ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/blind-river",
+    "streetGuess": "110 Indiana Avenue",
+    "coordinates": [
+      -82.9638077,
+      46.1834865
+    ],
+    "geocodeName": "Indiana Avenue, Blind River, Algoma District, Northeastern Ontario, Ontario, P0R 1B0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Chapleau",
+    "city": "Chapleau",
+    "area": "North",
+    "address": "Aux Trois Moulins Motel, 154 Martel Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/chapleau",
+    "streetGuess": "154 Martel Rd",
+    "coordinates": [
+      -83.41437409999997,
+      47.849039600000026
+    ],
+    "geocodeName": "154 Martel Road, Township Of Chapleau, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Cochrane",
+    "city": "Cochrane",
+    "area": "North",
+    "address": "Board of Trade, 4 Third Ave ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/cochrane",
+    "streetGuess": "4 Third Ave",
+    "coordinates": [
+      -81.6337955,
+      49.2793058
+    ],
+    "geocodeName": "Third Avenue, Smooth Rock Falls, Cochrane District, Northeastern Ontario, Ontario, P0L 2B0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Dryden",
+    "city": "Dryden",
+    "area": "North",
+    "address": "Golden Mile Plaza, 539 Government St, Unit 8 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/dryden",
+    "streetGuess": "539 Government St",
+    "coordinates": [
+      -92.8461057,
+      49.7872675
+    ],
+    "geocodeName": "Government Street, Dryden, Kenora District, Northwestern Ontario, Ontario, P8N 2N9, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Dubreuilville",
+    "city": "Dubreuilville",
+    "area": "North",
+    "address": "23 Pins St, PO Box 367 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/dubreuilville",
+    "streetGuess": "23 Pins St",
+    "coordinates": [
+      -84.54733813759479,
+      48.35118493377646
+    ],
+    "geocodeName": "23 Rue Des Pins, Township Of Dubreuilville, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Ear Falls",
+    "city": "Ear Falls",
+    "area": "North",
+    "address": "Ear Falls Town Office, 2 Willow Cres, PO Box 309 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/ear-falls",
+    "streetGuess": "2 Willow Cres",
+    "coordinates": [
+      -93.24185411314177,
+      50.64122320827574
+    ],
+    "geocodeName": "2 Willow Crescent, Township Of Ear Falls, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Elliot Lake",
+    "city": "Elliot Lake",
+    "area": "North",
+    "address": "25 Dunn Road ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/elliot-lake",
+    "streetGuess": "25 Dunn Road",
+    "coordinates": [
+      -82.65739839999998,
+      46.370539199999996
+    ],
+    "geocodeName": "25 Dunn Road, City Of Elliot Lake, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Espanola",
+    "city": "Espanola",
+    "area": "North",
+    "address": "Espanola Mall, 800 Centre St, Unit 101D ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/espanola",
+    "streetGuess": "800 Centre St",
+    "coordinates": [
+      -81.7571017,
+      46.2485558
+    ],
+    "geocodeName": "Espanola Mall, 800, Centre Street, Espanola, Sudbury District, Northeastern Ontario, Ontario, P5E 1J3, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Fort Frances",
+    "city": "Fort Frances",
+    "area": "North",
+    "address": "533 Mowat Ave ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/fort-frances",
+    "streetGuess": "533 Mowat Ave",
+    "coordinates": [
+      -93.41168294041016,
+      48.61084880262419
+    ],
+    "geocodeName": "533 Lillie Avenue, Town Of Fort Frances, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Haliburton",
+    "city": "Haliburton",
+    "area": "North",
+    "address": "Royal Canadian Legion, 719 Mountain St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/haliburton",
+    "streetGuess": "719 Mountain St",
+    "coordinates": [
+      -78.5077396,
+      45.0317528
+    ],
+    "geocodeName": "Mountain Street, Haliburton, Dysart et al, Haliburton County, Central Ontario, Ontario, K0M 1S0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Huntsville",
+    "city": "Huntsville",
+    "area": "North",
+    "address": "215 Main St W, 1st Floor ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/huntsville",
+    "streetGuess": "215 Main St",
+    "coordinates": [
+      -79.24034668229983,
+      45.31586842088002
+    ],
+    "geocodeName": "215 Main Street West, Town Of Huntsville, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Ignace",
+    "city": "Ignace",
+    "area": "North",
+    "address": "North Woods Motor Inn, Highway 17 (1000 Main St) ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/ignace",
+    "streetGuess": "1000 Main St",
+    "coordinates": [
+      -91.6610979,
+      49.416669
+    ],
+    "geocodeName": "Highway 17, Ignace, Ignace Township, Kenora District, Northwestern Ontario, Ontario, P0T 1T0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Kapuskasing",
+    "city": "Kapuskasing",
+    "area": "North",
+    "address": "Model City Hall, 25 Brunetville Rd, Unit 56 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kapuskasing",
+    "streetGuess": "25 Brunetville Rd",
+    "coordinates": [
+      -82.4192132591567,
+      49.42030346842537
+    ],
+    "geocodeName": "25 Brunetville Road, Town Of Kapuskasing, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Kenora",
+    "city": "Kenora",
+    "area": "North",
+    "address": "Kenora Shoppers Mall, 534 Park St, Unit 2B ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kenora",
+    "streetGuess": "534 Park St",
+    "coordinates": [
+      -94.4852158,
+      49.7665694
+    ],
+    "geocodeName": "534, Park Street, Kenora, Kenora District, Northwestern Ontario, Ontario, P9N 1G5, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Kirkland Lake",
+    "city": "Kirkland Lake",
+    "area": "North",
+    "address": "Kirkland Lake Shopping Centre, 150 Government Rd W ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/kirkland-lake",
+    "streetGuess": "150 Government Rd",
+    "coordinates": [
+      -80.04536850985657,
+      48.14728610741597
+    ],
+    "geocodeName": "150 Government Road West, Town Of Kirkland Lake, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Manitouwadge",
+    "city": "Manitouwadge",
+    "area": "North",
+    "address": "Manitouwadge Recreational Centre, 2 Manitou Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/manitouwadge",
+    "streetGuess": "2 Manitou Rd",
+    "coordinates": [
+      -85.8501125,
+      49.1012014
+    ],
+    "geocodeName": "Manitou Road, Manitouwadge, Manitouwadge Township, Thunder Bay District, Northwestern Ontario, Ontario, P0T 2C0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Marathon",
+    "city": "Marathon",
+    "area": "North",
+    "address": "Zero-100 Motel, 37 Peninsula Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/marathon",
+    "streetGuess": "37 Peninsula Rd",
+    "coordinates": [
+      -86.37646704521211,
+      48.728379416122856
+    ],
+    "geocodeName": "100 Peninsula Road, Town Of Marathon, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Mattawa",
+    "city": "Mattawa",
+    "area": "North",
+    "address": "Town Hall, 160 Water St. ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/mattawa",
+    "streetGuess": "160 Water St",
+    "coordinates": [
+      -78.705695,
+      46.3192527
+    ],
+    "geocodeName": "Water Street, Mattawa, Nipissing District, Northeastern Ontario, Ontario, P0H 1V0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Moosonee",
+    "city": "Moosonee",
+    "area": "North",
+    "address": "Moosonee Curling Club, 1 Arena Rd ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/moosonee",
+    "streetGuess": "1 Arena Rd",
+    "coordinates": [
+      -80.6468419,
+      51.274779850000016
+    ],
+    "geocodeName": "1 Arena Road, Town Of Moosonee, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Nipigon",
+    "city": "Nipigon",
+    "area": "North",
+    "address": "Nipigon Arena, 138 Wadsworth Dr ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/nipigon",
+    "streetGuess": "138 Wadsworth Dr",
+    "coordinates": [
+      -88.27197093418225,
+      49.00732870123722
+    ],
+    "geocodeName": "138 Greenmantle Drive, Township Of Nipigon, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "North Bay",
+    "city": "North Bay",
+    "area": "North",
+    "address": "New North Bay Mall, 300 Lakeshore Dr, Unit 502 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/north-bay",
+    "streetGuess": "300 Lakeshore Dr",
+    "coordinates": [
+      -79.4465245,
+      46.2841208
+    ],
+    "geocodeName": "Galaxy Cinemas North Bay, 300, Lakeshore Drive, North Bay, Nipissing District, Northeastern Ontario, Ontario, P1A 3V2, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Parry Sound",
+    "city": "Parry Sound",
+    "area": "North",
+    "address": "The Kinsmen Club, 110 Parry Sound Dr ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/parry-sound",
+    "streetGuess": "110 Parry Sound Dr",
+    "coordinates": [
+      -79.9912355,
+      45.3351166
+    ],
+    "geocodeName": "110, Oastler Park Drive, Seguin Township, Parry Sound District, Central Ontario, Ontario, P2A 0B2, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Pickle Lake",
+    "city": "Pickle Lake",
+    "area": "North",
+    "address": "Pickle Lake Community Centre, 2 Anne St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/pickle-lake",
+    "streetGuess": "2 Anne St",
+    "coordinates": [
+      -90.19411409999998,
+      51.467584999999985
+    ],
+    "geocodeName": "2 Pickle Lake Road, Township Of Pickle Lake, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Rainy River",
+    "city": "Rainy River",
+    "area": "North",
+    "address": "Royal Canadian Legion, 319 Fourth St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/rainy-river",
+    "streetGuess": "319 Fourth St",
+    "coordinates": [
+      -93.4088743,
+      48.6134227
+    ],
+    "geocodeName": "Fourth Street West, Fort Frances, Rainy River District, Northwestern Ontario, Ontario, P9A 3P8, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  },
+  {
+    "name": "Sault Ste Marie",
+    "city": "Sault Ste. Marie",
+    "area": "North",
+    "address": "Churchill Plaza, 150 Churchill Blvd, C15-16 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/sault-ste-marie",
+    "streetGuess": "150 Churchill Blvd",
+    "coordinates": [
+      -84.35823009502342,
+      46.53938953576646
+    ],
+    "geocodeName": "150 Churchill Avenue, City Of Sault Ste. Marie, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Schreiber",
+    "city": "Schreiber",
+    "area": "North",
+    "address": "Schreiber Municipal Complex, 204 Alberta St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/schreiber",
+    "streetGuess": "204 Alberta St",
+    "coordinates": [
+      -87.26482804999999,
+      48.809019004545455
+    ],
+    "geocodeName": "204 Ontario Street, Township Of Schreiber, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Sioux Lookout",
+    "city": "Sioux Lookout",
+    "area": "North",
+    "address": "Sioux Lookout Public Library, 21 Fifth Ave, PO Box 1028 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/sioux-lookout",
+    "streetGuess": "21 Fifth Ave",
+    "coordinates": [
+      -91.9130510621504,
+      50.083574862149405
+    ],
+    "geocodeName": "21 Fanning Avenue, Municipality Of Sioux Lookout, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Sudbury",
+    "city": "Greater Sudbury",
+    "area": "North",
+    "address": "Montrose Mall, 782 LaSalle Blvd ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/sudbury",
+    "streetGuess": "782 LaSalle Blvd",
+    "coordinates": [
+      -80.96442659117645,
+      46.52211925588236
+    ],
+    "geocodeName": "782 Lasalle Boulevard, City Of Greater Sudbury, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Thessalon",
+    "city": "Thessalon",
+    "area": "North",
+    "address": "Dave Seabrook Motors, 214 Main St ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/thessalon",
+    "streetGuess": "214 Main St",
+    "coordinates": [
+      -83.5562372,
+      46.25816370000001
+    ],
+    "geocodeName": "214 Main Street, Town Of Thessalon, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Thunder Bay",
+    "city": "Thunder Bay",
+    "area": "North",
+    "address": "McIntyre Centre, 1186 Memorial Ave, Unit 2 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/thunder-bay",
+    "streetGuess": "1186 Memorial Ave",
+    "coordinates": [
+      -89.24552569999997,
+      48.400584200000026
+    ],
+    "geocodeName": "1186 Memorial Avenue, City Of Thunder Bay, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Timmins",
+    "city": "Timmins",
+    "area": "North",
+    "address": "The Porcupine Mall, 4900 Highway 101 East, Unit 160 ",
+    "siteType": "full_time",
+    "reference": "https://g2test.ca/drivetest-centres/timmins",
+    "streetGuess": null,
+    "coordinates": [
+      -81.19491319829493,
+      48.49128661177509
+    ],
+    "geocodeName": "4900 Highway 101 East, City Of Timmins, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "Wawa",
+    "city": "Wawa",
+    "area": "North",
+    "address": "Michipicoten Memorial Community Centre, 85-90 Chris Simon Dr, PO Box 500 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/wawa",
+    "streetGuess": "90 Chris Simon Dr",
+    "coordinates": [
+      -84.78806503366278,
+      47.96778407776527
+    ],
+    "geocodeName": "90 Pinewood Drive, Municipality Of Wawa, Ontario",
+    "geocodeTag": [
+      "INTERPOLATED_POSITION"
+    ],
+    "geocodeKey": "locate"
+  },
+  {
+    "name": "White River",
+    "city": "White River",
+    "area": "North",
+    "address": "Municipal Building, 102 Durham St, PO Box 307 ",
+    "siteType": "travel_point",
+    "reference": "https://g2test.ca/drivetest-centres/white-river",
+    "streetGuess": "102 Durham St",
+    "coordinates": [
+      -85.2753208,
+      48.5898813
+    ],
+    "geocodeName": "Durham Street, White River Township, Algoma District, Northeastern Ontario, Ontario, P0M 3G0, Canada",
+    "geocodeTag": [
+      "OSM_ADDRESS_MATCH"
+    ],
+    "geocodeKey": "nominatim"
+  }
+]

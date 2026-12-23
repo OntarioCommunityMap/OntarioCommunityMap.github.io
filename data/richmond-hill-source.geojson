@@ -1,0 +1,137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44619616022227,
+          43.869299006778945
+        ]
+      },
+      "properties": {
+        "city": "Richmond Hill",
+        "number": "8-1",
+        "address": "191 Major Mackenzie Dr W",
+        "locality": "Richmond Hill",
+        "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+        "geocodeName": "191 Major Mackenzie Drive West, Town Of Richmond Hill, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ],
+        "geocodeKey": "locate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45514270000001,
+          43.946580100000006
+        ]
+      },
+      "properties": {
+        "city": "Richmond Hill",
+        "number": "8-2",
+        "address": "13067 Yonge St",
+        "locality": "Richmond Hill",
+        "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+        "geocodeName": "13067 Yonge Street, Town Of Richmond Hill, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ],
+        "geocodeKey": "locate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.3957424,
+          43.8602395
+        ]
+      },
+      "properties": {
+        "city": "Richmond Hill",
+        "number": "8-3",
+        "address": "1371 16th Ave",
+        "locality": "Richmond Hill",
+        "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+        "geocodeName": "1371, 16th Avenue, Richmond Hill",
+        "geocodeTag": [
+          "place"
+        ],
+        "geocodeKey": "nominatim"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.40136809770284,
+          43.89716250044308
+        ]
+      },
+      "properties": {
+        "city": "Richmond Hill",
+        "number": "8-4",
+        "address": "1365 Elgin Mills Rd E",
+        "locality": "Richmond Hill",
+        "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+        "geocodeName": "1365 Elgin Mills Road East, Town Of Richmond Hill, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ],
+        "geocodeKey": "locate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42155775284958,
+          43.842339775901856
+        ]
+      },
+      "properties": {
+        "city": "Richmond Hill",
+        "number": "8-5",
+        "address": "150 High Tech Rd",
+        "locality": "Richmond Hill",
+        "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+        "geocodeName": "150 High Tech Road, Town Of Richmond Hill, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ],
+        "geocodeKey": "locate"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.44914089999997,
+          43.90719680000001
+        ]
+      },
+      "properties": {
+        "city": "Richmond Hill",
+        "number": "8-6",
+        "address": "101 Gamble Rd",
+        "locality": "Richmond Hill",
+        "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+        "geocodeName": "101 Gamble Road, Town Of Richmond Hill, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ],
+        "geocodeKey": "locate"
+      }
+    }
+  ]
+}

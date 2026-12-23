@@ -1,0 +1,9 @@
+{
+  "kingston-6": { "address": "262 Palace Road", "source": "https://www.cityofkingston.ca/media/ww5fdw5m/kfr_report_communityriskassessment.pdf", "geocode": false },
+  "thunder-bay-3": { "address": "60 Water Street South", "source": "https://www.thunderbay.ca/city-services/emergency-services-and-public-safety/fire-rescue/about-fire-rescue/", "geocode": true },
+  "thunder-bay-6": { "address": "1710 Frederica Street West", "source": "https://www.thunderbay.ca/city-services/emergency-services-and-public-safety/fire-rescue/about-fire-rescue/", "geocode": false },
+  "thunder-bay-7": { "address": "2065 20th Side Road", "source": "https://www.thunderbay.ca/city-services/emergency-services-and-public-safety/fire-rescue/about-fire-rescue/", "geocode": true },
+  "welland-3": { "address": "924 Prince Charles Drive North", "source": "https://www.welland.ca/news/posts/welland-honours-late-captain-craig-bowman-with-fire-station-naming/", "geocode": true },
+  "norfolk-county-10": { "address": "180 Townline Street", "source": "https://norfolkcountyfire.ca/dept-info/", "geocode": false, "note": "Published station address; retain the municipal GIS point for St. Williams Fire Hall." },
+  "quinte-west-3": { "address": "58 Aikens Road", "source": "https://quintewest.ca/community-services/fire-emergency-services/about-quinte-west-fire-and-emergency-services/", "geocode": false }
+}

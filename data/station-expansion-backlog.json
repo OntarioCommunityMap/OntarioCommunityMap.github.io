@@ -1,0 +1,5252 @@
+{
+  "fetchedOn": "2026-12-22",
+  "scope": "Municipal fire-station discovery. Facility reports are historical inventories, not current station lists. Records may describe closed sites, training facilities, duplicates, shared-service property or properties outside the reporting municipality. No candidate is published automatically.",
+  "sourceYears": [
+    "2024",
+    "2025"
+  ],
+  "candidateProperties": 1216,
+  "unmatchedOrganizations": [
+    "County of Huron",
+    "County of Northumberland"
+  ],
+  "municipalities": [
+    {
+      "municipality": "Addington Highlands",
+      "area": "Lennox and Addington",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331759",
+        "bps-24331756"
+      ],
+      "reviewNote": "Reconcile Denbigh and the joint Kaladar-Barrie stations with North Frontenac. Record physical municipality independently of operator and service area; do not duplicate a shared station in both municipalities.",
+      "reviewNoteSources": [
+        "https://www.northfrontenac.com/our-community/emergency-services/"
+      ]
+    },
+    {
+      "municipality": "Adelaide-Metcalfe",
+      "area": "Middlesex",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331765"
+      ]
+    },
+    {
+      "municipality": "Adjala-Tosorontio",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331791",
+        "bps-24331792"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://adjtos.ca/firefighter-recruitment-now-open-in-adjala-tosorontio/"
+    },
+    {
+      "municipality": "Admaston/Bromley",
+      "area": "Renfrew",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331800"
+      ]
+    },
+    {
+      "municipality": "Ajax",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24330193",
+        "bps-24330197",
+        "bps-24330211"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://ajax.ca/town-hall/town-administration/departments/"
+    },
+    {
+      "municipality": "Alberton",
+      "area": "Rainy River",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331807"
+      ]
+    },
+    {
+      "municipality": "Alfred and Plantagenet",
+      "area": "Prescott and Russell",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Algonquin Highlands",
+      "area": "Haliburton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24331848",
+        "bps-24331849",
+        "bps-24331850"
+      ]
+    },
+    {
+      "municipality": "Alnwick/Haldimand",
+      "area": "Northumberland",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Amaranth",
+      "area": "Dufferin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Amherstburg",
+      "area": "Essex",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewNote": "The county layer contains three older stations and a new South Station point with an intersection-only address. Municipal contact pages still show the older three. Reconcile the new hall opening and consolidation before publishing a station list.",
+      "reviewNoteSources": [
+        "https://www.amherstburg.ca/fire/requests-and-applications/",
+        "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1"
+      ]
+    },
+    {
+      "municipality": "Armour",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Armstrong",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Arnprior",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-26288281",
+        "bps-24330230"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.arnprior.ca/contacts-directory/"
+    },
+    {
+      "municipality": "Arran-Elderslie",
+      "area": "Bruce",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24326425",
+        "bps-24326434",
+        "bps-24326445"
+      ]
+    },
+    {
+      "municipality": "Ashfield-Colborne-Wawanosh",
+      "area": "Huron",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Asphodel-Norwood",
+      "area": "Peterborough",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Assiginack",
+      "area": "Manitoulin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Athens",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331915"
+      ]
+    },
+    {
+      "municipality": "Atikokan",
+      "area": "Rainy River",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Augusta",
+      "area": "Leeds and Grenville",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Aurora",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-104170216",
+        "bps-104167418",
+        "bps-104170316"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://cyfs.ca/book-a-visit"
+    },
+    {
+      "municipality": "Aylmer",
+      "area": "Elgin",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330238"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://aylmer.ca/home-property/fire-department/"
+    },
+    {
+      "municipality": "Baldwin",
+      "area": "Sudbury",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24897884"
+      ]
+    },
+    {
+      "municipality": "Bancroft",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24330251",
+        "bps-24330262",
+        "bps-24330256"
+      ]
+    },
+    {
+      "municipality": "Barrie",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 6,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24320226",
+        "bps-104334116",
+        "bps-24320228",
+        "bps-24320230",
+        "bps-24320232",
+        "bps-24320233"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.barrie.ca/services-payments/emergency-services/barrie-fire/about-barrie-fire"
+    },
+    {
+      "municipality": "Bayham",
+      "area": "Elgin",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24897334",
+        "bps-24897352"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.bayham.on.ca/municipal-office/fire-emergency-services/"
+    },
+    {
+      "municipality": "Beckwith",
+      "area": "Lanark",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331942"
+      ]
+    },
+    {
+      "municipality": "Belleville",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24320330",
+        "bps-24320332",
+        "bps-24320334",
+        "bps-24320326",
+        "bps-24320335"
+      ]
+    },
+    {
+      "municipality": "Billings",
+      "area": "Manitoulin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Black River-Matheson",
+      "area": "Cochrane",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24331962",
+        "bps-24331954",
+        "bps-24331959",
+        "bps-24331965",
+        "bps-24331970"
+      ]
+    },
+    {
+      "municipality": "Blandford-Blenheim",
+      "area": "Oxford",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24331973",
+        "bps-24331978",
+        "bps-24331979",
+        "bps-24331980"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.blandfordblenheim.ca/living-here/protective-services/",
+      "reviewNote": "All four named halls are supported by municipal council minutes and the 2025 facility report. Princeton uses 67 Main Street South from the county station layer and current county civic-address record. The facility report gives 65, which is retained as an alternate source discrepancy rather than interpreted as a relocation.",
+      "reviewNoteSources": [
+        "https://www.blandfordblenheim.ca/living-here/protective-services/",
+        "https://www.blandfordblenheim.ca/media/ksbhypxs/july-3-2024-minutes.pdf"
+      ]
+    },
+    {
+      "municipality": "Blind River",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330278"
+      ]
+    },
+    {
+      "municipality": "Bluewater",
+      "area": "Huron",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24326451",
+        "bps-24326465",
+        "bps-24326472",
+        "bps-24326486"
+      ]
+    },
+    {
+      "municipality": "Bonfield",
+      "area": "Nipissing",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331985",
+        "bps-24331982"
+      ]
+    },
+    {
+      "municipality": "Bonnechere Valley",
+      "area": "Renfrew",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331990",
+        "bps-24331999"
+      ],
+      "reviewNote": "Two halls are confirmed, but Sebastopol/Foymount is 121 Janet Drive on the department page versus 122 Janet Road in the facility report and GIS. Resolve the current address and building before importing.",
+      "reviewNoteSources": [
+        "https://www.bonnecherevalleytwp.com/departments/fire-department/"
+      ]
+    },
+    {
+      "municipality": "Bracebridge",
+      "area": "Muskoka",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24330324",
+        "bps-24330325"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.bracebridge.ca/town-services/bracebridge-fire-department/"
+    },
+    {
+      "municipality": "Bradford West Gwillimbury",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-34552783"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.townofbwg.com/living-in-bwg/fire-and-emergency-services/emergency-management-and-preparedness/emergency-preparedness-week/"
+    },
+    {
+      "municipality": "Brampton",
+      "area": "Peel",
+      "status": "station_list_reviewed",
+      "listedStations": 14,
+      "candidateProperties": 19,
+      "candidateIds": [
+        "bps-23366949",
+        "bps-14516540",
+        "bps-98122424",
+        "bps-23366976",
+        "bps-98103624",
+        "bps-23366977",
+        "bps-23366978",
+        "bps-23366979",
+        "bps-23366980",
+        "bps-23366981",
+        "bps-23366982",
+        "bps-23366983",
+        "bps-23366984",
+        "bps-23366985",
+        "bps-23366986",
+        "bps-3895838",
+        "bps-23366987",
+        "bps-25670874",
+        "bps-3642630"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/BFES_Fire_Stations/FeatureServer/0"
+    },
+    {
+      "municipality": "Brant",
+      "area": "Brant",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 11,
+      "candidateIds": [
+        "bps-56356692",
+        "bps-24323966",
+        "bps-24324010",
+        "bps-24323971",
+        "bps-24323976",
+        "bps-101925784",
+        "bps-24324002",
+        "bps-24323987",
+        "bps-24324017",
+        "bps-102006784",
+        "bps-56357792"
+      ]
+    },
+    {
+      "municipality": "Brantford",
+      "area": "Brant",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24320563",
+        "bps-27826591",
+        "bps-24320566",
+        "bps-24320536",
+        "bps-24320565"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.brantford.ca/en/your-government/resources/Documents/AnnualReporting/BrantfordFireDepartment-AnnualReport-2020.pdf"
+    },
+    {
+      "municipality": "Brethour",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Brighton",
+      "area": "Northumberland",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24326495",
+        "bps-24326501"
+      ]
+    },
+    {
+      "municipality": "Brock",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24332026",
+        "bps-24332013",
+        "bps-24332030"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.townshipofbrock.ca/resident-services/emergency-services/fire-services/fire-stations-and-apparatus/"
+    },
+    {
+      "municipality": "Brockton",
+      "area": "Bruce",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24326522"
+      ]
+    },
+    {
+      "municipality": "Brockville",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24320627",
+        "bps-24320628"
+      ]
+    },
+    {
+      "municipality": "Brooke-Alvinston",
+      "area": "Lambton",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Bruce Mines",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Brudenell, Lyndoch and Raglan",
+      "area": "Renfrew",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24332032",
+        "bps-24332042",
+        "bps-24332034",
+        "bps-24332044"
+      ],
+      "reviewNote": "Four halls are confirmed. Palmer Rapids is 5945 Palmer Road on the current municipal page versus 5962 Palmer Road in the older GIS. Resolve the correct building point before publishing the full list.",
+      "reviewNoteSources": [
+        "https://blrtownship.ca/fire/"
+      ]
+    },
+    {
+      "municipality": "Burk’s Falls",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370840"
+      ]
+    },
+    {
+      "municipality": "Burlington",
+      "area": "Halton",
+      "status": "station_list_reviewed",
+      "listedStations": 8,
+      "candidateProperties": 8,
+      "candidateIds": [
+        "bps-24320680",
+        "bps-24320682",
+        "bps-24320683",
+        "bps-24320684",
+        "bps-24320685",
+        "bps-24320686",
+        "bps-24320689",
+        "bps-24320690"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/"
+    },
+    {
+      "municipality": "Burpee and Mills",
+      "area": "Manitoulin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Caledon",
+      "area": "Peel",
+      "status": "station_list_reviewed",
+      "listedStations": 10,
+      "candidateProperties": 10,
+      "candidateIds": [
+        "bps-24330375",
+        "bps-24330377",
+        "bps-24330378",
+        "bps-24330380",
+        "bps-24330395",
+        "bps-24330373",
+        "bps-24330381",
+        "bps-24330398",
+        "bps-24330399",
+        "bps-24330385"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.caledon.ca/en/town-services/stations.aspx"
+    },
+    {
+      "municipality": "Callander",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Calvin",
+      "area": "Nipissing",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24897889"
+      ]
+    },
+    {
+      "municipality": "Cambridge",
+      "area": "Waterloo",
+      "status": "station_list_reviewed",
+      "listedStations": 6,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24320727",
+        "bps-24320729",
+        "bps-24320730",
+        "bps-24320731",
+        "bps-24320711"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://www.cambridge.ca/resident-services/fire-department/about-cambridge-fire/"
+    },
+    {
+      "municipality": "Carleton Place",
+      "area": "Lanark",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Carling",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332052"
+      ]
+    },
+    {
+      "municipality": "Carlow/Mayo",
+      "area": "Hastings",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Casey",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332061"
+      ]
+    },
+    {
+      "municipality": "Casselman",
+      "area": "Prescott and Russell",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-28751191"
+      ]
+    },
+    {
+      "municipality": "Cavan Monaghan",
+      "area": "Peterborough",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332063",
+        "bps-24332064"
+      ]
+    },
+    {
+      "municipality": "Central Elgin",
+      "area": "Elgin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewNote": "The municipal list has four stations. Port Stanley references use both 5120 Sunset Drive and 4980 Sunset Drive. Resolve the current civic address and building position before importing the full list.",
+      "reviewNoteSources": [
+        "https://www.centralelgin.org/community-safety-support/central-elgin-fire-rescue/fire-stations",
+        "https://www.frimedia.org/fri-newsletter-12-april-fsow.html"
+      ]
+    },
+    {
+      "municipality": "Central Frontenac",
+      "area": "Frontenac",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Central Huron",
+      "area": "Huron",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24326584"
+      ]
+    },
+    {
+      "municipality": "Central Manitoulin",
+      "area": "Manitoulin",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24897360",
+        "bps-24897369",
+        "bps-24897371",
+        "bps-24897375"
+      ]
+    },
+    {
+      "municipality": "Centre Hastings",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24326599",
+        "bps-24319544"
+      ]
+    },
+    {
+      "municipality": "Centre Wellington",
+      "area": "Wellington",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332111",
+        "bps-24332100"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.centrewellington.ca/living-here/centre-wellington-fire-rescue/about-centre-wellington-fire-rescue/"
+    },
+    {
+      "municipality": "Chamberlain",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Champlain",
+      "area": "Prescott and Russell",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24319577",
+        "bps-24319582"
+      ]
+    },
+    {
+      "municipality": "Chapleau",
+      "area": "Sudbury",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Chapple",
+      "area": "Rainy River",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332158",
+        "bps-24332154"
+      ]
+    },
+    {
+      "municipality": "Charlton and Dack",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Chatham-Kent",
+      "area": "Chatham-Kent",
+      "status": "station_list_reviewed",
+      "listedStations": 19,
+      "candidateProperties": 17,
+      "candidateIds": [
+        "bps-24326621",
+        "bps-24326630",
+        "bps-24326637",
+        "bps-24326641",
+        "bps-24326639",
+        "bps-24326661",
+        "bps-24326667",
+        "bps-24326668",
+        "bps-24326675",
+        "bps-24326687",
+        "bps-24326693",
+        "bps-24326701",
+        "bps-24326702",
+        "bps-24326713",
+        "bps-24326723",
+        "bps-24326731",
+        "bps-24326753"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://chatham-kent.maps.arcgis.com/apps/instant/lookup/index.html?appid=9318707cf4284a31bdc8758b2fa49682"
+    },
+    {
+      "municipality": "Chatsworth",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332159"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://chatsworth.ca/wp-content/uploads/2025/07/2016-07-Burn-Bylaw-Regulate-Setting-of-Fires.pdf"
+    },
+    {
+      "municipality": "Chisholm",
+      "area": "Nipissing",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Clarence-Rockland",
+      "area": "Prescott and Russell",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Clarington",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24326762",
+        "bps-27528097",
+        "bps-24326764",
+        "bps-24326765",
+        "bps-24326766"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.clarington.net/fire"
+    },
+    {
+      "municipality": "Clearview",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.clearview.ca/municipal-services/emergency-services/fire-stations-equipment"
+    },
+    {
+      "municipality": "Cobalt",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Cobourg",
+      "area": "Northumberland",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330439"
+      ]
+    },
+    {
+      "municipality": "Cochrane",
+      "area": "Cochrane",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Cockburn Island",
+      "area": "Manitoulin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Coleman",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Collingwood",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330471"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.collingwood.ca/fire"
+    },
+    {
+      "municipality": "Conmee",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-59768492"
+      ]
+    },
+    {
+      "municipality": "Cornwall",
+      "area": "Stormont, Dundas and Glengarry",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24320814",
+        "bps-24320816"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.cornwall.ca/en/public-safety-transportation/fire-services/stations-and-tours/"
+    },
+    {
+      "municipality": "Cramahe",
+      "area": "Northumberland",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332196"
+      ]
+    },
+    {
+      "municipality": "Dawn-Euphemia",
+      "area": "Lambton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-30364012"
+      ]
+    },
+    {
+      "municipality": "Dawson",
+      "area": "Rainy River",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332208",
+        "bps-24332209"
+      ]
+    },
+    {
+      "municipality": "Deep River",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.deepriver.ca/departments/fire-departmen"
+    },
+    {
+      "municipality": "Deseronto",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330501"
+      ]
+    },
+    {
+      "municipality": "Dorion",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332213"
+      ]
+    },
+    {
+      "municipality": "Douro-Dummer",
+      "area": "Peterborough",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24332225",
+        "bps-24332218",
+        "bps-24332216",
+        "bps-24332222",
+        "bps-24332223"
+      ]
+    },
+    {
+      "municipality": "Drummond/North Elmsley",
+      "area": "Lanark",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332228"
+      ]
+    },
+    {
+      "municipality": "Dryden",
+      "area": "Kenora",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Dubreuilville",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Dutton/Dunwich",
+      "area": "Elgin",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0"
+    },
+    {
+      "municipality": "Dysart et al",
+      "area": "Haliburton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24326800"
+      ]
+    },
+    {
+      "municipality": "Ear Falls",
+      "area": "Kenora",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "East Ferris",
+      "area": "Nipissing",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24326818",
+        "bps-35013906"
+      ]
+    },
+    {
+      "municipality": "East Garafraxa",
+      "area": "Dufferin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "East Gwillimbury",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24330511",
+        "bps-24330516"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.eastgwillimbury.ca/ECSS"
+    },
+    {
+      "municipality": "East Hawkesbury",
+      "area": "Prescott and Russell",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332274",
+        "bps-24332275"
+      ]
+    },
+    {
+      "municipality": "East Zorra-Tavistock",
+      "area": "Oxford",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24332293",
+        "bps-24332295",
+        "bps-24332303"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.ezt.ca/living-here/fire-and-emergency-services/fire-department/"
+    },
+    {
+      "municipality": "Edwardsburgh/Cardinal",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-25400240",
+        "bps-24332305"
+      ]
+    },
+    {
+      "municipality": "Elizabethtown-Kitley",
+      "area": "Leeds and Grenville",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Elliot Lake",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24320870",
+        "bps-24320880"
+      ]
+    },
+    {
+      "municipality": "Emo",
+      "area": "Rainy River",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-25400243"
+      ]
+    },
+    {
+      "municipality": "Englehart",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Enniskillen",
+      "area": "Lambton",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Erin",
+      "area": "Wellington",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24330533",
+        "bps-24330527"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.erin.ca/living-here/emergency-services/fire-and-emergency-services"
+    },
+    {
+      "municipality": "Espanola",
+      "area": "Sudbury",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330541"
+      ]
+    },
+    {
+      "municipality": "Essa",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332336",
+        "bps-24332340"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://essatownship.on.ca/living-in-essa/fire-department/",
+      "reviewNote": "Replacement Angus Station 2 at 14 Huron Street was under construction in the April 2026 municipal announcement; no confirmed opening was found. Retain the existing King Street hall pending confirmation.",
+      "reviewNoteSources": [
+        "https://essatownship.on.ca/living-in-essa/fire-department/"
+      ]
+    },
+    {
+      "municipality": "Essex",
+      "area": "Essex",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24330554",
+        "bps-34894797",
+        "bps-24330555"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.essex.ca/live/fire-and-rescue-services/"
+    },
+    {
+      "municipality": "Evanturel",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Faraday",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332346",
+        "bps-24332347"
+      ]
+    },
+    {
+      "municipality": "Fauquier-Strickland",
+      "area": "Cochrane",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Fort Erie",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 7,
+      "candidateIds": [
+        "bps-24330579",
+        "bps-24330573",
+        "bps-24330574",
+        "bps-24330581",
+        "bps-24330582",
+        "bps-24330583",
+        "bps-34393666"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.forterie.ca/fire-and-emergency-services/fire-stations/"
+    },
+    {
+      "municipality": "Fort Frances",
+      "area": "Rainy River",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "French River",
+      "area": "Sudbury",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24326821",
+        "bps-24326825"
+      ]
+    },
+    {
+      "municipality": "Front of Yonge",
+      "area": "Leeds and Grenville",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Frontenac Islands",
+      "area": "Frontenac",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-26288467",
+        "bps-26288475"
+      ]
+    },
+    {
+      "municipality": "Gananoque",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24897619"
+      ]
+    },
+    {
+      "municipality": "Gauthier",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332367",
+        "bps-24332369"
+      ]
+    },
+    {
+      "municipality": "Georgian Bay",
+      "area": "Muskoka",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24332370",
+        "bps-24332379",
+        "bps-24332375"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.gbtownship.ca/living-here/fire-and-emergency-services/"
+    },
+    {
+      "municipality": "Georgian Bluffs",
+      "area": "Grey",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24897921"
+      ],
+      "reviewNote": "Inter-Township Fire Department serves Georgian Bluffs and part of Meaford from its physical hall in Owen Sound. That point is published once under Owen Sound with its separate operator. A sourced shared-service coverage status is still needed before treating Georgian Bluffs as accounted for.",
+      "reviewNoteSources": [
+        "https://www.georgianbluffs.ca/media/fexfgwlf/volunteer-firefighters-june-2025-recruitment.pdf"
+      ]
+    },
+    {
+      "municipality": "Georgina",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24330623",
+        "bps-24330605",
+        "bps-24330645"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.georgina.ca/living-here/fire-and-emergency-services"
+    },
+    {
+      "municipality": "Gillies",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332382"
+      ]
+    },
+    {
+      "municipality": "Goderich",
+      "area": "Huron",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330665"
+      ]
+    },
+    {
+      "municipality": "Gordon/Barrie Island",
+      "area": "Manitoulin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Gore Bay",
+      "area": "Manitoulin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Grand Valley",
+      "area": "Dufferin",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332276"
+      ],
+      "reviewNote": "The current municipal department address is 2 Watson Road; the county station point still says 2 Industrial Drive. The geocoder result in Bonnechere Valley was rejected. Reconcile the road/address and building before publishing.",
+      "reviewNoteSources": [
+        "https://www.townofgrandvalley.ca/living-here/emergency-services/grand-valley-and-district-fire-department/"
+      ]
+    },
+    {
+      "municipality": "Gravenhurst",
+      "area": "Muskoka",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24330690",
+        "bps-24330691",
+        "bps-24330680"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.gravenhurst.ca/fire/about-us/"
+    },
+    {
+      "municipality": "Greater Madawaska",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24332390",
+        "bps-24332385"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://greatermadawaska.civicweb.net/document/86411/Regular%20Council%20-%2020%20Jun%202024.pdf?handle=E256D14698164C618F37D7E109DBF7BC"
+    },
+    {
+      "municipality": "Greater Napanee",
+      "area": "Lennox and Addington",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24330717",
+        "bps-24330715",
+        "bps-24330714"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.greaternapanee.com/live/fire-and-emergency-services/fire-department/"
+    },
+    {
+      "municipality": "Greater Sudbury",
+      "area": "Sudbury",
+      "status": "station_list_reviewed",
+      "listedStations": 18,
+      "candidateProperties": 24,
+      "candidateIds": [
+        "bps-24320919",
+        "bps-24320937",
+        "bps-24320966",
+        "bps-24320979",
+        "bps-24320985",
+        "bps-24320994",
+        "bps-24321013",
+        "bps-24321026",
+        "bps-24321030",
+        "bps-24321043",
+        "bps-24321048",
+        "bps-24321049",
+        "bps-24321077",
+        "bps-24321090",
+        "bps-24321126",
+        "bps-24321141",
+        "bps-24321162",
+        "bps-24321182",
+        "bps-24321183",
+        "bps-24321194",
+        "bps-24321196",
+        "bps-24321199",
+        "bps-24321205",
+        "bps-24321216"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/about-us/"
+    },
+    {
+      "municipality": "Greenstone",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-27528092",
+        "bps-27528103",
+        "bps-27528104",
+        "bps-27528106",
+        "bps-27528107",
+        "bps-27528105"
+      ]
+    },
+    {
+      "municipality": "Grey Highlands",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24326841",
+        "bps-24326842"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.greyhighlands.ca/my-home/fire-services/fire-halls/"
+    },
+    {
+      "municipality": "Grimsby",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.grimsby.ca/living-in/emergency-services-and-safety/"
+    },
+    {
+      "municipality": "Guelph",
+      "area": "Wellington",
+      "status": "station_list_reviewed",
+      "listedStations": 6,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24321241",
+        "bps-24321256",
+        "bps-25398899",
+        "bps-24321261",
+        "bps-24321262"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://guelph.ca/living/emergency-services/fire-service/station-locations/"
+    },
+    {
+      "municipality": "Guelph/Eramosa",
+      "area": "Wellington",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332404"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.get.on.ca/living-here/fire-department"
+    },
+    {
+      "municipality": "Haldimand County",
+      "area": "Haldimand",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 11,
+      "candidateIds": [
+        "bps-24325414",
+        "bps-24325417",
+        "bps-24325438",
+        "bps-24325419",
+        "bps-24325444",
+        "bps-24325450",
+        "bps-24325430",
+        "bps-24325457",
+        "bps-24325477",
+        "bps-24325469",
+        "bps-24325486"
+      ]
+    },
+    {
+      "municipality": "Halton Hills",
+      "area": "Halton",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-18730768",
+        "bps-22456280",
+        "bps-22456278"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf"
+    },
+    {
+      "municipality": "Hamilton",
+      "area": "Hamilton",
+      "status": "station_list_reviewed",
+      "listedStations": 26,
+      "candidateProperties": 28,
+      "candidateIds": [
+        "bps-24321443",
+        "bps-24321444",
+        "bps-24321445",
+        "bps-24321447",
+        "bps-24321449",
+        "bps-24321450",
+        "bps-24321453",
+        "bps-24321454",
+        "bps-24321455",
+        "bps-24321456",
+        "bps-24321458",
+        "bps-24321459",
+        "bps-24321462",
+        "bps-24321463",
+        "bps-24321464",
+        "bps-24321466",
+        "bps-24321468",
+        "bps-24321469",
+        "bps-24321472",
+        "bps-24321471",
+        "bps-24321473",
+        "bps-24321475",
+        "bps-24321477",
+        "bps-24321478",
+        "bps-24321480",
+        "bps-24321481",
+        "bps-24321482",
+        "bps-24321433"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://open.hamilton.ca/datasets/5539414e2d00415db3a4f6e896fecf18_5/explore"
+    },
+    {
+      "municipality": "Hamilton",
+      "area": "Northumberland",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24332416",
+        "bps-24332410",
+        "bps-24332412"
+      ]
+    },
+    {
+      "municipality": "Hanover",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330760"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.hanover.ca/news/media-release-hanover-fire-department-hosting-recruitment-open-house-september-16th"
+    },
+    {
+      "municipality": "Harley",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332421"
+      ]
+    },
+    {
+      "municipality": "Harris",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Hastings Highlands",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24326864",
+        "bps-24326871",
+        "bps-24326872",
+        "bps-24326874",
+        "bps-24326876",
+        "bps-24326880"
+      ]
+    },
+    {
+      "municipality": "Havelock-Belmont-Methuen",
+      "area": "Peterborough",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24897931",
+        "bps-24897935"
+      ]
+    },
+    {
+      "municipality": "Hawkesbury",
+      "area": "Prescott and Russell",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Head, Clara and Maria",
+      "area": "Renfrew",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Hearst",
+      "area": "Cochrane",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24330768",
+        "bps-24330769"
+      ]
+    },
+    {
+      "municipality": "Highlands East",
+      "area": "Haliburton",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Hilliard",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Hilton",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24897955"
+      ]
+    },
+    {
+      "municipality": "Hilton Beach",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Hornepayne",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Horton",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332432"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.hortontownship.ca/userfiles/file/cs/1684249986_415321810.pdf"
+    },
+    {
+      "municipality": "Howick",
+      "area": "Huron",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332439"
+      ]
+    },
+    {
+      "municipality": "Hudson",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332441"
+      ]
+    },
+    {
+      "municipality": "Huntsville",
+      "area": "Muskoka",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24897728"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.huntsvillefire.ca/about-us/stations-and-equipment/",
+      "reviewNote": "The department now operates two halls, Huntsville and Port Sydney. Lake of Bays operates its own four halls. Station addresses are provided by the department's linked address maps; the old six-station joint-service list is not used.",
+      "reviewNoteSources": [
+        "https://www.huntsvillefire.ca/about-us/stations-and-equipment/"
+      ]
+    },
+    {
+      "municipality": "Huron East",
+      "area": "Huron",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24326913",
+        "bps-24326919",
+        "bps-24326935"
+      ]
+    },
+    {
+      "municipality": "Huron Shores",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24897400",
+        "bps-24897401",
+        "bps-24897403"
+      ]
+    },
+    {
+      "municipality": "Huron-Kinloss",
+      "area": "Bruce",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-28846966",
+        "bps-24332458"
+      ]
+    },
+    {
+      "municipality": "Ignace",
+      "area": "Kenora",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Ingersoll",
+      "area": "Oxford",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330783"
+      ],
+      "reviewNote": "The current municipal emergency page and Ontario Heritage Trust venue page use 110 Mutual Street; the county firehall point uses 20 Wilson Street, and the 2025 facility report uses 30 Wilson Street. Keep pending until the department frontage and civic address are reconciled.",
+      "reviewNoteSources": [
+        "https://www.ingersoll.ca/residential-services/emergency-services/",
+        "https://www.doorsopenontario.on.ca/oxford-ingersoll/ingersoll-fire-station-and-safety-village"
+      ]
+    },
+    {
+      "municipality": "Innisfil",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 7,
+      "candidateIds": [
+        "bps-24330815",
+        "bps-24330816",
+        "bps-26288310",
+        "bps-24330817",
+        "bps-24330800",
+        "bps-24330801",
+        "bps-24330844"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.innisfil.ca/resident-services/fire-emergency-services"
+    },
+    {
+      "municipality": "Iroquois Falls",
+      "area": "Cochrane",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "James",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Jocelyn",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Johnson",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332496"
+      ]
+    },
+    {
+      "municipality": "Joly",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Kapuskasing",
+      "area": "Cochrane",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330911"
+      ]
+    },
+    {
+      "municipality": "Kawartha Lakes",
+      "area": "Kawartha Lakes",
+      "status": "station_list_reviewed",
+      "listedStations": 19,
+      "candidateProperties": 21,
+      "candidateIds": [
+        "bps-24321727",
+        "bps-24321731",
+        "bps-24321733",
+        "bps-24321734",
+        "bps-24321737",
+        "bps-24321739",
+        "bps-24321741",
+        "bps-26287789",
+        "bps-24321742",
+        "bps-24321714",
+        "bps-24321716",
+        "bps-24321717",
+        "bps-24321718",
+        "bps-24321719",
+        "bps-24321721",
+        "bps-24321722",
+        "bps-24321724",
+        "bps-24321725",
+        "bps-24321728",
+        "bps-25398911",
+        "bps-24321730"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/"
+    },
+    {
+      "municipality": "Kearney",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330925"
+      ]
+    },
+    {
+      "municipality": "Kenora",
+      "area": "Kenora",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-30630646",
+        "bps-25398918",
+        "bps-30631827"
+      ]
+    },
+    {
+      "municipality": "Kerns",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332501"
+      ]
+    },
+    {
+      "municipality": "Killaloe, Hagarty and Richards",
+      "area": "Renfrew",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24897959",
+        "bps-24897961"
+      ],
+      "reviewNote": "The 2021 replacement Killaloe hall at Highway 60/Round Lake Road must be reconciled with the old Civic Street hall, the 15 Round Lake Road GIS point, the Round Lake hall and the separate truck-storage point. Do not import the three GIS points as three current halls.",
+      "reviewNoteSources": [
+        "https://www.killaloe-hagarty-richards.ca/municipal-office/department-contacts",
+        "https://www.eganvilleleader.ca/breaking-news/killaloe-unveils-new-fire-hall/"
+      ]
+    },
+    {
+      "municipality": "Killarney",
+      "area": "Sudbury",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24326948"
+      ]
+    },
+    {
+      "municipality": "Kincardine",
+      "area": "Bruce",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "King",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24486393",
+        "bps-24486455",
+        "bps-24486457"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.king.ca/firefighterrecruitment"
+    },
+    {
+      "municipality": "Kingston",
+      "area": "Frontenac",
+      "status": "station_list_reviewed",
+      "listedStations": 10,
+      "candidateProperties": 10,
+      "candidateIds": [
+        "bps-24321894",
+        "bps-24321893",
+        "bps-24321895",
+        "bps-24321896",
+        "bps-24321899",
+        "bps-24321900",
+        "bps-24321902",
+        "bps-24321903",
+        "bps-24321905",
+        "bps-24321891"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer/65"
+    },
+    {
+      "municipality": "Kingsville",
+      "area": "Essex",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.kingsville.ca/resident-services/emergency-services/fire/"
+    },
+    {
+      "municipality": "Kirkland Lake",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24330936",
+        "bps-24330948"
+      ]
+    },
+    {
+      "municipality": "Kitchener",
+      "area": "Waterloo",
+      "status": "station_list_reviewed",
+      "listedStations": 7,
+      "candidateProperties": 7,
+      "candidateIds": [
+        "bps-5219302",
+        "bps-5219305",
+        "bps-5219299",
+        "bps-5219300",
+        "bps-5219301",
+        "bps-5219303",
+        "bps-5219304"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://www.kitchener.ca/living-in-kitchener/kitchener-fire-department/about-kitchener-fire/"
+    },
+    {
+      "municipality": "La Vallee",
+      "area": "Rainy River",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332539"
+      ]
+    },
+    {
+      "municipality": "LaSalle",
+      "area": "Essex",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-101674184",
+        "bps-24897771"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.lasalle.ca/town-hall/plans-reports-and-studies/completed-projects/three-fire-station-model/"
+    },
+    {
+      "municipality": "Laird",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Lake of Bays",
+      "area": "Muskoka",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24897969",
+        "bps-24897978",
+        "bps-24897979",
+        "bps-24897983"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/",
+      "reviewNote": "The current municipal list includes Interlaken Station 50, reopened on August 11, 2026 as the home of specialized support unit Squad 55. Include the reopened physical hall; do not treat the old three-hall list as current.",
+      "reviewNoteSources": [
+        "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/"
+      ]
+    },
+    {
+      "municipality": "Lake of the Woods",
+      "area": "Rainy River",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Lakeshore",
+      "area": "Essex",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-25400192",
+        "bps-25400193",
+        "bps-25400194",
+        "bps-25400195",
+        "bps-25400196"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.lakeshore.ca/living-here/fire-department/"
+    },
+    {
+      "municipality": "Lambton Shores",
+      "area": "Lambton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24326985",
+        "bps-24326987",
+        "bps-24326993",
+        "bps-24327006"
+      ]
+    },
+    {
+      "municipality": "Lanark Highlands",
+      "area": "Lanark",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Larder Lake",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24627238"
+      ]
+    },
+    {
+      "municipality": "Latchford",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Laurentian Hills",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24330963",
+        "bps-24330961"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.laurentianhills.ca/town-services/emergency-services/"
+    },
+    {
+      "municipality": "Laurentian Valley",
+      "area": "Renfrew",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24332557"
+      ],
+      "reviewNote": "The current township contact page confirms 620 Lorne Street East, Pembroke. Reconcile the physical municipal boundary independently of its Laurentian Valley operator before adding the hall.",
+      "reviewNoteSources": [
+        "https://www.lvtownship.ca/contacts-directory/"
+      ]
+    },
+    {
+      "municipality": "Leamington",
+      "area": "Essex",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24327015"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.leamington.ca/our-community/emergency-services/fire-services/"
+    },
+    {
+      "municipality": "Leeds and the Thousand Islands",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-102273316",
+        "bps-24369264",
+        "bps-24332560"
+      ]
+    },
+    {
+      "municipality": "Limerick",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369275"
+      ]
+    },
+    {
+      "municipality": "Lincoln",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24330965",
+        "bps-24330973",
+        "bps-24330971",
+        "bps-24330974",
+        "bps-24330966"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.lincoln.ca/services/fire-emergency-services/fire-department/fire-station-locations"
+    },
+    {
+      "municipality": "London",
+      "area": "Middlesex",
+      "status": "station_list_reviewed",
+      "listedStations": 15,
+      "candidateProperties": 15,
+      "candidateIds": [
+        "bps-24322134",
+        "bps-24322135",
+        "bps-24322136",
+        "bps-24322137",
+        "bps-24322139",
+        "bps-24322141",
+        "bps-24322143",
+        "bps-24322144",
+        "bps-24322145",
+        "bps-24322147",
+        "bps-24322149",
+        "bps-24322152",
+        "bps-24322151",
+        "bps-24322154",
+        "bps-24322155"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/1"
+    },
+    {
+      "municipality": "Loyalist",
+      "area": "Lennox and Addington",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24326362",
+        "bps-24326374",
+        "bps-24326365",
+        "bps-24326371",
+        "bps-24326387"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.loyalist.ca/emergencyservices"
+    },
+    {
+      "municipality": "Lucan Biddulph",
+      "area": "Middlesex",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369277",
+        "bps-24369296"
+      ]
+    },
+    {
+      "municipality": "Macdonald, Meredith and Aberdeen Additional",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-34764164"
+      ]
+    },
+    {
+      "municipality": "Machar",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Machin",
+      "area": "Kenora",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24897448",
+        "bps-24897454"
+      ]
+    },
+    {
+      "municipality": "Madawaska Valley",
+      "area": "Renfrew",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24897995",
+        "bps-24898002"
+      ]
+    },
+    {
+      "municipality": "Madoc",
+      "area": "Hastings",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Magnetawan",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24327040"
+      ]
+    },
+    {
+      "municipality": "Malahide",
+      "area": "Elgin",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24369325",
+        "bps-24369326",
+        "bps-24369322"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.malahide.ca/landing-page/emergency-services/fire-services"
+    },
+    {
+      "municipality": "Manitouwadge",
+      "area": "Thunder Bay",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Mapleton",
+      "area": "Wellington",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369344",
+        "bps-24369357"
+      ],
+      "reviewNote": "Both station addresses are confirmed. Drayton has an accepted pin; Moorefield at 5 Hilwood Drive still needs a reliable address/venue match. Keep the two-station list in station-expansion-wave2-pending.json until both pins are reviewed.",
+      "reviewNoteSources": [
+        "https://www.mapleton.ca/services-and-resources/emergency-services/fire-departments/"
+      ]
+    },
+    {
+      "municipality": "Marathon",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24330995"
+      ]
+    },
+    {
+      "municipality": "Markham",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 9,
+      "candidateProperties": 10,
+      "candidateIds": [
+        "bps-3634451",
+        "bps-3634452",
+        "bps-3634453",
+        "bps-3634454",
+        "bps-3634455",
+        "bps-3634456",
+        "bps-3634457",
+        "bps-3634458",
+        "bps-3634459",
+        "bps-3634460"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://data-markham.opendata.arcgis.com/datasets/markham::fire-stations"
+    },
+    {
+      "municipality": "Markstay-Warren",
+      "area": "Sudbury",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Marmora and Lake",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24327054"
+      ]
+    },
+    {
+      "municipality": "Matachewan",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-25400292"
+      ]
+    },
+    {
+      "municipality": "Mattawa",
+      "area": "Nipissing",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Mattawan",
+      "area": "Nipissing",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Mattice-Val Côté",
+      "area": "Cochrane",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369373"
+      ]
+    },
+    {
+      "municipality": "McDougall",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24327074",
+        "bps-24327075"
+      ]
+    },
+    {
+      "municipality": "McGarry",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369377"
+      ]
+    },
+    {
+      "municipality": "McKellar",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369396",
+        "bps-24369397"
+      ]
+    },
+    {
+      "municipality": "McMurrich/Monteith",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "McNab/Braeside",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24369407",
+        "bps-24369408",
+        "bps-24369422"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://mcnabbraeside.publicweb.ca/municipal-services/fire-services/"
+    },
+    {
+      "municipality": "Meaford",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.meaford.ca/fire-department/"
+    },
+    {
+      "municipality": "Melancthon",
+      "area": "Dufferin",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Merrickville-Wolford",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370866"
+      ]
+    },
+    {
+      "municipality": "Middlesex Centre",
+      "area": "Middlesex",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24327084",
+        "bps-24327085",
+        "bps-24327087",
+        "bps-24327089",
+        "bps-24327094"
+      ]
+    },
+    {
+      "municipality": "Midland",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331096"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.midland.ca/your-government/town-administration/departments/"
+    },
+    {
+      "municipality": "Milton",
+      "area": "Halton",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24331108",
+        "bps-24331128",
+        "bps-24331122",
+        "bps-24331125",
+        "bps-24331111"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/"
+    },
+    {
+      "municipality": "Minden Hills",
+      "area": "Haliburton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369430",
+        "bps-24369442"
+      ]
+    },
+    {
+      "municipality": "Minto",
+      "area": "Wellington",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24331134",
+        "bps-24331148",
+        "bps-24331153"
+      ],
+      "reviewNote": "Three municipal halls are confirmed. Palmerston and Harriston have accepted address pins. Clifford at 19 Allan Street East is unresolved: the NRCan result for Allan Street West and the OSM road midpoint were rejected. Keep the complete list pending.",
+      "reviewNoteSources": [
+        "https://www.town.minto.on.ca/residents/fire-and-emergency-services/minto-fire"
+      ]
+    },
+    {
+      "municipality": "Mississauga",
+      "area": "Peel",
+      "status": "station_list_reviewed",
+      "listedStations": 23,
+      "candidateProperties": 22,
+      "candidateIds": [
+        "bps-5723746",
+        "bps-5735279",
+        "bps-5735278",
+        "bps-5735277",
+        "bps-5807503",
+        "bps-5807814",
+        "bps-5807754",
+        "bps-5735336",
+        "bps-5735337",
+        "bps-5735338",
+        "bps-5735339",
+        "bps-5807755",
+        "bps-5807756",
+        "bps-5807757",
+        "bps-5807758",
+        "bps-5807759",
+        "bps-34823708",
+        "bps-34813975",
+        "bps-5807760",
+        "bps-5807761",
+        "bps-54418192",
+        "bps-5809271"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0"
+    },
+    {
+      "municipality": "Mississippi Mills",
+      "area": "Lanark",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331161",
+        "bps-24331165"
+      ]
+    },
+    {
+      "municipality": "Mono",
+      "area": "Dufferin",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://mulmur.ca/live/fire",
+      "reviewNote": "Rosemont is physically in Mono. Other departments serving Mono have halls elsewhere and are not duplicated in this physical station list.",
+      "reviewNoteSources": [
+        "https://mulmur.ca/live/fire"
+      ]
+    },
+    {
+      "municipality": "Montague",
+      "area": "Lanark",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Moonbeam",
+      "area": "Cochrane",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Moosonee",
+      "area": "Cochrane",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331188"
+      ]
+    },
+    {
+      "municipality": "Morley",
+      "area": "Rainy River",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-26288568",
+        "bps-24369447"
+      ]
+    },
+    {
+      "municipality": "Morris-Turnberry",
+      "area": "Huron",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Mulmur",
+      "area": "Dufferin",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369450"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://mulmur.ca/live/fire"
+    },
+    {
+      "municipality": "Muskoka Lakes",
+      "area": "Muskoka",
+      "status": "station_list_reviewed",
+      "listedStations": 10,
+      "candidateProperties": 8,
+      "candidateIds": [
+        "bps-24369459",
+        "bps-24369484",
+        "bps-24369462",
+        "bps-24369489",
+        "bps-24369474",
+        "bps-24369498",
+        "bps-24369478",
+        "bps-24369503"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+      "reviewNote": "The current department page lists ten physical halls. The planned seven-station network will close Glen Orchard, Torrance and Raymond over a phased capital program; the transition page does not establish that these closures have occurred. Retain the ten currently listed halls, and use locality-based IDs because current operational station numbers are shared.",
+      "reviewNoteSources": [
+        "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+        "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/transitioning-to-a-7-station-model-network/"
+      ]
+    },
+    {
+      "municipality": "Nairn and Hyman",
+      "area": "Sudbury",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Neebing",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24327109",
+        "bps-24327110",
+        "bps-24327111",
+        "bps-24327112",
+        "bps-24327113",
+        "bps-24327114"
+      ]
+    },
+    {
+      "municipality": "New Tecumseth",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24331218",
+        "bps-24331214",
+        "bps-24331231"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.newtecumseth.ca/live-here/services/fire-emergency-services/",
+      "reviewNote": "Station 4 at 6365 14th Line appears in the tours/apparatus section, but the current municipal project page still says three operating halls and describes operational handover. Opening status is unresolved; do not publish Station 4 yet.",
+      "reviewNoteSources": [
+        "https://www.newtecumseth.ca/live-here/services/fire-emergency-services/"
+      ]
+    },
+    {
+      "municipality": "Newbury",
+      "area": "Middlesex",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Newmarket",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331239",
+        "bps-24331247"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://cyfs.ca/book-a-visit"
+    },
+    {
+      "municipality": "Niagara Falls",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 7,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-59601193",
+        "bps-59579299",
+        "bps-59579300",
+        "bps-59579794",
+        "bps-59579593",
+        "bps-59579594"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://niagaraopendata.ca/dataset/niagara-falls-fire-services"
+    },
+    {
+      "municipality": "Niagara-on-the-Lake",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24897808",
+        "bps-24897809",
+        "bps-24897810",
+        "bps-24897811",
+        "bps-24897812"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.notl.com/town-services/fire-emergency-services/fire-department"
+    },
+    {
+      "municipality": "Nipigon",
+      "area": "Thunder Bay",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Nipissing",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369511",
+        "bps-24369515"
+      ]
+    },
+    {
+      "municipality": "Norfolk County",
+      "area": "Norfolk",
+      "status": "station_list_reviewed",
+      "listedStations": 11,
+      "candidateProperties": 22,
+      "candidateIds": [
+        "bps-5718091",
+        "bps-24327712",
+        "bps-5719638",
+        "bps-24327716",
+        "bps-5719645",
+        "bps-24327697",
+        "bps-5718129",
+        "bps-5718014",
+        "bps-24327700",
+        "bps-24327706",
+        "bps-5718069",
+        "bps-24327735",
+        "bps-5719633",
+        "bps-24897578",
+        "bps-24327738",
+        "bps-5718109",
+        "bps-24327741",
+        "bps-5718318",
+        "bps-24327742",
+        "bps-5718053",
+        "bps-5719648",
+        "bps-24327746"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://norfolkcountyfire.ca/dept-info/"
+    },
+    {
+      "municipality": "North Algona Wilberforce",
+      "area": "Renfrew",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24369520",
+        "bps-24369525",
+        "bps-24369527"
+      ]
+    },
+    {
+      "municipality": "North Bay",
+      "area": "Nipissing",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24322571",
+        "bps-24322572",
+        "bps-24322573",
+        "bps-24322574"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://northbay.ca/city-government/departments/north-bay-fire-and-emergency-services/"
+    },
+    {
+      "municipality": "North Dumfries",
+      "area": "Waterloo",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369538"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.northdumfries.ca/township-services/departments/fire-services-emergency-management/"
+    },
+    {
+      "municipality": "North Dundas",
+      "area": "Stormont, Dundas and Glengarry",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.northdundas.com/local-government-bylaws/staff-listing"
+    },
+    {
+      "municipality": "North Frontenac",
+      "area": "Frontenac",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24369600",
+        "bps-24369606",
+        "bps-24369626",
+        "bps-24369614"
+      ],
+      "reviewNote": "The township has North Frontenac Fire Department stations and joint Kaladar-Barrie coverage. The three NFFD GIS points alone do not settle the physical station inventory for the entire township. Review the shared stations and municipal boundary.",
+      "reviewNoteSources": [
+        "https://www.northfrontenac.com/our-community/emergency-services/"
+      ]
+    },
+    {
+      "municipality": "North Glengarry",
+      "area": "Stormont, Dundas and Glengarry",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-60353292",
+        "bps-60352697",
+        "bps-60356992"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.northglengarry.ca/residents/emergency-protective-services/fire-department/"
+    },
+    {
+      "municipality": "North Grenville",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24327127"
+      ]
+    },
+    {
+      "municipality": "North Huron",
+      "area": "Huron",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24369670",
+        "bps-24898037",
+        "bps-24369664"
+      ]
+    },
+    {
+      "municipality": "North Kawartha",
+      "area": "Peterborough",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "North Middlesex",
+      "area": "Middlesex",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24327141",
+        "bps-24327157"
+      ]
+    },
+    {
+      "municipality": "North Perth",
+      "area": "Perth",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24327166",
+        "bps-24327165",
+        "bps-24327178"
+      ]
+    },
+    {
+      "municipality": "North Stormont",
+      "area": "Stormont, Dundas and Glengarry",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24369687",
+        "bps-24369694",
+        "bps-24369689",
+        "bps-24369697"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.northstormont.ca/municipal-services/north-stormont-fire-department"
+    },
+    {
+      "municipality": "Northeastern Manitoulin and The Islands",
+      "area": "Manitoulin",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331259",
+        "bps-24331277"
+      ]
+    },
+    {
+      "municipality": "Northern Bruce Peninsula",
+      "area": "Bruce",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24327189",
+        "bps-24327195"
+      ]
+    },
+    {
+      "municipality": "Norwich",
+      "area": "Oxford",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24369708",
+        "bps-24369705",
+        "bps-24369712"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.norwich.ca/our-services/fire-and-protective-services/"
+    },
+    {
+      "municipality": "O’Connor",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369720"
+      ]
+    },
+    {
+      "municipality": "Oakville",
+      "area": "Halton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 10,
+      "candidateIds": [
+        "bps-23442248",
+        "bps-25160130",
+        "bps-25160166",
+        "bps-25160220",
+        "bps-25160249",
+        "bps-25160283",
+        "bps-25160761",
+        "bps-25160777",
+        "bps-25160866",
+        "bps-25160910"
+      ]
+    },
+    {
+      "municipality": "Oil Springs",
+      "area": "Lambton",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Oliver Paipoonge",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24327206",
+        "bps-24327207",
+        "bps-24327213",
+        "bps-24327217",
+        "bps-24327220",
+        "bps-24327222"
+      ]
+    },
+    {
+      "municipality": "Opasatika",
+      "area": "Cochrane",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Orangeville",
+      "area": "Dufferin",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331352"
+      ],
+      "reviewNote": "Reconcile the existing 10 Dawson Road hall with the Centennial/Commerce replacement project. Construction reporting does not confirm an opening; the current department page did not provide a station address during review.",
+      "reviewNoteSources": [
+        "https://www.orangeville.ca/services-payments/fire-services",
+        "https://pub-orangeville.escribemeetings.com/filestream.ashx?DocumentId=7215"
+      ]
+    },
+    {
+      "municipality": "Orillia",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24322590",
+        "bps-24322591"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.orillia.ca/living-here/fire-and-emergency-services/orillia-fire-department/"
+    },
+    {
+      "municipality": "Oro-Medonte",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 10,
+      "candidateIds": [
+        "bps-27985483",
+        "bps-27985486",
+        "bps-27985476",
+        "bps-35021150",
+        "bps-24898064",
+        "bps-24898083",
+        "bps-24898072",
+        "bps-24898067",
+        "bps-24898078",
+        "bps-24898077"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.oro-medonte.ca/living-here/fire-emergency-services/"
+    },
+    {
+      "municipality": "Oshawa",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 6,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24322623",
+        "bps-24322624",
+        "bps-24322625",
+        "bps-24322626",
+        "bps-24322627",
+        "bps-24322628"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/"
+    },
+    {
+      "municipality": "Otonabee-South Monaghan",
+      "area": "Peterborough",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24898094",
+        "bps-57530592",
+        "bps-24898096"
+      ]
+    },
+    {
+      "municipality": "Ottawa",
+      "area": "Ottawa",
+      "status": "station_list_reviewed",
+      "listedStations": 45,
+      "candidateProperties": 48,
+      "candidateIds": [
+        "bps-24322719",
+        "bps-24322700",
+        "bps-24322701",
+        "bps-24322702",
+        "bps-24322703",
+        "bps-24322704",
+        "bps-24322705",
+        "bps-24322706",
+        "bps-24322707",
+        "bps-24322708",
+        "bps-24322709",
+        "bps-24322710",
+        "bps-24322711",
+        "bps-24322712",
+        "bps-27894001",
+        "bps-24322713",
+        "bps-24322714",
+        "bps-24322715",
+        "bps-24322716",
+        "bps-24322717",
+        "bps-24322718",
+        "bps-24322720",
+        "bps-24322721",
+        "bps-24322722",
+        "bps-24322723",
+        "bps-24322725",
+        "bps-24322724",
+        "bps-27894058",
+        "bps-24322727",
+        "bps-24322728",
+        "bps-24322729",
+        "bps-24322730",
+        "bps-24322731",
+        "bps-24322732",
+        "bps-24322733",
+        "bps-24322734",
+        "bps-24322735",
+        "bps-24322736",
+        "bps-24322737",
+        "bps-24322738",
+        "bps-24322739",
+        "bps-24322740",
+        "bps-24322741",
+        "bps-24322742",
+        "bps-24322743",
+        "bps-24322744",
+        "bps-57095892",
+        "bps-24322726"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://maps.ottawa.ca/arcgis/rest/services/City_Facilities/MapServer/3"
+    },
+    {
+      "municipality": "Owen Sound",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.owensound.ca/living-here/emergency-services-and-safety/owen-sound-fire-and-emergency-services/fire-department/",
+      "reviewNote": "Inter-Township Fire Department is physically in Owen Sound but serves Georgian Bluffs and the Sydenham area of Meaford. It is published once with its separate operator; Georgian Bluffs is not marked as having no station or complete coverage.",
+      "reviewNoteSources": [
+        "https://www.owensound.ca/living-here/emergency-services-and-safety/owen-sound-fire-and-emergency-services/fire-department/"
+      ]
+    },
+    {
+      "municipality": "Papineau-Cameron",
+      "area": "Nipissing",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369727"
+      ]
+    },
+    {
+      "municipality": "Parry Sound",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331390"
+      ]
+    },
+    {
+      "municipality": "Pelee",
+      "area": "Essex",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369737"
+      ]
+    },
+    {
+      "municipality": "Pelham",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24331398",
+        "bps-24331392",
+        "bps-24331393"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.pelham.ca/living-in-pelham/fire-services/"
+    },
+    {
+      "municipality": "Pembroke",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24319516"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.pembroke.ca/living-here/emergencies/fire-services/"
+    },
+    {
+      "municipality": "Penetanguishene",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331416"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.penetanguishene.ca/news/penetanguishene-fire-department-invites-community-to-a-fire-prevention-open-house/"
+    },
+    {
+      "municipality": "Perry",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369754"
+      ]
+    },
+    {
+      "municipality": "Perth",
+      "area": "Lanark",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-27528096"
+      ]
+    },
+    {
+      "municipality": "Perth East",
+      "area": "Perth",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Perth South",
+      "area": "Perth",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Petawawa",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://petawawa.ca/living-here/fire-emergency-services/"
+    },
+    {
+      "municipality": "Peterborough",
+      "area": "Peterborough",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24322936",
+        "bps-24322940",
+        "bps-24322968"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.peterborough.ca/fire"
+    },
+    {
+      "municipality": "Petrolia",
+      "area": "Lambton",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Pickering",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24322985",
+        "bps-24322986",
+        "bps-24322987"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.pickering.ca/property-roads-safety/fire-services/"
+    },
+    {
+      "municipality": "Pickle Lake",
+      "area": "Kenora",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Plummer Additional",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Plympton-Wyoming",
+      "area": "Lambton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331467",
+        "bps-24331471"
+      ]
+    },
+    {
+      "municipality": "Point Edward",
+      "area": "Lambton",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Port Colborne",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24323011"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.portcolborne.ca/services-payments/facilities-hours"
+    },
+    {
+      "municipality": "Port Hope",
+      "area": "Northumberland",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Powassan",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-25399992"
+      ]
+    },
+    {
+      "municipality": "Prescott",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331494"
+      ]
+    },
+    {
+      "municipality": "Prince",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369809"
+      ]
+    },
+    {
+      "municipality": "Prince Edward",
+      "area": "Prince Edward",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 12,
+      "candidateIds": [
+        "bps-24324545",
+        "bps-24324546",
+        "bps-24324547",
+        "bps-24897324",
+        "bps-24324571",
+        "bps-24324548",
+        "bps-24324549",
+        "bps-24324572",
+        "bps-24324550",
+        "bps-24324573",
+        "bps-24324574",
+        "bps-24324551"
+      ]
+    },
+    {
+      "municipality": "Puslinch",
+      "area": "Wellington",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369816"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://puslinch.ca/directory/puslinch-fire-and-rescue-services/"
+    },
+    {
+      "municipality": "Quinte West",
+      "area": "Hastings",
+      "status": "station_list_reviewed",
+      "listedStations": 7,
+      "candidateProperties": 7,
+      "candidateIds": [
+        "bps-24323042",
+        "bps-24323036",
+        "bps-24323038",
+        "bps-24323037",
+        "bps-24323039",
+        "bps-24323040",
+        "bps-24323041"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://quintewest.ca/community-services/fire-emergency-services/about-quinte-west-fire-and-emergency-services/"
+    },
+    {
+      "municipality": "Rainy River",
+      "area": "Rainy River",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Ramara",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24369829",
+        "bps-24369820",
+        "bps-24369821"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.ramara.ca/vff"
+    },
+    {
+      "municipality": "Red Lake",
+      "area": "Kenora",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24327258",
+        "bps-24327256",
+        "bps-24327248",
+        "bps-24327249",
+        "bps-24327247"
+      ]
+    },
+    {
+      "municipality": "Red Rock",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24369840"
+      ]
+    },
+    {
+      "municipality": "Renfrew",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331517"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.renfrew.ca/en/resident-services/fire-services-by-law-enforcement/fire-departement-safety"
+    },
+    {
+      "municipality": "Richmond Hill",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 6,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24331556",
+        "bps-24331557",
+        "bps-24331558",
+        "bps-24331535",
+        "bps-24331536",
+        "bps-24331537"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/"
+    },
+    {
+      "municipality": "Rideau Lakes",
+      "area": "Leeds and Grenville",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369846",
+        "bps-59763292"
+      ]
+    },
+    {
+      "municipality": "Russell",
+      "area": "Prescott and Russell",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369864",
+        "bps-24319608"
+      ]
+    },
+    {
+      "municipality": "Ryerson",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-30764320"
+      ]
+    },
+    {
+      "municipality": "Sables-Spanish Rivers",
+      "area": "Sudbury",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24369892",
+        "bps-24369893",
+        "bps-24369886",
+        "bps-24369887"
+      ]
+    },
+    {
+      "municipality": "Sarnia",
+      "area": "Lambton",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-7769944",
+        "bps-7770237",
+        "bps-7772662",
+        "bps-7773335",
+        "bps-7773340"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.sarnia.ca/app/uploads/2025/04/Sarnia-Emission-Report-2024.pdf"
+    },
+    {
+      "municipality": "Saugeen Shores",
+      "area": "Bruce",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331572",
+        "bps-24331584"
+      ]
+    },
+    {
+      "municipality": "Sault Ste. Marie",
+      "area": "Algoma",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24323233",
+        "bps-24323234",
+        "bps-24323235"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://saultstemarie.ca/wp-content/uploads/2025/05/Budget-2025-Preliminary.pdf"
+    },
+    {
+      "municipality": "Schreiber",
+      "area": "Thunder Bay",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Scugog",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369916",
+        "bps-24369917"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.scugog.ca/home-property-roads/fire-and-emergency-services/tours-visits-and-requests/"
+    },
+    {
+      "municipality": "Seguin",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-30734094",
+        "bps-30734098",
+        "bps-30736488",
+        "bps-30736498",
+        "bps-30742559"
+      ]
+    },
+    {
+      "municipality": "Selwyn",
+      "area": "Peterborough",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24369955",
+        "bps-24369960",
+        "bps-24369958",
+        "bps-24369980",
+        "bps-24369978"
+      ]
+    },
+    {
+      "municipality": "Severn",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24369994",
+        "bps-24369995",
+        "bps-24370005",
+        "bps-24370006"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.severn.ca/our-community/fire-and-emergency-services/"
+    },
+    {
+      "municipality": "Shelburne",
+      "area": "Dufferin",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331589"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.shelburne.ca/living-here/emergency-services/"
+    },
+    {
+      "municipality": "Shuniah",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24327260",
+        "bps-24327262",
+        "bps-24327261"
+      ]
+    },
+    {
+      "municipality": "Sioux Lookout",
+      "area": "Kenora",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24327268",
+        "bps-24327269"
+      ]
+    },
+    {
+      "municipality": "Sioux Narrows-Nestor Falls",
+      "area": "Kenora",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24370019",
+        "bps-24370020"
+      ]
+    },
+    {
+      "municipality": "Smiths Falls",
+      "area": "Lanark",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Smooth Rock Falls",
+      "area": "Cochrane",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331632"
+      ]
+    },
+    {
+      "municipality": "South Algonquin",
+      "area": "Nipissing",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24370024",
+        "bps-24370035"
+      ]
+    },
+    {
+      "municipality": "South Bruce",
+      "area": "Bruce",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-25400003",
+        "bps-25400011"
+      ]
+    },
+    {
+      "municipality": "South Bruce Peninsula",
+      "area": "Bruce",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331637",
+        "bps-24331644"
+      ]
+    },
+    {
+      "municipality": "South Dundas",
+      "area": "Stormont, Dundas and Glengarry",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.southdundas.com/residential-services/fire-emergency-services"
+    },
+    {
+      "municipality": "South Frontenac",
+      "area": "Frontenac",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 8,
+      "candidateIds": [
+        "bps-24370044",
+        "bps-24370047",
+        "bps-24370056",
+        "bps-24370041",
+        "bps-24370060",
+        "bps-29876751",
+        "bps-24370039",
+        "bps-24370049"
+      ]
+    },
+    {
+      "municipality": "South Glengarry",
+      "area": "Stormont, Dundas and Glengarry",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24370064",
+        "bps-24370069",
+        "bps-24370065",
+        "bps-24370066",
+        "bps-24370072"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.southglengarry.com/municipal-services/emergency-and-protective-services/"
+    },
+    {
+      "municipality": "South Huron",
+      "area": "Huron",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24327287",
+        "bps-24327290",
+        "bps-24327289"
+      ]
+    },
+    {
+      "municipality": "South River",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370885"
+      ]
+    },
+    {
+      "municipality": "South Stormont",
+      "area": "Stormont, Dundas and Glengarry",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24370093",
+        "bps-24370094",
+        "bps-24370082",
+        "bps-24370083"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.southstormont.ca/fire-emergency-services/",
+      "reviewNote": "The older municipal department page still shows 1 Maple Avenue for Ingleside. The new hall at 10 45th Parallel Drive is confirmed by the municipal road-closure address, municipal grand-opening posts and July/August 2026 opening coverage. Exclude the Maple Avenue hall.",
+      "reviewNoteSources": [
+        "https://www.southstormont.ca/fire-emergency-services/"
+      ]
+    },
+    {
+      "municipality": "South-West Oxford",
+      "area": "Oxford",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24370119",
+        "bps-24370113",
+        "bps-24370115"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.swox.org/living-here/fire-services/",
+      "reviewNote": "The current three-hall roster is confirmed in the 2026 municipal master fire plan. Brownsville uses 292244 Culloden Line, not the older county number 292238. Mount Elgin is absent from the older county POI; it requires its own reviewed coordinate.",
+      "reviewNoteSources": [
+        "https://www.swox.org/living-here/fire-services/",
+        "https://www.swox.org/media/kluf1ni3/mfp-south-west-oxford-2026-final.pdf"
+      ]
+    },
+    {
+      "municipality": "Southgate",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-27985569",
+        "bps-24370106"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.southgate.ca/media/1aqpjntn/c17-24-southgate-fire-department-comments-july-25-2024.pdf"
+    },
+    {
+      "municipality": "Southwest Middlesex",
+      "area": "Middlesex",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Southwold",
+      "area": "Elgin",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24370136",
+        "bps-24370137"
+      ],
+      "reviewNote": "The municipal page lists Shedden at 9331 Union Road and Talbotville at 10586 Sunset Road. The county layer uses 9579 Union Road for Shedden, and the county fire-school page lists Talbotville at 40155 Talbot Line. Reconcile relocated facilities and positions.",
+      "reviewNoteSources": [
+        "https://www.southwold.ca/living-here/fire-and-emergency-services/fire",
+        "https://www.elgincounty.ca/living-here/elgin-middlesex-regional-fire-school/"
+      ]
+    },
+    {
+      "municipality": "Spanish",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331667"
+      ]
+    },
+    {
+      "municipality": "Springwater",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.springwater.ca/living-here/fire-and-emergency-services/"
+    },
+    {
+      "municipality": "St. Catharines",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 6,
+      "candidateProperties": 7,
+      "candidateIds": [
+        "bps-24323257",
+        "bps-24323263",
+        "bps-24323264",
+        "bps-24323265",
+        "bps-24897228",
+        "bps-24323266",
+        "bps-24323267"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.iaff485.org/home/about-us/"
+    },
+    {
+      "municipality": "St. Clair",
+      "area": "Lambton",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24370178",
+        "bps-24370175",
+        "bps-24370180",
+        "bps-24370184",
+        "bps-24370199",
+        "bps-24370192"
+      ]
+    },
+    {
+      "municipality": "St. Joseph",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370215"
+      ]
+    },
+    {
+      "municipality": "St. Marys",
+      "area": "Perth",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331676"
+      ]
+    },
+    {
+      "municipality": "St. Thomas",
+      "area": "Elgin",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.stthomas.ca/living-in-st-thomas/fire-services/"
+    },
+    {
+      "municipality": "St.-Charles",
+      "area": "Sudbury",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Stirling-Rawdon",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24370234",
+        "bps-24370235",
+        "bps-24370230",
+        "bps-24370219"
+      ]
+    },
+    {
+      "municipality": "Stone Mills",
+      "area": "Lennox and Addington",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-59172393",
+        "bps-59241993",
+        "bps-59188993",
+        "bps-59231392"
+      ],
+      "reviewNote": "Four stations are documented, but Tamworth is 684 County Road 4 West in the 2026 fire master plan versus 630 County Road 4 in the GIS and 2025 tanker accreditation. Resolve that address and venue before importing.",
+      "reviewNoteSources": [
+        "https://media-001-ca.cdn.govstack.com/stonemills-006-ca/media/ievldiga/2026-fmp-stonemills-final.pdf",
+        "https://www.stonemills.com/media/jbtpo5dh/2025-stone-mills-township.pdf"
+      ]
+    },
+    {
+      "municipality": "Stratford",
+      "area": "Perth",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24323303",
+        "bps-24323304"
+      ]
+    },
+    {
+      "municipality": "Strathroy-Caradoc",
+      "area": "Middlesex",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24897566",
+        "bps-24897558",
+        "bps-24897567"
+      ]
+    },
+    {
+      "municipality": "Strong",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Sundridge",
+      "area": "Parry Sound",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370892"
+      ]
+    },
+    {
+      "municipality": "Tarbutt",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-27588294"
+      ]
+    },
+    {
+      "municipality": "Tay",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://tay.civicweb.net/document/44263/PDS-2026-003%20Schedule%202.pdf?handle=118A1FC5E3F3410D8D8D011C36A3DA3B"
+    },
+    {
+      "municipality": "Tay Valley",
+      "area": "Lanark",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24329375"
+      ]
+    },
+    {
+      "municipality": "Tecumseh",
+      "area": "Essex",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331691",
+        "bps-24331692"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.tecumseh.ca/live-work-and-explore/community-safety-and-emergency-services/fire-services/"
+    },
+    {
+      "municipality": "Tehkummah",
+      "area": "Manitoulin",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-34767469"
+      ]
+    },
+    {
+      "municipality": "Temagami",
+      "area": "Nipissing",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24327342",
+        "bps-24327352"
+      ]
+    },
+    {
+      "municipality": "Temiskaming Shores",
+      "area": "Timiskaming",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24323338",
+        "bps-32633253",
+        "bps-24323324"
+      ]
+    },
+    {
+      "municipality": "Terrace Bay",
+      "area": "Thunder Bay",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370316"
+      ]
+    },
+    {
+      "municipality": "Thames Centre",
+      "area": "Middlesex",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24327355",
+        "bps-24327364"
+      ]
+    },
+    {
+      "municipality": "The Archipelago",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "The Blue Mountains",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 0,
+      "candidateIds": [],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.thebluemountains.ca/resident-services/fire-services-law-enforcement/fire-services-safety/fire-station-locations",
+      "reviewNote": "The replacement Craigleith Station 2 is still labelled under construction by the municipal station page; only the currently listed existing station is included.",
+      "reviewNoteSources": [
+        "https://www.thebluemountains.ca/resident-services/fire-services-law-enforcement/fire-services-safety/fire-station-locations"
+      ]
+    },
+    {
+      "municipality": "The Nation Municipality",
+      "area": "Prescott and Russell",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-101895510",
+        "bps-101899984",
+        "bps-101899885",
+        "bps-101895511"
+      ]
+    },
+    {
+      "municipality": "The North Shore",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24369684",
+        "bps-24369686"
+      ]
+    },
+    {
+      "municipality": "Thessalon",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331700"
+      ]
+    },
+    {
+      "municipality": "Thornloe",
+      "area": "Timiskaming",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Thorold",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-25399000",
+        "bps-25399001",
+        "bps-25399002",
+        "bps-25398999",
+        "bps-49373192"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.thorold.ca/home-property-utilities/fire-and-emergency-services/"
+    },
+    {
+      "municipality": "Thunder Bay",
+      "area": "Thunder Bay",
+      "status": "station_list_reviewed",
+      "listedStations": 8,
+      "candidateProperties": 9,
+      "candidateIds": [
+        "bps-24323370",
+        "bps-24323376",
+        "bps-24323378",
+        "bps-24323381",
+        "bps-24323385",
+        "bps-24323396",
+        "bps-24323397",
+        "bps-24323410",
+        "bps-24323416"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://www.thunderbay.ca/city-services/emergency-services-and-public-safety/fire-rescue/about-fire-rescue/"
+    },
+    {
+      "municipality": "Tillsonburg",
+      "area": "Oxford",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24331711"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.tillsonburg.ca/living-here/fire-and-emergency-services/fire-services/"
+    },
+    {
+      "municipality": "Timmins",
+      "area": "Cochrane",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 7,
+      "candidateIds": [
+        "bps-24323428",
+        "bps-24323442",
+        "bps-24323444",
+        "bps-24323447",
+        "bps-24323448",
+        "bps-24323450",
+        "bps-27501550"
+      ],
+      "reviewNote": "The station coverage page identifies six numbered stations, while older summaries describe six volunteer stations plus a primary hall. The BPS inventory includes older Porcupine premises at 114 Dixon Street as well as the Whitney replacement. Reconcile current physical sites and addresses before importing.",
+      "reviewNoteSources": [
+        "https://www.timmins.ca/our_services/emergency_services/timmins_fire_department/coverage_area"
+      ]
+    },
+    {
+      "municipality": "Tiny",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24370325",
+        "bps-24370326",
+        "bps-24370327",
+        "bps-24370319",
+        "bps-24370320"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.tiny.ca/services/fire-emergency-services/fire-stations"
+    },
+    {
+      "municipality": "Toronto",
+      "area": "Toronto",
+      "status": "station_list_reviewed",
+      "listedStations": 84,
+      "candidateProperties": 183,
+      "candidateIds": [
+        "bps-34999302",
+        "bps-95829398",
+        "bps-34999303",
+        "bps-95829399",
+        "bps-34999304",
+        "bps-95831035",
+        "bps-34999305",
+        "bps-95829697",
+        "bps-34999306",
+        "bps-95829195",
+        "bps-34999307",
+        "bps-95830459",
+        "bps-34999308",
+        "bps-95829400",
+        "bps-34999309",
+        "bps-95829401",
+        "bps-34999310",
+        "bps-95829764",
+        "bps-34999311",
+        "bps-95829765",
+        "bps-34999312",
+        "bps-95830549",
+        "bps-34999313",
+        "bps-95829696",
+        "bps-34999314",
+        "bps-95829694",
+        "bps-34999315",
+        "bps-95829695",
+        "bps-34999316",
+        "bps-95830548",
+        "bps-34999317",
+        "bps-95829693",
+        "bps-34999318",
+        "bps-95829555",
+        "bps-34999319",
+        "bps-95830547",
+        "bps-34999320",
+        "bps-95829101",
+        "bps-34999321",
+        "bps-95831032",
+        "bps-34999322",
+        "bps-95831030",
+        "bps-34999323",
+        "bps-95831031",
+        "bps-34999324",
+        "bps-95830550",
+        "bps-34999325",
+        "bps-95831029",
+        "bps-34999326",
+        "bps-95829556",
+        "bps-34999327",
+        "bps-95829193",
+        "bps-34999328",
+        "bps-95829559",
+        "bps-34999329",
+        "bps-95829560",
+        "bps-34999330",
+        "bps-95831129",
+        "bps-34999331",
+        "bps-95829558",
+        "bps-34999332",
+        "bps-95827509",
+        "bps-34999333",
+        "bps-95829104",
+        "bps-34999334",
+        "bps-95829700",
+        "bps-34999335",
+        "bps-95830043",
+        "bps-34999336",
+        "bps-95830462",
+        "bps-34999337",
+        "bps-95829106",
+        "bps-34999338",
+        "bps-95829105",
+        "bps-34999339",
+        "bps-95831130",
+        "bps-34999340",
+        "bps-95830460",
+        "bps-34999341",
+        "bps-95830461",
+        "bps-34999342",
+        "bps-95829561",
+        "bps-34999343",
+        "bps-95829562",
+        "bps-34999344",
+        "bps-95830042",
+        "bps-34999345",
+        "bps-95829766",
+        "bps-34999346",
+        "bps-95829402",
+        "bps-34999347",
+        "bps-95831036",
+        "bps-34999348",
+        "bps-95829102",
+        "bps-34999349",
+        "bps-95831126",
+        "bps-34999350",
+        "bps-95829196",
+        "bps-34999351",
+        "bps-95830929",
+        "bps-34999352",
+        "bps-95829557",
+        "bps-34999353",
+        "bps-95829103",
+        "bps-34999354",
+        "bps-95831128",
+        "bps-34999355",
+        "bps-95831037",
+        "bps-34999356",
+        "bps-95829403",
+        "bps-34999357",
+        "bps-95831127",
+        "bps-34999358",
+        "bps-95829698",
+        "bps-34999359",
+        "bps-95829699",
+        "bps-59463292",
+        "bps-34999360",
+        "bps-95830930",
+        "bps-34999361",
+        "bps-95829200",
+        "bps-34999362",
+        "bps-95830464",
+        "bps-34999363",
+        "bps-95831040",
+        "bps-34999364",
+        "bps-95827512",
+        "bps-34999365",
+        "bps-95827513",
+        "bps-34999366",
+        "bps-95829285",
+        "bps-34999367",
+        "bps-95829199",
+        "bps-34999368",
+        "bps-95829704",
+        "bps-34999369",
+        "bps-95829705",
+        "bps-34999370",
+        "bps-95827514",
+        "bps-34999371",
+        "bps-95831041",
+        "bps-34999372",
+        "bps-95829201",
+        "bps-34999373",
+        "bps-95830931",
+        "bps-34999374",
+        "bps-95829996",
+        "bps-34999375",
+        "bps-95830045",
+        "bps-34999376",
+        "bps-95829198",
+        "bps-34999377",
+        "bps-95831039",
+        "bps-34999378",
+        "bps-95830044",
+        "bps-34999379",
+        "bps-95829197",
+        "bps-34999380",
+        "bps-95829702",
+        "bps-34999381",
+        "bps-95831038",
+        "bps-34999382",
+        "bps-95831131",
+        "bps-34999383",
+        "bps-95829701",
+        "bps-34999384",
+        "bps-95829995",
+        "bps-34999385",
+        "bps-95830463",
+        "bps-34999386",
+        "bps-95829994",
+        "bps-34999387",
+        "bps-95827511",
+        "bps-34999388",
+        "bps-95829993",
+        "bps-34999389",
+        "bps-95827510",
+        "bps-34999390",
+        "bps-95829703",
+        "bps-34999391",
+        "bps-95829992",
+        "bps-34999392",
+        "bps-95829564"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://open.toronto.ca/dataset/fire-station-locations/"
+    },
+    {
+      "municipality": "Trent Hills",
+      "area": "Northumberland",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24327407",
+        "bps-24327390",
+        "bps-24327392"
+      ]
+    },
+    {
+      "municipality": "Trent Lakes",
+      "area": "Peterborough",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24327416",
+        "bps-24327418",
+        "bps-24327417",
+        "bps-24327411"
+      ]
+    },
+    {
+      "municipality": "Tudor and Cashel",
+      "area": "Hastings",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Tweed",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24327426"
+      ]
+    },
+    {
+      "municipality": "Tyendinaga",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370345"
+      ]
+    },
+    {
+      "municipality": "Uxbridge",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 1,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24319435"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.uxbridge.ca/town-hall/applications-licences-and-permits/open-air-burning-permits"
+    },
+    {
+      "municipality": "Val Rita-Harty",
+      "area": "Cochrane",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Vaughan",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 10,
+      "candidateProperties": 11,
+      "candidateIds": [
+        "bps-24897257",
+        "bps-24897258",
+        "bps-24897259",
+        "bps-27528101",
+        "bps-89402724",
+        "bps-24897260",
+        "bps-24897261",
+        "bps-24897262",
+        "bps-24897263",
+        "bps-24897264",
+        "bps-24897256"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.vaughan.ca/residential/vaughan-fire-and-rescue/fire-stations",
+      "reviewNote": "The current city station page and linked dashboard list ten stations. Station 7-12 at 9511 Weston Road was scheduled to become operational in December 2026; construction completion does not confirm it has opened. Verify before adding it.",
+      "reviewNoteSources": [
+        "https://www.vaughan.ca/residential/vaughan-fire-and-rescue/fire-stations",
+        "https://www.vaughan.ca/news/fire-station-7-12-now-complete"
+      ]
+    },
+    {
+      "municipality": "Wainfleet",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-34912404",
+        "bps-33005015",
+        "bps-33005018",
+        "bps-33005012",
+        "bps-33005014"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.wainfleet.ca/fire/about-our-fire-department"
+    },
+    {
+      "municipality": "Warwick",
+      "area": "Lambton",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Wasaga Beach",
+      "area": "Simcoe",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24331724",
+        "bps-24331725"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.wasagabeach.com/programs-services/fire-emergency-services/"
+    },
+    {
+      "municipality": "Waterloo",
+      "area": "Waterloo",
+      "status": "station_list_reviewed",
+      "listedStations": 4,
+      "candidateProperties": 4,
+      "candidateIds": [
+        "bps-24323473",
+        "bps-24323474",
+        "bps-24323475",
+        "bps-24323476"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://www.waterloo.ca/fire-and-emergency-services/contact-waterloo-fire-rescue/"
+    },
+    {
+      "municipality": "Wawa",
+      "area": "Algoma",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Welland",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24323505",
+        "bps-24323506",
+        "bps-24323509"
+      ],
+      "reviewedOn": "2026-12-22",
+      "source": "https://www.welland.ca/for-wellanders/fire-and-emergency-services/"
+    },
+    {
+      "municipality": "Wellesley",
+      "area": "Waterloo",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24370385",
+        "bps-24370388",
+        "bps-24370382"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.wellesley.ca/home-property-and-roads/emergency-services-and-preparedness/fire/who-we-are/"
+    },
+    {
+      "municipality": "Wellington North",
+      "area": "Wellington",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24370396",
+        "bps-24370403"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.wellington-north.com/contact-us"
+    },
+    {
+      "municipality": "West Elgin",
+      "area": "Elgin",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24327446",
+        "bps-24327465"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.westelgin.net/living-here/fire-and-emergency-services"
+    },
+    {
+      "municipality": "West Grey",
+      "area": "Grey",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24327467",
+        "bps-24327473",
+        "bps-24327481",
+        "bps-24327489",
+        "bps-24327474"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
+      "reviewNote": "West Grey also participates in joint Elmwood Fire Department coverage. Reconcile that hall with Brockton using its physical location; do not duplicate it as a second West Grey point.",
+      "reviewNoteSources": [
+        "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf"
+      ]
+    },
+    {
+      "municipality": "West Lincoln",
+      "area": "Niagara",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24898151",
+        "bps-24898154"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.westlincoln.ca/living-here/fire-services/"
+    },
+    {
+      "municipality": "West Nipissing",
+      "area": "Nipissing",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 7,
+      "candidateIds": [
+        "bps-24327497",
+        "bps-24327498",
+        "bps-24327499",
+        "bps-24327504",
+        "bps-24327507",
+        "bps-24327513",
+        "bps-24327515"
+      ]
+    },
+    {
+      "municipality": "West Perth",
+      "area": "Perth",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-27450505"
+      ]
+    },
+    {
+      "municipality": "Westport",
+      "area": "Leeds and Grenville",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Whitby",
+      "area": "Durham",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-16350381",
+        "bps-18950583",
+        "bps-18950601",
+        "bps-18950608",
+        "bps-18950633"
+      ],
+      "reviewedOn": "2026-12-08",
+      "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/"
+    },
+    {
+      "municipality": "Whitchurch-Stouffville",
+      "area": "York",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24897861",
+        "bps-24897849"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://townofws.ca/media/uymluaz2/2025-emergency-services-annual-report.pdf"
+    },
+    {
+      "municipality": "White River",
+      "area": "Algoma",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-24370430"
+      ]
+    },
+    {
+      "municipality": "Whitestone",
+      "area": "Parry Sound",
+      "status": "station_source_needed",
+      "listedStations": 0,
+      "candidateProperties": 0,
+      "candidateIds": []
+    },
+    {
+      "municipality": "Whitewater Region",
+      "area": "Renfrew",
+      "status": "station_list_reviewed",
+      "listedStations": 5,
+      "candidateProperties": 5,
+      "candidateIds": [
+        "bps-24370448",
+        "bps-24370454",
+        "bps-24370452",
+        "bps-24370435",
+        "bps-24370444"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.whitewaterregion.ca/download.php?dl=YToyOntzOjI6ImlkIjtzOjM6IjE0MCI7czozOiJrZXkiO2k6NDt9"
+    },
+    {
+      "municipality": "Wilmot",
+      "area": "Waterloo",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24370457",
+        "bps-24370471",
+        "bps-24370467"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.wilmot.ca/living-here/fire-department/about-the-fire-department/"
+    },
+    {
+      "municipality": "Windsor",
+      "area": "Essex",
+      "status": "station_list_reviewed",
+      "listedStations": 7,
+      "candidateProperties": 8,
+      "candidateIds": [
+        "bps-24323554",
+        "bps-24323555",
+        "bps-24323556",
+        "bps-24323557",
+        "bps-24323558",
+        "bps-24323559",
+        "bps-24323560",
+        "bps-24323561"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.windsorfire.com/divisions/fire-rescue/fire-stations/"
+    },
+    {
+      "municipality": "Wollaston",
+      "area": "Hastings",
+      "status": "facility_candidates_found",
+      "listedStations": 0,
+      "candidateProperties": 1,
+      "candidateIds": [
+        "bps-35005870"
+      ]
+    },
+    {
+      "municipality": "Woodstock",
+      "area": "Oxford",
+      "status": "station_list_reviewed",
+      "listedStations": 2,
+      "candidateProperties": 2,
+      "candidateIds": [
+        "bps-24323635",
+        "bps-24323636"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.cityofwoodstock.ca/living-in-woodstock/emergency-services/fire-department/stations-and-equipment/"
+    },
+    {
+      "municipality": "Woolwich",
+      "area": "Waterloo",
+      "status": "station_list_reviewed",
+      "listedStations": 6,
+      "candidateProperties": 6,
+      "candidateIds": [
+        "bps-24370491",
+        "bps-24370492",
+        "bps-24370486",
+        "bps-24370487",
+        "bps-24370489",
+        "bps-24370498"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.woolwich.ca/learn-about/fire-services-and-emergency-management/fire-services/fire-stations/"
+    },
+    {
+      "municipality": "Zorra",
+      "area": "Oxford",
+      "status": "station_list_reviewed",
+      "listedStations": 3,
+      "candidateProperties": 3,
+      "candidateIds": [
+        "bps-24898158",
+        "bps-24898165",
+        "bps-24898169"
+      ],
+      "reviewedOn": "2026-12-23",
+      "source": "https://www.zorra.ca/our-township/facilities/",
+      "reviewNote": "The current facilities page gives Uniondale as 962992 Road 96; the older county POI says Road 92. The physical hall point remains the Uniondale site, and the current published civic address is retained.",
+      "reviewNoteSources": [
+        "https://www.zorra.ca/our-township/facilities/"
+      ]
+    }
+  ]
+}

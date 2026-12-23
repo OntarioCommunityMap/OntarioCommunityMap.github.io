@@ -1,0 +1,11 @@
+import fs from 'node:fs/promises';
+const base='https://maps.muskoka.on.ca/portal/sharing/servers/bd3cb3dcbbe14c1ba31327a4b05a87b2/rest/services/Addressing/Addressing_Service_Public/MapServer/0';
+const pairs=[['225','TAYLOR'],['3448','118'],['190','HARVIE'],['1030','KILWORTHY'],['1622','BARKWAY'],['1','PAYNE'],['387','MARY LAKE'],['1006','BUCKEYE'],['3951','169'],['1015','GREY'],['1030','TORRANCE'],['1074','WALKER'],['1131','JUDDHAVEN'],['1','LEE VALLEY'],['1002','SPRING'],['2201','WINDERMERE'],['1229','MILFORD BAY'],['1230','FOX POINT'],['1007','LIMBERLOST'],['12','UNIVERSITY'],['2309','LIMBERLOST'],['2507','HONEY HARBOUR'],['16','MUSKOKA'],['14','BRESSETTE']];
+const where=pairs.map(([number,street])=>`(StreetNumber=${number} AND UPPER(StreetName) LIKE '%${street}%')`).join(' OR ');
+const outFields=['OBJECTID','StreetNumber','StreetQual','StreetName','StreetUnit','StreetAlias','Location','Municipality'];
+const url=new URL(base+'/query');url.search=new URLSearchParams({where,outFields:outFields.join(','),outSR:'4326',returnGeometry:'true',f:'geojson'});
+const response=await fetch(url,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw new Error(`HTTP ${response.status}`);const data=await response.json();
+if(data.error||data.exceededTransferLimit||data.properties?.exceededTransferLimit||data.type!=='FeatureCollection'||data.features?.some(x=>x.geometry?.type!=='Point'))throw new Error(JSON.stringify(data.error??'Incomplete civic query/geometry'));
+await fs.writeFile('data/station-sources/muskoka-wave3-civic-points.geojson',JSON.stringify(data,null,2)+'\n');
+await fs.writeFile('data/station-sources/muskoka-wave3-civic-query.json',JSON.stringify({url:base,where,outFields,fetchedOn:'2026-12-23',expectedFeatures:data.features.length},null,2)+'\n');
+for(const feature of data.features)console.log(JSON.stringify(feature));

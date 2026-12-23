@@ -1,0 +1,44 @@
+[
+  {
+    "query": "Huntsville Fire Department, Ontario",
+    "candidates": []
+  },
+  {
+    "query": "Torrance Fire Station, Ontario",
+    "candidates": []
+  },
+  {
+    "query": "Walkers Point Fire Hall, Ontario",
+    "candidates": []
+  },
+  {
+    "query": "Moorefield Fire Station, Ontario",
+    "candidates": []
+  },
+  {
+    "query": "Clifford Fire Hall, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "Sarnia Fire Station 1, Midtown Trail, Sarnia",
+        "province": "Ontario",
+        "category": "Amenity",
+        "lat": 42.9745671,
+        "lng": -82.3861,
+        "bbox": [
+          -82.3862546,
+          42.9744444,
+          -82.3859439,
+          42.9747113
+        ],
+        "tag": [
+          "amenity"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "Grand Valley and District Fire Department, Ontario",
+    "candidates": []
+  }
+]

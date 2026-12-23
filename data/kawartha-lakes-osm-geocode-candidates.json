@@ -1,0 +1,440 @@
+[
+  {
+    "number": "1",
+    "address": "9 Cambridge Street North",
+    "locality": "Lindsay",
+    "query": "9 Cambridge Street North, Lindsay, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "9, Cambridge Street North, Downtown Lindsay",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.3546028,
+        "lng": -78.7394964,
+        "bbox": [
+          -78.7395464,
+          44.3545528,
+          -78.7394464,
+          44.3546528
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "2",
+    "address": "14 Mary Street",
+    "locality": "Omemee",
+    "query": "14 Mary Street, Omemee, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "Mary Street West, Omemee, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.2977353,
+        "lng": -78.561867,
+        "bbox": [
+          -78.5640264,
+          44.2972007,
+          -78.5597076,
+          44.2982699
+        ],
+        "tag": [
+          "highway"
+        ]
+      },
+      {
+        "key": "nominatim",
+        "name": "Mary Street East, Omemee, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.2989695,
+        "lng": -78.5571096,
+        "bbox": [
+          -78.5580989,
+          44.2987178,
+          -78.5561845,
+          44.2993751
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "3",
+    "address": "1 Duke Street",
+    "locality": "Bobcaygeon",
+    "query": "1 Duke Street, Bobcaygeon, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "Duke Street, Bobcaygeon, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.5440634,
+        "lng": -78.5463508,
+        "bbox": [
+          -78.5489075,
+          44.543435,
+          -78.5437939,
+          44.5446907
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "4",
+    "address": "2571 Highway 7",
+    "locality": "Lindsay",
+    "query": "2571 Highway 7, Lindsay, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "2571, Highway 7, Reaboro",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.3354934,
+        "lng": -78.6966962,
+        "bbox": [
+          -78.6967462,
+          44.3354434,
+          -78.6966462,
+          44.3355434
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "5",
+    "address": "48 Community Centre Road",
+    "locality": "Dunsford",
+    "query": "48 Community Centre Road, Dunsford, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "48, Community Centre Road, Dunsford",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.4551863,
+        "lng": -78.6387899,
+        "bbox": [
+          -78.6388399,
+          44.4551363,
+          -78.6387399,
+          44.4552363
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "6",
+    "address": "599 Centre Line Road",
+    "locality": "Emily",
+    "query": "599 Centre Line Road, Emily, Ontario",
+    "candidates": []
+  },
+  {
+    "number": "7",
+    "address": "88 Ski Hill Road",
+    "locality": "Bethany",
+    "query": "88 Ski Hill Road, Bethany, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "88, Ski Hill Road, Bethany",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.1875896,
+        "lng": -78.5710713,
+        "bbox": [
+          -78.5711213,
+          44.1875396,
+          -78.5710213,
+          44.1876396
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "8",
+    "address": "287 John Street",
+    "locality": "Pontypool",
+    "query": "287 John Street, Pontypool, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "John Street, Pontypool, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.106961,
+        "lng": -78.6338803,
+        "bbox": [
+          -78.6366411,
+          44.1044504,
+          -78.6313463,
+          44.1092237
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "9",
+    "address": "669 Janetville Road",
+    "locality": "Janetville",
+    "query": "669 Janetville Road, Janetville, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "669, Janetville Road, Janetville",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.2128383,
+        "lng": -78.724718,
+        "bbox": [
+          -78.724768,
+          44.2127883,
+          -78.724668,
+          44.2128883
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "12",
+    "address": "16 Cameron Road",
+    "locality": "Cameron",
+    "query": "16 Cameron Road, Cameron, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "16, Cameron Road, Cameron",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.4404198,
+        "lng": -78.7753576,
+        "bbox": [
+          -78.7754076,
+          44.4403698,
+          -78.7753076,
+          44.4404698
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "14",
+    "address": "114 Argyle Street",
+    "locality": "Woodville",
+    "query": "114 Argyle Street, Woodville, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "Argyle Street, Woodville, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.3991669,
+        "lng": -78.9906576,
+        "bbox": [
+          -78.9919615,
+          44.3988613,
+          -78.9893537,
+          44.3994726
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "15",
+    "address": "16 Monroe Street",
+    "locality": "Kirkfield",
+    "query": "16 Monroe Street, Kirkfield, Ontario",
+    "candidates": []
+  },
+  {
+    "number": "16",
+    "address": "12 Lake Dalrymple Road",
+    "locality": "Sebright",
+    "query": "12 Lake Dalrymple Road, Sebright, Ontario",
+    "candidates": []
+  },
+  {
+    "number": "17",
+    "address": "7481 Highway 35",
+    "locality": "Norland",
+    "query": "7481 Highway 35, Norland, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "7481, Highway 35, Norland",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.7272564,
+        "lng": -78.8110492,
+        "bbox": [
+          -78.8110992,
+          44.7272064,
+          -78.8109992,
+          44.7273064
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "18",
+    "address": "24 Majestic Street",
+    "locality": "Kinmount",
+    "query": "24 Majestic Street, Kinmount, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "Majestic Street, Kinmount, Kawartha Lakes",
+        "province": "Ontario",
+        "category": "Highway",
+        "lat": 44.777575,
+        "lng": -78.6503796,
+        "bbox": [
+          -78.6505704,
+          44.776555,
+          -78.649202,
+          44.7778127
+        ],
+        "tag": [
+          "highway"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "19",
+    "address": "47 Grandy Road",
+    "locality": "Coboconk",
+    "query": "47 Grandy Road, Coboconk, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "47, Grandy Road, Coboconk",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.6573429,
+        "lng": -78.8040203,
+        "bbox": [
+          -78.8040703,
+          44.6572929,
+          -78.8039703,
+          44.6573929
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "20",
+    "address": "186 Burnt River Road",
+    "locality": "Burnt River",
+    "query": "186 Burnt River Road, Burnt River, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "186, Burnt River Road, Burnt River",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.6724214,
+        "lng": -78.6969016,
+        "bbox": [
+          -78.6969516,
+          44.6723714,
+          -78.6968516,
+          44.6724714
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "21",
+    "address": "552 Eldon Road",
+    "locality": "Little Britain",
+    "query": "552 Eldon Road, Little Britain, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "552, Eldon Road, Little Britain",
+        "province": "Ontario",
+        "category": "Place",
+        "lat": 44.2969263,
+        "lng": -78.8643916,
+        "bbox": [
+          -78.8644416,
+          44.2968763,
+          -78.8643416,
+          44.2969763
+        ],
+        "tag": [
+          "place"
+        ]
+      }
+    ]
+  },
+  {
+    "number": "22",
+    "address": "9 John Street",
+    "locality": "Fenelon Falls",
+    "query": "9 John Street, Fenelon Falls, Ontario",
+    "candidates": [
+      {
+        "key": "nominatim",
+        "name": "Kawartha Lakes Fire Station 22 (Fenelon Falls), 9, John Street",
+        "province": "Ontario",
+        "category": "Amenity",
+        "lat": 44.5387763,
+        "lng": -78.7391747,
+        "bbox": [
+          -78.7392247,
+          44.5387263,
+          -78.7391247,
+          44.5388263
+        ],
+        "tag": [
+          "amenity"
+        ]
+      }
+    ]
+  }
+]

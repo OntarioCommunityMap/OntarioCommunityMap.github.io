@@ -1,0 +1,98 @@
+{
+  "id": "c2bb10014ba94d98b3a2c91cc603cfd3",
+  "title": "Welland Emergency Services",
+  "owner": "WellandGIS",
+  "url": "https://arcgisweb.welland.ca/serverprodpub/rest/services/OpenData/OPENDATA_Emergency_Services/MapServer",
+  "description": "This data set contains points representing the locations of emergency services (fire, police, hospital) in Welland.",
+  "licenseInfo": "<a href='https://open.welland.ca/pages/terms-of-use'>https://open.welland.ca/pages/terms-of-use</a>",
+  "accessInformation": "City of Welland",
+  "modified": 1687895535000,
+  "layers": [
+    {
+      "layerUrl": "https://arcgisweb.welland.ca/serverprodpub/rest/services/OpenData/OPENDATA_Emergency_Services/MapServer/1",
+      "name": "Fire",
+      "file": "c2bb10014ba94d98b3a2c91cc603cfd3-1.geojson",
+      "count": 3,
+      "fields": [
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "Type",
+          "type": "esriFieldTypeString",
+          "alias": "Type",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "Address",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "length": 212,
+          "domain": null
+        },
+        {
+          "name": "Name",
+          "type": "esriFieldTypeString",
+          "alias": "Name",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "OrgName",
+          "type": "esriFieldTypeString",
+          "alias": "OrgName",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "Shape",
+          "type": "esriFieldTypeGeometry",
+          "alias": "Shape",
+          "domain": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -79.2612342502837,
+              42.99276528524537
+            ]
+          },
+          "properties": {
+            "OBJECTID": 2,
+            "Type": "Fire",
+            "Address": "345 Prince Charles Drive North",
+            "Name": "Fire Station 3",
+            "OrgName": "Welland Fire and Emergency Services"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 3,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -79.2393507231198,
+              42.99463572841569
+            ]
+          },
+          "properties": {
+            "OBJECTID": 3,
+            "Type": "Fire",
+            "Address": "400 East Main Street",
+            "Name": "Fire Station 1",
+            "OrgName": "Welland Fire and Emergency Services"
+          }
+        }
+      ]
+    }
+  ]
+}

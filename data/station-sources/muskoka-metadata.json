@@ -1,0 +1,72 @@
+{
+  "id": "cbb5b60dd36c47d18404287d286d0824",
+  "owner": "dm.admin",
+  "ownerId": "e90f72bab966452787a3b60efe18e548",
+  "created": 1652209220000,
+  "modified": 1782570358000,
+  "guid": null,
+  "name": null,
+  "title": "EMS Public Service",
+  "type": "Map Service",
+  "typeKeywords": [
+    "ArcGIS Server",
+    "Data",
+    "Dynamic",
+    "Map Service",
+    "Multilayer",
+    "Service",
+    "Service Proxy"
+  ],
+  "description": null,
+  "tags": [
+    "ems",
+    "emergency",
+    "community",
+    "health and safety",
+    "district services"
+  ],
+  "snippet": "Service showing Muskoka EMS features",
+  "thumbnail": "thumbnail/ago_downloaded.png",
+  "documentation": null,
+  "extent": [
+    [
+      -20000000,
+      -20000000
+    ],
+    [
+      20000000,
+      20000000
+    ]
+  ],
+  "categories": [],
+  "spatialReference": "102100",
+  "accessInformation": null,
+  "classification": null,
+  "licenseInfo": null,
+  "culture": "en-us",
+  "properties": null,
+  "advancedSettings": null,
+  "url": "https://utility.arcgis.com/usrsvcs/servers/cbb5b60dd36c47d18404287d286d0824/rest/services/EMS/EMS_Public_Service/MapServer",
+  "sourceUrl": "https://maps.muskoka.on.ca/server/rest/services/EMS/EMS_Public_Service/MapServer",
+  "proxyFilter": null,
+  "access": "public",
+  "size": 80,
+  "subInfo": 0,
+  "appCategories": [],
+  "industries": [],
+  "languages": [],
+  "largeThumbnail": null,
+  "banner": null,
+  "screenshots": [],
+  "listed": false,
+  "commentsEnabled": true,
+  "numComments": 0,
+  "numRatings": 0,
+  "avgRating": 0,
+  "numViews": 3606,
+  "scoreCompleteness": 58,
+  "groupDesignations": null,
+  "apiToken1ExpirationDate": -1,
+  "apiToken2ExpirationDate": -1,
+  "lastViewed": 1797944400000
+}

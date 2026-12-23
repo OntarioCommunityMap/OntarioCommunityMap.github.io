@@ -1,0 +1,67 @@
+{
+  "id": "6c3b1461a2aa40fcb1a57e12074d1fb6",
+  "owner": "shreyes.shiv_vaughan",
+  "ownerId": "66edea7b50b94d72a7d1d3d503d10851",
+  "created": 1721143517000,
+  "modified": 1744817313000,
+  "guid": null,
+  "name": "Fire_Stations",
+  "title": "Fire Stations",
+  "type": "Feature Service",
+  "typeKeywords": [
+    "ArcGIS Server",
+    "Data",
+    "Feature Access",
+    "Feature Service",
+    "Service",
+    "Singlelayer",
+    "Hosted Service"
+  ],
+  "description": null,
+  "tags": [
+    "Fire"
+  ],
+  "snippet": "Vaughan Fire Stations",
+  "thumbnail": "thumbnail/ago_downloaded.gif",
+  "documentation": null,
+  "extent": [
+    [
+      -160,
+      -80.00000000000001
+    ],
+    [
+      160,
+      80
+    ]
+  ],
+  "categories": [],
+  "spatialReference": "102100",
+  "accessInformation": "City of Vaughan",
+  "classification": null,
+  "licenseInfo": null,
+  "culture": "",
+  "properties": null,
+  "advancedSettings": null,
+  "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Fire_Stations/FeatureServer",
+  "proxyFilter": null,
+  "access": "public",
+  "size": 32768,
+  "subInfo": 0,
+  "appCategories": [],
+  "industries": [],
+  "languages": [],
+  "largeThumbnail": null,
+  "banner": null,
+  "screenshots": [],
+  "listed": false,
+  "commentsEnabled": true,
+  "numComments": 0,
+  "numRatings": 0,
+  "avgRating": 0,
+  "numViews": 18111,
+  "scoreCompleteness": 38,
+  "groupDesignations": null,
+  "apiToken1ExpirationDate": -1,
+  "apiToken2ExpirationDate": -1,
+  "lastViewed": 1798005600000
+}

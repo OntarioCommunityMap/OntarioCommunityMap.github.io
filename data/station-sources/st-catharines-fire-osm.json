@@ -1,0 +1,198 @@
+[
+  {
+    "place_id": 350749177,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 478293970,
+    "lat": "43.1630726",
+    "lon": "-79.2397688",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.006684627604439328,
+    "addresstype": "amenity",
+    "name": "St. Catharines Fire Station",
+    "display_name": "St. Catharines Fire Station, 64, Geneva Street, St. Catharines, Niagara Region, Ontario, L2R 3E2, Canada",
+    "address": {
+      "amenity": "St. Catharines Fire Station",
+      "house_number": "64",
+      "road": "Geneva Street",
+      "city": "St. Catharines",
+      "county": "Niagara Region",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "L2R 3E2",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "43.1629250",
+      "43.1631997",
+      "-79.2399903",
+      "-79.2395473"
+    ]
+  },
+  {
+    "place_id": 350790181,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 692041037,
+    "lat": "43.1678165",
+    "lon": "-79.2708785",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.028527269784010753,
+    "addresstype": "amenity",
+    "name": "Fire Station Number 5",
+    "display_name": "Fire Station Number 5, Martindale Road, St. Catharines, Niagara Region, Ontario, L2R 5L3, Canada",
+    "address": {
+      "amenity": "Fire Station Number 5",
+      "road": "Martindale Road",
+      "city": "St. Catharines",
+      "county": "Niagara Region",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "L2R 5L3",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "43.1676706",
+      "43.1679572",
+      "-79.2711046",
+      "-79.2706934"
+    ]
+  },
+  {
+    "place_id": 350770308,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 482932417,
+    "lat": "43.1302057",
+    "lon": "-79.2590754",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.03155522175900938,
+    "addresstype": "amenity",
+    "name": "St. Catharines Fire Station 3",
+    "display_name": "St. Catharines Fire Station 3, Pelham Road, St. Catharines, Niagara Region, Ontario, L2S 1X7, Canada",
+    "address": {
+      "amenity": "St. Catharines Fire Station 3",
+      "road": "Pelham Road",
+      "city": "St. Catharines",
+      "county": "Niagara Region",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "L2S 1X7",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "43.1300661",
+      "43.1302899",
+      "-79.2592025",
+      "-79.2589449"
+    ]
+  },
+  {
+    "place_id": 350748619,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 325835194,
+    "lat": "43.1440032",
+    "lon": "-79.2147823",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.03247967992453513,
+    "addresstype": "amenity",
+    "name": "St. Catharines Fire Station No.4",
+    "display_name": "St. Catharines Fire Station No.4, Merritt Street, Merritton, St. Catharines, Niagara Region, Ontario, L2P 1V8, Canada",
+    "address": {
+      "amenity": "St. Catharines Fire Station No.4",
+      "road": "Merritt Street",
+      "quarter": "Merritton",
+      "city": "St. Catharines",
+      "county": "Niagara Region",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "L2P 1V8",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "43.1437615",
+      "43.1442639",
+      "-79.2150553",
+      "-79.2144756"
+    ]
+  },
+  {
+    "place_id": 350763534,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 475965974,
+    "lat": "43.1919731",
+    "lon": "-79.2473157",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.03414363868672734,
+    "addresstype": "amenity",
+    "name": "St. Catharines Fire Station No. 2",
+    "display_name": "St. Catharines Fire Station No. 2, Linwell Road, Port Dalhousie, St. Catharines, Niagara Region, Ontario, L2N 3Y8, Canada",
+    "address": {
+      "amenity": "St. Catharines Fire Station No. 2",
+      "road": "Linwell Road",
+      "suburb": "Port Dalhousie",
+      "city": "St. Catharines",
+      "county": "Niagara Region",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "L2N 3Y8",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "43.1918723",
+      "43.1920740",
+      "-79.2474067",
+      "-79.2472247"
+    ]
+  },
+  {
+    "place_id": 350788157,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 693358431,
+    "lat": "43.1921068",
+    "lon": "-79.2213934",
+    "category": "amenity",
+    "type": "fire_station",
+    "place_rank": 30,
+    "importance": -0.04098975338996135,
+    "addresstype": "amenity",
+    "name": "Fire Station No. 6",
+    "display_name": "Fire Station No. 6, Grantham Avenue, Scottlea, St. Catharines, Niagara Region, Ontario, L2M 3X2, Canada",
+    "address": {
+      "amenity": "Fire Station No. 6",
+      "road": "Grantham Avenue",
+      "neighbourhood": "Scottlea",
+      "city": "St. Catharines",
+      "county": "Niagara Region",
+      "state": "Ontario",
+      "ISO3166-2-lvl4": "CA-ON",
+      "postcode": "L2M 3X2",
+      "country": "Canada",
+      "country_code": "ca"
+    },
+    "boundingbox": [
+      "43.1920377",
+      "43.1922533",
+      "-79.2215572",
+      "-79.2212989"
+    ]
+  }
+]

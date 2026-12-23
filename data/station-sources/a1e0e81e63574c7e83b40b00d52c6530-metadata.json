@@ -1,0 +1,80 @@
+{
+  "id": "a1e0e81e63574c7e83b40b00d52c6530",
+  "title": "Fire Stations",
+  "owner": "CountyofEssex",
+  "url": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+  "description": "<span style='font-family: &quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px;'>Location of Fire stations under the jurisdiction and use of Windsor-Essex.</span>",
+  "licenseInfo": "© Copyright County of Essex, The County of Essex does not warrant the accuracy, completeness, content, or currency of the information provided.",
+  "accessInformation": null,
+  "modified": 1589306832000,
+  "layers": [
+    {
+      "layerUrl": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+      "name": "Fire Stations",
+      "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+      "count": 25,
+      "fields": [
+        {
+          "name": "Name",
+          "type": "esriFieldTypeString",
+          "alias": "Station Name",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "OBJECTID",
+          "type": "esriFieldTypeOID",
+          "alias": "OBJECTID",
+          "domain": null
+        },
+        {
+          "name": "Address",
+          "type": "esriFieldTypeString",
+          "alias": "Address",
+          "length": 50,
+          "domain": null
+        },
+        {
+          "name": "Shape",
+          "type": "esriFieldTypeGeometry",
+          "alias": "Shape",
+          "domain": null
+        }
+      ],
+      "features": [
+        {
+          "type": "Feature",
+          "id": 1,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -83.10843601400349,
+              42.101818036936734
+            ]
+          },
+          "properties": {
+            "Name": "Amherstburg - Station #1",
+            "OBJECTID": 1,
+            "Address": "271 Sandwich St S"
+          }
+        },
+        {
+          "type": "Feature",
+          "id": 2,
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -83.06205234607705,
+              42.14298090998315
+            ]
+          },
+          "properties": {
+            "Name": "Amherstburg - Station #2",
+            "OBJECTID": 2,
+            "Address": "3400 Middle Sideroad"
+          }
+        }
+      ]
+    }
+  ]
+}

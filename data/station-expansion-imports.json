@@ -1,0 +1,92 @@
+[
+  {
+    "key": "essex-county",
+    "file": "a1e0e81e63574c7e83b40b00d52c6530-layer.geojson",
+    "url": "https://cwserver.countyofessex.ca/arcgis/rest/services/OpenData/Public_Safety/MapServer/1",
+    "expectedFeatures": 25
+  },
+  {
+    "key": "elgin-county",
+    "file": "7000c201a2a54885af533389db1f8905-0.geojson",
+    "url": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "expectedFeatures": 16
+  },
+  {
+    "key": "woolwich",
+    "file": "woolwich-community-4.geojson",
+    "url": "https://services.arcgis.com/ExP11I9o3OS7Krz9/arcgis/rest/services/Community_info/FeatureServer/4",
+    "expectedFeatures": 7
+  },
+  {
+    "key": "greater-sudbury",
+    "file": "sudbury-stations-0.geojson",
+    "url": "https://services.arcgis.com/q3mIlR87lZlZsds3/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+    "expectedFeatures": 21
+  },
+  {
+    "key": "chatham-kent",
+    "file": "chatham-stations-0.geojson",
+    "url": "https://services1.arcgis.com/BlSm9A1poQIGIz9S/arcgis/rest/services/Find_my_Fire_Station/FeatureServer/0",
+    "expectedFeatures": 19
+  },
+  {
+    "key": "vaughan",
+    "file": "vaughan-stations-0.geojson",
+    "url": "https://services2.arcgis.com/9LnN9037wYhPG904/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+    "expectedFeatures": 10
+  },
+  {
+    "key": "simcoe-county",
+    "file": "simcoe-next-8.geojson",
+    "url": "https://maps.simcoe.ca/arcgis/rest/services/Public/Operational_Layers_Dynamic/MapServer/8",
+    "expectedFeatures": 59
+  },
+  {
+    "key": "grey-county",
+    "file": "grey-next-0.geojson",
+    "url": "https://services1.arcgis.com/wE2uWQWlTTnVDgyt/arcgis/rest/services/Grey_County_Reference_Layers_-_Open_Data/FeatureServer/0",
+    "expectedFeatures": 375
+  },
+  {
+    "key": "sdg-counties",
+    "file": "sdg-next-0.geojson",
+    "url": "https://services5.arcgis.com/zEv9BLFdYq38maPG/arcgis/rest/services/SDG_POI_EmergencyServicesView/FeatureServer/0",
+    "expectedFeatures": 1239
+  },
+  {
+    "key": "dufferin-county",
+    "file": "dufferin-next-0.geojson",
+    "url": "https://services5.arcgis.com/C0BEdgagVaXzcw0W/arcgis/rest/services/Fire_Stations/FeatureServer/0",
+    "expectedFeatures": 8
+  },
+  {
+    "key": "renfrew-county",
+    "file": "renfrew-next-0.geojson",
+    "url": "https://services2.arcgis.com/vIya1nhxTJuEecY0/arcgis/rest/services/FireStations_CoR/FeatureServer/0",
+    "expectedFeatures": 37
+  },
+  {
+    "key": "oxford-county-poi",
+    "file": "oxford-wave3-poi.geojson",
+    "url": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "expectedFeatures": 597
+  },
+  {
+    "key": "oxford-county-civic-stations",
+    "file": "oxford-wave3-civic-points.geojson",
+    "url": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/0",
+    "where": "(ADDRESS_NUMBER IN (333269,292244,434696,962992) OR (MU='B' AND ADDRESS_NUMBER IN (65,67) AND Community='PRINCETON')) AND END_DATE IS NULL",
+    "outFields": [
+      "OBJECTID",
+      "ADDRESSID",
+      "ADDRESS_NUMBER",
+      "ROADNAME",
+      "MU",
+      "Community",
+      "COMMUNITY_ADDRESS",
+      "END_DATE",
+      "Province"
+    ],
+    "expectedFeatures": 7
+  }
+]

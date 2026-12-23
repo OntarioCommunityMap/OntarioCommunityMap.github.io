@@ -1,0 +1,71 @@
+[
+  {
+    "city": "Mapleton",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Mapleton Fire Rescue",
+    "source": "https://www.mapleton.ca/services-and-resources/emergency-services/fire-departments/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "drayton",
+        "locality": "Drayton",
+        "address": "12 Main Street West",
+        "name": "Drayton Fire Station",
+        "geocodeQuery": "12 Main Street West, Mapleton, Ontario"
+      },
+      {
+        "number": "moorefield",
+        "locality": "Moorefield",
+        "address": "5 Hilwood Drive",
+        "name": "Moorefield Fire Station",
+        "geocodeQuery": "5 Hilwood Drive, Mapleton, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Minto",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "operator": "Minto Fire Department",
+    "source": "https://www.town.minto.on.ca/residents/fire-and-emergency-services/minto-fire",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "10",
+        "locality": "Palmerston",
+        "address": "845 King Street",
+        "geocodeQuery": "845 King Street, Minto, Ontario"
+      },
+      {
+        "number": "11",
+        "locality": "Harriston",
+        "address": "87 Elora Street South",
+        "geocodeQuery": "87 Elora Street South, Minto, Ontario"
+      },
+      {
+        "number": "14",
+        "locality": "Clifford",
+        "address": "19 Allan Street East",
+        "geocodeQuery": "19 Allan Street East, Minto, Ontario"
+      }
+    ]
+  },
+  {
+    "city": "Grand Valley",
+    "area": "Dufferin",
+    "areaLabel": "Dufferin County",
+    "operator": "Grand Valley and District Fire Department",
+    "source": "https://www.townofgrandvalley.ca/living-here/emergency-services/grand-valley-and-district-fire-department/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Grand Valley",
+        "address": "2 Watson Road",
+        "name": "Grand Valley and District Fire Station",
+        "geocodeQuery": "2 Watson Road, Grand Valley, Ontario"
+      }
+    ]
+  }
+]

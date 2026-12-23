@@ -1,0 +1,13 @@
+node_modules/
+dist/
+public/assets/
+.env.local
+.env.*.local
+*.log
+*.tsbuildinfo
+.site-release-*.tar.gz
+.openai/
+.env*
+!.env.example
+__pycache__/
+*.pyc

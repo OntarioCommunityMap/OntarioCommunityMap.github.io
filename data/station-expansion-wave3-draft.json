@@ -1,0 +1,651 @@
+[
+  {
+    "city": "Bracebridge",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Bracebridge Fire Department",
+    "source": "https://www.bracebridge.ca/town-services/bracebridge-fire-department/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "address": "225 Taylor Road",
+        "locality": "Bracebridge"
+      },
+      {
+        "number": "2",
+        "address": "3448 Highway 118 East",
+        "locality": "Vankoughnet"
+      }
+    ]
+  },
+  {
+    "city": "Gravenhurst",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Gravenhurst Fire Department",
+    "source": "https://www.gravenhurst.ca/fire/about-us/",
+    "reviewedOn": "2026-12-23",
+    "stations": [
+      {
+        "number": "1",
+        "address": "190 Harvie Street, Unit 1",
+        "locality": "Gravenhurst"
+      },
+      {
+        "number": "2",
+        "address": "1030 Kilworthy Road",
+        "locality": "Kilworthy"
+      },
+      {
+        "number": "3",
+        "address": "1622 Barkway Road",
+        "locality": "Barkway"
+      }
+    ]
+  },
+  {
+    "city": "Huntsville",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Huntsville Fire Department",
+    "source": "https://www.huntsvillefire.ca/about-us/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "The department now operates two halls, Huntsville and Port Sydney. Lake of Bays operates its own four halls. Station addresses are provided by the department's linked address maps; the old six-station joint-service list is not used.",
+    "stations": [
+      {
+        "number": "1",
+        "address": "1 Payne Drive",
+        "locality": "Huntsville"
+      },
+      {
+        "number": "5",
+        "address": "387 South Mary Lake Road",
+        "locality": "Port Sydney"
+      }
+    ]
+  },
+  {
+    "city": "Muskoka Lakes",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Muskoka Lakes Fire Department",
+    "source": "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "The current department page lists ten physical halls. The planned seven-station network will close Glen Orchard, Torrance and Raymond over a phased capital program; the transition page does not establish that these closures have occurred. Retain the ten currently listed halls, and use locality-based IDs because current operational station numbers are shared.",
+    "reviewSources": [
+      "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/transitioning-to-a-7-station-model-network/"
+    ],
+    "stations": [
+      {
+        "number": "foots-bay",
+        "address": "1006 Buckeye Road",
+        "locality": "Foot's Bay",
+        "name": "Station 1 — Foot's Bay"
+      },
+      {
+        "number": "glen-orchard",
+        "address": "3951-2 Muskoka Road 169",
+        "locality": "Glen Orchard",
+        "name": "Station 1 — Glen Orchard"
+      },
+      {
+        "number": "bala",
+        "address": "1015 Grey Street",
+        "locality": "Bala",
+        "name": "Station 3 — Bala"
+      },
+      {
+        "number": "torrance",
+        "address": "1030 Torrance Road",
+        "locality": "Torrance",
+        "name": "Station 4 — Torrance"
+      },
+      {
+        "number": "walkers-point",
+        "address": "1074 Walker's Point Road",
+        "locality": "Walker's Point",
+        "name": "Station 4 — Walker's Point"
+      },
+      {
+        "number": "minett",
+        "address": "1131 Juddhaven Road",
+        "locality": "Minett",
+        "name": "Station 5 — Minett"
+      },
+      {
+        "number": "port-carling",
+        "address": "1 Lee Valley Drive",
+        "locality": "Port Carling",
+        "name": "Station 6 — Port Carling"
+      },
+      {
+        "number": "raymond",
+        "address": "1002 Spring Street",
+        "locality": "Raymond",
+        "name": "Station 7 — Raymond"
+      },
+      {
+        "number": "windermere",
+        "address": "2201 Windermere Road",
+        "locality": "Windermere",
+        "name": "Station 7 — Windermere"
+      },
+      {
+        "number": "milford-bay",
+        "address": "1229 Milford Bay Road",
+        "locality": "Milford Bay",
+        "name": "Station 9 — Milford Bay"
+      }
+    ]
+  },
+  {
+    "city": "Lake of Bays",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Lake of Bays Fire Rescue",
+    "source": "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/",
+    "reviewedOn": "2026-12-23",
+    "reviewNote": "The current municipal list includes Interlaken Station 50, reopened on August 11, 2026 as the home of specialized support unit Squad 55. Include the reopened physical hall; do not treat the old three-hall list as current.",
+    "stations": [
+      {
+        "number": "20",
+        "address": "1230 Fox Point Road",
+        "locality": "Port Cunnington"
+      },
+      {
+        "number": "30",
+        "address": "1007 Limberlost Road",
+        "locality": "Hillside"
+      },
+      {
+        "number": "40",
+        "address": "12 University Street",
+        "locality": "Baysville"
+      },
+      {
+        "number": "50",
+        "address": "2309 Limberlost Road",
+        "locality": "Interlaken"
+      }
+    ]
+  },
+  {
+    "city": "Georgian Bay",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "operator": "Georgian Bay Fire and Emergency Services",
+    "source": "https://www.gbtownship.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "reviewSources": [
+      "https://www.gbtownship.ca/media/tqvmlq4h/2025-fmp-georgianbay-final-june-17-2025.pdf"
+    ],
+    "stations": [
+      {
+        "number": "1",
+        "address": "2507 Honey Harbour Road",
+        "locality": "Honey Harbour"
+      },
+      {
+        "number": "2",
+        "address": "16 Muskoka Road",
+        "locality": "MacTier"
+      },
+      {
+        "number": "3",
+        "address": "14 Bressette Road",
+        "locality": "Port Severn"
+      }
+    ]
+  },
+  {
+    "city": "Blandford-Blenheim",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Blandford-Blenheim Fire Department",
+    "source": "https://www.blandfordblenheim.ca/living-here/protective-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "The four named halls are supported by municipal council minutes and the 2025 municipal facility report. Princeton is 65 Main Street South in the newer facility report versus 67 in the older county POI layer; its published address requires a current department check before release.",
+    "reviewSources": [
+      "https://www.blandfordblenheim.ca/media/ksbhypxs/july-3-2024-minutes.pdf"
+    ],
+    "stations": [
+      {
+        "number": "bright",
+        "locality": "Bright",
+        "address": "886277 Oxford Road 8",
+        "name": "Bright Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 138,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "886277 Oxford Rd 8",
+            "CITY": "BRIGHT",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "drumbo",
+        "locality": "Drumbo",
+        "address": "96 Oxford Street West",
+        "name": "Drumbo Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 136,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "96 Oxford St W",
+            "CITY": "DRUMBO",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "plattsville",
+        "locality": "Plattsville",
+        "address": "112 Albert Street East",
+        "name": "Plattsville Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 146,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "112 Albert St E",
+            "CITY": "PLATTSVILLE",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "princeton",
+        "locality": "Princeton",
+        "address": "65 Main Street South",
+        "name": "Princeton Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 135,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "67 MAIN ST S",
+            "CITY": "PRINCETON",
+            "MAF": "BLANDFORD-BLENHEIM",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Norwich",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Norwich Fire Service",
+    "source": "https://www.norwich.ca/our-services/fire-and-protective-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "oxford-centre",
+        "locality": "Oxford Centre",
+        "address": "485373 Firehall Road",
+        "name": "Oxford Centre Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 451,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "485373 FIREHALL RD",
+            "CITY": "OXFORD CENTRE",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "otterville",
+        "locality": "Otterville",
+        "address": "309 Main Street East",
+        "name": "Otterville Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 134,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "309 Main St E",
+            "CITY": "OTTERVILLE",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "norwich",
+        "locality": "Norwich",
+        "address": "81 Main Street West",
+        "name": "Norwich Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 133,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "81 Main St W",
+            "CITY": "NORWICH",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "burgessville",
+        "locality": "Burgessville",
+        "address": "385435 Highway 59",
+        "name": "Burgessville Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 131,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "385435 HIGHWAY 59",
+            "CITY": "BURGESSVILLE",
+            "MAF": "NORWICH",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "East Zorra-Tavistock",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "East Zorra-Tavistock Fire Department",
+    "source": "https://www.ezt.ca/living-here/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "hickson",
+        "locality": "Hickson",
+        "address": "43 Loveys Street East",
+        "name": "Hickson Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 139,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "43 LOVEYS ST E",
+            "CITY": "HICKSON",
+            "MAF": "EAST ZORRA-TAVISTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "innerkip",
+        "locality": "Innerkip",
+        "address": "204 Stonegate Road",
+        "name": "Innerkip Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 365,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "204 STONEGATE ROAD",
+            "CITY": "INNERKIP",
+            "MAF": "EAST ZORRA-TAVISTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "tavistock",
+        "locality": "Tavistock",
+        "address": "260 Woodstock Street South",
+        "name": "Tavistock Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 140,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "260 WOODSTOCK ST S",
+            "CITY": "TAVISTOCK",
+            "MAF": "EAST ZORRA-TAVISTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Zorra",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Zorra Fire and Emergency Services",
+    "source": "https://www.zorra.ca/our-township/facilities/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "The current facilities page gives Uniondale as 962992 Road 96; the older county POI says Road 92. The physical hall point remains the Uniondale site, and the current published civic address is retained.",
+    "stations": [
+      {
+        "number": "embro",
+        "locality": "Embro",
+        "address": "90 Union Street",
+        "name": "Embro Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 142,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "90 UNION STREET",
+            "CITY": "EMBRO",
+            "MAF": "ZORRA",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "thamesford",
+        "locality": "Thamesford",
+        "address": "682820 Road 68",
+        "name": "Thamesford Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 143,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "682820 ROAD 68",
+            "CITY": "THAMESFORD",
+            "MAF": "ZORRA",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "uniondale",
+        "locality": "Uniondale",
+        "address": "962992 Road 96",
+        "name": "Uniondale Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 428,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "962992 ROAD 92",
+            "CITY": "UNIONDALE",
+            "MAF": "ZORRA",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "South-West Oxford",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "South-West Oxford Fire and Emergency Services",
+    "source": "https://www.swox.org/living-here/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "The current three-hall roster is confirmed in the 2026 municipal master fire plan. Brownsville uses 292244 Culloden Line, not the older county number 292238. Mount Elgin is absent from the older county POI; it requires its own reviewed coordinate.",
+    "reviewSources": [
+      "https://www.swox.org/media/kluf1ni3/mfp-south-west-oxford-2026-final.pdf"
+    ],
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Brownsville",
+        "address": "292244 Culloden Line",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 161,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "292238 CULLODEN LINE",
+            "CITY": "BROWNSVILLE",
+            "MAF": "SOUTH-WEST OXFORD",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Mount Elgin",
+        "address": "333269 Plank Line"
+      },
+      {
+        "number": "3",
+        "locality": "Beachville",
+        "address": "434696 West Hill Line",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 145,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "434696 WEST HILL LINE",
+            "CITY": "BEACHVILLE",
+            "MAF": "SOUTH-WEST OXFORD",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Woodstock",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Woodstock Fire Department",
+    "source": "https://www.cityofwoodstock.ca/living-in-woodstock/emergency-services/fire-department/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "1",
+        "locality": "Woodstock",
+        "address": "1203 Parkinson Road",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 113,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "1203 PARKINSON RD",
+            "CITY": "WOODSTOCK",
+            "MAF": "WOODSTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      },
+      {
+        "number": "2",
+        "locality": "Woodstock",
+        "address": "251 Vansittart Avenue",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 420,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "251 Vansittart Ave",
+            "CITY": "WOODSTOCK",
+            "MAF": "WOODSTOCK",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Tillsonburg",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Tillsonburg Fire and Rescue Services",
+    "source": "https://www.tillsonburg.ca/living-here/fire-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Tillsonburg",
+        "address": "80 Concession Street East",
+        "name": "Tillsonburg Fire Station",
+        "point": {
+          "file": "oxford-wave3-poi.geojson",
+          "id": 13,
+          "expectedProperties": {
+            "NAME": "FIREHALL",
+            "ADDRESS": "80 CONCESSION ST E",
+            "CITY": "TILLSONBURG",
+            "MAF": "TILLSONBURG",
+            "STATUS": "POI",
+            "TYPE": "EMERGENCY SERVICES"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "city": "Ingersoll",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "operator": "Ingersoll Fire Services",
+    "source": "https://www.ingersoll.ca/residential-services/emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "coordinateSource": "https://public.oxfordcounty.ca/arcgis/rest/services/OpenData/OXFORD_OpenData/MapServer/20",
+    "reviewNote": "The current municipal emergency page and Ontario Heritage Trust venue page use 110 Mutual Street; the county firehall point uses 20 Wilson Street, and the 2025 facility report uses 30 Wilson Street. Keep pending until the department frontage and civic address are reconciled.",
+    "reviewSources": [
+      "https://www.doorsopenontario.on.ca/oxford-ingersoll/ingersoll-fire-station-and-safety-village"
+    ],
+    "stations": [
+      {
+        "number": "main",
+        "locality": "Ingersoll",
+        "address": "110 Mutual Street",
+        "name": "Ingersoll Fire Station"
+      }
+    ]
+  }
+]

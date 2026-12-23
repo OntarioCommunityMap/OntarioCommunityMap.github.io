@@ -1,0 +1,158 @@
+{
+  "source": "8f483bc1de854f7783495ffe96ef1ea8",
+  "folderId": "5e11dfdcec4941139741329cd77de17f",
+  "values": {
+    "title": "Find My Fire Station",
+    "titleLink": "",
+    "introductionTitle": "Welcome!",
+    "legendConfig": {
+      "style": {
+        "type": "classic",
+        "layout": "stack"
+      }
+    },
+    "legendPosition": {
+      "position": "top-right",
+      "index": 0
+    },
+    "legendOpenAtStart": false,
+    "legend": false,
+    "scalebarPosition": {
+      "position": "bottom-right",
+      "index": 0
+    },
+    "scalebar": true,
+    "mapZoomPosition": {
+      "position": "top-right",
+      "index": 1
+    },
+    "mapZoom": true,
+    "homePosition": {
+      "position": "top-right",
+      "index": 2
+    },
+    "home": true,
+    "bookmarksPosition": {
+      "position": "top-right",
+      "index": 1
+    },
+    "bookmarks": false,
+    "extentSelector": true,
+    "mapPinColor": null,
+    "mapPin": true,
+    "mapPinLabelColor": "#db2326",
+    "mapPinLabel": false,
+    "hideLayers": false,
+    "basemapTogglePosition": {
+      "position": "bottom-left",
+      "index": 0
+    },
+    "basemapSelector": "streets",
+    "basemapToggle": false,
+    "share": false,
+    "groupResultsByLayer": true,
+    "applySharedTheme": true,
+    "theme": "dark",
+    "headerColor": "#ffffff",
+    "enableHeaderColor": true,
+    "headerBackground": "#4e5052",
+    "enableHeaderBackground": true,
+    "customCSS": "",
+    "searchConfiguration": {
+      "sources": [
+        {
+          "locator": {
+            "url": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer"
+          },
+          "singleLineFieldName": null,
+          "name": "ArcGIS World Geocoding Service",
+          "placeholder": "",
+          "maxResults": null,
+          "maxSuggestions": null,
+          "suggestionsEnabled": null,
+          "minSuggestCharacters": 1,
+          "withinViewEnabled": true,
+          "countryCode": "CA",
+          "zoomScale": null,
+          "_uid": "30d55b65958"
+        }
+      ],
+      "activeSourceIndex": 0,
+      "includeDefaultSources": false
+    },
+    "webmap": "c268750258fd49fa8718cf1031a76964",
+    "introductionContent": "<p>Here&#39;s how to find your fire station:</p>\n\n<p>Use one of these search methods:</p>\n\n<ul>\n\t<li>Click the search box and type in an address or choose <b>Use current location </b><img alt src /></li>\n\t<li>Click within the map</li>\n\t<li>\n\t<div>Click the Draw Search Boundary button next to the search bar<img alt src /></div>\n\t</li>\n</ul>\n\n<p><br />\nResults will include information about your fire service area.</p>\n",
+    "lookupLayers": {
+      "layers": [
+        {
+          "id": "Find_my_Fire_Station_8113",
+          "fields": []
+        }
+      ]
+    },
+    "hideMap": false,
+    "datePublished": 1637873294375,
+    "fullAppSettings": true,
+    "type": "webmap",
+    "enableSearchLayer": true,
+    "searchLayer": {
+      "layers": [
+        {
+          "id": "Find_my_Fire_Station_8113",
+          "fields": []
+        }
+      ]
+    },
+    "enableSketchTools": true,
+    "mapPinIcon": "home",
+    "panelSize": "s",
+    "extentSelectorConfig": {
+      "constraints": {
+        "geometry": {
+          "spatialReference": {
+            "latestWkid": 3857,
+            "wkid": 102100
+          },
+          "rings": [
+            [
+              [
+                -9198652.383384498,
+                5152130.657652984
+              ],
+              [
+                -9198652.383384498,
+                5278545.329463797
+              ],
+              [
+                -9089036.211252829,
+                5278545.329463797
+              ],
+              [
+                -9089036.211252829,
+                5152130.657652984
+              ],
+              [
+                -9198652.383384498,
+                5152130.657652984
+              ]
+            ]
+          ]
+        },
+        "minScale": 0,
+        "maxScale": 0,
+        "rotationEnabled": true
+      },
+      "mapRotation": 0
+    },
+    "exportToPDF": false,
+    "exportToPDFPosition": {
+      "position": "top-left",
+      "index": 0
+    },
+    "draft": {
+      "splashButtonText": "Enter",
+      "title": "Find My Fire Station",
+      "lastSavedDraftDate": 1779886551742
+    }
+  }
+}

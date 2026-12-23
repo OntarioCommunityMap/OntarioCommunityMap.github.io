@@ -1,0 +1,5042 @@
+[
+  {
+    "id": "so-82",
+    "kind": "service_ontario",
+    "city": "Ajax",
+    "area": "Durham",
+    "name": "ServiceOntario — Bayly and Audley",
+    "address": "509 Bayly Street East",
+    "locality": "Ajax",
+    "coordinates": [
+      -78.992004,
+      43.849415
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bayly-and-audley-ajax",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12780",
+    "kind": "service_ontario",
+    "city": "Alexandria",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main and St George",
+    "address": "101 Main Street North",
+    "locality": "Alexandria",
+    "coordinates": [
+      -74.63774,
+      45.313053
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-st-george-alexandria",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11750",
+    "kind": "service_ontario",
+    "city": "Alliston",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Parsons and Dufferin",
+    "address": "180 Parsons Road, Unit 1",
+    "locality": "Alliston",
+    "coordinates": [
+      -79.85934999999999,
+      44.149634999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/parsons-and-dufferin-alliston",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11724",
+    "kind": "service_ontario",
+    "city": "Amherstburg",
+    "area": "Essex",
+    "name": "ServiceOntario — Richmond at Heritage Square",
+    "address": "80 Richmond Street, Unit 8",
+    "locality": "Amherstburg",
+    "coordinates": [
+      -83.11148999999999,
+      42.103035
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/richmond-at-heritage-square-amherstburg",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14800",
+    "kind": "service_ontario",
+    "city": "Apsley",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — North Kawartha Community Centre",
+    "address": "340 McFadden Road",
+    "locality": "Apsley",
+    "coordinates": [
+      -78.08395999999999,
+      44.749474
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/north-kawartha-community-centre-apsley",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-87",
+    "kind": "service_ontario",
+    "city": "Arnprior",
+    "area": "Renfrew",
+    "name": "ServiceOntario — River and Division",
+    "address": "74 River Road, Unit 2",
+    "locality": "Arnprior",
+    "coordinates": [
+      -76.36921,
+      45.442284
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/river-and-division-arnprior",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11080",
+    "kind": "service_ontario",
+    "city": "Atikokan",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Saturn and Zuke",
+    "address": "108 Saturn Avenue",
+    "locality": "Atikokan",
+    "coordinates": [
+      -91.59960000000001,
+      48.753887
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/saturn-and-zuke-atikokan",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-476",
+    "kind": "service_ontario",
+    "city": "Aurora",
+    "area": "York",
+    "name": "ServiceOntario — Bloomington and Yonge",
+    "address": "50 Bloomington Road West",
+    "locality": "Aurora",
+    "coordinates": [
+      -79.461075,
+      43.964797999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bloomington-and-yonge-aurora",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15380",
+    "kind": "service_ontario",
+    "city": "Aurora",
+    "area": "York",
+    "name": "ServiceOntario — Wellington East and Goulding",
+    "address": "35 Sunday Drive, Unit 101",
+    "locality": "Aurora",
+    "coordinates": [
+      -79.41160599999999,
+      44.01099
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wellington-east-and-goulding-aurora",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12162",
+    "kind": "service_ontario",
+    "city": "Aylmer",
+    "area": "Elgin",
+    "name": "ServiceOntario — John and Progress",
+    "address": "615 John Street North",
+    "locality": "Aylmer",
+    "coordinates": [
+      -80.98196,
+      42.784614999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/john-and-progress-aylmer",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15280",
+    "kind": "service_ontario",
+    "city": "Bala",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Wahta Mohawk First Nation",
+    "address": "2664 Kanien’kéha:ka Iohatátie Road",
+    "locality": "Bala",
+    "coordinates": [
+      -79.61537,
+      45.016487
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wahta-mohawk-first-nation-bala",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-12100",
+    "kind": "service_ontario",
+    "city": "Bancroft",
+    "area": "Hastings",
+    "name": "ServiceOntario — Monck",
+    "address": "50 Monck Street",
+    "locality": "Bancroft",
+    "coordinates": [
+      -77.86747,
+      45.056484
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/monck-bancroft",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11747",
+    "kind": "service_ontario",
+    "city": "Barrie",
+    "area": "Simcoe",
+    "name": "ServiceOntario — Bayfield Mall",
+    "address": "320 Bayfield Street, Unit 104",
+    "locality": "Barrie",
+    "coordinates": [
+      -79.70406,
+      44.402091999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bayfield-mall-barrie",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11728",
+    "kind": "service_ontario",
+    "city": "Barrie",
+    "area": "Simcoe",
+    "name": "ServiceOntario — Burton and Garden",
+    "address": "274 Burton Avenue, Unit 21",
+    "locality": "Barrie",
+    "coordinates": [
+      -79.6735,
+      44.370342
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/burton-and-garden-barrie",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12093",
+    "kind": "service_ontario",
+    "city": "Barrie",
+    "area": "Simcoe",
+    "name": "ServiceOntario — Simcoe and Mary",
+    "address": "34 Simcoe Street, Unit 102",
+    "locality": "Barrie",
+    "coordinates": [
+      -79.69153,
+      44.386784
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/simcoe-and-mary-barrie",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14340",
+    "kind": "service_ontario",
+    "city": "Beardmore",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main and John",
+    "address": "285 Main Street",
+    "locality": "Beardmore",
+    "coordinates": [
+      -87.96014,
+      49.59988
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-john-beardmore",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14400",
+    "kind": "service_ontario",
+    "city": "Beaverton",
+    "area": "Durham",
+    "name": "ServiceOntario — Beaverton Town Hall",
+    "address": "397 Simcoe Street",
+    "locality": "Beaverton",
+    "coordinates": [
+      -79.152954,
+      44.429069999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/beaverton-town-hall-beaverton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12101",
+    "kind": "service_ontario",
+    "city": "Belleville",
+    "area": "Hastings",
+    "name": "ServiceOntario — Front and Bridge",
+    "address": "199 Front Street, Unit 109",
+    "locality": "Belleville",
+    "coordinates": [
+      -77.38354,
+      44.16353
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/front-and-bridge-belleville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11421",
+    "kind": "service_ontario",
+    "city": "Blenheim",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — James and Talbot",
+    "address": "45 James Street, Unit 5",
+    "locality": "Blenheim",
+    "coordinates": [
+      -82.003204,
+      42.330031999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/james-and-talbot-blenheim",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-459",
+    "kind": "service_ontario",
+    "city": "Blind River",
+    "area": "Algoma",
+    "name": "ServiceOntario — Queen and Leacock",
+    "address": "62 Queen Avenue",
+    "locality": "Blind River",
+    "coordinates": [
+      -82.94543,
+      46.185176999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/queen-and-leacock-blind-river",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-101",
+    "kind": "service_ontario",
+    "city": "Bobcaygeon",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — East and King",
+    "address": "123 East Street South",
+    "locality": "Bobcaygeon",
+    "coordinates": [
+      -78.53840000000001,
+      44.53659
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/east-and-king-bobcaygeon",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-102",
+    "kind": "service_ontario",
+    "city": "Bolton",
+    "area": "Peel",
+    "name": "ServiceOntario — King at Royal Courtyards",
+    "address": "18 King Street East, Unit M8",
+    "locality": "Bolton",
+    "coordinates": [
+      -79.73743999999999,
+      43.879729999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-at-royal-courtyards-bolton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-104",
+    "kind": "service_ontario",
+    "city": "Bowmanville",
+    "area": "Durham",
+    "name": "ServiceOntario — Church and Scugog",
+    "address": "191 Church Street, Lower Level",
+    "locality": "Bowmanville",
+    "coordinates": [
+      -78.69179,
+      43.913574
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/church-and-scugog-bowmanville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13660",
+    "kind": "service_ontario",
+    "city": "Bracebridge",
+    "area": "Muskoka",
+    "name": "ServiceOntario — Dominion and Ontario",
+    "address": "15 Dominion Street",
+    "locality": "Bracebridge",
+    "coordinates": [
+      -79.31098,
+      45.040707
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dominion-and-ontario-bracebridge",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11422",
+    "kind": "service_ontario",
+    "city": "Bradford",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Dissette at Dissette Plaza",
+    "address": "100 Dissette Street, Unit 9",
+    "locality": "Bradford",
+    "coordinates": [
+      -79.55940000000001,
+      44.118781999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dissette-at-dissette-plaza-bradford",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14280",
+    "kind": "service_ontario",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "ServiceOntario — Chrysler and Queen",
+    "address": "125 Chrysler Drive, Unit 4",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.70380399999999,
+      43.74176
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/chrysler-and-queen-brampton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12160",
+    "kind": "service_ontario",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "ServiceOntario — Gateway and Summerlea",
+    "address": "1 Gateway Boulevard",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.70006599999999,
+      43.737423
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/gateway-and-summerlea-brampton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11796",
+    "kind": "service_ontario",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "ServiceOntario — McLaughlin and Queen",
+    "address": "4 McLaughlin Road South, Unit 8",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.76881,
+      43.676018
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/mclaughlin-and-queen-brampton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14060",
+    "kind": "service_ontario",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "ServiceOntario — Mountainash and Bovaird",
+    "address": "55 Mountainash Road",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.72893499999999,
+      43.760692999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/mountainash-and-bovaird-brampton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11763",
+    "kind": "service_ontario",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "ServiceOntario — Queen and Bramalea ",
+    "address": "10 Peel Centre Drive",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.72243499999999,
+      43.719254
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/queen-and-bramalea-brampton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11705",
+    "kind": "service_ontario",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "ServiceOntario — Steeles and Torbram",
+    "address": "2150 Steeles Avenue East, Unit 2",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.68182999999999,
+      43.713406
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/steeles-and-torbram-brampton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11795",
+    "kind": "service_ontario",
+    "city": "Brampton",
+    "area": "Peel",
+    "name": "ServiceOntario — Wexford and Hurontario",
+    "address": "1 Wexford Road, Unit 13",
+    "locality": "Brampton",
+    "coordinates": [
+      -79.791016,
+      43.709587
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wexford-and-hurontario-brampton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-110",
+    "kind": "service_ontario",
+    "city": "Brantford",
+    "area": "Brant",
+    "name": "ServiceOntario — West and Galileo",
+    "address": "325A West Street, Unit 103",
+    "locality": "Brantford",
+    "coordinates": [
+      -80.25909399999999,
+      43.153942
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/west-and-galileo-brantford",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11731",
+    "kind": "service_ontario",
+    "city": "Brighton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Dundas Street and Pinnacle Street North",
+    "address": "95 Dundas Street",
+    "locality": "Brighton",
+    "coordinates": [
+      -77.72935,
+      44.04569
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dundas-street-and-pinnacle-street-north-brighton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11227",
+    "kind": "service_ontario",
+    "city": "Brockville",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — King and Market",
+    "address": "7 King Street West",
+    "locality": "Brockville",
+    "coordinates": [
+      -75.68314,
+      44.590168
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-market-brockville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-113",
+    "kind": "service_ontario",
+    "city": "Burk's Falls",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Armour Ryerson & Burk's Falls Memorial Arena",
+    "address": "220 Centre Street",
+    "locality": "Burk's Falls",
+    "coordinates": [
+      -79.40391,
+      45.622955
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/armour-ryerson-burks-falls-memorial-arena-burks-falls",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-11794",
+    "kind": "service_ontario",
+    "city": "Burlington",
+    "area": "Halton",
+    "name": "ServiceOntario — Brant and North Service",
+    "address": "1250 Brant Street, Unit 9A",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.827576,
+      43.34446
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/brant-and-north-service-burlington",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11793",
+    "kind": "service_ontario",
+    "city": "Burlington",
+    "area": "Halton",
+    "name": "ServiceOntario — Fairview and Woodview",
+    "address": "3455 Fairview Street, Unit 5",
+    "locality": "Burlington",
+    "coordinates": [
+      -79.78305999999999,
+      43.357445
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/fairview-and-woodview-burlington",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12060",
+    "kind": "service_ontario",
+    "city": "Caledonia",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Caithness and Argyle",
+    "address": "45 Caithness Street East",
+    "locality": "Caledonia",
+    "coordinates": [
+      -79.95036999999999,
+      43.07322
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/caithness-and-argyle-caledonia",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11756",
+    "kind": "service_ontario",
+    "city": "Cambridge",
+    "area": "Waterloo",
+    "name": "ServiceOntario — Hespeler and Sheldon",
+    "address": "561 Hespeler Road, Unit 1B",
+    "locality": "Cambridge",
+    "coordinates": [
+      -80.32615,
+      43.4024
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/hespeler-and-sheldon-cambridge",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-118",
+    "kind": "service_ontario",
+    "city": "Campbellford",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Grand and Bridge",
+    "address": "51 Grand Road",
+    "locality": "Campbellford",
+    "coordinates": [
+      -77.80085,
+      44.306976
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/grand-and-bridge-campbellford",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-119",
+    "kind": "service_ontario",
+    "city": "Carleton Place",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Lansdowne and Moore",
+    "address": "43B Lansdowne Avenue",
+    "locality": "Carleton Place",
+    "coordinates": [
+      -76.14029,
+      45.135695999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/lansdowne-and-moore-carleton-place",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11734",
+    "kind": "service_ontario",
+    "city": "Casselman",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Principale and Racine",
+    "address": "651 Principale Street",
+    "locality": "Casselman",
+    "coordinates": [
+      -75.08367,
+      45.308186
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/principale-and-racine-casselman",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11153",
+    "kind": "service_ontario",
+    "city": "Chapleau",
+    "area": "Sudbury",
+    "name": "ServiceOntario — Cherry",
+    "address": "190 Cherry Street, Main Floor",
+    "locality": "Chapleau",
+    "coordinates": [
+      -83.395355,
+      47.848484
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/cherry-chapleau",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11428",
+    "kind": "service_ontario",
+    "city": "Chatham",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — King West and Second",
+    "address": "315 King Street West",
+    "locality": "Chatham",
+    "coordinates": [
+      -82.191025,
+      42.40504
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-west-and-second-chatham",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11736",
+    "kind": "service_ontario",
+    "city": "Chelmsford",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Place Bonaventure",
+    "address": "4764 Regional Road 15, Unit 6A",
+    "locality": "Chelmsford",
+    "coordinates": [
+      -81.183945,
+      46.570859999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/place-bonaventure-chelmsford",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-125",
+    "kind": "service_ontario",
+    "city": "Clinton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Albert and Rattenbury",
+    "address": "65 Albert Street",
+    "locality": "Clinton",
+    "coordinates": [
+      -81.53948,
+      43.618739999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/albert-and-rattenbury-clinton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13440",
+    "kind": "service_ontario",
+    "city": "Cobourg",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Elgin and County 2",
+    "address": "1005 Elgin Street West, Unit 105",
+    "locality": "Cobourg",
+    "coordinates": [
+      -78.19525,
+      43.97052
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/elgin-and-county-2-cobourg",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-460",
+    "kind": "service_ontario",
+    "city": "Cochrane",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — 4th and 3rd",
+    "address": "143 Fourth Avenue",
+    "locality": "Cochrane",
+    "coordinates": [
+      -81.02862499999999,
+      49.062233
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/4th-and-3rd-cochrane",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11742",
+    "kind": "service_ontario",
+    "city": "Collingwood",
+    "area": "Simcoe",
+    "name": "ServiceOntario — Hurontario and First",
+    "address": "191 Hurontario Street, Unit 6",
+    "locality": "Collingwood",
+    "coordinates": [
+      -80.21579,
+      44.498173
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/hurontario-and-first-collingwood",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11753",
+    "kind": "service_ontario",
+    "city": "Concord",
+    "area": "York",
+    "name": "ServiceOntario — Keele and Highway 7",
+    "address": "7880 Keele Street, Unit 12",
+    "locality": "Concord",
+    "coordinates": [
+      -79.50026,
+      43.802119999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/keele-and-highway-7-concord",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12166",
+    "kind": "service_ontario",
+    "city": "Cornwall",
+    "area": "Stormont, Dundas and Glengarry",
+    "name": "ServiceOntario — Brookdale and Fourteenth",
+    "address": "720 Fourteenth Street West, Unit 2",
+    "locality": "Cornwall",
+    "coordinates": [
+      -74.75598,
+      45.030716
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/brookdale-and-fourteenth-cornwall",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11754",
+    "kind": "service_ontario",
+    "city": "Cornwall",
+    "area": "Stormont, Dundas and Glengarry",
+    "name": "ServiceOntario — Water and Pitt",
+    "address": "1 Water Street East, Unit TT-09",
+    "locality": "Cornwall",
+    "coordinates": [
+      -74.72555,
+      45.016276999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/water-and-pitt-cornwall",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-131",
+    "kind": "service_ontario",
+    "city": "Corunna",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Lyndoch and Paget",
+    "address": "379 Lyndoch Street",
+    "locality": "Corunna",
+    "coordinates": [
+      -82.45367399999999,
+      42.890105999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/lyndoch-and-paget-corunna",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15220",
+    "kind": "service_ontario",
+    "city": "Cutler",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 17",
+    "address": "479A Highway 17 West",
+    "locality": "Cutler",
+    "coordinates": [
+      -82.41998,
+      46.206244999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-17-cutler",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-133",
+    "kind": "service_ontario",
+    "city": "Deep River",
+    "area": "Renfrew",
+    "name": "ServiceOntario — Champlain and Deep River",
+    "address": "23 Champlain Street",
+    "locality": "Deep River",
+    "coordinates": [
+      -77.488495,
+      46.101195999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/champlain-and-deep-river-deep-river",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11748",
+    "kind": "service_ontario",
+    "city": "Denbigh",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Denbigh Public Library",
+    "address": "31 Central Street",
+    "locality": "Denbigh",
+    "coordinates": [
+      -77.27569,
+      45.138915999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/denbigh-public-library-denbigh",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-135",
+    "kind": "service_ontario",
+    "city": "Dorchester",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Hamilton and Queen",
+    "address": "4179 Hamilton Road",
+    "locality": "Dorchester",
+    "coordinates": [
+      -81.05342999999999,
+      42.987762
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/hamilton-and-queen-dorchester",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11761",
+    "kind": "service_ontario",
+    "city": "Dresden",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — St George and Main",
+    "address": "485 St. George Street South",
+    "locality": "Dresden",
+    "coordinates": [
+      -82.17939,
+      42.590267
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/st-george-and-main-dresden",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12175",
+    "kind": "service_ontario",
+    "city": "Dryden",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 17 and Highway 601 ",
+    "address": "479 Government Street",
+    "locality": "Dryden",
+    "coordinates": [
+      -92.82609,
+      49.78731
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-17-and-highway-601-dryden",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11514",
+    "kind": "service_ontario",
+    "city": "Dubreuilville",
+    "area": "Algoma",
+    "name": "ServiceOntario — Des Pins and Épinettes",
+    "address": "23 De Pins Street",
+    "locality": "Dubreuilville",
+    "coordinates": [
+      -84.54775,
+      48.351161999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/des-pins-and-epinettes-dubreuilville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15340",
+    "kind": "service_ontario",
+    "city": "Dundas",
+    "area": "Hamilton",
+    "name": "ServiceOntario — Main and Dundas",
+    "address": "60 Main Street",
+    "locality": "Dundas",
+    "coordinates": [
+      -79.95263,
+      43.263847
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-dundas-dundas",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11764",
+    "kind": "service_ontario",
+    "city": "Durham",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Garafraxa and Elizabeth",
+    "address": "378 Garafraxa Street South",
+    "locality": "Durham",
+    "coordinates": [
+      -80.817345,
+      44.169993999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/garafraxa-and-elizabeth-durham",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11533",
+    "kind": "service_ontario",
+    "city": "Dutton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Currie and Annabella",
+    "address": "271 Currie Road",
+    "locality": "Dutton",
+    "coordinates": [
+      -81.50741599999999,
+      42.668746999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/currie-and-annabella-dutton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-146",
+    "kind": "service_ontario",
+    "city": "Eganville",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Bridge and John",
+    "address": "240B Bridge Street",
+    "locality": "Eganville",
+    "coordinates": [
+      -77.10119,
+      45.538948
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bridge-and-john-eganville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12170",
+    "kind": "service_ontario",
+    "city": "Elliot Lake",
+    "area": "Algoma",
+    "name": "ServiceOntario — Hillsdale and Spruce",
+    "address": "50 Hillside Drive North",
+    "locality": "Elliot Lake",
+    "coordinates": [
+      -82.65283,
+      46.385383999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/hillsdale-and-spruce-elliot-lake",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-149",
+    "kind": "service_ontario",
+    "city": "Elmira",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Industrial and Howard",
+    "address": "13-B Industrial Drive",
+    "locality": "Elmira",
+    "coordinates": [
+      -80.56069,
+      43.58985
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/industrial-and-howard-elmira",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11435",
+    "kind": "service_ontario",
+    "city": "Elmvale",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Yonge and Robinson",
+    "address": "40 Yonge Street South, Unit A",
+    "locality": "Elmvale",
+    "coordinates": [
+      -79.86376,
+      44.580425
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/yonge-and-robinson-elmvale",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11534",
+    "kind": "service_ontario",
+    "city": "Embrun",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Notre Dame and Industrial",
+    "address": "717 Notre Dame Street",
+    "locality": "Embrun",
+    "coordinates": [
+      -75.305664,
+      45.267773
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/notre-dame-and-industrial-embrun",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11767",
+    "kind": "service_ontario",
+    "city": "Englehart",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — 4th and 3rd",
+    "address": "56 4th Avenue",
+    "locality": "Englehart",
+    "coordinates": [
+      -79.87275,
+      47.825503999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/4th-and-3rd-englehart",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12171",
+    "kind": "service_ontario",
+    "city": "Espanola",
+    "area": "Sudbury",
+    "name": "ServiceOntario — Fleming and Centre",
+    "address": "148 Fleming Street, Unit 2",
+    "locality": "Espanola",
+    "coordinates": [
+      -81.76585999999999,
+      46.259766
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/fleming-and-centre-espanola",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11436",
+    "kind": "service_ontario",
+    "city": "Essex",
+    "area": "Essex",
+    "name": "ServiceOntario — Talbot and Arthur",
+    "address": "20 Talbot Street South, Unit 2",
+    "locality": "Essex",
+    "coordinates": [
+      -82.82018,
+      42.1729
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/talbot-and-arthur-essex",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-158",
+    "kind": "service_ontario",
+    "city": "Exeter",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main and John",
+    "address": "388 Main Street South",
+    "locality": "Exeter",
+    "coordinates": [
+      -81.48022,
+      43.346058
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-john-exeter",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-159",
+    "kind": "service_ontario",
+    "city": "Fenelon Falls",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Lindsay and West",
+    "address": "160 Lindsay Street",
+    "locality": "Fenelon Falls",
+    "coordinates": [
+      -78.743256,
+      44.528445999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/lindsay-and-west-fenelon-falls",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11438",
+    "kind": "service_ontario",
+    "city": "Fergus",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — St Patrick and Gowrie",
+    "address": "200 St. Patrick Street East, Unit 4",
+    "locality": "Fergus",
+    "coordinates": [
+      -80.37749,
+      43.707542
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/st-patrick-and-gowrie-fergus",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-161",
+    "kind": "service_ontario",
+    "city": "Flinton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Flinton and Edward",
+    "address": "3685 Flinton Road",
+    "locality": "Flinton",
+    "coordinates": [
+      -77.20697,
+      44.691372
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/flinton-and-edward-flinton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11984",
+    "kind": "service_ontario",
+    "city": "Fonthill",
+    "area": "Niagara",
+    "name": "ServiceOntario — Highway 20 and Cataract",
+    "address": "2575 Highway 20, Unit 2",
+    "locality": "Fonthill",
+    "coordinates": [
+      -79.25805,
+      43.055842999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-20-and-cataract-fonthill",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-164",
+    "kind": "service_ontario",
+    "city": "Fort Erie",
+    "area": "Niagara",
+    "name": "ServiceOntario — Walden and Concession",
+    "address": "350B Walden Boulevard",
+    "locality": "Fort Erie",
+    "coordinates": [
+      -78.92842,
+      42.907745
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/walden-and-concession-fort-erie",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-446",
+    "kind": "service_ontario",
+    "city": "Fort Frances",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Scott and Reid",
+    "address": "922 Scott Street",
+    "locality": "Fort Frances",
+    "coordinates": [
+      -93.379036,
+      48.610214
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/scott-and-reid-fort-frances",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-166",
+    "kind": "service_ontario",
+    "city": "Gananoque",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Pine and Stone",
+    "address": "77 Pine Street",
+    "locality": "Gananoque",
+    "coordinates": [
+      -76.16199499999999,
+      44.32845
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/pine-and-stone-gananoque",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-167",
+    "kind": "service_ontario",
+    "city": "Garson",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Falconbridge and O'Neill",
+    "address": "3060 Falconbridge Road, Unit 4",
+    "locality": "Garson",
+    "coordinates": [
+      -80.8762,
+      46.549175
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/falconbridge-and-oneill-garson",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-168",
+    "kind": "service_ontario",
+    "city": "Georgetown",
+    "area": "Halton",
+    "name": "ServiceOntario — Marketplace Mall",
+    "address": "280 Guelph Street, Main Floor",
+    "locality": "Georgetown",
+    "coordinates": [
+      -79.89792,
+      43.648604999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/marketplace-mall-georgetown",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-447",
+    "kind": "service_ontario",
+    "city": "Geraldton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Beamish and First",
+    "address": "208 Beamish Avenue West",
+    "locality": "Geraldton",
+    "coordinates": [
+      -86.9524,
+      49.720676
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/beamish-and-first-geraldton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12095",
+    "kind": "service_ontario",
+    "city": "Goderich",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — North and Courthouse",
+    "address": "38 North Street",
+    "locality": "Goderich",
+    "coordinates": [
+      -81.711,
+      43.744347
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/north-and-courthouse-goderich",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-463",
+    "kind": "service_ontario",
+    "city": "Gore Bay",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Meredith and Eleanor",
+    "address": "35 Meredith Street",
+    "locality": "Gore Bay",
+    "coordinates": [
+      -82.46455999999999,
+      45.91625
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/meredith-and-eleanor-gore-bay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11781",
+    "kind": "service_ontario",
+    "city": "Gravenhurst",
+    "area": "Muskoka",
+    "name": "ServiceOntario — Muskoka and Sharpe",
+    "address": "275 Muskoka Road South",
+    "locality": "Gravenhurst",
+    "coordinates": [
+      -79.37359,
+      44.918400000000005
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/muskoka-and-sharpe-gravenhurst",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-174",
+    "kind": "service_ontario",
+    "city": "Grimsby",
+    "area": "Niagara",
+    "name": "ServiceOntario — Main and Mountain",
+    "address": "41 Main Street West, Unit A",
+    "locality": "Grimsby",
+    "coordinates": [
+      -79.562,
+      43.193813
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-mountain-grimsby",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11791",
+    "kind": "service_ontario",
+    "city": "Guelph",
+    "area": "Wellington",
+    "name": "ServiceOntario — Silvercreek and Highway 6",
+    "address": "485 Silvercreek Parkway North, Unit 16",
+    "locality": "Guelph",
+    "coordinates": [
+      -80.29531999999999,
+      43.551539999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/silvercreek-and-highway-6-guelph",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11144",
+    "kind": "service_ontario",
+    "city": "Guelph",
+    "area": "Wellington",
+    "name": "ServiceOntario — Stone Road and Gordon",
+    "address": "1 Stone Road West",
+    "locality": "Guelph",
+    "coordinates": [
+      -80.22533,
+      43.526398
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/stone-road-and-gordon-guelph",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-177",
+    "kind": "service_ontario",
+    "city": "Hagersville",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main North and King",
+    "address": "22 Main Street South",
+    "locality": "Hagersville",
+    "coordinates": [
+      -80.05293,
+      42.961296
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-north-and-king-hagersville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11784",
+    "kind": "service_ontario",
+    "city": "Haliburton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — A.J. LaRue Community Centre ",
+    "address": "728 Mountain Street",
+    "locality": "Haliburton",
+    "coordinates": [
+      -78.50654,
+      45.045532
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/aj-larue-community-centre-haliburton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-11787",
+    "kind": "service_ontario",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "name": "ServiceOntario — Centennial and Barton",
+    "address": "163 Centennial Parkway North",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.76173,
+      43.234269999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/centennial-and-barton-hamilton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11792",
+    "kind": "service_ontario",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "name": "ServiceOntario — Charlton and Dundurn",
+    "address": "411 Charlton Avenue West, Unit 5",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.89117999999999,
+      43.254208
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/charlton-and-dundurn-hamilton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11338",
+    "kind": "service_ontario",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "name": "ServiceOntario — King and MacNab",
+    "address": "119 King Street West, 4th Floor",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.8709,
+      43.257200000000005
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-macnab-hamilton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11785",
+    "kind": "service_ontario",
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "name": "ServiceOntario — Upper James and Stone Church",
+    "address": "1400 Upper James Street, Unit 11",
+    "locality": "Hamilton",
+    "coordinates": [
+      -79.89119,
+      43.210246999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/upper-james-and-stone-church-hamilton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15260",
+    "kind": "service_ontario",
+    "city": "Hannon",
+    "area": "Hamilton",
+    "name": "ServiceOntario — Rymal and Upper Centennial",
+    "address": "2130 Rymal Road East, Unit 103",
+    "locality": "Hannon",
+    "coordinates": [
+      -79.79088999999999,
+      43.175125
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/rymal-and-upper-centennial-hannon",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11788",
+    "kind": "service_ontario",
+    "city": "Harriston",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Elora South and Maitland",
+    "address": "36 Elora Street South",
+    "locality": "Harriston",
+    "coordinates": [
+      -80.87053,
+      43.91253
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/elora-south-and-maitland-harriston",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-185",
+    "kind": "service_ontario",
+    "city": "Harrow",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — King and Walnut",
+    "address": "72 King Street East",
+    "locality": "Harrow",
+    "coordinates": [
+      -82.91628999999999,
+      42.035495999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-walnut-harrow",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-423",
+    "kind": "service_ontario",
+    "city": "Hawkesbury",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main and James",
+    "address": "179 Main Street East",
+    "locality": "Hawkesbury",
+    "coordinates": [
+      -74.60983999999999,
+      45.60971
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-james-hawkesbury",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-464",
+    "kind": "service_ontario",
+    "city": "Hearst",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Front and 6th",
+    "address": "613 Front Street",
+    "locality": "Hearst",
+    "coordinates": [
+      -83.65845499999999,
+      49.6884
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/front-and-6th-hearst",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14360",
+    "kind": "service_ontario",
+    "city": "Hornepayne",
+    "area": "Algoma",
+    "name": "ServiceOntario — Township of Hornepayne",
+    "address": "68 Front Street",
+    "locality": "Hornepayne",
+    "coordinates": [
+      -84.77484,
+      49.218303999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/township-of-hornepayne-hornepayne",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-481",
+    "kind": "service_ontario",
+    "city": "Huntsville",
+    "area": "Muskoka",
+    "name": "ServiceOntario — Main and Kitchen",
+    "address": "207 Main Street West",
+    "locality": "Huntsville",
+    "coordinates": [
+      -79.23974,
+      45.316364
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-kitchen-huntsville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12108",
+    "kind": "service_ontario",
+    "city": "Ignace",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 17 and Humphrey",
+    "address": "Highway 17 and Highway 599",
+    "locality": "Ignace",
+    "coordinates": [
+      -91.63467,
+      49.4055
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-17-and-humphrey-ignace",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-191",
+    "kind": "service_ontario",
+    "city": "Ingersoll",
+    "area": "Oxford",
+    "name": "ServiceOntario — King and Oxford",
+    "address": "37 King Street West",
+    "locality": "Ingersoll",
+    "coordinates": [
+      -80.88359,
+      43.037178
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-oxford-ingersoll",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11585",
+    "kind": "service_ontario",
+    "city": "Iroquois Falls",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Ambridge and Synagogue",
+    "address": "33 Ambridge Drive, Main Floor",
+    "locality": "Iroquois Falls",
+    "coordinates": [
+      -80.681,
+      48.7594
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/ambridge-and-synagogue-iroquois-falls",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12105",
+    "kind": "service_ontario",
+    "city": "Kapuskasing",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Government and Neetian",
+    "address": "122 Government Road West",
+    "locality": "Kapuskasing",
+    "coordinates": [
+      -82.44485,
+      49.41262
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/government-and-neetian-kapuskasing",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12680",
+    "kind": "service_ontario",
+    "city": "Kemptville",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Campus and Concession",
+    "address": "10 Campus Drive",
+    "locality": "Kemptville",
+    "coordinates": [
+      -75.64112,
+      45.009052
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/campus-and-concession-kemptville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13420",
+    "kind": "service_ontario",
+    "city": "Kenora",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main and 3rd",
+    "address": "220 Main Street South",
+    "locality": "Kenora",
+    "coordinates": [
+      -94.49118,
+      49.766075
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-3rd-kenora",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11448",
+    "kind": "service_ontario",
+    "city": "Keswick",
+    "area": "York",
+    "name": "ServiceOntario — Riverglen and Woodbine",
+    "address": "24018 Woodbine Avenue, Unit A-02",
+    "locality": "Keswick",
+    "coordinates": [
+      -79.448235,
+      44.227077
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/riverglen-and-woodbine-keswick",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11848",
+    "kind": "service_ontario",
+    "city": "Kincardine",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 21 and Sutton",
+    "address": "1770 Highway 21 North",
+    "locality": "Kincardine",
+    "coordinates": [
+      -81.60864,
+      44.181329999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-21-and-sutton-kincardine",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12180",
+    "kind": "service_ontario",
+    "city": "Kingston",
+    "area": "Frontenac",
+    "name": "ServiceOntario — Division and Dalton",
+    "address": "1201 Division Street",
+    "locality": "Kingston",
+    "coordinates": [
+      -76.498474,
+      44.265583
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/division-and-dalton-kingston",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11849",
+    "kind": "service_ontario",
+    "city": "Kingston",
+    "area": "Frontenac",
+    "name": "ServiceOntario — Front and Days",
+    "address": "704 Front Road",
+    "locality": "Kingston",
+    "coordinates": [
+      -76.56969,
+      44.218605
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/front-and-days-kingston",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-467",
+    "kind": "service_ontario",
+    "city": "Kirkland Lake",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Government and McChesney",
+    "address": "145 Government Road West, Suite 104",
+    "locality": "Kirkland Lake",
+    "coordinates": [
+      -80.03263,
+      48.151443
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/government-and-mcchesney-kirkland-lake",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12164",
+    "kind": "service_ontario",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "name": "ServiceOntario — Duke and Ontario",
+    "address": "30 Duke Street West, 2nd Floor",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.48916,
+      43.451584
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/duke-and-ontario-kitchener",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11856",
+    "kind": "service_ontario",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "name": "ServiceOntario — Manitou and Cress",
+    "address": "30 Manitou Drive, Unit 2A",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.44928,
+      43.415695
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/manitou-and-cress-kitchener",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11151",
+    "kind": "service_ontario",
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "name": "ServiceOntario — Victoria and Frederick",
+    "address": "1151 Victoria Street North, Unit 5",
+    "locality": "Kitchener",
+    "coordinates": [
+      -80.45562,
+      43.466316
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/victoria-and-frederick-kitchener",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-206",
+    "kind": "service_ontario",
+    "city": "Lakefield",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Water and Bridge",
+    "address": "133 Water Street",
+    "locality": "Lakefield",
+    "coordinates": [
+      -78.27295,
+      44.421837
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/water-and-bridge-lakefield",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11859",
+    "kind": "service_ontario",
+    "city": "Leamington",
+    "area": "Essex",
+    "name": "ServiceOntario — Seacliff and Erie",
+    "address": "24 Seacliff Drive East, Unit 450",
+    "locality": "Leamington",
+    "coordinates": [
+      -82.59700000000001,
+      42.033443
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/seacliff-and-erie-leamington",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12167",
+    "kind": "service_ontario",
+    "city": "Lindsay",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Kent and Angeline",
+    "address": "322 Kent Street West",
+    "locality": "Lindsay",
+    "coordinates": [
+      -78.753395,
+      44.351676999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/kent-and-angeline-lindsay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-211",
+    "kind": "service_ontario",
+    "city": "Listowel",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Wallace and McDonald",
+    "address": "975 Wallace Avenue North",
+    "locality": "Listowel",
+    "coordinates": [
+      -80.946106,
+      43.74227
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wallace-and-mcdonald-listowel",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-212",
+    "kind": "service_ontario",
+    "city": "Lively",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Regional Rd 24 and Jacobson",
+    "address": "140 Regional Road 24",
+    "locality": "Lively",
+    "coordinates": [
+      -81.140816,
+      46.423255999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/regional-rd-24-and-jacobson-lively",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11863",
+    "kind": "service_ontario",
+    "city": "London",
+    "area": "Middlesex",
+    "name": "ServiceOntario — Dundas and Beatrice",
+    "address": "1790 Dundas Street East, Unit 18",
+    "locality": "London",
+    "coordinates": [
+      -81.1823,
+      43.00355
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dundas-and-beatrice-london",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12098",
+    "kind": "service_ontario",
+    "city": "London",
+    "area": "Middlesex",
+    "name": "ServiceOntario — Dundas and Talbot",
+    "address": "100 Dundas Street",
+    "locality": "London",
+    "coordinates": [
+      -81.25272,
+      42.983356
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dundas-and-talbot-london",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15320",
+    "kind": "service_ontario",
+    "city": "London",
+    "area": "Middlesex",
+    "name": "ServiceOntario — Fanshawe Park and Hyde Park",
+    "address": "1280 Fanshawe Park Road West",
+    "locality": "London",
+    "coordinates": [
+      -81.33015999999999,
+      43.009743
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/fanshawe-park-and-hyde-park-london",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11865",
+    "kind": "service_ontario",
+    "city": "London",
+    "area": "Middlesex",
+    "name": "ServiceOntario — Wharncliffe and Campbell",
+    "address": "2295 Wharncliffe Road South",
+    "locality": "London",
+    "coordinates": [
+      -81.29132,
+      42.912743
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wharncliffe-and-campbell-london",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11158",
+    "kind": "service_ontario",
+    "city": "Lucan",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main and Oak",
+    "address": "186 Main Street",
+    "locality": "Lucan",
+    "coordinates": [
+      -81.404724,
+      43.188731999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-oak-lucan",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-124",
+    "kind": "service_ontario",
+    "city": "MacTier",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Moose Deer Point: Recreation Centre",
+    "address": "3720 Twelve Mile Bay Road",
+    "locality": "MacTier",
+    "coordinates": [
+      -80.003815,
+      45.08011
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/moose-deer-point-recreation-centre-mactier",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-11881",
+    "kind": "service_ontario",
+    "city": "MacTier",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Muskoka and Station",
+    "address": "12 Muskoka Road",
+    "locality": "MacTier",
+    "coordinates": [
+      -79.768166,
+      45.136375
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/muskoka-and-station-mactier",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-221",
+    "kind": "service_ontario",
+    "city": "Madoc",
+    "area": "Hastings",
+    "name": "ServiceOntario — Durham and St Lawrence",
+    "address": "47 Durham Street South",
+    "locality": "Madoc",
+    "coordinates": [
+      -77.47243499999999,
+      44.50466
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/durham-and-st-lawrence-madoc",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15300",
+    "kind": "service_ontario",
+    "city": "Magnetawan",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Community Centre",
+    "address": "4304 Highway 520",
+    "locality": "Magnetawan",
+    "coordinates": [
+      -79.64390999999999,
+      45.665848
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/community-centre-magnetawan",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-11206",
+    "kind": "service_ontario",
+    "city": "Manitouwadge",
+    "area": "Thunder Bay",
+    "name": "ServiceOntario — Manitou and Station",
+    "address": "40 Manitou Road, Suite 101",
+    "locality": "Manitouwadge",
+    "coordinates": [
+      -85.82820000000001,
+      49.125954
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/manitou-and-station-manitouwadge",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11584",
+    "kind": "service_ontario",
+    "city": "Marathon",
+    "area": "Thunder Bay",
+    "name": "ServiceOntario — Peninsula and Johnston",
+    "address": "52 Peninsula Road, Unit 105",
+    "locality": "Marathon",
+    "coordinates": [
+      -86.363,
+      48.734700000000004
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/peninsula-and-johnston-marathon",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11882",
+    "kind": "service_ontario",
+    "city": "Markham",
+    "area": "York",
+    "name": "ServiceOntario — Highway 7 and Galsworthy",
+    "address": "5694 Highway 7, Unit 2A",
+    "locality": "Markham",
+    "coordinates": [
+      -79.26830000000001,
+      43.872043999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-7-and-galsworthy-markham",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11561",
+    "kind": "service_ontario",
+    "city": "Markham",
+    "area": "York",
+    "name": "ServiceOntario — Highway 7 and Kennedy",
+    "address": "4580 Highway 7",
+    "locality": "Markham",
+    "coordinates": [
+      -79.30648,
+      43.86257
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-7-and-kennedy-markham",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11543",
+    "kind": "service_ontario",
+    "city": "Matheson",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 11 and 4th",
+    "address": "349 Highway 11",
+    "locality": "Matheson",
+    "coordinates": [
+      -80.468544,
+      48.532543
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-11-and-4th-matheson",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11883",
+    "kind": "service_ontario",
+    "city": "Mattawa",
+    "area": "Nipissing",
+    "name": "ServiceOntario — Pine and McConnell",
+    "address": "401 Pine Street",
+    "locality": "Mattawa",
+    "coordinates": [
+      -78.70228999999999,
+      46.316902
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/pine-and-mcconnell-mattawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13820",
+    "kind": "service_ontario",
+    "city": "Meaford",
+    "area": "Grey",
+    "name": "ServiceOntario — Sykes and Parker",
+    "address": "150 Sykes Street North",
+    "locality": "Meaford",
+    "coordinates": [
+      -80.59329,
+      44.61026
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/sykes-and-parker-meaford",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11544",
+    "kind": "service_ontario",
+    "city": "Midland",
+    "area": "Simcoe",
+    "name": "ServiceOntario — Huronia Mall",
+    "address": "9225 Highway 93, Unit 20",
+    "locality": "Midland",
+    "coordinates": [
+      -79.90908,
+      44.73835
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/huronia-mall-midland",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-233",
+    "kind": "service_ontario",
+    "city": "Millbrook",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — King and Union",
+    "address": "8 King Street East",
+    "locality": "Millbrook",
+    "coordinates": [
+      -78.44903599999999,
+      44.150577999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-union-millbrook",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12700",
+    "kind": "service_ontario",
+    "city": "Milton",
+    "area": "Halton",
+    "name": "ServiceOntario — Highpoint and Regional Rd 25",
+    "address": "2800 Highpoint Drive, Suite 200",
+    "locality": "Milton",
+    "coordinates": [
+      -79.91040000000001,
+      43.5324
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highpoint-and-regional-rd-25-milton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-234",
+    "kind": "service_ontario",
+    "city": "Milton",
+    "area": "Halton",
+    "name": "ServiceOntario — Milton Mall",
+    "address": "55 Ontario Street South, Unit C20",
+    "locality": "Milton",
+    "coordinates": [
+      -79.87514999999999,
+      43.51828
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/milton-mall-milton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11545",
+    "kind": "service_ontario",
+    "city": "Mindemoya",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 542 and Forest",
+    "address": "6025 Highway 542",
+    "locality": "Mindemoya",
+    "coordinates": [
+      -82.16118999999999,
+      45.732082
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-542-and-forest-mindemoya",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12102",
+    "kind": "service_ontario",
+    "city": "Minden",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 35",
+    "address": "12698 Highway 35",
+    "locality": "Minden",
+    "coordinates": [
+      -78.71314,
+      44.933772999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-35-minden",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14240",
+    "kind": "service_ontario",
+    "city": "Mississauga",
+    "area": "Peel",
+    "name": "ServiceOntario — Dundas and Given",
+    "address": "257 Dundas Street East",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.61023999999999,
+      43.58593
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dundas-and-given-mississauga",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11887",
+    "kind": "service_ontario",
+    "city": "Mississauga",
+    "area": "Peel",
+    "name": "ServiceOntario — Hurontario and Eglinton",
+    "address": "5035 Hurontario Street, Unit 13",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.65356,
+      43.608481999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/hurontario-and-eglinton-mississauga",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11886",
+    "kind": "service_ontario",
+    "city": "Mississauga",
+    "area": "Peel",
+    "name": "ServiceOntario — Mississauga and Argentia",
+    "address": "1900 Minnesota Court, Unit 122",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.74145999999999,
+      43.60347
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/mississauga-and-argentia-mississauga",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12178",
+    "kind": "service_ontario",
+    "city": "Mississauga",
+    "area": "Peel",
+    "name": "ServiceOntario — Westdale Mall",
+    "address": "1151 Dundas Street West, Unit 14",
+    "locality": "Mississauga",
+    "coordinates": [
+      -79.64529,
+      43.557311999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/westdale-mall-mississauga",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-242",
+    "kind": "service_ontario",
+    "city": "Mitchell",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Ontario and St David",
+    "address": "154A Ontario Road, Main Floor",
+    "locality": "Mitchell",
+    "coordinates": [
+      -81.19359,
+      43.465965
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/ontario-and-st-david-mitchell",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-468",
+    "kind": "service_ontario",
+    "city": "Moosonee",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Revillion and Butcher",
+    "address": "34 Revillion Road, Unit 808",
+    "locality": "Moosonee",
+    "coordinates": [
+      -80.63687,
+      51.274432999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/revillion-and-butcher-moosonee",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13220",
+    "kind": "service_ontario",
+    "city": "Morrisburg",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — 5th and St Lawrence",
+    "address": "8 5th Street West",
+    "locality": "Morrisburg",
+    "coordinates": [
+      -75.185684,
+      44.899437
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/5th-and-st-lawrence-morrisburg",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11461",
+    "kind": "service_ontario",
+    "city": "Mount Forest",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Main and Wellington",
+    "address": "165 Main Street South, Unit 2",
+    "locality": "Mount Forest",
+    "coordinates": [
+      -80.73473,
+      43.980965
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-wellington-mount-forest",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13221",
+    "kind": "service_ontario",
+    "city": "Napanee",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Snow and Advance",
+    "address": "7 Snow Road, Unit 2",
+    "locality": "Napanee",
+    "coordinates": [
+      -76.9542,
+      44.2566
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/snow-and-advance-napanee",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11900",
+    "kind": "service_ontario",
+    "city": "New Hamburg",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Mill and Jacob",
+    "address": "100 Mill Street, Unit B",
+    "locality": "New Hamburg",
+    "coordinates": [
+      -80.71059,
+      43.37978
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/mill-and-jacob-new-hamburg",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-469",
+    "kind": "service_ontario",
+    "city": "New Liskeard",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Armstrong and Heard",
+    "address": "280 Armstrong Street",
+    "locality": "New Liskeard",
+    "coordinates": [
+      -79.67181,
+      47.515249999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/armstrong-and-heard-new-liskeard",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-96",
+    "kind": "service_ontario",
+    "city": "Newbury",
+    "area": "Middlesex",
+    "name": "ServiceOntario — Hagerty and Concession",
+    "address": "22789 Hagerty Road",
+    "locality": "Newbury",
+    "coordinates": [
+      -81.793915,
+      42.681137
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/hagerty-and-concession-newbury",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11901",
+    "kind": "service_ontario",
+    "city": "Newmarket",
+    "area": "York",
+    "name": "ServiceOntario — Yonge and Dawson Manor",
+    "address": "17810 Yonge Street, Building A",
+    "locality": "Newmarket",
+    "coordinates": [
+      -79.48498,
+      44.06091
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/yonge-and-dawson-manor-newmarket",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11902",
+    "kind": "service_ontario",
+    "city": "Niagara Falls",
+    "area": "Niagara",
+    "name": "ServiceOntario — Thorold Stone and Confederation",
+    "address": "6788 Thorold Stone Road, Unit 4",
+    "locality": "Niagara Falls",
+    "coordinates": [
+      -79.10907,
+      43.114788
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/thorold-stone-and-confederation-niagara-falls",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11903",
+    "kind": "service_ontario",
+    "city": "Niagara-on-the-Lake",
+    "area": "Niagara",
+    "name": "ServiceOntario — Niagara Stone and Four Mile Creek",
+    "address": "1501 Niagara Stone Road",
+    "locality": "Niagara-on-the-Lake",
+    "coordinates": [
+      -79.12226,
+      43.221195
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/niagara-stone-and-four-mile-creek-niagara-on-the-lake",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12176",
+    "kind": "service_ontario",
+    "city": "Nipigon",
+    "area": "Thunder Bay",
+    "name": "ServiceOntario — Wadsworth and Greenmantle",
+    "address": "5 Wadsworth Drive",
+    "locality": "Nipigon",
+    "coordinates": [
+      -88.26829,
+      49.005657
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wadsworth-and-greenmantle-nipigon",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12172",
+    "kind": "service_ontario",
+    "city": "North Bay",
+    "area": "Nipissing",
+    "name": "ServiceOntario — McKeown and Gormanville",
+    "address": "447 McKeown Avenue, Unit 111",
+    "locality": "North Bay",
+    "coordinates": [
+      -79.48537999999999,
+      46.333619999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/mckeown-and-gormanville-north-bay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11906",
+    "kind": "service_ontario",
+    "city": "North Bay",
+    "area": "Nipissing",
+    "name": "ServiceOntario — Stockdale and Airport",
+    "address": "955 Stockdale Road, Unit 5",
+    "locality": "North Bay",
+    "coordinates": [
+      -79.46388,
+      46.334156
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/stockdale-and-airport-north-bay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11908",
+    "kind": "service_ontario",
+    "city": "Norwich",
+    "area": "Oxford",
+    "name": "ServiceOntario — Main West and Washington",
+    "address": "34B Main Street West",
+    "locality": "Norwich",
+    "coordinates": [
+      -80.59879,
+      42.987564
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-west-and-washington-norwich",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11985",
+    "kind": "service_ontario",
+    "city": "Norwood",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — County Road 45 and Highway 7",
+    "address": "2373B County Road 45",
+    "locality": "Norwood",
+    "coordinates": [
+      -77.97962,
+      44.38228
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/county-road-45-and-highway-7-norwood",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11912",
+    "kind": "service_ontario",
+    "city": "Oakville",
+    "area": "Halton",
+    "name": "ServiceOntario — Cross and Lyons",
+    "address": "105 Cross Avenue, Unit A9",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.68674999999999,
+      43.453747
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/cross-and-lyons-oakville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11405",
+    "kind": "service_ontario",
+    "city": "Oakville",
+    "area": "Halton",
+    "name": "ServiceOntario — North Service and Dorval",
+    "address": "220 North Service Road West, Suite P5030",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.70264999999999,
+      43.448975
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/north-service-and-dorval-oakville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14820",
+    "kind": "service_ontario",
+    "city": "Oakville",
+    "area": "Halton",
+    "name": "ServiceOntario — Pacific and Wyecroft",
+    "address": "760 Pacific Road, Unit 29",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.73371999999999,
+      43.411366
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/pacific-and-wyecroft-oakville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11888",
+    "kind": "service_ontario",
+    "city": "Oakville",
+    "area": "Halton",
+    "name": "ServiceOntario — Winston Churchill and Dundas",
+    "address": "2460 Winston Churchill Boulevard",
+    "locality": "Oakville",
+    "coordinates": [
+      -79.68146999999999,
+      43.522037999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/winston-churchill-and-dundas-oakville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12760",
+    "kind": "service_ontario",
+    "city": "Orangeville",
+    "area": "Dufferin",
+    "name": "ServiceOntario — Broadway and 4th",
+    "address": "41 Broadway Avenue, Unit 7",
+    "locality": "Orangeville",
+    "coordinates": [
+      -80.08955,
+      43.921745
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/broadway-and-4th-orangeville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-264",
+    "kind": "service_ontario",
+    "city": "Orillia",
+    "area": "Simcoe",
+    "name": "ServiceOntario — West and Highway 12",
+    "address": "575 West Street South, Unit 6",
+    "locality": "Orillia",
+    "coordinates": [
+      -79.40948499999999,
+      44.594629999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/west-and-highway-12-orillia",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11914",
+    "kind": "service_ontario",
+    "city": "Oshawa",
+    "area": "Durham",
+    "name": "ServiceOntario — Midtown Mall",
+    "address": "200 John Street West",
+    "locality": "Oshawa",
+    "coordinates": [
+      -78.868164,
+      43.894222
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/midtown-mall-oshawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11915",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — Bank and Alta Vista",
+    "address": "1800 Bank Street, Unit 5",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.66539,
+      45.371784
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bank-and-alta-vista-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12091",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — Carling and Woodroffe",
+    "address": "2121 Carling Avenue, Unit 14",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.76868,
+      45.373149999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/carling-and-woodroffe-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-15360",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — Elgin and Laurier",
+    "address": "161 Elgin Street, 4th Floor",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.69195599999999,
+      45.42124
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/elgin-and-laurier-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-249",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — Merivale and Slack",
+    "address": "1948 Merivale Road, Unit 101",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.72019,
+      45.32645
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/merivale-and-slack-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14780",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — Ogilvie and Eastvale",
+    "address": "2339 Ogilvie Road, Unit 14",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.597916,
+      45.451682999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/ogilvie-and-eastvale-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12089",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — Ottawa City Hall",
+    "address": "110 Laurier Avenue West",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.69080000000001,
+      45.421879999999994
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/ottawa-city-hall-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11913",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — St Joseph",
+    "address": "2864 St. Joseph Boulevard",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.51881999999999,
+      45.473845999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/st-joseph-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11558",
+    "kind": "service_ontario",
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "name": "ServiceOntario — Stittsville Main and Carleton Cathcart",
+    "address": "1626 Stittsville Main Street, Unit 3",
+    "locality": "Ottawa",
+    "coordinates": [
+      -75.916245,
+      45.254196
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/stittsville-main-and-carleton-cathcart-ottawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12085",
+    "kind": "service_ontario",
+    "city": "Owen Sound",
+    "area": "Grey",
+    "name": "ServiceOntario — 1st and 14th",
+    "address": "1400 First Avenue West, Unit 2",
+    "locality": "Owen Sound",
+    "coordinates": [
+      -80.94590000000001,
+      44.573800000000006
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/1st-and-14th-owen-sound",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-270",
+    "kind": "service_ontario",
+    "city": "Paris",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Grand River and Trillium",
+    "address": "300 Grand River Street North",
+    "locality": "Paris",
+    "coordinates": [
+      -80.3899,
+      43.210453
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/grand-river-and-trillium-paris",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11552",
+    "kind": "service_ontario",
+    "city": "Parkhill",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Parkhill Main and King",
+    "address": "229 Parkhill Main Street",
+    "locality": "Parkhill",
+    "coordinates": [
+      -81.68464999999999,
+      43.162555999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/parkhill-main-and-king-parkhill",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-471",
+    "kind": "service_ontario",
+    "city": "Parry Sound",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Bay",
+    "address": "7A Bay Street",
+    "locality": "Parry Sound",
+    "coordinates": [
+      -80.03784999999999,
+      45.338837
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bay-parry-sound",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11181",
+    "kind": "service_ontario",
+    "city": "Pembroke",
+    "area": "Renfrew",
+    "name": "ServiceOntario — Pembroke and Elizabeth",
+    "address": "400 Pembroke Street East",
+    "locality": "Pembroke",
+    "coordinates": [
+      -77.10200499999999,
+      45.827453999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/pembroke-and-elizabeth-pembroke",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-275",
+    "kind": "service_ontario",
+    "city": "Perth",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Dufferin and Lanark",
+    "address": "99A Dufferin Street",
+    "locality": "Perth",
+    "coordinates": [
+      -76.26971999999999,
+      44.907689999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dufferin-and-lanark-perth",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13180",
+    "kind": "service_ontario",
+    "city": "Petawawa",
+    "area": "Renfrew",
+    "name": "ServiceOntario — Ypres and Festubert",
+    "address": "14 Ypres Boulevard",
+    "locality": "Petawawa",
+    "coordinates": [
+      -77.277,
+      45.911697
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/ypres-and-festubert-petawawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12169",
+    "kind": "service_ontario",
+    "city": "Peterborough",
+    "area": "Peterborough",
+    "name": "ServiceOntario — Robinson Place",
+    "address": "300 Water Street, 1st Floor",
+    "locality": "Peterborough",
+    "coordinates": [
+      -78.31873999999999,
+      44.302616
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/robinson-place-peterborough",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11919",
+    "kind": "service_ontario",
+    "city": "Petrolia",
+    "area": "Lambton",
+    "name": "ServiceOntario — Petrolia and Centre",
+    "address": "4178 Petrolia Line",
+    "locality": "Petrolia",
+    "coordinates": [
+      -82.14776599999999,
+      42.882145
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/petrolia-and-centre-petrolia",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11920",
+    "kind": "service_ontario",
+    "city": "Pickering",
+    "area": "Durham",
+    "name": "ServiceOntario — Bayly and Liverpool",
+    "address": "1410 Bayly Street, Unit 2",
+    "locality": "Pickering",
+    "coordinates": [
+      -79.08180999999999,
+      43.830433
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bayly-and-liverpool-pickering",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11982",
+    "kind": "service_ontario",
+    "city": "Pickle Lake",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Anne and Pickle Lake",
+    "address": "2 Anne Street South",
+    "locality": "Pickle Lake",
+    "coordinates": [
+      -90.19169,
+      51.46709
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/anne-and-pickle-lake-pickle-lake",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13362",
+    "kind": "service_ontario",
+    "city": "Picton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Picton Courthouse",
+    "address": "1 Pitt Street",
+    "locality": "Picton",
+    "coordinates": [
+      -77.13465,
+      44.007045999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/picton-courthouse-picton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-281",
+    "kind": "service_ontario",
+    "city": "Port Colborne",
+    "area": "Niagara",
+    "name": "ServiceOntario — King and Clarence",
+    "address": "216 King Street",
+    "locality": "Port Colborne",
+    "coordinates": [
+      -79.25153,
+      42.885773
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-clarence-port-colborne",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11474",
+    "kind": "service_ontario",
+    "city": "Port Dover",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Market and Bridge",
+    "address": "215 Market Street East",
+    "locality": "Port Dover",
+    "coordinates": [
+      -80.20027,
+      42.78863
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/market-and-bridge-port-dover",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11923",
+    "kind": "service_ontario",
+    "city": "Port Elgin",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Goderich and Emma",
+    "address": "559 Goderich Street, Unit 119",
+    "locality": "Port Elgin",
+    "coordinates": [
+      -81.38982399999999,
+      44.434779999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/goderich-and-emma-port-elgin",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-284",
+    "kind": "service_ontario",
+    "city": "Port Hope",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Queen and Augusta",
+    "address": "58 Queen Street",
+    "locality": "Port Hope",
+    "coordinates": [
+      -78.29384,
+      43.948676999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/queen-and-augusta-port-hope",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-285",
+    "kind": "service_ontario",
+    "city": "Port Perry",
+    "area": "Durham",
+    "name": "ServiceOntario — Water and Casimir",
+    "address": "72 Water Street",
+    "locality": "Port Perry",
+    "coordinates": [
+      -78.94053,
+      44.103004
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/water-and-casimir-port-perry",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-286",
+    "kind": "service_ontario",
+    "city": "Port Rowan",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Bay and Lakeshore",
+    "address": "1115 Bay Street",
+    "locality": "Port Rowan",
+    "coordinates": [
+      -80.45524999999999,
+      42.629757
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bay-and-lakeshore-port-rowan",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-287",
+    "kind": "service_ontario",
+    "city": "Powassan",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Powassan Community Centre ",
+    "address": "250 Clark Street",
+    "locality": "Powassan",
+    "coordinates": [
+      -79.36483,
+      46.082325
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/powassan-community-centre-powassan",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-288",
+    "kind": "service_ontario",
+    "city": "Prescott",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — King and Edward",
+    "address": "132 King Street East",
+    "locality": "Prescott",
+    "coordinates": [
+      -75.5126,
+      44.710792999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-edward-prescott",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11601",
+    "kind": "service_ontario",
+    "city": "Rainy River",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — 4th and Atwood",
+    "address": "334 4th Street",
+    "locality": "Rainy River",
+    "coordinates": [
+      -94.568,
+      48.7212
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/4th-and-atwood-rainy-river",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11318",
+    "kind": "service_ontario",
+    "city": "Red Lake",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Howey and Patricia",
+    "address": "227 Howey Street",
+    "locality": "Red Lake",
+    "coordinates": [
+      -93.828926,
+      51.01808
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/howey-and-patricia-red-lake",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-430",
+    "kind": "service_ontario",
+    "city": "Renfrew",
+    "area": "Renfrew",
+    "name": "ServiceOntario — Plaunt and Prince",
+    "address": "316 Plaunt Street South",
+    "locality": "Renfrew",
+    "coordinates": [
+      -76.681046,
+      45.470394
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/plaunt-and-prince-renfrew",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11475",
+    "kind": "service_ontario",
+    "city": "Richmond Hill",
+    "area": "York",
+    "name": "ServiceOntario — Yonge and Bernard",
+    "address": "10909 Yonge Street, Unit 8",
+    "locality": "Richmond Hill",
+    "coordinates": [
+      -79.43970499999999,
+      43.89394
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/yonge-and-bernard-richmond-hill",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-294",
+    "kind": "service_ontario",
+    "city": "Rockland",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Laporte and Chamberland",
+    "address": "928 Laporte Street, Unit 140",
+    "locality": "Rockland",
+    "coordinates": [
+      -75.30418999999999,
+      45.540318
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/laporte-and-chamberland-rockland",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-344",
+    "kind": "service_ontario",
+    "city": "Rodney",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Furnival and Victoria",
+    "address": "216 Furnival Road",
+    "locality": "Rodney",
+    "coordinates": [
+      -81.68162,
+      42.566649999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/furnival-and-victoria-rodney",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12099",
+    "kind": "service_ontario",
+    "city": "Sarnia",
+    "area": "Lambton",
+    "name": "ServiceOntario — Christina and Errol",
+    "address": "700 Christina Street North, Unit 102",
+    "locality": "Sarnia",
+    "coordinates": [
+      -82.39627999999999,
+      42.988506
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/christina-and-errol-sarnia",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-296",
+    "kind": "service_ontario",
+    "city": "Sault Ste. Marie",
+    "area": "Algoma",
+    "name": "ServiceOntario — Bruce and Wilson",
+    "address": "237 Bruce Street",
+    "locality": "Sault Ste. Marie",
+    "coordinates": [
+      -84.331604,
+      46.516839999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bruce-and-wilson-sault-ste-marie",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12174",
+    "kind": "service_ontario",
+    "city": "Sault Ste. Marie",
+    "area": "Algoma",
+    "name": "ServiceOntario — Queen and Elgin",
+    "address": "420 Queen Street East, Unit 101",
+    "locality": "Sault Ste. Marie",
+    "coordinates": [
+      -84.33368,
+      46.51211
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/queen-and-elgin-sault-ste-marie",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-300",
+    "kind": "service_ontario",
+    "city": "Shelburne",
+    "area": "Dufferin",
+    "name": "ServiceOntario — County Road 11",
+    "address": "485289 County Road 11, Unit 2",
+    "locality": "Shelburne",
+    "coordinates": [
+      -80.19870999999999,
+      44.069443
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/county-road-11-shelburne",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11320",
+    "kind": "service_ontario",
+    "city": "Simcoe",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Frederick Hobson and Queensway",
+    "address": "50 Frederick Hobson VC Drive",
+    "locality": "Simcoe",
+    "coordinates": [
+      -80.330795,
+      42.838325999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/frederick-hobson-and-queensway-simcoe",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-455",
+    "kind": "service_ontario",
+    "city": "Sioux Lookout",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Queen and 4th",
+    "address": "62 Queen Street",
+    "locality": "Sioux Lookout",
+    "coordinates": [
+      -91.91675599999999,
+      50.100322999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/queen-and-4th-sioux-lookout",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12103",
+    "kind": "service_ontario",
+    "city": "Smiths Falls",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Cornelia",
+    "address": "88 Cornelia Street West, Unit B",
+    "locality": "Smiths Falls",
+    "coordinates": [
+      -76.02915999999999,
+      44.90665
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/cornelia-smiths-falls",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11477",
+    "kind": "service_ontario",
+    "city": "Smithville",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Griffin and Convenient",
+    "address": "124 Griffin Street North",
+    "locality": "Smithville",
+    "coordinates": [
+      -79.546196,
+      43.098602
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/griffin-and-convenient-smithville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11556",
+    "kind": "service_ontario",
+    "city": "Smooth Rock Falls",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — 2nd and Fourth",
+    "address": "32 Second Avenue",
+    "locality": "Smooth Rock Falls",
+    "coordinates": [
+      -81.63324,
+      49.28033
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/2nd-and-fourth-smooth-rock-falls",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11943",
+    "kind": "service_ontario",
+    "city": "Spragge",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 17",
+    "address": "4663 Highway 17 West",
+    "locality": "Spragge",
+    "coordinates": [
+      -82.60293999999999,
+      46.211754
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-17-spragge",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11944",
+    "kind": "service_ontario",
+    "city": "St. Catharines",
+    "area": "Niagara",
+    "name": "ServiceOntario — Scott and Vine",
+    "address": "350 Scott Street, Unit 110",
+    "locality": "St. Catharines",
+    "coordinates": [
+      -79.23223999999999,
+      43.187622
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/scott-and-vine-st-catharines",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12220",
+    "kind": "service_ontario",
+    "city": "St. Catharines",
+    "area": "Niagara",
+    "name": "ServiceOntario — St. Paul and Carlisle",
+    "address": "301 St. Paul Street, Main Floor",
+    "locality": "St. Catharines",
+    "coordinates": [
+      -79.24210000000001,
+      43.159718
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/st-paul-and-carlisle-st-catharines",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-308",
+    "kind": "service_ontario",
+    "city": "St. Charles",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — King and Highway 535",
+    "address": "2 King Street East",
+    "locality": "St. Charles",
+    "coordinates": [
+      -80.41602999999999,
+      46.362469999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-highway-535-st-charles",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-309",
+    "kind": "service_ontario",
+    "city": "St. Marys",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — James and Southvale",
+    "address": "408 James Street South",
+    "locality": "St. Marys",
+    "coordinates": [
+      -81.13472999999999,
+      43.247963
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/james-and-southvale-st-marys",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11479",
+    "kind": "service_ontario",
+    "city": "St. Thomas",
+    "area": "Elgin",
+    "name": "ServiceOntario — Wellington and Highview",
+    "address": "417 Wellington Street, Unit 151",
+    "locality": "St. Thomas",
+    "coordinates": [
+      -81.15988999999999,
+      42.775894
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wellington-and-highview-st-thomas",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11946",
+    "kind": "service_ontario",
+    "city": "Stouffville",
+    "area": "York",
+    "name": "ServiceOntario — Sandiford and Main",
+    "address": "37 Sandiford Drive, Unit 106",
+    "locality": "Stouffville",
+    "coordinates": [
+      -79.269516,
+      43.965424
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/sandiford-and-main-stouffville",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11348",
+    "kind": "service_ontario",
+    "city": "Stratford",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Lorne and Erie",
+    "address": "59 Lorne Avenue East, Suite B",
+    "locality": "Stratford",
+    "coordinates": [
+      -80.99506,
+      43.3537
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/lorne-and-erie-stratford",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11947",
+    "kind": "service_ontario",
+    "city": "Strathroy",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Carroll and Caradoc",
+    "address": "425 Caradoc Street South, Unit 1",
+    "locality": "Strathroy",
+    "coordinates": [
+      -81.61164,
+      42.947500000000005
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/carroll-and-caradoc-strathroy",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12107",
+    "kind": "service_ontario",
+    "city": "Sturgeon Falls",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — King and Market",
+    "address": "94 King Street, Unit 8",
+    "locality": "Sturgeon Falls",
+    "coordinates": [
+      -79.92935,
+      46.371894999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/king-and-market-sturgeon-falls",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11481",
+    "kind": "service_ontario",
+    "city": "Sudbury",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Elm and Beech",
+    "address": "40 Elm Street",
+    "locality": "Sudbury",
+    "coordinates": [
+      -80.99391,
+      46.493427
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/elm-and-beech-sudbury",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12223",
+    "kind": "service_ontario",
+    "city": "Sudbury",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Larch and Brady",
+    "address": "199 Larch Street, Suite 300",
+    "locality": "Sudbury",
+    "coordinates": [
+      -80.98926999999999,
+      46.4912
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/larch-and-brady-sudbury",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11559",
+    "kind": "service_ontario",
+    "city": "Sundridge",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 124 and Albert",
+    "address": "10340 Highway 124",
+    "locality": "Sundridge",
+    "coordinates": [
+      -79.40026,
+      45.76638
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-124-and-albert-sundridge",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-319",
+    "kind": "service_ontario",
+    "city": "Sutton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Dalton and Baseline",
+    "address": "20865 Dalton Road",
+    "locality": "Sutton",
+    "coordinates": [
+      -79.36341,
+      44.307407
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dalton-and-baseline-sutton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12109",
+    "kind": "service_ontario",
+    "city": "Terrace Bay",
+    "area": "Thunder Bay",
+    "name": "ServiceOntario — Highway 17",
+    "address": "1004 Highway 17",
+    "locality": "Terrace Bay",
+    "coordinates": [
+      -87.083,
+      48.816500000000005
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-17-terrace-bay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11850",
+    "kind": "service_ontario",
+    "city": "Thessalon",
+    "area": "Algoma",
+    "name": "ServiceOntario — Main and Genelle",
+    "address": "214 Main Street",
+    "locality": "Thessalon",
+    "coordinates": [
+      -83.55654,
+      46.257923
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/main-and-genelle-thessalon",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11950",
+    "kind": "service_ontario",
+    "city": "Thornhill",
+    "area": "York",
+    "name": "ServiceOntario — Steeles at Yorkville North",
+    "address": "100 Steeles Avenue West, Unit 21A",
+    "locality": "Thornhill",
+    "coordinates": [
+      -79.42546999999999,
+      43.7978
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/steeles-at-yorkville-north-thornhill",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11953",
+    "kind": "service_ontario",
+    "city": "Thunder Bay",
+    "area": "Thunder Bay",
+    "name": "ServiceOntario — Balmoral and Cameron",
+    "address": "400 Balmoral Place, Unit B",
+    "locality": "Thunder Bay",
+    "coordinates": [
+      -89.25796,
+      48.38964
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/balmoral-and-cameron-thunder-bay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13320",
+    "kind": "service_ontario",
+    "city": "Thunder Bay",
+    "area": "Thunder Bay",
+    "name": "ServiceOntario — James and Arthur",
+    "address": "435 James Street South, Unit 113",
+    "locality": "Thunder Bay",
+    "coordinates": [
+      -89.28975,
+      48.379963
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/james-and-arthur-thunder-bay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14380",
+    "kind": "service_ontario",
+    "city": "Thunder Bay",
+    "area": "Thunder Bay",
+    "name": "ServiceOntario — Red River and Rupert",
+    "address": "581 Red River Road, Unit 103",
+    "locality": "Thunder Bay",
+    "coordinates": [
+      -89.238266,
+      48.439228
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/red-river-and-rupert-thunder-bay",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-325",
+    "kind": "service_ontario",
+    "city": "Tilbury",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Queen and Young",
+    "address": "52 Queen Street North",
+    "locality": "Tilbury",
+    "coordinates": [
+      -82.43208,
+      42.260535999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/queen-and-young-tilbury",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11560",
+    "kind": "service_ontario",
+    "city": "Tillsonburg",
+    "area": "Oxford",
+    "name": "ServiceOntario — Broadway and Bridge",
+    "address": "200 Broadway Street",
+    "locality": "Tillsonburg",
+    "coordinates": [
+      -80.72802999999999,
+      42.862057
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/broadway-and-bridge-tillsonburg",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11414",
+    "kind": "service_ontario",
+    "city": "Timmins",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Pine and Algonquin",
+    "address": "38 Pine Street North, Main Floor",
+    "locality": "Timmins",
+    "coordinates": [
+      -81.32813,
+      48.477042999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/pine-and-algonquin-timmins",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12043",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Bay and College",
+    "address": "777 Bay Street, Lower Level",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.38380000000001,
+      43.660900000000005
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bay-and-college-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12177",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Bloor and Islington",
+    "address": "3300 Bloor Street West, Unit 142",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.52216,
+      43.64505
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bloor-and-islington-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11860",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Brentcliffe and Eglinton",
+    "address": "945 Eglinton Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.3585,
+      43.71407
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/brentcliffe-and-eglinton-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12228",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Cedarbrae Mall",
+    "address": "3495 Lawrence Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.22790499999999,
+      43.757667999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/cedarbrae-mall-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14200",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Church and Isabella",
+    "address": "614 Church Street, Unit 2",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.382324,
+      43.668484
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/church-and-isabella-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11437",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Cloverdale Mall",
+    "address": "250 The East Mall, Unit 193",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.5562,
+      43.632023
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/cloverdale-mall-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11758",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Danforth and Victoria Park",
+    "address": "3003 Danforth Avenue, Unit 19",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.29106999999999,
+      43.689583
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/danforth-and-victoria-park-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11759",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Don Mills and Finch",
+    "address": "3555 Don Mills Road, Unit 10",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.35441,
+      43.79419
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/don-mills-and-finch-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11956",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Dufferin and Briarhill",
+    "address": "2700 Dufferin Street, Unit 54",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.453316,
+      43.70249
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dufferin-and-briarhill-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11955",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Dundas and Euclid",
+    "address": "846 Dundas Street West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.41019399999999,
+      43.65157
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dundas-and-euclid-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11941",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Eglinton and Warden",
+    "address": "1980 Eglinton Avenue East",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.28430999999999,
+      43.72952
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/eglinton-and-warden-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11210",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Highway 27 and Finch",
+    "address": "35 Woodbine Downs Boulevard",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.60634999999999,
+      43.735991999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-27-and-finch-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11439",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — O'Connor and Victoria Park",
+    "address": "1871 O’Connor Drive, Units 3 & 4",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.30289499999999,
+      43.722107
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/oconnor-and-victoria-park-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11801",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Sheppard and Doris",
+    "address": "47 Sheppard Avenue East, Unit 417",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.40803,
+      43.762074
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/sheppard-and-doris-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11907",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Sheppard and Kodiak",
+    "address": "1170 Sheppard Avenue West, Unit 51",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.47001,
+      43.754734
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/sheppard-and-kodiak-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11752",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Sheppard and Shorting",
+    "address": "4800 Sheppard Avenue East, Unit 112",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.25171,
+      43.791412
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/sheppard-and-shorting-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11460",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — St Clair and Old Stock Yards",
+    "address": "2129 St. Clair Avenue West",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.47197,
+      43.670432999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/st-clair-and-old-stock-yards-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11188",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — The Queensway and Kipling",
+    "address": "1255 The Queensway, Unit 16B",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.52367,
+      43.619827
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/the-queensway-and-kipling-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11954",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Victoria and Adelaide",
+    "address": "33 Victoria Street, Unit 150",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.3769,
+      43.650104999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/victoria-and-adelaide-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11983",
+    "kind": "service_ontario",
+    "city": "Toronto",
+    "area": "Toronto",
+    "name": "ServiceOntario — Wincott and Waterford",
+    "address": "250 Wincott Drive, Unit 19B",
+    "locality": "Toronto",
+    "coordinates": [
+      -79.54587599999999,
+      43.680023
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/wincott-and-waterford-toronto",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-332",
+    "kind": "service_ontario",
+    "city": "Trenton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Dundas and Ontario",
+    "address": "15 Dundas Street East",
+    "locality": "Trenton",
+    "coordinates": [
+      -77.57252,
+      44.10379
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dundas-and-ontario-trenton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11487",
+    "kind": "service_ontario",
+    "city": "Uxbridge",
+    "area": "Durham",
+    "name": "ServiceOntario — Campbell and Toronto",
+    "address": "2 Campbell Drive",
+    "locality": "Uxbridge",
+    "coordinates": [
+      -79.12623599999999,
+      44.102866999999996
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/campbell-and-toronto-uxbridge",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12140",
+    "kind": "service_ontario",
+    "city": "Val Caron",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 69 and Main",
+    "address": "2987 Highway 69 North, Unit 4",
+    "locality": "Val Caron",
+    "coordinates": [
+      -81.0078,
+      46.609867
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-69-and-main-val-caron",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11178",
+    "kind": "service_ontario",
+    "city": "Verona",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Highway 38 and Bank",
+    "address": "6697 Highway 38",
+    "locality": "Verona",
+    "coordinates": [
+      -76.694176,
+      44.480644
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/highway-38-and-bank-verona",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13240",
+    "kind": "service_ontario",
+    "city": "Walkerton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Cayley and Jackson",
+    "address": "203 Cayley Street",
+    "locality": "Walkerton",
+    "coordinates": [
+      -81.1507,
+      44.131237
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/cayley-and-jackson-walkerton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11960",
+    "kind": "service_ontario",
+    "city": "Wallaceburg",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Dufferin and 3rd",
+    "address": "1239 Dufferin Avenue",
+    "locality": "Wallaceburg",
+    "coordinates": [
+      -82.39717999999999,
+      42.592903
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dufferin-and-3rd-wallaceburg",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-13821",
+    "kind": "service_ontario",
+    "city": "Waterdown",
+    "area": "Hamilton",
+    "name": "ServiceOntario — South and Innovation Drive",
+    "address": "7 Innovation Drive",
+    "locality": "Waterdown",
+    "coordinates": [
+      -79.918144,
+      43.310275999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/south-and-innovation-drive-waterdown",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11488",
+    "kind": "service_ontario",
+    "city": "Waterloo",
+    "area": "Waterloo",
+    "name": "ServiceOntario — Lexington and Dearborn",
+    "address": "105 Lexington Road, Unit 16",
+    "locality": "Waterloo",
+    "coordinates": [
+      -80.51778999999999,
+      43.486571999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/lexington-and-dearborn-waterloo",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11986",
+    "kind": "service_ontario",
+    "city": "Watford",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Nauvoo and Huron",
+    "address": "5288 Nauvoo Road",
+    "locality": "Watford",
+    "coordinates": [
+      -81.87992,
+      42.94753
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/nauvoo-and-huron-watford",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-457",
+    "kind": "service_ontario",
+    "city": "Wawa",
+    "area": "Algoma",
+    "name": "ServiceOntario — Mission",
+    "address": "48 Mission Road",
+    "locality": "Wawa",
+    "coordinates": [
+      -84.777664,
+      47.988205
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/mission-wawa",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11963",
+    "kind": "service_ontario",
+    "city": "Welland",
+    "area": "Niagara",
+    "name": "ServiceOntario — Niagara and Woodlawn",
+    "address": "800 Niagara Street",
+    "locality": "Welland",
+    "coordinates": [
+      -79.24790999999999,
+      43.016323
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/niagara-and-woodlawn-welland",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14720",
+    "kind": "service_ontario",
+    "city": "Westport",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Bedford and George",
+    "address": "24 Bedford Street",
+    "locality": "Westport",
+    "coordinates": [
+      -76.39726999999999,
+      44.679947
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/bedford-and-george-westport",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11588",
+    "kind": "service_ontario",
+    "city": "Whitby",
+    "area": "Durham",
+    "name": "ServiceOntario — Rossland and Civic Centre",
+    "address": "590 Rossland Road East",
+    "locality": "Whitby",
+    "coordinates": [
+      -78.94412,
+      43.899376
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/rossland-and-civic-centre-whitby",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-14220",
+    "kind": "service_ontario",
+    "city": "Whitby",
+    "area": "Durham",
+    "name": "ServiceOntario — Whitby Mall",
+    "address": "1615 Dundas Street East, Unit 49",
+    "locality": "Whitby",
+    "coordinates": [
+      -78.91056999999999,
+      43.88402
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/whitby-mall-whitby",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-348",
+    "kind": "service_ontario",
+    "city": "White River",
+    "area": "Algoma",
+    "name": "ServiceOntario — Durham and Winnipeg",
+    "address": "102 Durham Street",
+    "locality": "White River",
+    "coordinates": [
+      -85.28094999999999,
+      48.58819
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/durham-and-winnipeg-white-river",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-97",
+    "kind": "service_ontario",
+    "city": "Whitney",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Township of South Algonquin",
+    "address": "7 Third Avenue",
+    "locality": "Whitney",
+    "coordinates": [
+      -78.23501999999999,
+      45.493469999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/township-of-south-algonquin-whitney",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "mobile"
+  },
+  {
+    "id": "so-349",
+    "kind": "service_ontario",
+    "city": "Wiarton",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Berford and Elm",
+    "address": "10175 Berford Street South",
+    "locality": "Wiarton",
+    "coordinates": [
+      -81.13955,
+      44.731865
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/berford-and-elm-wiarton",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11490",
+    "kind": "service_ontario",
+    "city": "Winchester",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Dawley and Highway 31",
+    "address": "12028 Dawley Drive, Unit 2",
+    "locality": "Winchester",
+    "coordinates": [
+      -75.3712,
+      45.085052
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dawley-and-highway-31-winchester",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11967",
+    "kind": "service_ontario",
+    "city": "Windsor",
+    "area": "Essex",
+    "name": "ServiceOntario — Dougall at Dorwin Plaza",
+    "address": "2467 Dougall Avenue",
+    "locality": "Windsor",
+    "coordinates": [
+      -83.025246,
+      42.28742
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dougall-at-dorwin-plaza-windsor",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11966",
+    "kind": "service_ontario",
+    "city": "Windsor",
+    "area": "Essex",
+    "name": "ServiceOntario — Tecumseh and Lauzon",
+    "address": "7100 Tecumseh Road East",
+    "locality": "Windsor",
+    "coordinates": [
+      -82.94327,
+      42.314544999999995
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/tecumseh-and-lauzon-windsor",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-12087",
+    "kind": "service_ontario",
+    "city": "Windsor",
+    "area": "Essex",
+    "name": "ServiceOntario — Windsor City Hall",
+    "address": "400 City Hall Square East, Unit 205",
+    "locality": "Windsor",
+    "coordinates": [
+      -83.03426999999999,
+      42.317448
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/windsor-city-hall-windsor",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-354",
+    "kind": "service_ontario",
+    "city": "Wingham",
+    "area": "Other Ontario",
+    "name": "ServiceOntario — Josephine and Victoria",
+    "address": "185 Josephine Street",
+    "locality": "Wingham",
+    "coordinates": [
+      -81.31358999999999,
+      43.885036
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/josephine-and-victoria-wingham",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11968",
+    "kind": "service_ontario",
+    "city": "Woodbridge",
+    "area": "York",
+    "name": "ServiceOntario — Woodbridge Mall",
+    "address": "7766 Martin Grove Road, Unit 4",
+    "locality": "Woodbridge",
+    "coordinates": [
+      -79.61104,
+      43.776424
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/woodbridge-mall-woodbridge",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  },
+  {
+    "id": "so-11491",
+    "kind": "service_ontario",
+    "city": "Woodstock",
+    "area": "Oxford",
+    "name": "ServiceOntario — Dundas and Clarke",
+    "address": "925 Dundas Street, Unit 5A",
+    "locality": "Woodstock",
+    "coordinates": [
+      -80.73379,
+      43.1338
+    ],
+    "website": "https://www.ontario.ca/locations/serviceontario/dundas-and-clarke-woodstock",
+    "source": "https://www.ontario.ca/locations/serviceontario/all-locations/",
+    "reviewedOn": "2026-12-12",
+    "coordinatePrecision": "mapped",
+    "siteType": "office"
+  }
+]

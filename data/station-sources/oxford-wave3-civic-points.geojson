@@ -1,0 +1,159 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1959,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.83865565764323,
+          42.86004811311915
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1959,
+        "ADDRESSID": 49010,
+        "ADDRESS_NUMBER": 292244,
+        "ROADNAME": "CULLODEN LINE",
+        "MU": "S",
+        "Community": "BROWNSVILLE",
+        "COMMUNITY_ADDRESS": "292244 CULLODEN LINE BROWNSVILLE, SOUTH/WEST OXFORD TWP",
+        "END_DATE": null,
+        "Province": "ON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3678,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5321210133196,
+          43.17193448319993
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3678,
+        "ADDRESSID": 52311,
+        "ADDRESS_NUMBER": 67,
+        "ROADNAME": "GISSING ST",
+        "MU": "B",
+        "Community": "PRINCETON",
+        "COMMUNITY_ADDRESS": "67 GISSING ST PRINCETON, BLANDFORD-BLENHEIM TWP",
+        "END_DATE": null,
+        "Province": "ON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15813,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5321312073587,
+          43.17293892101899
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15813,
+        "ADDRESSID": 25016,
+        "ADDRESS_NUMBER": 65,
+        "ROADNAME": "COWAN ST W",
+        "MU": "B",
+        "Community": "PRINCETON",
+        "COMMUNITY_ADDRESS": "65 COWAN ST W PRINCETON, BLANDFORD-BLENHEIM TWP",
+        "END_DATE": null,
+        "Province": "ON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31964,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.8310570166865,
+          43.08197597001819
+        ]
+      },
+      "properties": {
+        "OBJECTID": 31964,
+        "ADDRESSID": 32572,
+        "ADDRESS_NUMBER": 434696,
+        "ROADNAME": "WEST HILL LINE",
+        "MU": "S",
+        "Community": "BEACHVILLE",
+        "COMMUNITY_ADDRESS": "434696 WEST HILL LINE BEACHVILLE, SOUTH/WEST OXFORD TWP",
+        "END_DATE": null,
+        "Province": "ON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35494,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.52615822724535,
+          43.16779415560255
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35494,
+        "ADDRESSID": 24903,
+        "ADDRESS_NUMBER": 67,
+        "ROADNAME": "MAIN ST S",
+        "MU": "B",
+        "Community": "PRINCETON",
+        "COMMUNITY_ADDRESS": "67 MAIN ST S PRINCETON, BLANDFORD-BLENHEIM TWP",
+        "END_DATE": null,
+        "Province": "ON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38378,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06715156566744,
+          43.21770265647242
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38378,
+        "ADDRESSID": 29704,
+        "ADDRESS_NUMBER": 962992,
+        "ROADNAME": "ROAD 96 ",
+        "MU": "Z",
+        "Community": null,
+        "COMMUNITY_ADDRESS": "962992 ROAD 96 ZORRA TWP",
+        "END_DATE": null,
+        "Province": "ON"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42253,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.79484388698428,
+          42.961111689767066
+        ]
+      },
+      "properties": {
+        "OBJECTID": 42253,
+        "ADDRESSID": 34523,
+        "ADDRESS_NUMBER": 333269,
+        "ROADNAME": "PLANK LINE",
+        "MU": "S",
+        "Community": "MOUNT ELGIN",
+        "COMMUNITY_ADDRESS": "333269 PLANK LINE MOUNT ELGIN, SOUTH/WEST OXFORD TWP",
+        "END_DATE": null,
+        "Province": "ON"
+      }
+    }
+  ]
+}

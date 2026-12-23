@@ -1,0 +1,862 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2472861712137,
+          45.5749979198883
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "ID": 31,
+        "MUNICIPALI": "Algonquins of Pikwakanagan",
+        "CIVICADDRE": "1679 Mishomis Inamo",
+        "PROPNUM": "n/a",
+        "POSTALAREA": "GOLDEN LAKE",
+        "PHONENUM": " ",
+        "STATIONNAM": "Golden Lake Fire Station",
+        "FAXNUM": " ",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9398530899235,
+          45.5101137429136
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "ID": 2,
+        "MUNICIPALI": "Admaston/Bromley",
+        "CIVICADDRE": "5226 Queen Street",
+        "PROPNUM": "474205401525100",
+        "POSTALAREA": "DOUGLAS",
+        "PHONENUM": "?",
+        "STATIONNAM": "Douglas Fire Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4879227019438,
+          46.1006941488638
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "ID": 3,
+        "MUNICIPALI": "Deep River",
+        "CIVICADDRE": "100 Deep River Rd",
+        "PROPNUM": "479600002512700",
+        "POSTALAREA": "DEEP RIVER",
+        "PHONENUM": "613-584-2000",
+        "STATIONNAM": "Deep River Fire Station",
+        "FAXNUM": "613-584-3237",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1213247723181,
+          45.8055003321994
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "ID": 1,
+        "MUNICIPALI": "City of Pembroke",
+        "CIVICADDRE": "200 International Drive",
+        "PROPNUM": "?",
+        "POSTALAREA": "PEMBROKE",
+        "PHONENUM": "613-732-9974",
+        "STATIONNAM": "Pembroke Fire Station",
+        "FAXNUM": "613-732-7673",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1409438995462,
+          45.8184795367372
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "ID": 4,
+        "MUNICIPALI": "Laurentian Valley",
+        "CIVICADDRE": "620 Lorne St East",
+        "PROPNUM": "476606602529510",
+        "POSTALAREA": "PEMBROKE",
+        "PHONENUM": "613-735-1358",
+        "STATIONNAM": "Tri-Township Fire Station",
+        "FAXNUM": "613-735-5962",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4480667790305,
+          46.0169378149434
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "ID": 5,
+        "MUNICIPALI": "Laurentian Hills",
+        "CIVICADDRE": "31061 Highway 17",
+        "PROPNUM": "479209401001900",
+        "POSTALAREA": "CHALK RIVER",
+        "PHONENUM": "613-589-2259",
+        "STATIONNAM": "Laurentian Hills East Fire Hall",
+        "FAXNUM": "6135892259",
+        "EDITDATE": 20070525
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3028419219383,
+          45.4311800143787
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "ID": 6,
+        "MUNICIPALI": "Bonnechere Valley",
+        "CIVICADDRE": "122 Janet Road",
+        "PROPNUM": "473801605500231",
+        "POSTALAREA": "FOYMOUNT",
+        "PHONENUM": " ",
+        "STATIONNAM": "Sebastopol Fire Station",
+        "FAXNUM": " ",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0948356165975,
+          45.5389885797939
+        ]
+      },
+      "properties": {
+        "OBJECTID": 8,
+        "ID": 7,
+        "MUNICIPALI": "Bonnechere Valley",
+        "CIVICADDRE": "49 Bonnechere St East",
+        "PROPNUM": "473803906017600",
+        "POSTALAREA": "EGANVILLE",
+        "PHONENUM": " ",
+        "STATIONNAM": "Eganville Fire Station",
+        "FAXNUM": " ",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5083525201709,
+          45.3121086233598
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "ID": 8,
+        "MUNICIPALI": "Brudenell, Lyndoch & Raglan",
+        "CIVICADDRE": "5962 Palmer Road",
+        "PROPNUM": "471902201027400",
+        "POSTALAREA": "PALMER RAPIDS",
+        "PHONENUM": "613-758-1299",
+        "STATIONNAM": "Hall 1 - Palmer Rapids",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4409875813742,
+          45.2118996979592
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "ID": 9,
+        "MUNICIPALI": "Brudenell, Lyndoch & Raglan",
+        "CIVICADDRE": "38713 Highway 28",
+        "PROPNUM": "471902202003480",
+        "POSTALAREA": "PALMER RAPIDS",
+        "PHONENUM": "613-758-1286",
+        "STATIONNAM": "Hall 2 - Hardwood Lake",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3737662427013,
+          45.3153452984179
+        ]
+      },
+      "properties": {
+        "OBJECTID": 11,
+        "ID": 10,
+        "MUNICIPALI": "Brudenell, Lyndoch & Raglan",
+        "CIVICADDRE": "3400 Quadeville Rd",
+        "PROPNUM": "471901902017500",
+        "POSTALAREA": "QUADEVILLE",
+        "PHONENUM": "613-758-1243",
+        "STATIONNAM": "Hall 3 - Quadeville",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3978362240515,
+          45.4463166951042
+        ]
+      },
+      "properties": {
+        "OBJECTID": 12,
+        "ID": 11,
+        "MUNICIPALI": "Brudenell, Lyndoch & Raglan",
+        "CIVICADDRE": "8020 Opeongo Rd",
+        "PROPNUM": "471901901015300",
+        "POSTALAREA": "BRUDENELL",
+        "PHONENUM": "613-757-0943",
+        "STATIONNAM": "Hall 4 - Brudenell",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6757822676549,
+          45.4864388904111
+        ]
+      },
+      "properties": {
+        "OBJECTID": 13,
+        "ID": 12,
+        "MUNICIPALI": "Madawaska Valley",
+        "CIVICADDRE": "17 Brady Street",
+        "PROPNUM": "472602802560100",
+        "POSTALAREA": "BARRY'S BAY",
+        "PHONENUM": " ",
+        "STATIONNAM": "Barry's Bay Fire Station",
+        "FAXNUM": " ",
+        "EDITDATE": 20021028
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.6166899355631,
+          45.3678763319112
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "ID": 13,
+        "MUNICIPALI": "Madawaska Valley",
+        "CIVICADDRE": "1095 B Farmer Rd",
+        "PROPNUM": "472602403035100",
+        "POSTALAREA": "COMBERMERE",
+        "PHONENUM": "613-756-5285",
+        "STATIONNAM": "South Fire Station",
+        "FAXNUM": " ",
+        "EDITDATE": 20050606
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4215277217203,
+          45.5657359622654
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15,
+        "ID": 14,
+        "MUNICIPALI": "Killaloe, Hagarty & Richards",
+        "CIVICADDRE": "15 Round Lake Road",
+        "PROPNUM": "473103101526600",
+        "POSTALAREA": "KILLALOE",
+        "PHONENUM": "613-757-3660",
+        "STATIONNAM": "Killaloe Fire Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20211201
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.859167757435,
+          45.7342434621971
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16,
+        "ID": 15,
+        "MUNICIPALI": "Whitewater Region",
+        "CIVICADDRE": "17 Hannah St",
+        "PROPNUM": "475805903514700",
+        "POSTALAREA": "BEACHBURG",
+        "PHONENUM": "613-582-3943",
+        "STATIONNAM": "Beachburg Fire Station",
+        "FAXNUM": "613-582-3950",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8874723645922,
+          45.8173794207444
+        ]
+      },
+      "properties": {
+        "OBJECTID": 17,
+        "ID": 16,
+        "MUNICIPALI": "Whitewater Region",
+        "CIVICADDRE": "127 Synton Street",
+        "PROPNUM": "475805802012000",
+        "POSTALAREA": "WESTMEATH",
+        "PHONENUM": "613-587-4798",
+        "STATIONNAM": "Westmeath Fire Station",
+        "FAXNUM": "613-587-4800",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.8812281859012,
+          45.6282612144771
+        ]
+      },
+      "properties": {
+        "OBJECTID": 18,
+        "ID": 17,
+        "MUNICIPALI": "Whitewater Region",
+        "CIVICADDRE": "44 Gould Street",
+        "PROPNUM": "475805104000500",
+        "POSTALAREA": "COBDEN",
+        "PHONENUM": "613-646-7860",
+        "STATIONNAM": "Cobden Fire Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.714637308085,
+          45.2978347226748
+        ]
+      },
+      "properties": {
+        "OBJECTID": 19,
+        "ID": 18,
+        "MUNICIPALI": "Greater Madawaska",
+        "CIVICADDRE": "12470 A Lanark Rd",
+        "PROPNUM": "470600601073100",
+        "POSTALAREA": "CALABOGIE",
+        "PHONENUM": " ",
+        "STATIONNAM": "Calabogie (Station 1)",
+        "FAXNUM": " ",
+        "EDITDATE": 20070703
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6841810628919,
+          45.4727467911183
+        ]
+      },
+      "properties": {
+        "OBJECTID": 20,
+        "ID": 19,
+        "MUNICIPALI": "Renfrew",
+        "CIVICADDRE": "152 Plaunt St South",
+        "PROPNUM": "474800005505400",
+        "POSTALAREA": "RENFREW",
+        "PHONENUM": "613-432-2811",
+        "STATIONNAM": "Renfrew Fire Station",
+        "FAXNUM": "613-432-7245",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5546064407366,
+          46.1340360273108
+        ]
+      },
+      "properties": {
+        "OBJECTID": 21,
+        "ID": 20,
+        "MUNICIPALI": "Laurentian Hills",
+        "CIVICADDRE": "34479 Highway 17",
+        "PROPNUM": "479209201521805",
+        "POSTALAREA": "DEEP RIVER",
+        "PHONENUM": "613-584-2630",
+        "STATIONNAM": "Laurenttian Hills West Fire Ha",
+        "FAXNUM": "6135842630",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.4899413475594,
+          45.5320946580855
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "ID": 31,
+        "MUNICIPALI": "Killaloe, Hagarty & Richards",
+        "CIVICADDRE": "16370 Highway 60",
+        "PROPNUM": "473103102500900",
+        "POSTALAREA": "KILLALOE",
+        "PHONENUM": "n/a",
+        "STATIONNAM": "Truck storage",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.5504376728966,
+          45.6186336210194
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "ID": 22,
+        "MUNICIPALI": "Killaloe, Hagarty & Richards",
+        "CIVICADDRE": "2995 Round Lake Rd",
+        "PROPNUM": "473103102500900",
+        "POSTALAREA": "ROUND LAKE CENTRE",
+        "PHONENUM": "613-757-3556",
+        "STATIONNAM": "Hagarty & Richards - Station 2",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7813012716461,
+          45.6759918749983
+        ]
+      },
+      "properties": {
+        "OBJECTID": 24,
+        "ID": 23,
+        "MUNICIPALI": "Whitewater Region",
+        "CIVICADDRE": "2038 Foresters Falls Rd",
+        "PROPNUM": "475804905513500",
+        "POSTALAREA": "FORESTERS FALLS",
+        "PHONENUM": "613-646-7739",
+        "STATIONNAM": "Foresters Falls Fire Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6620888315823,
+          45.508734834814
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25,
+        "ID": 24,
+        "MUNICIPALI": "Horton",
+        "CIVICADDRE": "2253 Johnston Rd",
+        "PROPNUM": "474600001006000",
+        "POSTALAREA": "RENFREW",
+        "PHONENUM": "613-432-3222",
+        "STATIONNAM": "Horton Fire Station",
+        "FAXNUM": "613-432-7298",
+        "EDITDATE": 20021001
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2456847225317,
+          45.5817453462938
+        ]
+      },
+      "properties": {
+        "OBJECTID": 26,
+        "ID": 25,
+        "MUNICIPALI": "North Algona Wilberforce",
+        "CIVICADDRE": "11212 Highway 60",
+        "PROPNUM": "476907201015150",
+        "POSTALAREA": "GOLDEN LAKE",
+        "PHONENUM": "613-625-2099",
+        "STATIONNAM": "Golden Lake Fire Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5031668283536,
+          45.4381550584045
+        ]
+      },
+      "properties": {
+        "OBJECTID": 27,
+        "ID": 26,
+        "MUNICIPALI": "McNab/Braeside",
+        "CIVICADDRE": "2494 Russett Drive",
+        "PROPNUM": "470100101524801",
+        "POSTALAREA": "ARNPRIOR",
+        "PHONENUM": "613-623-9582",
+        "STATIONNAM": "Glasgow Fire Hall - Station 1",
+        "FAXNUM": "613-623-9582",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4024949789663,
+          45.4628129394801
+        ]
+      },
+      "properties": {
+        "OBJECTID": 28,
+        "ID": 27,
+        "MUNICIPALI": "McNab/Braeside",
+        "CIVICADDRE": "912 Centre St",
+        "PROPNUM": "470100401005300",
+        "POSTALAREA": "BRAESIDE",
+        "PHONENUM": "613-623-3978",
+        "STATIONNAM": "Braeside Fire Hall- Station 3",
+        "FAXNUM": "613-623-3978",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2771485066251,
+          45.9009759060081
+        ]
+      },
+      "properties": {
+        "OBJECTID": 29,
+        "ID": 29,
+        "MUNICIPALI": "Petawawa",
+        "CIVICADDRE": "1111 Victoria St",
+        "PROPNUM": "477907901519600",
+        "POSTALAREA": "PETAWAWA",
+        "PHONENUM": "613-687-4759",
+        "STATIONNAM": "Petawawa - Station 2",
+        "FAXNUM": "613-687-7225",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2331357704627,
+          45.8674591306361
+        ]
+      },
+      "properties": {
+        "OBJECTID": 30,
+        "ID": 30,
+        "MUNICIPALI": "Petawawa",
+        "CIVICADDRE": "23 Schwanz Rd",
+        "PROPNUM": "477907801033950",
+        "POSTALAREA": "PETAWAWA",
+        "PHONENUM": "613-687-8000",
+        "STATIONNAM": "Petawawa - Station 1",
+        "FAXNUM": "613-687-5255",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3573128938401,
+          45.4325825414026
+        ]
+      },
+      "properties": {
+        "OBJECTID": 31,
+        "ID": 32,
+        "MUNICIPALI": "Arnprior",
+        "CIVICADDRE": "67 Meehan Street",
+        "PROPNUM": "470200002519925",
+        "POSTALAREA": "ARNPRIOR",
+        "PHONENUM": "623-4231x250",
+        "STATIONNAM": "Arnprior Fire Station",
+        "FAXNUM": " ",
+        "EDITDATE": 20070131
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4968129025788,
+          45.359754835914
+        ]
+      },
+      "properties": {
+        "OBJECTID": 32,
+        "ID": 28,
+        "MUNICIPALI": "McNab/Braeside",
+        "CIVICADDRE": "142 Burnstown Road",
+        "PROPNUM": "470100103023050",
+        "POSTALAREA": "WHITE LAKE",
+        "PHONENUM": "613-623-7550",
+        "STATIONNAM": "McNab/Braeside - Station 2",
+        "FAXNUM": "613-6237550",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.287132478971,
+          45.9082803114273
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33,
+        "ID": 33,
+        "MUNICIPALI": "Petawawa",
+        "CIVICADDRE": "Somme Road ?",
+        "PROPNUM": "n/a",
+        "POSTALAREA": "PETAWAWA",
+        "PHONENUM": " ",
+        "STATIONNAM": "CFB Petawawa Fire Station",
+        "FAXNUM": " ",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1650594123709,
+          45.2456520071901
+        ]
+      },
+      "properties": {
+        "OBJECTID": 34,
+        "ID": 34,
+        "MUNICIPALI": "Greater Madawaska",
+        "CIVICADDRE": "25991 C Highway 41",
+        "PROPNUM": "470601204516400",
+        "POSTALAREA": "Griffith",
+        "PHONENUM": " ",
+        "STATIONNAM": "Griffith (Station 2)",
+        "FAXNUM": " ",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.3818096074087,
+          45.6030367400507
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35,
+        "ID": 25,
+        "MUNICIPALI": "North Algona Wilberforce",
+        "CIVICADDRE": "92 Old Bridge Road",
+        "PROPNUM": "476907201520410",
+        "POSTALAREA": "Deacon",
+        "PHONENUM": "n/a",
+        "STATIONNAM": "Deacon Sub Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1069318842701,
+          45.6951393722459
+        ]
+      },
+      "properties": {
+        "OBJECTID": 36,
+        "ID": 0,
+        "MUNICIPALI": "North Algona Wilberforce",
+        "CIVICADDRE": "37 Marsh Road",
+        "PROPNUM": "476906901013300",
+        "POSTALAREA": "Rankin",
+        "PHONENUM": "613-732-8338",
+        "STATIONNAM": "Rankin Fire Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.779235525154,
+          45.5624231186689
+        ]
+      },
+      "properties": {
+        "OBJECTID": 37,
+        "ID": 0,
+        "MUNICIPALI": "Whitewater Region",
+        "CIVICADDRE": "17 Firehall Lane",
+        "PROPNUM": "475804906010301",
+        "POSTALAREA": "Haley Station",
+        "PHONENUM": "613-432-7840",
+        "STATIONNAM": "Haley Fire Station",
+        "FAXNUM": "n/a",
+        "EDITDATE": 20020927
+      }
+    }
+  ]
+}

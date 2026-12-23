@@ -1,0 +1,1106 @@
+[
+  {
+    "city": "Toronto",
+    "area": "Toronto",
+    "areaLabel": "Toronto",
+    "expectedStations": 84,
+    "source": "https://open.toronto.ca/dataset/fire-station-locations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Hamilton",
+    "area": "Hamilton",
+    "areaLabel": "Hamilton",
+    "expectedStations": 26,
+    "source": "https://open.hamilton.ca/datasets/5539414e2d00415db3a4f6e896fecf18_5/explore",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Brampton",
+    "area": "Peel",
+    "areaLabel": "Peel Region",
+    "expectedStations": 14,
+    "source": "https://services3.arcgis.com/rl7ACuZkiFsmDA2g/arcgis/rest/services/BFES_Fire_Stations/FeatureServer/0",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Caledon",
+    "area": "Peel",
+    "areaLabel": "Peel Region",
+    "expectedStations": 10,
+    "source": "https://www.caledon.ca/en/town-services/stations.aspx",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Mississauga",
+    "area": "Peel",
+    "areaLabel": "Peel Region",
+    "expectedStations": 23,
+    "source": "https://services6.arcgis.com/hM5ymMLbxIyWTjn2/arcgis/rest/services/CITY_POI/FeatureServer/0",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Ajax",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 3,
+    "source": "https://ajax.ca/town-hall/town-administration/departments/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Brock",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 3,
+    "source": "https://www.townshipofbrock.ca/resident-services/emergency-services/fire-services/fire-stations-and-apparatus/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Clarington",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 5,
+    "source": "https://www.clarington.net/fire",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Oshawa",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 6,
+    "source": "https://www.oshawa.ca/living-here/fire-services/fire-stations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Pickering",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 5,
+    "source": "https://www.pickering.ca/property-roads-safety/fire-services/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Scugog",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 2,
+    "source": "https://www.scugog.ca/home-property-roads/fire-and-emergency-services/tours-visits-and-requests/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Uxbridge",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 1,
+    "source": "https://www.uxbridge.ca/town-hall/applications-licences-and-permits/open-air-burning-permits",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Whitby",
+    "area": "Durham",
+    "areaLabel": "Durham Region",
+    "expectedStations": 5,
+    "source": "https://www.whitby.ca/services-and-payments/fire-and-emergency-services/fire-suppression-and-training/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Burlington",
+    "area": "Halton",
+    "areaLabel": "Halton Region",
+    "expectedStations": 8,
+    "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Halton Hills",
+    "area": "Halton",
+    "areaLabel": "Halton Region",
+    "expectedStations": 3,
+    "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Milton",
+    "area": "Halton",
+    "areaLabel": "Halton Region",
+    "expectedStations": 5,
+    "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Markham",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 9,
+    "source": "https://data-markham.opendata.arcgis.com/datasets/markham::fire-stations",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Richmond Hill",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 6,
+    "source": "https://www.richmondhill.ca/home-property/fire-and-emergency-services/fire-stations/",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Ottawa",
+    "area": "Ottawa",
+    "areaLabel": "Ottawa",
+    "expectedStations": 45,
+    "source": "https://maps.ottawa.ca/arcgis/rest/services/City_Facilities/MapServer/3",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Niagara Falls",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 7,
+    "source": "https://niagaraopendata.ca/dataset/niagara-falls-fire-services",
+    "reviewedOn": "2026-12-08"
+  },
+  {
+    "city": "Kitchener",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "expectedStations": 7,
+    "source": "https://www.kitchener.ca/living-in-kitchener/kitchener-fire-department/about-kitchener-fire/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Waterloo",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "expectedStations": 4,
+    "source": "https://www.waterloo.ca/fire-and-emergency-services/contact-waterloo-fire-rescue/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Cambridge",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "expectedStations": 6,
+    "source": "https://www.cambridge.ca/resident-services/fire-department/about-cambridge-fire/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "London",
+    "area": "Middlesex",
+    "areaLabel": "Middlesex County and London",
+    "expectedStations": 15,
+    "source": "https://maps.london.ca/server/rest/services/OpenData/OpenData_Community/MapServer/1",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Kingston",
+    "area": "Frontenac",
+    "areaLabel": "Frontenac County and Kingston",
+    "expectedStations": 10,
+    "source": "https://services1.arcgis.com/5GRYvurYYUwAecLQ/arcgis/rest/services/Fire_Stations/FeatureServer/65",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Quinte West",
+    "area": "Hastings",
+    "areaLabel": "Hastings County, Belleville and Quinte West",
+    "expectedStations": 7,
+    "source": "https://quintewest.ca/community-services/fire-emergency-services/about-quinte-west-fire-and-emergency-services/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Norfolk County",
+    "area": "Norfolk",
+    "areaLabel": "Norfolk County",
+    "expectedStations": 11,
+    "source": "https://norfolkcountyfire.ca/dept-info/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Welland",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 3,
+    "source": "https://www.welland.ca/for-wellanders/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Thunder Bay",
+    "area": "Thunder Bay",
+    "areaLabel": "Thunder Bay District",
+    "expectedStations": 8,
+    "source": "https://www.thunderbay.ca/city-services/emergency-services-and-public-safety/fire-rescue/about-fire-rescue/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Kawartha Lakes",
+    "area": "Kawartha Lakes",
+    "areaLabel": "Kawartha Lakes",
+    "expectedStations": 19,
+    "source": "https://www.kawarthalakes.ca/community-emergency-services/fire-services/fire-stations/",
+    "reviewedOn": "2026-12-22"
+  },
+  {
+    "city": "Essex",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "expectedStations": 3,
+    "source": "https://www.essex.ca/live/fire-and-rescue-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Lakeshore",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "expectedStations": 5,
+    "source": "https://www.lakeshore.ca/living-here/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Kingsville",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "expectedStations": 2,
+    "source": "https://www.kingsville.ca/resident-services/emergency-services/fire/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Leamington",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "expectedStations": 1,
+    "source": "https://www.leamington.ca/our-community/emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Tecumseh",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "expectedStations": 2,
+    "source": "https://www.tecumseh.ca/live-work-and-explore/community-safety-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Windsor",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "expectedStations": 7,
+    "source": "https://www.windsorfire.com/divisions/fire-rescue/fire-stations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "LaSalle",
+    "area": "Essex",
+    "areaLabel": "Essex County and Windsor",
+    "expectedStations": 2,
+    "source": "https://www.lasalle.ca/town-hall/plans-reports-and-studies/completed-projects/three-fire-station-model/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "West Elgin",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "expectedStations": 2,
+    "source": "https://www.westelgin.net/living-here/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Malahide",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "expectedStations": 3,
+    "source": "https://www.malahide.ca/landing-page/emergency-services/fire-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Aylmer",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "expectedStations": 1,
+    "source": "https://aylmer.ca/home-property/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Bayham",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "expectedStations": 2,
+    "source": "https://www.bayham.on.ca/municipal-office/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Dutton/Dunwich",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "expectedStations": 1,
+    "source": "https://maps.elgincounty.ca/server/rest/services/Elgin_County/Fire_Stations/FeatureServer/0",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "St. Thomas",
+    "area": "Elgin",
+    "areaLabel": "Elgin County and St. Thomas",
+    "expectedStations": 2,
+    "source": "https://www.stthomas.ca/living-in-st-thomas/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Loyalist",
+    "area": "Lennox and Addington",
+    "areaLabel": "Lennox and Addington County",
+    "expectedStations": 4,
+    "source": "https://www.loyalist.ca/emergencyservices",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Greater Napanee",
+    "area": "Lennox and Addington",
+    "areaLabel": "Lennox and Addington County",
+    "expectedStations": 3,
+    "source": "https://www.greaternapanee.com/live/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Wellesley",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "expectedStations": 3,
+    "source": "https://www.wellesley.ca/home-property-and-roads/emergency-services-and-preparedness/fire/who-we-are/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "North Dumfries",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "expectedStations": 1,
+    "source": "https://www.northdumfries.ca/township-services/departments/fire-services-emergency-management/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Wilmot",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "expectedStations": 3,
+    "source": "https://www.wilmot.ca/living-here/fire-department/about-the-fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Woolwich",
+    "area": "Waterloo",
+    "areaLabel": "Waterloo Region",
+    "expectedStations": 6,
+    "source": "https://www.woolwich.ca/learn-about/fire-services-and-emergency-management/fire-services/fire-stations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Greater Sudbury",
+    "area": "Sudbury",
+    "areaLabel": "Sudbury District and Greater Sudbury",
+    "expectedStations": 18,
+    "source": "https://www.greatersudbury.ca/live/emergency-services/fire-services/about-us/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "North Bay",
+    "area": "Nipissing",
+    "areaLabel": "Nipissing District",
+    "expectedStations": 3,
+    "source": "https://northbay.ca/city-government/departments/north-bay-fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Sault Ste. Marie",
+    "area": "Algoma",
+    "areaLabel": "Algoma District",
+    "expectedStations": 4,
+    "source": "https://saultstemarie.ca/wp-content/uploads/2025/05/Budget-2025-Preliminary.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "King",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 3,
+    "source": "https://www.king.ca/firefighterrecruitment",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Georgina",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 3,
+    "source": "https://www.georgina.ca/living-here/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "East Gwillimbury",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 3,
+    "source": "https://www.eastgwillimbury.ca/ECSS",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Aurora",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 3,
+    "source": "https://cyfs.ca/book-a-visit",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Newmarket",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 2,
+    "source": "https://cyfs.ca/book-a-visit",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Whitchurch-Stouffville",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 2,
+    "source": "https://townofws.ca/media/uymluaz2/2025-emergency-services-annual-report.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Chatham-Kent",
+    "area": "Chatham-Kent",
+    "areaLabel": "Chatham-Kent",
+    "expectedStations": 19,
+    "source": "https://chatham-kent.maps.arcgis.com/apps/instant/lookup/index.html?appid=9318707cf4284a31bdc8758b2fa49682",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Vaughan",
+    "area": "York",
+    "areaLabel": "York Region",
+    "expectedStations": 10,
+    "source": "https://www.vaughan.ca/residential/vaughan-fire-and-rescue/fire-stations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Barrie",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 6,
+    "source": "https://www.barrie.ca/services-payments/emergency-services/barrie-fire/about-barrie-fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Fort Erie",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 4,
+    "source": "https://www.forterie.ca/fire-and-emergency-services/fire-stations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Niagara-on-the-Lake",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 5,
+    "source": "https://www.notl.com/town-services/fire-emergency-services/fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Thorold",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 3,
+    "source": "https://www.thorold.ca/home-property-utilities/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Pelham",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 3,
+    "source": "https://www.pelham.ca/living-in-pelham/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Wainfleet",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 3,
+    "source": "https://www.wainfleet.ca/fire/about-our-fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Lincoln",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 4,
+    "source": "https://www.lincoln.ca/services/fire-emergency-services/fire-department/fire-station-locations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "West Lincoln",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 2,
+    "source": "https://www.westlincoln.ca/living-here/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Grimsby",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 2,
+    "source": "https://www.grimsby.ca/living-in/emergency-services-and-safety/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "St. Catharines",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 6,
+    "source": "https://www.iaff485.org/home/about-us/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Port Colborne",
+    "area": "Niagara",
+    "areaLabel": "Niagara Region",
+    "expectedStations": 1,
+    "source": "https://www.portcolborne.ca/services-payments/facilities-hours",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Guelph",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "expectedStations": 6,
+    "source": "https://guelph.ca/living/emergency-services/fire-service/station-locations/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Brantford",
+    "area": "Brant",
+    "areaLabel": "Brant County and Brantford",
+    "expectedStations": 4,
+    "source": "https://www.brantford.ca/en/your-government/resources/Documents/AnnualReporting/BrantfordFireDepartment-AnnualReport-2020.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Sarnia",
+    "area": "Lambton",
+    "areaLabel": "Lambton County",
+    "expectedStations": 5,
+    "source": "https://www.sarnia.ca/app/uploads/2025/04/Sarnia-Emission-Report-2024.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Adjala-Tosorontio",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 2,
+    "source": "https://adjtos.ca/firefighter-recruitment-now-open-in-adjala-tosorontio/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Bradford West Gwillimbury",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 1,
+    "source": "https://www.townofbwg.com/living-in-bwg/fire-and-emergency-services/emergency-management-and-preparedness/emergency-preparedness-week/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Clearview",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 5,
+    "source": "https://www.clearview.ca/municipal-services/emergency-services/fire-stations-equipment",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Collingwood",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 1,
+    "source": "https://www.collingwood.ca/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Essa",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 2,
+    "source": "https://essatownship.on.ca/living-in-essa/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Innisfil",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 5,
+    "source": "https://www.innisfil.ca/resident-services/fire-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Midland",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 1,
+    "source": "https://www.midland.ca/your-government/town-administration/departments/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "New Tecumseth",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 3,
+    "source": "https://www.newtecumseth.ca/live-here/services/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Orillia",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 2,
+    "source": "https://www.orillia.ca/living-here/fire-and-emergency-services/orillia-fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Oro-Medonte",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 5,
+    "source": "https://www.oro-medonte.ca/living-here/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Penetanguishene",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 1,
+    "source": "https://www.penetanguishene.ca/news/penetanguishene-fire-department-invites-community-to-a-fire-prevention-open-house/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Ramara",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 3,
+    "source": "https://www.ramara.ca/vff",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Severn",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 4,
+    "source": "https://www.severn.ca/our-community/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Springwater",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 4,
+    "source": "https://www.springwater.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Tay",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 4,
+    "source": "https://tay.civicweb.net/document/44263/PDS-2026-003%20Schedule%202.pdf?handle=118A1FC5E3F3410D8D8D011C36A3DA3B",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Tiny",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 5,
+    "source": "https://www.tiny.ca/services/fire-emergency-services/fire-stations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Wasaga Beach",
+    "area": "Simcoe",
+    "areaLabel": "Simcoe County, Barrie and Orillia",
+    "expectedStations": 2,
+    "source": "https://www.wasagabeach.com/programs-services/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Peterborough",
+    "area": "Peterborough",
+    "areaLabel": "Peterborough County and Peterborough",
+    "expectedStations": 3,
+    "source": "https://www.peterborough.ca/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Grey Highlands",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 2,
+    "source": "https://www.greyhighlands.ca/my-home/fire-services/fire-halls/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "The Blue Mountains",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 2,
+    "source": "https://www.thebluemountains.ca/resident-services/fire-services-law-enforcement/fire-services-safety/fire-station-locations",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Chatsworth",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 1,
+    "source": "https://chatsworth.ca/wp-content/uploads/2025/07/2016-07-Burn-Bylaw-Regulate-Setting-of-Fires.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Hanover",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 1,
+    "source": "https://www.hanover.ca/news/media-release-hanover-fire-department-hosting-recruitment-open-house-september-16th",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Meaford",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 1,
+    "source": "https://www.meaford.ca/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Owen Sound",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 2,
+    "source": "https://www.owensound.ca/living-here/emergency-services-and-safety/owen-sound-fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Southgate",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 1,
+    "source": "https://www.southgate.ca/media/1aqpjntn/c17-24-southgate-fire-department-comments-july-25-2024.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "West Grey",
+    "area": "Grey",
+    "areaLabel": "Grey County and Owen Sound",
+    "expectedStations": 3,
+    "source": "https://www.westgrey.com/media/13rcz2xo/wg-manager-parks-and-recreation_july-2025.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "North Stormont",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "expectedStations": 4,
+    "source": "https://www.northstormont.ca/municipal-services/north-stormont-fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "South Stormont",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "expectedStations": 4,
+    "source": "https://www.southstormont.ca/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "North Dundas",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "expectedStations": 5,
+    "source": "https://www.northdundas.com/local-government-bylaws/staff-listing",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "South Dundas",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "expectedStations": 3,
+    "source": "https://www.southdundas.com/residential-services/fire-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "North Glengarry",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "expectedStations": 3,
+    "source": "https://www.northglengarry.ca/residents/emergency-protective-services/fire-department/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "South Glengarry",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "expectedStations": 5,
+    "source": "https://www.southglengarry.com/municipal-services/emergency-and-protective-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Cornwall",
+    "area": "Stormont, Dundas and Glengarry",
+    "areaLabel": "Stormont, Dundas and Glengarry, and Cornwall",
+    "expectedStations": 3,
+    "source": "https://www.cornwall.ca/en/public-safety-transportation/fire-services/stations-and-tours/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Centre Wellington",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "expectedStations": 2,
+    "source": "https://www.centrewellington.ca/living-here/centre-wellington-fire-rescue/about-centre-wellington-fire-rescue/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Erin",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "expectedStations": 2,
+    "source": "https://www.erin.ca/living-here/emergency-services/fire-and-emergency-services",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Guelph/Eramosa",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "expectedStations": 1,
+    "source": "https://www.get.on.ca/living-here/fire-department",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Puslinch",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "expectedStations": 1,
+    "source": "https://puslinch.ca/directory/puslinch-fire-and-rescue-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Wellington North",
+    "area": "Wellington",
+    "areaLabel": "Wellington County and Guelph",
+    "expectedStations": 2,
+    "source": "https://www.wellington-north.com/contact-us",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Shelburne",
+    "area": "Dufferin",
+    "areaLabel": "Dufferin County",
+    "expectedStations": 1,
+    "source": "https://www.shelburne.ca/living-here/emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Mulmur",
+    "area": "Dufferin",
+    "areaLabel": "Dufferin County",
+    "expectedStations": 1,
+    "source": "https://mulmur.ca/live/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Mono",
+    "area": "Dufferin",
+    "areaLabel": "Dufferin County",
+    "expectedStations": 1,
+    "source": "https://mulmur.ca/live/fire",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Arnprior",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 1,
+    "source": "https://www.arnprior.ca/contacts-directory/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Pembroke",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 1,
+    "source": "https://www.pembroke.ca/living-here/emergencies/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Deep River",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 1,
+    "source": "https://www.deepriver.ca/departments/fire-departmen",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Renfrew",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 1,
+    "source": "https://www.renfrew.ca/en/resident-services/fire-services-by-law-enforcement/fire-departement-safety",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Petawawa",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 2,
+    "source": "https://petawawa.ca/living-here/fire-emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "McNab/Braeside",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 3,
+    "source": "https://mcnabbraeside.publicweb.ca/municipal-services/fire-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Greater Madawaska",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 2,
+    "source": "https://greatermadawaska.civicweb.net/document/86411/Regular%20Council%20-%2020%20Jun%202024.pdf?handle=E256D14698164C618F37D7E109DBF7BC",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Horton",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 1,
+    "source": "https://www.hortontownship.ca/userfiles/file/cs/1684249986_415321810.pdf",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Laurentian Hills",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 2,
+    "source": "https://www.laurentianhills.ca/town-services/emergency-services/",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Whitewater Region",
+    "area": "Renfrew",
+    "areaLabel": "Renfrew County and Pembroke",
+    "expectedStations": 5,
+    "source": "https://www.whitewaterregion.ca/download.php?dl=YToyOntzOjI6ImlkIjtzOjM6IjE0MCI7czozOiJrZXkiO2k6NDt9",
+    "reviewedOn": "2026-12-23"
+  },
+  {
+    "city": "Bracebridge",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "source": "https://www.bracebridge.ca/town-services/bracebridge-fire-department/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 2
+  },
+  {
+    "city": "Gravenhurst",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "source": "https://www.gravenhurst.ca/fire/about-us/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 3
+  },
+  {
+    "city": "Huntsville",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "source": "https://www.huntsvillefire.ca/about-us/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 2
+  },
+  {
+    "city": "Muskoka Lakes",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "source": "https://www.muskokalakes.ca/our-community/fire-and-emergency-services/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 10
+  },
+  {
+    "city": "Lake of Bays",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "source": "https://www.lakeofbays.on.ca/municipal-services/fire-and-emergency-services/about-us/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 4
+  },
+  {
+    "city": "Georgian Bay",
+    "area": "Muskoka",
+    "areaLabel": "Muskoka District",
+    "source": "https://www.gbtownship.ca/living-here/fire-and-emergency-services/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 3
+  },
+  {
+    "city": "Blandford-Blenheim",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "source": "https://www.blandfordblenheim.ca/living-here/protective-services/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 4
+  },
+  {
+    "city": "Norwich",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "source": "https://www.norwich.ca/our-services/fire-and-protective-services/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 4
+  },
+  {
+    "city": "East Zorra-Tavistock",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "source": "https://www.ezt.ca/living-here/fire-and-emergency-services/fire-department/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 3
+  },
+  {
+    "city": "Zorra",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "source": "https://www.zorra.ca/our-township/facilities/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 3
+  },
+  {
+    "city": "South-West Oxford",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "source": "https://www.swox.org/living-here/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 3
+  },
+  {
+    "city": "Woodstock",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "source": "https://www.cityofwoodstock.ca/living-in-woodstock/emergency-services/fire-department/stations-and-equipment/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 2
+  },
+  {
+    "city": "Tillsonburg",
+    "area": "Oxford",
+    "areaLabel": "Oxford County",
+    "source": "https://www.tillsonburg.ca/living-here/fire-and-emergency-services/fire-services/",
+    "reviewedOn": "2026-12-23",
+    "expectedStations": 1
+  }
+]

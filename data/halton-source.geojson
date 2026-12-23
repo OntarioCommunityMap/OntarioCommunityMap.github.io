@@ -1,0 +1,341 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8192807587571,
+          43.32966181635029
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "1",
+        "address": "1255 Fairview St",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "1255 Fairview Street, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8283156,
+          43.35936800000002
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "2",
+        "address": "2300 Upper Middle Rd",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "2300 Upper Middle Road, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.85472465910655,
+          43.308290036281456
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "3",
+        "address": "1044 Waterdown Rd",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "1044 Waterdown Road, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.76224530000002,
+          43.37360799999999
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "4",
+        "address": "711 Appleby Line",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "711 Appleby Line, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.93328400000001,
+          43.42863560000001
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "5",
+        "address": "2241 Kilbride St",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "2241 Kilbride Street, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7782068425823,
+          43.346136155137664
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "6",
+        "address": "455 Cumberland Ave",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "455 Cumberland Avenue, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.82056449999999,
+          43.39503580000002
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "7",
+        "address": "4100 Dundas St",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "4100 Dundas Street, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.7899701,
+          43.39111209999999
+        ]
+      },
+      "properties": {
+        "city": "Burlington",
+        "number": "8",
+        "address": "1837 Ironstone Dr",
+        "locality": "Burlington",
+        "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/",
+        "geocodeName": "1837 Ironstone Drive, City Of Burlington, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8892849167106,
+          43.525759641493586
+        ]
+      },
+      "properties": {
+        "city": "Milton",
+        "number": "1",
+        "address": "405 Steeles Ave E",
+        "locality": "Milton",
+        "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/",
+        "geocodeName": "405 Steeles Avenue East, Town Of Milton, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.99064297857144,
+          43.48662664285714
+        ]
+      },
+      "properties": {
+        "city": "Milton",
+        "number": "2",
+        "address": "2665 Reid Side Rd",
+        "locality": "Milton",
+        "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/",
+        "geocodeName": "2665 Reid Sideroad, Town Of Milton, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88126110000002,
+          43.488481200000024
+        ]
+      },
+      "properties": {
+        "city": "Milton",
+        "number": "3",
+        "address": "610 Savoline Blvd",
+        "locality": "Milton",
+        "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/",
+        "geocodeName": "610 Savoline Boulevard, Town Of Milton, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8390053,
+          43.533613
+        ]
+      },
+      "properties": {
+        "city": "Milton",
+        "number": "4",
+        "address": "405 James Snow Pkwy S",
+        "locality": "Milton",
+        "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/",
+        "geocodeName": "405 James Snow Parkway South, Town Of Milton, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.84932755,
+          43.49557569999999
+        ]
+      },
+      "properties": {
+        "city": "Milton",
+        "number": "5",
+        "address": "7825 Louis St. Laurent Ave",
+        "locality": "Milton",
+        "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/",
+        "geocodeName": "7825 Louis St Laurent Avenue, Town Of Milton, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.02749726538461,
+          43.63657423076923
+        ]
+      },
+      "properties": {
+        "city": "Halton Hills",
+        "number": "1",
+        "address": "21 Churchill Rd S",
+        "locality": "Acton",
+        "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf",
+        "geocodeName": "21 Churchill Road South, Town Of Halton Hills, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.90836970000001,
+          43.65789220000002
+        ]
+      },
+      "properties": {
+        "city": "Halton Hills",
+        "number": "2",
+        "address": "53 Maple Ave",
+        "locality": "Georgetown",
+        "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf",
+        "geocodeName": "53 Maple Avenue, Town Of Halton Hills, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88387008504374,
+          43.618077526513524
+        ]
+      },
+      "properties": {
+        "city": "Halton Hills",
+        "number": "3",
+        "address": "14007 10 Sideroad",
+        "locality": "Georgetown",
+        "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf",
+        "geocodeName": "14007 Sideroad 10, Town Of Halton Hills, Ontario",
+        "geocodeTag": [
+          "INTERPOLATED_POSITION"
+        ]
+      }
+    }
+  ]
+}

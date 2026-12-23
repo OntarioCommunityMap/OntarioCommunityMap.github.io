@@ -1,0 +1,18 @@
+[
+  { "city": "Burlington", "number": "1", "address": "1255 Fairview St", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Burlington", "number": "2", "address": "2300 Upper Middle Rd", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Burlington", "number": "3", "address": "1044 Waterdown Rd", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Burlington", "number": "4", "address": "711 Appleby Line", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Burlington", "number": "5", "address": "2241 Kilbride St", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Burlington", "number": "6", "address": "455 Cumberland Ave", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Burlington", "number": "7", "address": "4100 Dundas St", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Burlington", "number": "8", "address": "1837 Ironstone Dr", "locality": "Burlington", "source": "https://www.burlington.ca/fire-and-emergency-services/fire-department/fire-station-locations/" },
+  { "city": "Milton", "number": "1", "address": "405 Steeles Ave E", "locality": "Milton", "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/" },
+  { "city": "Milton", "number": "2", "address": "2665 Reid Side Rd", "locality": "Milton", "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/" },
+  { "city": "Milton", "number": "3", "address": "610 Savoline Blvd", "locality": "Milton", "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/" },
+  { "city": "Milton", "number": "4", "address": "405 James Snow Pkwy S", "locality": "Milton", "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/" },
+  { "city": "Milton", "number": "5", "address": "7825 Louis St. Laurent Ave", "locality": "Milton", "source": "https://www.milton.ca/safety-emergencies/milton-fire-and-rescue-services/fire-department-operations-and-planning/stations-and-fleet/" },
+  { "city": "Halton Hills", "number": "1", "address": "21 Churchill Rd S", "locality": "Acton", "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf" },
+  { "city": "Halton Hills", "number": "2", "address": "53 Maple Ave", "locality": "Georgetown", "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf" },
+  { "city": "Halton Hills", "number": "3", "address": "14007 10 Sideroad", "locality": "Georgetown", "source": "https://www.haltonhills.ca/en/residents/Documents/2024-2029%20ECDM%20plan%20updated.pdf" }
+]

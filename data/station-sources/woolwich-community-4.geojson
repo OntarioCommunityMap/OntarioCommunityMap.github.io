@@ -1,0 +1,165 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            -80.5582155685144,
+            43.5903629290196
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 1,
+        "ID": 2,
+        "FACILITY": "Elmira Fire Station",
+        "USE_": "Fire Hall",
+        "OWNERSHIP": "Township",
+        "INDEX_": 7,
+        "GlobalID": "d8f1437f-76d9-4378-a3e7-58b62f1661f8"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            -80.5509038715091,
+            43.5386673238511
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 2,
+        "ID": 39,
+        "FACILITY": "St Jacobs Fire Station",
+        "USE_": "Fire Hall / industrial",
+        "OWNERSHIP": "Township",
+        "INDEX_": 2,
+        "GlobalID": "efe1542b-71f5-4daa-bfd9-c6eaed315070"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            -80.5733627144054,
+            43.6346367276197
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 3,
+        "ID": 50,
+        "FACILITY": "Floradale Fire Station",
+        "USE_": "Fire Hall",
+        "OWNERSHIP": "Township",
+        "INDEX_": 3,
+        "GlobalID": "2b6c3e0d-d481-4f4f-a108-22c89b3f606a"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            -80.3892835042738,
+            43.5347377090714
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 4,
+        "ID": 56,
+        "FACILITY": "Maryhill Fire Station",
+        "USE_": "Fire Hall",
+        "OWNERSHIP": "Township",
+        "INDEX_": 2,
+        "GlobalID": "da5a5c5a-96ba-4ae9-bf23-0551352abadd"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            -80.5030831036902,
+            43.5408374891515
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 5,
+        "ID": 54,
+        "FACILITY": "Conestogo Fire Station",
+        "USE_": "Fire Hall",
+        "OWNERSHIP": "Township",
+        "INDEX_": 2,
+        "GlobalID": "3f344e68-f655-4218-b242-280a28673419"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            -80.4148628115479,
+            43.4876667169681
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 6,
+        "ID": null,
+        "FACILITY": "Breslau Fire Station",
+        "USE_": "Fire Hall",
+        "OWNERSHIP": "Township",
+        "INDEX_": 2,
+        "GlobalID": "a6dd73ae-e182-46ce-b3fa-0937927d059d"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            -80.5670806145346,
+            43.6013487928898
+          ]
+        ]
+      },
+      "properties": {
+        "OBJECTID": 9,
+        "ID": null,
+        "FACILITY": "Elmira Fire Station",
+        "USE_": "Fire Hall (future)",
+        "OWNERSHIP": "Township",
+        "INDEX_": null,
+        "GlobalID": "f1749fdc-7bd8-43b9-bd4f-7cba2cf5f1c7"
+      }
+    }
+  ]
+}

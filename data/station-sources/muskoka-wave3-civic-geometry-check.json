@@ -1,0 +1,109 @@
+{
+  "displayFieldName": "StreetName",
+  "fieldAliases": {
+    "OBJECTID": "OBJECTID",
+    "PropertyNum": "Property Number",
+    "StreetNumber": "Street Number",
+    "StreetQual": "Qualifier",
+    "StreetName": "Street Name",
+    "StreetUnit": "Unit",
+    "StreetAlias": "Street Alias",
+    "Location": "Address",
+    "Municipality": "Municipality"
+  },
+  "fields": [
+    {
+      "name": "OBJECTID",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID"
+    },
+    {
+      "name": "PropertyNum",
+      "type": "esriFieldTypeString",
+      "alias": "Property Number",
+      "length": 50
+    },
+    {
+      "name": "StreetNumber",
+      "type": "esriFieldTypeInteger",
+      "alias": "Street Number"
+    },
+    {
+      "name": "StreetQual",
+      "type": "esriFieldTypeString",
+      "alias": "Qualifier",
+      "length": 50
+    },
+    {
+      "name": "StreetName",
+      "type": "esriFieldTypeString",
+      "alias": "Street Name",
+      "length": 50
+    },
+    {
+      "name": "StreetUnit",
+      "type": "esriFieldTypeString",
+      "alias": "Unit",
+      "length": 50
+    },
+    {
+      "name": "StreetAlias",
+      "type": "esriFieldTypeString",
+      "alias": "Street Alias",
+      "length": 50
+    },
+    {
+      "name": "Location",
+      "type": "esriFieldTypeString",
+      "alias": "Address",
+      "length": 50
+    },
+    {
+      "name": "Municipality",
+      "type": "esriFieldTypeString",
+      "alias": "Municipality",
+      "length": 50
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "OBJECTID": 39375,
+        "PropertyNum": "444201001207900",
+        "StreetNumber": 1,
+        "StreetQual": "",
+        "StreetName": "PAYNE DR",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1 PAYNE DR",
+        "Municipality": "Town of Huntsville"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 61179,
+        "PropertyNum": "445308000806101",
+        "StreetNumber": 1074,
+        "StreetQual": "",
+        "StreetName": "WALKERS POINT RD",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1074 WALKERS POINT RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    },
+    {
+      "attributes": {
+        "OBJECTID": 63255,
+        "PropertyNum": "445306000501200",
+        "StreetNumber": 1030,
+        "StreetQual": "",
+        "StreetName": "TORRANCE RD",
+        "StreetUnit": "",
+        "StreetAlias": null,
+        "Location": "1030 TORRANCE RD",
+        "Municipality": "Township of Muskoka Lakes"
+      }
+    }
+  ]
+}
