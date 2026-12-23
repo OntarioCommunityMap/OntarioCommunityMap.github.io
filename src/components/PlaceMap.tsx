@@ -114,7 +114,7 @@ export default function PlaceMap({ places, selectedPlace, onSelect }: PlaceMapPr
         filter: ['!', ['has', 'point_count']],
         paint: {
           'circle-radius': 8,
-          'circle-color': ['match', ['get', 'kind'], 'library', '#118847', 'drive_test', '#C64A1C', 'service_ontario', '#92278F', '#CD0000'],
+          'circle-color': ['match', ['get', 'kind'], 'library', '#118847', 'drive_test', '#C6B51C', 'service_ontario', '#92278F', '#CD0000'],
           'circle-stroke-width': 2.5,
           'circle-stroke-color': '#FFFFFF',
         },

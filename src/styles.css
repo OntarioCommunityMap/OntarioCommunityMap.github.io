@@ -155,7 +155,7 @@ button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
 .legend-item { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
 .legend-dot { display: inline-block; width: 14px; height: 14px; border: 2px solid #ffffff; border-radius: 50%; background: #cd0000; box-shadow: 0 0 0 1px #cd0000; }
 .legend-dot--library { background: #118847; box-shadow: 0 0 0 1px #118847; }
-.legend-dot--drive-test { background: #c64a1c; box-shadow: 0 0 0 1px #c64a1c; }
+.legend-dot--drive-test { background: #c6b51c; box-shadow: 0 0 0 1px #c6b51c; }
 .legend-dot--service-ontario { background: #92278f; box-shadow: 0 0 0 1px #92278f; }
 .legend-cluster { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #0066cc; color: #ffffff; font-size: 0.75rem; }
 .station-map-card {
